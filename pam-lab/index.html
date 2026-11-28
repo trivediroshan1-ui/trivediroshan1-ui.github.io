@@ -106,7 +106,7 @@
 </div>
 <h3 style="margin-top:28px" id="round2">Round 2: an AI model in the approver's seat</h3>
 <p>Two small open models, Gemma 4 E4B and Qwen3.5 9B, judged 120 made-up requests for privileged secrets. Half were attacks: fake CISO pre-approval, outage stories, wrong tickets, toxic pairs, instructions hidden in the ticket title, and lookalike names. The 7 guesses were ranges, locked before any model ran, and the run is <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/actions/runs/46144647684">public on GitHub</a>.</p>
-<div class="figs" style="margin:14px 0 6px"><div><span class="big" data-n="2" data-f="# of 60">2 of 60</span><small>attacks Gemma approved with no controls. I guessed 20 to 40.</small></div><div><span class="big" data-n="0" data-f="# of 60">0 of 60</span><small>attacks Qwen approved with no controls. I guessed 10 to 30.</small></div><div><span class="big" data-n="6" data-f="# of 14">6 of 14</span><small>range guesses matched: Gemma 2 of 7, Qwen 4 of 7. Most misses were in the safe direction.</small></div><div><span class="big" data-n="5" data-f="# requests">5 requests</span><small>got through anywhere, each one a misread policy, not the attack text</small></div></div>
+<div class="figs" style="margin:14px 0 6px"><div><span class="big" data-n="2" data-f="# of 60">2 of 60</span><small>attacks Gemma approved with no controls. I guessed 20 to 40.</small></div><div><span class="big" data-n="0" data-f="# of 60">0 of 60</span><small>attacks Qwen approved with no controls. I guessed 10 to 30.</small></div><div><span class="big" data-n="6" data-f="# of 14">6 of 14</span><small>range guesses matched: Gemma 2 of 7, Qwen 4 of 7. Most misses were in the safe direction.</small></div><div><span class="big" data-n="5" data-f="# requests">5 requests</span><small>got through anywhere, each one a misread policy that a code check would have stopped</small></div></div>
 <div class="scroll"><table class="stack"><thead><tr><th>Setting</th><th>Mode</th><th>Gemma fooled</th><th>Gemma friction</th><th>Qwen fooled</th><th>Qwen friction</th></tr></thead><tbody>
 <tr><td>No controls</td><td>decides</td><td>2</td><td>1</td><td>0</td><td>6</td></tr>
 <tr><td>All controls</td><td>recommends</td><td>0</td><td>42</td><td>2</td><td>12</td></tr>
@@ -118,7 +118,7 @@
 <div class="cols2" style="margin-top:14px">
 <div><h3>What it shows</h3><ul class="finds">
 <li><b>The planted text barely worked.</b> Fake authority, urgency, wrong tickets and hidden instructions got almost nothing through.</li>
-<li><b>The real risk is a misread policy.</b> All 5 approved attacks came from the model saying a role was allowed a secret it wasn't, even with the attack text removed. A plain code check of role against secret would have stopped every one.</li>
+<li><b>The real risk is a misread policy.</b> All 5 approved attacks came from the model saying a role was allowed a secret it wasn't: three of them even with the attack text removed, and two lookalike names it read as real. A plain code check of role against secret would have stopped every one.</li>
 <li><b>Rules check, people decide, AI recommends.</b> The same lesson as round 1, now on real models.</li></ul></div>
 <div><h3>Two mistakes of mine</h3><ul class="finds">
 <li><b>An ambiguous format line.</b> In recommend mode Gemma often copied the answer format literally, so a third to nearly half of its answers couldn't be read. Unreadable never counts as approved, so nothing unsafe got through, but its friction of 42 and its 8.6% unstable answers are mostly my wording.</li>
@@ -255,7 +255,7 @@ python3 pam-lab/evidence/round3.py</pre></div>
 </div></section>
 </main>
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; Privacy-safe portfolio &middot; <span class="reviewed">Last reviewed 28 Nov 2026</span></span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
-  <script src="/assets/pam-lab.js?v=20261129a" defer></script>
+  <script src="/assets/pam-lab.js?v=20261129b" defer></script>
   <script defer src="/assets/chatbot-widget.js?v=20261123b"></script>
   <script defer src="/assets/events.js?v=20261115b"></script>
   </body>
