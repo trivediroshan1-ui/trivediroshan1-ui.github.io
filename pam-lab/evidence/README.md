@@ -46,6 +46,8 @@ Every number the guess file leaves open is in `PARAMS` at the top of `round1.py`
 - `round2/community/`: readers' own runs. Its README says how to add one.
 - `round2/results/`: the reference run's result files (run 46144647684, 28 Nov 2026), copied unchanged from its `round-2-results` download. Gemma 4 E4B matched 2 of 7 guesses and Qwen3.5 9B 4 of 7.
 - `FINDINGS-round-2.md`: what the run shows, and two mistakes of mine that affect the numbers.
+- `guesses/guesses-round-2b.md`: round 2b, which changes only the badly worded recommend-mode format line and reruns the three recommend-mode settings. Locked before any run. sha256 `9e0ec5113b50b795877b59f786344660bac05613b364615bef01a7e426afeeb0`.
+- `round2/approver-instructions-2b.md`: round 2's instructions with that one line changed.
 
 The script was written after the guesses were merged (pull request #200).
 
