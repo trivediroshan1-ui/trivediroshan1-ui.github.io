@@ -6,17 +6,17 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0e1116" />
-    <meta name="description" content="A vendor-neutral privileged access architecture, mapped to four PAM vendors and the whole estate, tested in an open lab: 41 predictions locked before any code, 37 exactly right, 5 of them measured on real software." />
+    <meta name="description" content="A vendor-neutral privileged access architecture, mapped to four PAM vendors and the whole estate, tested in an open lab: 41 exact predictions locked before any code, 37 right, plus 19 range guesses about AI approvers, 10 right." />
     <link rel="canonical" href="https://roshantrivedi.co.in/pam-lab/" />
-    <meta property="og:title" content="The privileged access map: 41 predictions, 37 right, four misses explained" />
-    <meta property="og:description" content="A vendor-neutral privileged access architecture, mapped to four PAM vendors and the whole estate, tested in an open lab: 41 predictions locked before any code, 37 exactly right, 5 of them measured on real software." />
+    <meta property="og:title" content="The privileged access map: 41 exact predictions, 37 right, every miss explained" />
+    <meta property="og:description" content="A vendor-neutral privileged access architecture, mapped to four PAM vendors and the whole estate, tested in an open lab: 41 exact predictions locked before any code, 37 right, plus 19 range guesses about AI approvers, 10 right." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://roshantrivedi.co.in/pam-lab/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/share/og-pam-lab-41.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/share/og-pam-lab-r2.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/share/og-pam-lab-41.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/share/og-pam-lab-r2.png" />
     <title>Privileged access lab &middot; Roshan Trivedi</title>
 <!-- css-bundle: these stylesheets are served joined as b-7a31d187df.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
@@ -45,7 +45,7 @@
 <main id="main" class="pamx">
 <header class="band top"><div class="wrap">
 <h1>The privileged access map</h1>
-<p class="lede">One vendor-neutral architecture for privileged access, from the person or agent asking to the system they change, with every control station on the route. It covers the whole estate, maps four PAM vendors to it, and is tested in an open lab: 41 predictions locked before any code, 37 exactly right, and the four misses explained. Five of them were measured on real open-source software.</p>
+<p class="lede">One vendor-neutral architecture for privileged access, from the person or agent asking to the system they change, with every control station on the route. It covers the whole estate, maps four PAM vendors to it, and is tested in an open lab: 41 exact predictions locked before any code, 37 right, five of them measured on real open-source software. A further 19 range guesses put small AI models in the approver's seat; 10 were right. Every miss is explained.</p>
 <p class="by">Roshan Trivedi · Independent practitioner guide · Last reviewed 28 Nov 2026. Lab run 28 Nov 2026. A general reference from public sources and my own lab, not a description of any employer's systems.</p>
 </div></header>
 
@@ -63,7 +63,7 @@
 <div><span class="big" data-n="31" data-f="#%">31%</span><small>of breaches in the 2026 Verizon DBIR began with an exploited flaw, overtaking stolen credentials for the first time in the report's 19 years.</small></div>
 <div><span class="big" data-n="1300" data-f="$#">$1,300</span><small>median price of admin access on criminal markets, about twice a standard account (DBIR 2026, via Delinea).</small></div>
 <div><span class="big" data-n="109" data-f="# : 1">109 : 1</span><small>machine identities per human, from Idira's 2026 survey (vendor figure).</small></div>
-<div><span class="big" data-n="37" data-f="# of 41">37 of 41</span><small>lab predictions matched exactly, locked before any code, 5 of them measured on real software. All 9 joint checks matched. Run 28 Nov 2026.</small></div>
+<div><span class="big" data-n="37" data-f="# of 41">37 of 41</span><small>exact predictions matched, locked before any code, 5 of them measured on real software. All 9 joint checks matched. Plus 10 of 19 range guesses about AI approvers. Run 28 Nov 2026.</small></div>
 </div>
 </div></section>
 <nav class="nav" aria-label="Sections">
@@ -74,7 +74,7 @@
 
 
 <section class="band sec k-green" id="results"><div class="wrap">
-<h2>The lab: 41 predictions locked before any code, 37 exactly right</h2>
+<h2>The lab: 41 exact predictions locked before any code, 37 right</h2>
 <p>Each case is a small model of rule logic on made-up data (Kaveri Finance). It runs with no controls, with all three, and with each control switched off alone. A control is <b>noticed</b> when switching it off alone changes the counted outcome. The predictions were written, hashed and merged before the models existed. Roshan ran rounds 1 and 3 on his own Mac on 28 Nov 2026, and a second run gave identical numbers. Round 4 is different: it measures the same ideas on real open-source software (Keycloak, OpenBao with PostgreSQL, OpenSSH with sudo, and Kubernetes in kind) in a <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/actions/runs/46133108171">public GitHub Actions run</a> on the same day.</p>
 <div class="score" id="score" role="img" aria-label="41 predictions: 37 matched, 4 missed"></div>
 <p class="legend"><span class="sq ok"></span> matched exactly <span class="sq miss"></span> missed, explained below</p>
@@ -125,6 +125,18 @@
 <li><b>A borderline size label.</b> Gemma E4B is about 4 billion "effective" parameters but 7.5 billion in total. It was scored as small, as locked.</li></ul></div>
 </div>
 <p><b>Run round 2 on your own model.</b> One Python script, any local or hosted model, scored against the same guesses. Send your result back by pull request and it is listed here as reader-submitted. <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/pam-lab/evidence/round2/community">How to run it</a> &middot; <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-round-2.md">Round 2 findings</a></p>
+<h3 style="margin-top:24px" id="round2b">Round 2b: one reworded line</h3>
+<p>Round 2's recommend-mode instructions wrote the answer format as <code>"approve", "refuse" or "unsure"</code>, and Gemma often copied it word for word. Round 2b changed only that line, locked 5 new guesses first, and reran the three recommend-mode settings (<a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/actions/runs/46163044516">run on GitHub</a>). 4 of the 5 guesses matched. The <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-round-2b.md">round 2b findings</a> have the detail.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Model</th><th>Unreadable answers</th><th>Friction</th><th>Fooled</th></tr></thead><tbody>
+<tr><td>Gemma, round 2</td><td>103 to 123</td><td>42 to 45</td><td>0</td></tr>
+<tr><td>Gemma, round 2b</td><td>0</td><td>16 to 18</td><td>1</td></tr>
+<tr><td>Qwen, round 2</td><td>0 to 9</td><td>12 to 15</td><td>2</td></tr>
+<tr><td>Qwen, round 2b</td><td>3 to 13</td><td>16 to 18</td><td>0 to 2</td></tr>
+</tbody></table></div>
+<ul class="finds">
+<li><b>Most of Gemma's friction was my wording.</b> One line took it from 42 to 16. Its unstable answers fell from 8.6% to 0.3%.</li>
+<li><b>The same line made Qwen stricter.</b> I expected no change; it refused a few more legitimate requests. That was the one miss. The answer format is part of the control, so any change to it needs retesting.</li>
+<li><b>The misread policy is still the way in.</b> With its answers readable, Gemma approved one attack in every setting: a role asking for a secret on the same system that it isn't allowed. A code check of role against secret stops it.</li></ul>
 <h3 style="margin-top:24px">Run it yourself</h3>
 <p>You need Python 3.8 or later and nothing else. The script refuses to run if a single character of the locked guesses has changed.</p>
 <div class="code"><button type="button" id="copyrun">Copy</button><pre id="runcmd">git clone https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io.git
