@@ -60,7 +60,7 @@
 <p class="foot">Tier here means blast radius of a credential (Tier 0 = can change identity or the PAM layer itself). Organisation sizes are called small, mid-size and large in the build paths below, so the two never mix.</p>
 </div></section>
 <section class="band alt" style="padding-block:8px 28px"><div class="wrap"><div class="figs">
-<div><span class="big" data-n="31" data-f="#%">31%</span><small>of breaches began with an exploited flaw in 2026, overtaking stolen credentials for the first time in 19 years of the Verizon DBIR.</small></div>
+<div><span class="big" data-n="31" data-f="#%">31%</span><small>of breaches in the 2026 Verizon DBIR began with an exploited flaw, overtaking stolen credentials for the first time in the report's 19 years.</small></div>
 <div><span class="big" data-n="1300" data-f="$#">$1,300</span><small>median price of admin access on criminal markets, about twice a standard account (DBIR 2026, via Delinea).</small></div>
 <div><span class="big" data-n="109" data-f="# : 1">109 : 1</span><small>machine identities per human, from Idira's 2026 survey (vendor figure).</small></div>
 <div><span class="big" data-n="37" data-f="# of 41">37 of 41</span><small>lab predictions matched exactly, locked before any code, 5 of them measured on real software. All 9 joint checks matched. Run 28 Nov 2026.</small></div>
@@ -225,8 +225,8 @@ python3 pam-lab/evidence/round3.py</pre></div>
 <section class="band sec k-red" id="gaps"><div class="wrap">
 <h2>What this does not cover yet</h2>
 <div class="cols2"><ul>
-<li>Real products. The lab tests rule logic, not any vendor's software.</li>
-<li>Round 2: real AI approvers fooled on purpose. Waiting on the choice of local models.</li>
+<li>Commercial PAM products. Rounds 1 and 3 test rule logic, and round 4 tests open-source software (Keycloak, OpenBao, OpenSSH with sudo, Kubernetes). Trial licences often forbid publishing results.</li>
+<li>AI approvers beyond two small open models. Round 2 tested Gemma 4 E4B and Qwen3.5 9B; anyone can run the same test on another model.</li>
 <li>Customer identity, and passwordless rollout for people who aren't admins.</li>
 </ul><ul>
 <li>The legal answer on how long session recordings may be kept (GDPR, India's DPDP Act). The lab uses a made-up 90 days.</li>
