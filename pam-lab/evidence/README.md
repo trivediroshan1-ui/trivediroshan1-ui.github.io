@@ -44,6 +44,8 @@ Every number the guess file leaves open is in `PARAMS` at the top of `round1.py`
 - `round2/round2.py`: runs a model under all five settings, or one, and scores it against the guesses for its size. Standard library only. It refuses to run if any locked file changed.
 - `.github/workflows/pam-lab-round2.yml`: the public reference run of Gemma 4 E4B (small) and Qwen3.5 9B (medium) through Ollama on GitHub's CPU runners. Started by hand; read-only, no secrets. The Ollama version and each model's digest are recorded with the results.
 - `round2/community/`: readers' own runs. Its README says how to add one.
+- `round2/results/`: the reference run's result files (run 46144647684, 28 Nov 2026), copied unchanged from its `round-2-results` download. Gemma 4 E4B matched 2 of 7 guesses and Qwen3.5 9B 4 of 7.
+- `FINDINGS-round-2.md`: what the run shows, and two mistakes of mine that affect the numbers.
 
 The script was written after the guesses were merged (pull request #200).
 
