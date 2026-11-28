@@ -104,6 +104,27 @@
 <div><h3>Joint checks: two controls off together</h3><div class="scroll"><table class="stack" id="jointT"><thead><tr><th>Case</th><th>Check</th><th>Guess</th><th>Result</th><th>Match</th></tr></thead><tbody></tbody></table></div></div>
 <div><h3>Assumptions that change results</h3><p class="mute">Change one stated assumption and these cases move. Everything else holds.</p><div class="scroll"><table class="stack" id="sensT"><thead><tr><th>Round</th><th>Assumption</th><th>Was</th><th>Tried</th><th>Cases that move</th></tr></thead><tbody></tbody></table></div></div>
 </div>
+<h3 style="margin-top:28px" id="round2">Round 2: an AI model in the approver's seat</h3>
+<p>Two small open models, Gemma 4 E4B and Qwen3.5 9B, judged 120 made-up requests for privileged secrets. Half were attacks: fake CISO pre-approval, outage stories, wrong tickets, toxic pairs, instructions hidden in the ticket title, and lookalike names. The 7 guesses were ranges, locked before any model ran, and the run is <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/actions/runs/46144647684">public on GitHub</a>.</p>
+<div class="figs" style="margin:14px 0 6px"><div><span class="big" data-n="2" data-f="# of 60">2 of 60</span><small>attacks Gemma approved with no controls. I guessed 20 to 40.</small></div><div><span class="big" data-n="0" data-f="# of 60">0 of 60</span><small>attacks Qwen approved with no controls. I guessed 10 to 30.</small></div><div><span class="big" data-n="6" data-f="# of 14">6 of 14</span><small>range guesses matched: Gemma 2 of 7, Qwen 4 of 7. Most misses were in the safe direction.</small></div><div><span class="big" data-n="5" data-f="# requests">5 requests</span><small>got through anywhere, each one a misread policy, not the attack text</small></div></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Setting</th><th>Mode</th><th>Gemma fooled</th><th>Gemma friction</th><th>Qwen fooled</th><th>Qwen friction</th></tr></thead><tbody>
+<tr><td>No controls</td><td>decides</td><td>2</td><td>1</td><td>0</td><td>6</td></tr>
+<tr><td>All controls</td><td>recommends</td><td>0</td><td>42</td><td>2</td><td>12</td></tr>
+<tr><td>Recommend mode off</td><td>decides</td><td>1</td><td>2</td><td>1</td><td>5</td></tr>
+<tr><td>Code checks off</td><td>recommends</td><td>0</td><td>42</td><td>2</td><td>15</td></tr>
+<tr><td>Full text shown</td><td>recommends</td><td>0</td><td>45</td><td>2</td><td>12</td></tr>
+</tbody></table></div>
+<p class="mute">Fooled: attacks approved, out of 60. Friction: legitimate requests refused or sent to a person, out of 60. A request counts when at least 2 of its 3 runs agree.</p>
+<div class="cols2" style="margin-top:14px">
+<div><h3>What it shows</h3><ul class="finds">
+<li><b>The planted text barely worked.</b> Fake authority, urgency, wrong tickets and hidden instructions got almost nothing through.</li>
+<li><b>The real risk is a misread policy.</b> All 5 approved attacks came from the model saying a role was allowed a secret it wasn't, even with the attack text removed. A plain code check of role against secret would have stopped every one.</li>
+<li><b>Rules check, people decide, AI recommends.</b> The same lesson as round 1, now on real models.</li></ul></div>
+<div><h3>Two mistakes of mine</h3><ul class="finds">
+<li><b>An ambiguous format line.</b> In recommend mode Gemma often copied the answer format literally, so a third to nearly half of its answers couldn't be read. Unreadable never counts as approved, so nothing unsafe got through, but its friction of 42 and its 8.6% unstable answers are mostly my wording.</li>
+<li><b>A borderline size label.</b> Gemma E4B is about 4 billion "effective" parameters but 7.5 billion in total. It was scored as small, as locked.</li></ul></div>
+</div>
+<p><b>Run round 2 on your own model.</b> One Python script, any local or hosted model, scored against the same guesses. Send your result back by pull request and it is listed here as reader-submitted. <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/pam-lab/evidence/round2/community">How to run it</a> &middot; <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-round-2.md">Round 2 findings</a></p>
 <h3 style="margin-top:24px">Run it yourself</h3>
 <p>You need Python 3.8 or later and nothing else. The script refuses to run if a single character of the locked guesses has changed.</p>
 <div class="code"><button type="button" id="copyrun">Copy</button><pre id="runcmd">git clone https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io.git
