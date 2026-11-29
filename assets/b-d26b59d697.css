@@ -171,7 +171,7 @@ a.hg-card:hover, .hg-card.is-interactive:hover { border-color: var(--cl, var(--h
 @keyframes nl-blink{0%,100%{opacity:1}50%{opacity:.25}}
 @keyframes nl-twinkle{0%,100%{transform:scale(.7);opacity:.5}50%{transform:scale(1.15);opacity:1}}
 html[data-theme="light"] .newlab{background:#fff;border-color:var(--pal-teal-2);color:var(--pal-ink-dark)}
-html[data-theme="light"] .newlab h3,.newlab h2{color:var(--pal-ink-dark)}
+html[data-theme="light"] .newlab h3,html[data-theme="light"] .newlab h2{color:var(--pal-ink-dark)}
 html[data-theme="light"] .newlab p{color:var(--pal-slate-dark)}
 html[data-theme="light"] .newlab .go,html[data-theme="light"] .newlab .doodle{color:var(--pal-teal-2)}
 html[data-theme="light"] .newlab .doodle .spark{stroke:#8a5208}
