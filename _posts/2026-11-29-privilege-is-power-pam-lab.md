@@ -5,6 +5,7 @@ bg: post-plan
 motif: grid
 seo_title: "Privilege Is Power: Where PAM Breaks, Tested in an Open Lab"
 date: 2026-11-29 11:00:00 +0530
+last_modified_at: 2026-11-29
 author: Roshan Trivedi
 tags: [privileged-access, pam, just-in-time, ai-agents, security-testing]
 share_title: "Privilege is power. I tested where it breaks."
@@ -31,7 +32,7 @@ The people trying to take it come from both sides. An outsider phishes a help de
 
 I've watched vendors pour real effort into research and development, and today's tools are far better than the ones I started with.
 
-Still, my honest estimate as a practitioner is that good PAM stops 70 to 80% of what's thrown at it, not 100%. If it stopped everything, phishing, DDoS and the new attacks through AI agents wouldn't keep working. They do.
+Still, my honest estimate as a practitioner is that good PAM stops 70 to 80% of what's thrown at it, not 100%. If it stopped everything, help desk resets, stolen sessions and the new attacks through AI agents wouldn't keep working. They do.
 
 My second belief is the uncomfortable one. Every new feature, connector, AI assistant and cloud integration is meant to make the tool modern. Each one is also another moving part, another setting with a default, and another door. I've seen tools grow into ecosystems, and the ecosystem becomes the thing that breaks.
 
