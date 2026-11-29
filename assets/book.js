@@ -22,7 +22,7 @@
     b.addEventListener("click", function () { copy(b.getAttribute("data-copy"), "Checksum copied"); });
   });
   var cl = $("#copyLink");
-  if (cl) cl.addEventListener("click", function () { copy("https://roshantrivedi.co.in/book/", "Link copied"); });
+  if (cl) cl.addEventListener("click", function () { copy(cl.getAttribute("data-url") || "https://roshantrivedi.co.in/book/", "Link copied"); });
 })();
 
 (function () {

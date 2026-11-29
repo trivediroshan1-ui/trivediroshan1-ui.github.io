@@ -67,6 +67,7 @@
     "exact_predictions": 41,
     "exact_right": 37,
     "range_guesses": 19,
-    "range_right": 10
+    "range_right": 10,
+    "book_pages": 110
   }
 }

@@ -44,7 +44,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <script src="/assets/theme.js?v=20261116a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261129a" defer></script>
+    <script src="/assets/nav.js?v=20261129b" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Labs", "item": "https://roshantrivedi.co.in/labs/"}, {"@type": "ListItem", "position": 3, "name": "Who Approved That? A free book on human approval for AI agents", "item": "https://roshantrivedi.co.in/book/"}]}, {"@type": "Book", "name": "Who Approved That?", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "url": "https://roshantrivedi.co.in/book/", "inLanguage": "en", "numberOfPages": 138, "bookFormat": "https://schema.org/EBook", "isAccessibleForFree": true, "datePublished": "2026-10", "image": "https://roshantrivedi.co.in/assets/who-approved-that-cover-640.webp", "description": "Who Approved That? A free 138-page book on putting a human approval step in front of AI agent tool calls: 210 checks, 81 use cases and 13 questions to ask.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock", "url": "https://roshantrivedi.co.in/assets/who-approved-that-book.pdf"}}]}</script>
   </head>
 <body class="pt">
@@ -129,11 +129,14 @@
 <section class="s" id="library">
   <div class="wrap">
     <div class="sh"><p class="eyebrow">The library</p><h2>All the books</h2>
-      <p>Four free books, one for each lab. Pick one from the list, or leave it on all.</p><p class="bk-a11y">Using a screen reader? The AI governance book is a tagged PDF. The other three books are not tagged yet. The machine identity book is also on the web chapter by chapter; the other two cards link to their labs, which hold the same material as web pages.</p></div>
+      <p>Five free books, one for each lab. Pick one from the list, or leave it on all.</p><p class="bk-a11y">Using a screen reader? The AI governance book and Privilege Is Power are tagged PDFs, and Privilege Is Power also comes as an EPUB that reflows. The other three books are not tagged yet. The machine identity book is also on the web chapter by chapter; the other two cards link to their labs, which hold the same material as web pages.</p></div>
     <p class="bk-pick"><label for="bookpick">Show </label><select id="bookpick" aria-controls="booklist">
-      <option value="all">All four books</option><option value="ca">Who signs in? (conditional access, MFA and AI agent lab)</option><option value="approve">Who Approved That? (MCP lab)</option>
+      <option value="all">All five books</option><option value="pam">Privilege Is Power (privileged access lab)</option><option value="ca">Who signs in? (conditional access, MFA and AI agent lab)</option><option value="approve">Who Approved That? (MCP lab)</option>
       <option value="agl">Does AI Governance Hold? (AI governance lab)</option><option value="nhi">Machine identity lab (NHI)</option></select></p>
     <div class="dl" id="booklist">
+      <article class="card" data-book="pam" id="pam" style="--k:var(--am)"><span class="tag" style="color:var(--am)">Privileged access lab &middot; 110 pages &middot; New</span><h3>Privilege Is Power</h3><p>A decade of PAM, tested where it breaks: one map, 31 use cases, 20 workflows, a roadmap by quarter and sprint, cost by tier, and 13 wrong guesses explained. PDF and EPUB.</p>
+        <div class="hash">SHA-256 eebcb98f2d275986cf3550c39c7c79f5508721967de3acd6358180efce6ad2e1</div>
+        <div class="row"><a class="btn sm pri" href="/pam-lab/privilege-is-power.pdf">Download PDF</a><a class="btn sm" href="/pam-lab/privilege-is-power.epub">EPUB for Kindle</a><a class="btn sm" href="/pam-lab/book/">About the book</a></div></article>
       <article class="card" data-book="ca" id="ca" style="--k:#60a5fa"><span class="tag" style="color:#60a5fa">Conditional access, MFA and AI agent lab &middot; 72 pages &middot; New</span><h3>Who signs in?</h3><p>130 conditional access, MFA, SSO and AI agent cases, with every guess locked before the code ran. Covers the seven-link access chain, the six guesses I got wrong, the assumptions that changed results, dated public events, how to run it yourself, a full register, a glossary and sources.</p><span class="meta">PDF &middot; 0.4 MB</span>
         <div class="hash">SHA-256 1230f41ea314ac6a3574d4a889b8d986bcafa77b36a3ba6ce749ad204cd4d0b2</div>
         <div class="row"><a class="btn sm pri" href="/ca-mfa-lab/ca-mfa-lab-book.pdf">Download PDF</a><a class="btn sm" href="/ca-mfa-lab/book/">Read it on the web</a><a class="btn sm" href="/ca-mfa-lab/ca-mfa-lab-book-accessible.pdf">Screen reader PDF</a></div></article>
@@ -210,8 +213,8 @@
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/book.js?v=20261102b" defer></script>
-<script defer src="/assets/chatbot-widget.js?v=20261129a"></script>
+<script src="/assets/book.js?v=20261129a" defer></script>
+<script defer src="/assets/chatbot-widget.js?v=20261129c"></script>
 <script defer src="/assets/events.js?v=20261115b"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
