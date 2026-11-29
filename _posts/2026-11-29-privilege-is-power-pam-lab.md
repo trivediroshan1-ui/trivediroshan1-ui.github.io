@@ -5,6 +5,7 @@ bg: post-plan
 motif: grid
 seo_title: "Privilege Is Power: Where PAM Breaks, Tested in an Open Lab"
 date: 2026-11-29 11:00:00 +0530
+last_modified_at: 2026-11-29
 author: Roshan Trivedi
 tags: [privileged-access, pam, just-in-time, ai-agents, security-testing]
 share_title: "Privilege is power. I tested where it breaks."
@@ -31,7 +32,7 @@ The people trying to take it come from both sides. An outsider phishes a help de
 
 I've watched vendors pour real effort into research and development, and today's tools are far better than the ones I started with.
 
-Still, my honest estimate as a practitioner is that good PAM stops 70 to 80% of what's thrown at it, not 100%. If it stopped everything, phishing, DDoS and the new attacks through AI agents wouldn't keep working. They do.
+Still, my honest estimate as a practitioner is that good PAM stops 70 to 80% of what's thrown at it, not 100%. If it stopped everything, help desk resets, stolen sessions and the new attacks through AI agents wouldn't keep working. They do.
 
 My second belief is the uncomfortable one. Every new feature, connector, AI assistant and cloud integration is meant to make the tool modern. Each one is also another moving part, another setting with a default, and another door. I've seen tools grow into ecosystems, and the ecosystem becomes the thing that breaks.
 
@@ -47,7 +48,7 @@ I drew one vendor-neutral map of privileged access. It follows a single request 
 
 Then I tried to break it. Before every test I wrote down what I expected, hashed the file and published it. Only then did I write the code. If I was wrong, the page says so.
 
-- Rounds 1 and 3 modelled the rule logic of 24 cases: just-in-time grants, approvals, agents asking for admin, help desk resets, vendor sessions, OT during an outage. 33 of 36 guesses were exactly right.
+- Rounds 1 and 3 modelled the rule logic of 26 cases: just-in-time grants, approvals, agents asking for admin, help desk resets, vendor sessions, OT during an outage. 33 of 36 guesses were exactly right.
 - Round 4 ran 5 of those ideas on real open-source software: Keycloak, OpenBao with PostgreSQL, OpenSSH with sudo, and Kubernetes. 4 of 5 were right.
 - Rounds 2 and 2b put two small open AI models in the approver's seat for 120 made-up requests, half of them attacks. 10 of my 19 range guesses were right, and most misses were in the safe direction.
 

@@ -52,7 +52,8 @@
           ["/pam-lab/#flows", "20 animated workflows", "spark"],
           ["/pam-lab/#results", "Results, round by round", "check"],
           ["/pam-lab/#round2", "AI approvers: test your own model", "flask"],
-          ["/pam-lab/#estate", "The estate, from Windows to OT", "server"]] },
+          ["/pam-lab/#estate", "The estate, from Windows to OT", "server"],
+          ["/pam-lab/book/", "The book: Privilege Is Power, 110 pages", "book"]] },
         { title: "Conditional access, MFA and AI agent lab", k: "pam", items: [
           ["/ca-mfa-lab/", "Overview: 130 cases, 6 wrong guesses", "shield"],
           ["/ca-mfa-lab/framework/", "The access chain, animated", "layers"],
@@ -100,9 +101,10 @@
     },
     "/book/": {
       id: "book", title: "Book",
-      feature: { kicker: "Free to read", title: "Four free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
+      feature: { kicker: "Free to read", title: "Five free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
       groups: [
         { title: "The books", k: "ai", items: [
+          ["/pam-lab/book/", "Privilege Is Power. Privileged access lab, 110 pages", "book"],
           ["/ca-mfa-lab/ca-mfa-lab-book.pdf", "Who signs in? Conditional access, MFA and AI agent lab, 72 pages", "book"],
           ["/book/#approve", "Who Approved That? MCP lab, 138 pages", "book"],
           ["/book/#agl", "Does AI Governance Hold? 71 pages", "book"],
@@ -115,7 +117,8 @@
           ["/mcp-lab/portal/", "MCP lab portal, 161 case cards", "flask"],
           ["/ai-governance-lab/", "AI governance lab", "shield"],
           ["/nhi-lab/", "Non-human identity lab", "shield"],
-          ["/ca-mfa-lab/", "Conditional access, MFA and AI agent lab", "shield"]] }
+          ["/ca-mfa-lab/", "Conditional access, MFA and AI agent lab", "shield"],
+          ["/pam-lab/", "Privileged access lab", "shield"]] }
       ],
       all: ["/book/", "All books, with checksums"]
     },

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" data-bg="book" data-m="ledger">
+<head>
+<meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05061a">
+<title>Privilege Is Power: a free PAM book &middot; Roshan Trivedi</title>
+<meta name="description" content="Privilege Is Power, a free 110-page book on privileged access management: one map, 31 use cases, 20 workflows, a roadmap by quarter and sprint, cost by tier, and 60 predictions tested in public.">
+<link rel="canonical" href="https://roshantrivedi.co.in/pam-lab/book/">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Roshan Trivedi">
+<meta property="og:title" content="Privilege Is Power: a decade of PAM, tested where it breaks">
+<meta property="og:description" content="A free PAM book by Roshan Trivedi: 31 use cases, 20 workflows, a roadmap by quarter and sprint, cost by tier, and 13 wrong guesses explained.">
+<meta property="og:url" content="https://roshantrivedi.co.in/pam-lab/book/">
+<meta property="og:image" content="https://roshantrivedi.co.in/assets/og-pam-book.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Privilege Is Power, a free PAM book by Roshan Trivedi.">
+<meta property="book:author" content="Roshan Trivedi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privilege Is Power: a free PAM book">
+<meta name="twitter:description" content="A decade of PAM, tested where it breaks. 110 pages, PDF and EPUB, free.">
+<meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-pam-book.png">
+<link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-800-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-500-normal-B9HHJjqV.woff2" crossorigin>
+<!-- css-bundle: these stylesheets are served joined as b-c61ffb6773.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+<link rel="stylesheet" href="/assets/portal.css?v=20261115b">
+<link rel="stylesheet" href="/assets/book.css?v=20261114c">
+<link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
+<link rel="stylesheet" href="/assets/nav.css?v=20261114e">
+<link rel="stylesheet" href="/assets/themes.css?v=20261114e">
+<link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
+<link rel="stylesheet" href="/assets/signup.css?v=20261114c">
+<link rel="stylesheet" href="/assets/signup-topics.css?v=20261115a">
+-->
+    <link rel="stylesheet" href="/assets/b-c61ffb6773.css">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <script src="/assets/theme.js?v=20261116a"></script>
+    <script src="/assets/palette.js?v=20261123a" defer></script>
+    <script src="/assets/nav.js?v=20261129b" defer></script>
+    <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Privileged access lab", "item": "https://roshantrivedi.co.in/pam-lab/"}, {"@type": "ListItem", "position": 3, "name": "Privilege Is Power: a free PAM book", "item": "https://roshantrivedi.co.in/pam-lab/book/"}]}, {"@type": "Book", "name": "Privilege Is Power", "alternativeHeadline": "A decade of PAM, tested where it breaks", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "url": "https://roshantrivedi.co.in/pam-lab/book/", "inLanguage": "en", "numberOfPages": 110, "bookFormat": "https://schema.org/EBook", "bookEdition": "First edition", "isAccessibleForFree": true, "datePublished": "2026-11-29", "image": "https://roshantrivedi.co.in/assets/privilege-is-power-cover-640.webp", "description": "Privilege Is Power, a free 110-page book on privileged access management: one map, 31 use cases, 20 workflows, a roadmap by quarter and sprint, cost by tier, and 60 predictions tested in public.", "license": "https://creativecommons.org/licenses/by/4.0/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock", "url": "https://roshantrivedi.co.in/pam-lab/privilege-is-power.pdf"}}]}</script>
+  </head>
+<body class="pt">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="hg-sitenav is-static" aria-label="Main"><a class="brand" href="/"><i aria-hidden="true">RT</i><span>Roshan Trivedi</span></a><ul><li><a href="/case-studies/">Work</a></li><li><a href="/labs/">Labs</a></li><li><a href="/book/">Book</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li><li class="ct"><a href="/#contact">Contact</a></li><li class="res"><a href="/background/">Background</a></li></ul></nav>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><i aria-hidden="true"></i>Privilege Is Power <small>the book</small></a>
+    <nav aria-label="Book sections"><ul id="nav">
+      <li><a href="#why">Preface</a></li><li><a href="#inside">Inside</a></li><li><a href="#get">Get it</a></li><li><a href="#author">Author</a></li>
+    </ul></nav>
+    <a class="home" href="/pam-lab/">The lab &rarr;</a>
+  </div>
+</header>
+
+<style>
+.pb-book { justify-self: center; text-align: center; }
+.skip { background: var(--pal-night); color: var(--pal-snow); }
+.bar .home { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 6px; }
+.pb-tog { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pb-stage { display: block; position: relative; width: min(300px, 62vw); aspect-ratio: 170 / 240; perspective: 1800px; cursor: pointer; transition: transform .9s cubic-bezier(.3,.1,.2,1); margin: 8px auto 0; }
+.pb-page, .pb-cover, .pb-face { position: absolute; inset: 0; border-radius: 3px 8px 8px 3px; }
+.pb-page { background: var(--pal-snow); overflow: hidden; box-shadow: 2px 0 0 var(--pal-mist), 4px 1px 0 var(--pal-slate), 6px 2px 0 var(--pal-mist), 8px 3px 0 var(--pal-slate), 12px 16px 34px rgba(0,0,0,.45); }
+.pb-page img, .pb-face img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.pb-cover { transform-origin: left center; transform-style: preserve-3d; transform: rotateY(-16deg); transition: transform 1s cubic-bezier(.3,.1,.2,1); }
+.pb-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.pb-face.front { box-shadow: -10px 14px 34px rgba(0,0,0,.5); }
+.pb-face.front::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: linear-gradient(90deg, rgba(0,0,0,.45), rgba(255,255,255,.12) 40%, rgba(0,0,0,0)); z-index: 1; }
+.pb-face.back { transform: rotateY(180deg); background: var(--pal-snow); }
+.pb-stage:hover .pb-cover { transform: rotateY(-34deg); }
+.pb-tog:checked + .pb-stage { transform: translateX(44%) scale(.8); }
+.pb-tog:checked + .pb-stage .pb-cover { transform: rotateY(-178deg); }
+.pb-tog:focus-visible + .pb-stage { outline: 3px solid var(--cy); outline-offset: 8px; border-radius: 6px; }
+.pb-hint { color: var(--dim); font-size: .86rem; margin-top: 18px; }
+.pb-hint b { color: var(--fg); }
+.pb-ch { list-style: none; padding: 0; margin: 0; }
+.pb-ch li { padding: 5px 0; border-top: 1px solid var(--line2); }
+.pb-ch li b { display: inline-block; min-width: 1.6em; color: var(--k); }
+@media (max-width: 760px) { .pb-tog:checked + .pb-stage { transform: translateX(25%) scale(.64); } }
+@media (prefers-reduced-motion: reduce) { .pb-stage, .pb-cover { transition: none; } }
+</style>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">A free book &middot; Privileged access lab &middot; First edition, November 2026</p>
+        <h1>Privilege <em>is power</em></h1>
+        <p class="dek">A decade of PAM, tested where it breaks. One map of privileged access, 60 predictions locked before any code, and what held, what broke and what I would do about it.</p>
+        <div class="cta">
+          <a class="btn pri" href="/pam-lab/privilege-is-power.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download the PDF</a>
+          <a class="btn" href="/pam-lab/privilege-is-power.epub">EPUB for Kindle</a>
+          <a class="btn" href="#why">Read the preface</a>
+        </div>
+        <p class="bk-note">Free. No sign-up. 110 pages with both covers. Reads on a phone, a tablet, a Kindle or a screen.</p>
+        <p class="bk-note">Last reviewed 29 November 2026: page count and checksums on this page checked against the files.</p>
+        <p class="bk-note">For screen readers: the PDF is tagged, with headings, tables and bookmarks, and every diagram has a text description. The EPUB reflows to any size.</p>
+      </div>
+      <div class="pb-book">
+        <input type="checkbox" id="pbopen" class="pb-tog">
+        <label class="pb-stage" for="pbopen" aria-label="Open the book to see the title page and the contents">
+          <span class="pb-page"><img src="/assets/privilege-is-power-title-640.webp" width="640" height="903" alt="The title page: Privilege Is Power, a decade of PAM, tested where it breaks, by Roshan Trivedi, first edition." decoding="async"></span>
+          <span class="pb-cover">
+            <span class="pb-face front"><img src="/assets/privilege-is-power-cover-640.webp" srcset="/assets/privilege-is-power-cover-400.webp 400w, /assets/privilege-is-power-cover-640.webp 640w" sizes="300px" width="640" height="904" alt="Front cover of the book Privilege Is Power by Roshan Trivedi" decoding="async"></span>
+            <span class="pb-face back"><img src="/assets/privilege-is-power-contents-640.webp" width="640" height="903" alt="The first page of the contents, with Part 1, Why, and its three chapters." loading="lazy" decoding="async"></span>
+          </span>
+        </label>
+        <p class="pb-hint"><b>Tap the cover to open it.</b> Tap again to close.</p>
+      </div>
+    </div>
+    <div class="stats" aria-label="The book in numbers">
+      <div class="stat" style="--k:var(--cy)"><b>110</b><span>pages, in 4 parts and 18 chapters</span></div>
+      <div class="stat" style="--k:var(--vi)"><b>31</b><span>use cases, each tested with three controls</span></div>
+      <div class="stat" style="--k:var(--em)"><b>20</b><span>workflows, drawn step by step</span></div>
+      <div class="stat" style="--k:var(--am)"><b>48</b><span>two-week sprints on the roadmap, Q1 to Q8</span></div>
+      <div class="stat" style="--k:var(--ro)"><b>13</b><span>of my 60 guesses were wrong, each explained</span></div>
+    </div>
+  </div>
+</section>
+<section class="s" id="why">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">Preface</p><h2>Privilege is power</h2></div>
+    <div class="bk-story">
+      <div class="bk-text">
+        <p>I have spent a decade in privileged access management. This book is what I believe about it, and the evidence I collected when I stopped arguing and started testing.</p>
+        <p>Every privileged account carries the same powers. It can read, write, change and delete. Above all, it can grant: create an account, change who may do what, switch off the logging that would have told you. In the right hands, for the right task, that power runs the business. In the wrong hands, for long enough, the infrastructure, the network, the data centre, the identity store and the assets belong to someone else.</p>
+        <p>Here is my honest view, after ten years. Today&rsquo;s tools are far better than the ones I started with. Even so, I estimate that good PAM stops 70 to 80% of what is thrown at it, not 100%. That figure is my judgement from practice, not a measurement. Modern controls are not the problem: in my lab, just-in-time access and online token checks were exactly what held. Sprawl is the problem. So my advice is plain. Don&rsquo;t build an ecosystem. Build something solid, with fewer and stronger parts, and test every one of them.</p>
+        <p>This book follows that advice. It starts from one vendor-neutral map of privileged access, tests it in an open lab where every guess was written down, hashed and published before any code existed, and turns the results into steps you can follow, costs you can plan for and controls an auditor will recognise. Every miss stays in the book, because the misses taught me more than the hits.</p>
+        <p class="bk-sig"><b>Roshan Trivedi</b><span>Bengaluru, November 2026</span></p>
+      </div>
+      <figure class="bk-photo"><img src="/assets/roshan-trivedi-520.webp" width="520" height="519" alt="Portrait of Roshan Trivedi" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+<section class="s" id="inside">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">What is inside</p><h2>Four parts, eighteen chapters</h2>
+      <p>Every chapter opens with three key takeaways and one question to ask your team. The contents list every section with its page, and the index at the back lists the terms, products and standards.</p></div>
+    <div class="cols2 bk-parts">
+      <article class="card k" style="--k:var(--cy)"><h3>Part 1 · Why</h3><ol class="pb-ch"><li><b>1</b> The short version</li><li><b>2</b> What this book covers, and what it doesn't</li><li><b>3</b> The problem, and why now</li></ol></article><article class="card k" style="--k:var(--vi)"><h3>Part 2 · What</h3><ol class="pb-ch"><li><b>4</b> 31 use cases and solutions</li><li><b>5</b> The architecture, explained</li><li><b>6</b> Vendors: what they offer, and where they fall short</li><li><b>7</b> Control mapping</li><li><b>8</b> Capabilities matrix and roadmap</li></ol></article><article class="card k" style="--k:var(--em)"><h3>Part 3 · How</h3><ol class="pb-ch"><li><b>9</b> Cost by tier: Tier 0, 1 and 2</li><li><b>10</b> Building the lab: rounds A, B and C</li><li><b>11</b> Twenty workflows</li><li><b>12</b> What I got wrong</li><li><b>13</b> Operating model and measures</li><li><b>14</b> Migration plan</li><li><b>15</b> Machines and AI agents</li><li><b>16</b> How AI can help, with policy and human guardrails</li></ol></article><article class="card k" style="--k:var(--am)"><h3>Part 4 · Closing, and the back</h3><ol class="pb-ch"><li><b>17</b> My take on PAM</li><li><b>18</b> What this book doesn't cover</li><li>PAM on one page</li><li>Glossary, appendices, templates, sources and index</li></ol></article>
+    </div>
+    <div class="callout"><b>Who it is for.</b> CISOs and heads of identity deciding where the money and the people go; architects and engineers who build and run PAM; auditors who have to say whether it works. Each has a reading path on the &ldquo;How to read this book&rdquo; page.</div>
+    <div class="callout bk-limits"><b>What it does not show.</b> Every case ran on made-up data for a made-up company, Kaveri Finance. Commercial PAM products were not tested, round A is rule logic rather than software, and the AI approvers were two small open models. Cost is given as drivers and labelled estimates, never prices. Chapter 18 lists every limit.</div>
+  </div>
+</section>
+<section class="s" id="get">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">Free to read, share and print</p><h2>Get the book</h2>
+      <p>Both files hold the same text. The PDF keeps the page design, the part colours and the page numbers. The EPUB reflows for a Kindle or a phone. Checksums are below each file so you can confirm your copy.</p></div>
+    <div class="dl">
+      <article class="card" style="--k:var(--vi)"><span class="tag" style="color:var(--vi)">Read &middot; 170 &times; 240 mm &middot; 5.6 MB</span><h3>Privilege Is Power, PDF</h3><p>110 pages with both covers, bookmarks, a two-level contents page, numbered sections and an index.</p>
+        <div class="hash">SHA-256 eebcb98f2d275986cf3550c39c7c79f5508721967de3acd6358180efce6ad2e1</div>
+        <div class="row"><a class="btn sm pri" href="/pam-lab/privilege-is-power.pdf">Download PDF</a><button class="btn sm" type="button" data-copy="eebcb98f2d275986cf3550c39c7c79f5508721967de3acd6358180efce6ad2e1">Copy checksum</button></div></article>
+      <article class="card" style="--k:var(--em)"><span class="tag" style="color:var(--em)">Kindle, phone or e-reader &middot; 0.7 MB</span><h3>Privilege Is Power, EPUB</h3><p>One file per chapter, every diagram included, the roadmap upright. Send it to a Kindle or open it in Apple Books.</p>
+        <div class="hash">SHA-256 41baa61ae4b0563d65985c6afaffcde31066312c979c79d671139e308f64d0ce</div>
+        <div class="row"><a class="btn sm pri" href="/pam-lab/privilege-is-power.epub">Download EPUB</a><button class="btn sm" type="button" data-copy="41baa61ae4b0563d65985c6afaffcde31066312c979c79d671139e308f64d0ce">Copy checksum</button></div></article>
+      <article class="card" style="--k:var(--cy)"><span class="tag">Explore online</span><h3>The privileged access lab</h3><p>The map, the 20 animated workflows, every case with every number, and the guide to test your own AI model as an approver.</p>
+        <div class="row"><a class="btn sm pri" href="/pam-lab/">Open the lab</a><a class="btn sm" href="/writing/privilege-is-power-pam-lab/">Read the article</a></div></article>
+    </div>
+  </div>
+</section>
+<section class="s" id="author">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">About the author</p><h2>Roshan Trivedi</h2></div>
+    <div class="bk-author card">
+      <img src="/assets/roshan-trivedi-520.webp" width="120" height="120" alt="" loading="lazy">
+      <div>
+        <p>Fourteen years in identity and security, a decade of it in privileged access management. I write about privileged access, machine identity and AI agents, and every lab on this site publishes its guesses before the test runs, including the ones that turn out wrong.</p>
+        <p class="row2"><a class="btn sm" href="https://www.linkedin.com/in/roshan-trivedi-ciam/" target="_blank" rel="noopener">LinkedIn</a><a class="btn sm" href="/">roshantrivedi.co.in</a><a class="btn sm" href="https://github.com/trivediroshan1-ui" target="_blank" rel="noopener">GitHub</a><a class="btn sm" href="/book/">All the free books</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="s" id="share">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">Pass it on</p><h2>Know someone who holds the keys to admin?</h2></div>
+    <div class="share">
+      <button class="btn" type="button" id="copyLink" data-url="https://roshantrivedi.co.in/pam-lab/book/">Copy link</button>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Privilege%20Is%20Power%3A%20a%20free%20PAM%20book%20by%20Roshan%20Trivedi.%20https%3A%2F%2Froshantrivedi.co.in%2Fpam-lab%2Fbook%2F">Share on WhatsApp</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Froshantrivedi.co.in%2Fpam-lab%2Fbook%2F">Share on LinkedIn</a>
+    </div>
+  </div>
+</section>
+<section class="lab-signup" aria-label="Get new write-ups by email"><form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/trivedi" method="post" target="_blank">
+              <label for="bd-email">Get new write-ups by email</label>
+              <div class="row"><input type="email" name="email" id="bd-email" autocomplete="email" placeholder="you@company.com" required><button type="submit">Subscribe</button></div>
+              <!-- topics:start --><fieldset class="su-topics"><legend>Which topics? Optional. Leave them all unticked to get everything.</legend><label><input type="checkbox" name="tag" value="pam"> Privileged access and credentials</label><label><input type="checkbox" name="tag" value="nhi"> Machine identities and secrets</label><label><input type="checkbox" name="tag" value="ai-agents"> AI agents and AI governance</label><label><input type="checkbox" name="tag" value="sign-in"> Sign-in, MFA and conditional access</label></fieldset><!-- topics:end -->
+              <small>One or two emails a month. Unsubscribe any time. Sent with Buttondown. <a href="/privacy/">How your email is used</a>.</small>
+            </form></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b>Roshan Trivedi</b> &middot; IAM, PAM and agentic AI security &middot; Bengaluru</p>
+      <p>Privilege Is Power is the book of the privileged access lab. First edition, version 1.0, 29 November 2026. Writing under <a href="/copyright/">CC BY 4.0</a>, code under the MIT licence. If you quote a number, please quote the case it comes from.</p>
+      <p><small>All data in the lab is made up.</small></p>
+    </div>
+    <div>
+      <p><a href="/">roshantrivedi.co.in</a><br><a href="/pam-lab/">The lab</a> &middot; <a href="/pam-lab/#results">Results</a> &middot; <a href="/pam-lab/#flows">Workflows</a> &middot; <a href="/book/">All books</a></p>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/book.js?v=20261129a" defer></script>
+<script defer src="/assets/chatbot-widget.js?v=20261129c"></script>
+<script defer src="/assets/events.js?v=20261115b"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

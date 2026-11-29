@@ -23,6 +23,7 @@ cat = S.get("catalogue", {})  # /labs/cases/ and /library/, kept up to date by t
 good_cases |= {cat.get("cases")} - {None}
 pam = S.get("pam_lab", {})
 good_cases |= {pam.get("cases"), pam.get("catalogue_rows")} - {None}
+good_pages |= {pam.get("book_pages")} - {None}
 good_pages |= {cat.get("library_pages")} - {None}
 good_rounds = {lab["rounds"]}
 SKIP_DIRS = {".git", "node_modules", "worker", "_posts"}
