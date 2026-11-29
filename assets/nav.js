@@ -46,6 +46,13 @@
       id: "labs", title: "Labs",
       feature: { kicker: "Try it", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
       groups: [
+        { title: "Privileged access lab", k: "pam", items: [
+          ["/pam-lab/", "Overview: 41 predictions, 37 right", "shield"],
+          ["/pam-lab/#map", "The map: six lines, one route", "layers"],
+          ["/pam-lab/#flows", "20 animated workflows", "spark"],
+          ["/pam-lab/#results", "Results, round by round", "check"],
+          ["/pam-lab/#round2", "AI approvers: test your own model", "flask"],
+          ["/pam-lab/#estate", "The estate, from Windows to OT", "server"]] },
         { title: "Conditional access, MFA and AI agent lab", k: "pam", items: [
           ["/ca-mfa-lab/", "Overview: 130 cases, 6 wrong guesses", "shield"],
           ["/ca-mfa-lab/framework/", "The access chain, animated", "layers"],

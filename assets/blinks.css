@@ -77,3 +77,6 @@ html[data-theme="light"] .subs span.s{color:var(--pal-slate-dark)}
 html.motion-off .bl.ca .lk{animation:none}
 html[data-theme="light"] .bl-head a{color:#0a6a85}
 html[data-theme="light"] .bl.ca{--k:#1d4ed8}
+.bl.pam{--k:var(--pal-amber)}
+html[data-theme="light"] .bl.pam{--k:#b45309}
+@media (min-width:901px){.bl.pam{grid-column:1/-1}}
