@@ -16,10 +16,58 @@ window.SITE_QA = [
   {
     id: "whats-new",
     title: "What's new on the site",
-    url: "/ca-mfa-lab/",
+    url: "/pam-lab/",
     keywords: ["what's new", "whats new", "what is new", "anything new", "latest", "newest", "recent work", "latest lab", "new lab", "news", "update", "updates"],
     answer:
-      "The newest work (14 November 2026) is the conditional access, MFA and AI agent lab at /ca-mfa-lab/: 130 sign-in cases on made-up data, with every guess hashed and committed before any code ran. 124 cases were run, 118 matched the locked guess and 6 did not. It comes with a 96-second video, a free 72-page book called Who signs in?, scripts you can run in your browser, and a LinkedIn article, The weak spots have moved past the MFA prompt. On 15 November 2026 I also published an errata page for the AI governance book and addendum (/ai-governance-lab/errata/) and tagged those PDFs for screen readers (/book/).",
+      "The newest work (28 and 29 November 2026) is the privileged access map and lab at /pam-lab/: one vendor-neutral route for every privileged action, four PAM vendors mapped onto it, 20 animated workflows, and an open lab on made-up data. 41 exact predictions were locked before any code and 37 were right; 19 range guesses about AI approvers were also locked and 10 were right. Roshan wrote it up on 29 November as a LinkedIn article and a newsletter issue, both linked from the lab page. Before that, on 14 November 2026, came the conditional access, MFA and AI agent lab (/ca-mfa-lab/): 130 sign-in cases, 124 run, 6 wrong guesses, with a free 72-page book.",
+  },
+  {
+    id: "pam-lab",
+    title: "The privileged access map and lab",
+    url: "/pam-lab/",
+    keywords: ["pam lab", "privileged access lab", "privileged access map", "pam map", "pam architecture", "privileged access architecture", "vendor-neutral pam", "pam-lab", "41 predictions", "60 guesses", "47 of 60", "kaveri finance", "does pam hold", "where does pam break"],
+    answer:
+      "The privileged access map and lab (/pam-lab/) is one vendor-neutral architecture for privileged access, from the person or agent asking to the system they change, tested in an open lab on made-up data (Kaveri Finance). Every guess was written, hashed and merged before any code. Rounds 1 and 3 model the rule logic of 24 cases such as just-in-time grants, approvals, agents asking for admin, help desk resets, vendor sessions and OT during an outage. Round 4 measures five of those ideas on real open-source software. Rounds 2 and 2b put two small open AI models in the approver's seat. Across the rounds, 41 exact predictions were made and 37 were right, plus 19 range guesses about the AI approvers, 10 right; 47 of 60 in all. Every miss is explained on the page.",
+  },
+  {
+    id: "pam-lab-map",
+    title: "The privileged access map: six lines, one route",
+    url: "/pam-lab/#map",
+    keywords: ["six lines", "tier 0", "pam layer", "privileged access route", "pam stations", "estate", "sap", "ibm i", "mainframe", "ot privileged", "pam vendors compared", "vendors compared", "pam vendors", "which vendors", "compare vendors", "cyberark", "idira", "beyondtrust", "delinea", "strongdm", "vendor map", "build paths"],
+    answer:
+      "The map follows one privileged request from left to right: who asks, how they prove who they are, who decides, the Tier 0 services that grant the privilege, and the estate it lands on, from Windows and Active Directory to SAP, IBM i, mainframe, Kubernetes and OT. Every privileged action rides one of six lines. The pale red zone is Tier 0, the PAM layer itself, guarded like the domain controllers it protects. Four vendors, Idira (CyberArk), BeyondTrust, Delinea and StrongDM, are mapped onto the same stations from their public pages; it is a map, not a rating, with no scores and no winner. The page also has three build paths for small, mid-size and large organisations.",
+  },
+  {
+    id: "pam-lab-findings",
+    title: "What broke and what held in the PAM lab",
+    url: "/pam-lab/#results",
+    keywords: ["what broke", "broke", "pam lab results", "pam lab findings", "what held", "fail open", "fail-open", "broker unreachable", "alert is not a control", "sudo session", "keycloak", "openbao", "token introspection", "online token check", "revoke at end", "round 4", "real software", "cluster-admin", "kubernetes admin", "token exchange", "sub-agent token"],
+    answer:
+      "The breaks were in the extras and the defaults. A just-in-time broker set to allow the last approved access when it couldn't be reached gave 6 people admin with no check during a 90-minute outage. Alerts fired but blocked nothing: on a real SSH server, a user removed from the admin group still ran all 5 sudo commands in a session that was already open. What held was plain. In Keycloak, an API that checked each token online refused it the moment the admin role was removed, while checking only the signature trusted it for 5 minutes. A per-task database credential from OpenBao, revoked at the end of the task, failed at once, while a stored password still worked 30 minutes later. In Kubernetes, all three routes to cluster-admin came from standing admin bindings or privileged pods, not from missing alerts.",
+  },
+  {
+    id: "pam-lab-ai-approver",
+    title: "AI models as approvers for privileged access",
+    url: "/pam-lab/#round2",
+    keywords: ["ai approver", "ai approve", "approve privileged access", "ai approval", "ai approvals", "my own model", "own model", "test my model", "ai approve access", "llm approver", "ai in the approval", "round 2", "round 2b", "gemma", "qwen", "test your own model", "run my model", "approver test set", "fake ciso approval", "prompt injection approval", "ollama"],
+    answer:
+      "Rounds 2 and 2b put two small open models, Gemma 4 E4B and Qwen3.5 9B, in the approver's seat for 120 made-up requests, half of them attacks. With no controls they approved 0 to 2 of 60 attacks: fake CISO approvals, outage stories and instructions hidden in ticket titles rarely fooled them. Every attack that got through came from the model misreading the policy, including two lookalike secret names, and one line of code comparing role to secret would have stopped them all. In round 2, one ambiguous line in the instructions made one model's answers unreadable in one mode; round 2b reworded only that line, which fixed it and made the other model stricter. Anyone can run the same test against their own model with one Python script and share the result by pull request; the guide is in pam-lab/evidence/round2/community on GitHub.",
+  },
+  {
+    id: "pam-lab-workflows",
+    title: "Twenty animated PAM workflows",
+    url: "/pam-lab/#flows",
+    keywords: ["pam workflows", "animated workflows", "20 workflows", "twenty workflows", "workflow animation", "jit workflow", "approval workflow", "how does jit work", "token after the role is gone"],
+    answer:
+      "The lab page has 20 animated workflows, one for every lab case, grouped as approvals and people, agents and AI, joiners, movers and leavers, infrastructure and keys, and when things fail. Each plays step by step, the line under each step names the control that decides it, and the card at the end shows what the lab measured. One example is Token after the role is gone: signature-only checking trusted the token for 300 seconds, and online checking refused it at the first check.",
+  },
+  {
+    id: "pam-lab-writeups",
+    title: "PAM lab write-ups: LinkedIn article and newsletter",
+    url: "/pam-lab/",
+    keywords: ["pam article", "linkedin article on pam", "article on pam", "pam linkedin", "linkedin pam", "pam write-up", "linkedin article pam", "privilege is power", "pam newsletter", "newsletter issue", "decade in pam", "70 to 80", "70-80%", "build solid", "pam strategy"],
+    answer:
+      "Roshan wrote the lab up on 29 November 2026 in two places: a LinkedIn article, Privilege is power. After a decade in PAM, I tested where it breaks (https://www.linkedin.com/pulse/privilege-power-after-decade-pam-i-tested-where-breaks-roshan-trivedi-rmigf), and a newsletter issue (https://buttondown.com/trivedi/archive/privilege-is-power-i-tested-where-it-breaks/). His view from a decade in PAM is that good PAM stops 70 to 80% of what is thrown at it, not 100%; that is his own estimate from practice, not a measured figure. His argument is to build fewer, stronger, tested parts rather than a sprawling ecosystem: keep Tier 0 small, fail closed with one watched way in, put plain code in front of anything clever, test controls in pairs, and prefer removing access over watching it.",
   },
   {
     id: "ca-mfa-lab",
@@ -419,7 +467,7 @@ window.SITE_QA = [
     url: "/#start-here",
     keywords: ["best pages", "best case studies", "best work", "strongest work", "where should i start", "what should i read first", "top pages", "short version"],
     answer:
-      "These pages show the work fastest. The background page (/background/) has roles, dates and certifications. The newest lab, on conditional access, MFA and AI agents (/ca-mfa-lab/), has 130 cases with every guess locked before the code ran, a 72-page book and scripts you can run in your browser. The AI Governance Lab (/ai-governance-lab/) has 13 rounds and 164 cases on made-up data, with every guess hashed before the code runs, and the non-human identity lab (/nhi-lab/) has 67 cases with a framework, a dated market view and downloadable audit data. Non-human identity at scale (/case-studies/non-human-identity-at-scale/) is an independent guide to owning, rotating and retiring machine credentials. For privileged-access depth, add Credential tiering and the PAM market, and Break-glass access.",
+      "These pages show the work fastest. The background page (/background/) has roles, dates and certifications. The newest lab is the privileged access map and lab (/pam-lab/): a vendor-neutral PAM architecture tested on rule models, real open-source software and two AI approvers. The conditional access, MFA and AI agent lab (/ca-mfa-lab/) has 130 cases with every guess locked before the code ran, a 72-page book and scripts you can run in your browser. The AI Governance Lab (/ai-governance-lab/) has 13 rounds and 164 cases on made-up data, with every guess hashed before the code runs, and the non-human identity lab (/nhi-lab/) has 67 cases with a framework, a dated market view and downloadable audit data. Non-human identity at scale (/case-studies/non-human-identity-at-scale/) is an independent guide to owning, rotating and retiring machine credentials. For privileged-access depth, add Credential tiering and the PAM market, and Break-glass access.",
   },
   {
     id: "what-i-got-wrong",
