@@ -34,8 +34,8 @@
    "summary": "Identity security, tested in public: labs, free books and data on privileged access, machine identity, sign-in and AI agents, by Roshan Trivedi.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
-   "reviewed": "16 Nov 2026"
+   "updated": "2026-11-23",
+   "reviewed": "29 Nov 2026"
   },
   {
    "url": "/about/",
@@ -43,7 +43,7 @@
    "summary": "Fourteen years in identity and privileged access, now owning a credential-management platform. How I got here, how I work, and where I can help.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -52,7 +52,7 @@
    "summary": "A small lab with made-up Indian data: an AI use gateway, a guardrail filter, agent identity and audit evidence. What held, what broke, one number I di",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -61,7 +61,7 @@
    "summary": "Appendix and glossary for the AI governance lab: scope, numbers, held-out cases, file locations and definitions.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -70,7 +70,7 @@
    "summary": "All 103 AI governance lab cases and 9 assistant cases, one by one: the setup, the steps, what happened in each round, and the control tested.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -79,7 +79,7 @@
    "summary": "Nine animated SVG diagrams of the AI governance lab: request flow, filters, agent access, audit log, agent-to-API, HR to directory, bypass and ownersh",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -88,7 +88,7 @@
    "summary": "Which numbers to read instead in the AI governance book and addendum: rounds 6, 7 and 9 were re-counted on 25 Oct 2026. Page by page.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -97,7 +97,7 @@
    "summary": "The Track P evidence: nine tests of a real AI assistant against one made-up company AI policy, with the replies, the terminal record and the limits.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -106,7 +106,7 @@
    "summary": "The AI governance lab controls mapped to ISO/IEC 27001:2022, NIST SP 800-53, PCI DSS 4.0.1 and HIPAA, with my own reading and its limits.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -115,7 +115,7 @@
    "summary": "A 10-minute guided route through the AI governance lab: three real cases, a question each, and the answer. No sign-up, nothing to install.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -124,7 +124,7 @@
    "summary": "Where the AI governance lab controls would sit in an organisation, the benefits, the lab cost, and a cost calculator with editable values.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -133,7 +133,7 @@
    "summary": "Every command I ran on my Mac for the AI governance lab, what it printed, and every Mac result file with its SHA-256.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -142,7 +142,7 @@
    "summary": "A copied token, a leaver with a live session, a rehire, a contractor, an emergency account and an erasure request.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -151,7 +151,7 @@
    "summary": "One agent handing work to another, what a compromised executor can sign, rotated keys and merged companies.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -160,7 +160,7 @@
    "summary": "Who approved, what exactly, and whether it was still true when it ran.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -169,7 +169,7 @@
    "summary": "Whether round nine's permission controls still hold when a document is found by meaning instead of words.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -178,7 +178,7 @@
    "summary": "Gaps I found in my own audit, starting with the claim that an AI only needs read access on your domain.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -187,7 +187,7 @@
    "summary": "An agent that only sends a request, while a gateway outside it decides and acts.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -196,7 +196,7 @@
    "summary": "How an identity should start, from HR to the directory, one step at a time.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -205,7 +205,7 @@
    "summary": "What happens when an agent finds a way round the gateway, and how the response plays out.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -214,7 +214,7 @@
    "summary": "Where the permission is checked in an assistant that answers from documents, and what still leaks.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -223,7 +223,7 @@
    "summary": "All eight rounds of the AI governance lab: the run loop, the commands, what they printed, and what each use case did.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "16 November 2026"
   },
   {
@@ -232,7 +232,7 @@
    "summary": "From years of mapping controls for auditors to testing AI controls on a private laptop: the story behind the AI governance lab, in plain words.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -241,7 +241,7 @@
    "summary": "The full chat replies and terminal output from the AI governance lab assistant test and held-out run, unedited except where marked.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -250,7 +250,7 @@
    "summary": "Run the AI governance lab in your browser: three plain filters on your own made-up text, all 53 variants, a 200-sample score, and a test for your own ",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -259,7 +259,7 @@
    "summary": "Every mistake I found in my own AI governance lab, the date I found it and what changed. Includes the 25 Oct 2026 re-count of rounds 6, 7 and 9.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-10-25",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -268,7 +268,16 @@
    "summary": "The rules I follow when I use AI for security analysis and product work: what goes in, what gets checked, and who is accountable.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/background/",
+   "title": "Background",
+   "summary": "Background of Roshan Trivedi: credential management platform owner with 14+ years in IAM and privileged access.",
+   "type": "Page",
+   "collection": "site",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -277,7 +286,7 @@
    "summary": "Who Approved That? A free 138-page book on putting a human approval step in front of AI agent tool calls: 210 checks, 81 use cases and 13 questions to",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -286,8 +295,206 @@
    "summary": "130 conditional access, MFA and SSO cases on made-up data. Guesses locked before code. 124 run, 6 guesses wrong.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/",
+   "title": "Who signs in?: the book on the web",
+   "summary": "The conditional access, MFA and AI agent lab book, chapter by chapter on the web: 130 cases along the access chain, the six wrong guesses and the hand",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/appendix-a/",
+   "title": "Appendix A: Evidence · sign-in lab book",
+   "summary": "Evidence From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/appendix-b/",
+   "title": "Appendix B: The full register · sign-in lab book",
+   "summary": "The full register From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/appendix-c/",
+   "title": "Appendix C: Glossary · sign-in lab book",
+   "summary": "Glossary From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/appendix-d/",
+   "title": "Appendix D: Sources · sign-in lab book",
+   "summary": "Sources From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-1/",
+   "title": "Chapter 1: The problem · sign-in lab book",
+   "summary": "The problem From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-10/",
+   "title": "Chapter 10: Watch and end · sign-in lab book",
+   "summary": "When something changes, does access actually stop? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-11/",
+   "title": "Chapter 11: What I got wrong · sign-in lab book",
+   "summary": "What I got wrong From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-12/",
+   "title": "Chapter 12: What changes the answer · sign-in lab book",
+   "summary": "What changes the answer From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-13/",
+   "title": "Chapter 13: What companies are suffering · sign-in lab book",
+   "summary": "What companies are suffering From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-14/",
+   "title": "Chapter 14: Research and development: where vendors and standards are going",
+   "summary": "Research and development: where vendors and standards are going From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-15/",
+   "title": "Chapter 15: The lab for your people · sign-in lab book",
+   "summary": "The lab for your people From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-16/",
+   "title": "Chapter 16: Conclusion · sign-in lab book",
+   "summary": "Conclusion From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-2/",
+   "title": "Chapter 2: Scope and method · sign-in lab book",
+   "summary": "Scope and method From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-3/",
+   "title": "Chapter 3: The framework: the access chain · sign-in lab book",
+   "summary": "The framework: the access chain From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-4/",
+   "title": "Chapter 4: Enroll and recover · sign-in lab book",
+   "summary": "Who can add, move or reset a way to sign in? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-5/",
+   "title": "Chapter 5: Prove · sign-in lab book",
+   "summary": "How strong is the proof at sign-in? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-6/",
+   "title": "Chapter 6: Trust · sign-in lab book",
+   "summary": "Who vouches for the user, and is that voucher checked? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-7/",
+   "title": "Chapter 7: Decide · sign-in lab book",
+   "summary": "Does a rule cover this sign-in, and does it say the right thing? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-8/",
+   "title": "Chapter 8: Issue · sign-in lab book",
+   "summary": "What does the token allow, for how long, and to whom? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/chapter-9/",
+   "title": "Chapter 9: Act · sign-in lab book",
+   "summary": "Is the sensitive action checked when it happens, not only at sign-in? From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/ca-mfa-lab/book/the-short-version/",
+   "title": "The short version · sign-in lab book",
+   "summary": "The short version From the sign-in lab book.",
+   "type": "Books",
+   "collection": "signin",
+   "updated": "2026-11-23",
+   "reviewed": "16 Nov 2026"
   },
   {
    "url": "/ca-mfa-lab/framework/",
@@ -295,16 +502,16 @@
    "summary": "15 animated attack patterns and all 130 conditional access and MFA cases with the output my scripts produced. Made-up data only.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
    "url": "/ca-mfa-lab/guided/",
    "title": "The conditional access and MFA lab in 10 minutes",
-   "summary": "A 10-minute guided route through the Conditional access, MFA and AI agent lab: three real cases, a question each, and the answer. No sign-up, nothing ",
+   "summary": "A 10-minute guided route through the Conditional access, MFA and AI agent lab: three real cases, a question each, and the answer. No sign-up or instal",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -313,7 +520,7 @@
    "summary": "Write the guess, lock it in a commit, then write the code and run it. How the conditional access and MFA lab keeps its guesses honest, and how to chec",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -322,7 +529,7 @@
    "summary": "All 130 conditional access, MFA and SSO cases with source and outcome.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -331,7 +538,7 @@
    "summary": "Three tests I could not run with code: sign-in logs, a hardware key and a help desk call. Predictions locked before any test.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -340,7 +547,7 @@
    "summary": "Dated real-world events behind the conditional access, MFA and AI agent lab, each linked to a lab case and labelled for how far the source can be trus",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -349,7 +556,7 @@
    "summary": "Replay any of 124 conditional access and MFA cases, switch controls on and off, then run the same Python script yourself.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -358,7 +565,7 @@
    "summary": "Run the conditional access, MFA and AI agent lab's own Python scripts in your browser, change an assumption and see which cases change.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -367,7 +574,7 @@
    "summary": "The 6 guesses I got wrong in my conditional access and MFA lab, what the script showed, and 3 mistakes in my own test code. Made-up data only.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -376,7 +583,7 @@
    "summary": "Public-safe case studies on privileged access, credential management, non-human identity and agentic AI governance, by Roshan Trivedi.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -385,7 +592,7 @@
    "summary": "A privacy-safe case study on turning a manual quarterly access review into a governed process backed by usage evidence.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -394,7 +601,7 @@
    "summary": "AI agents gain permissions, spawn sub-agents and chain actions at runtime. A target-state model for governing an identity that changes shape as it run",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -403,7 +610,7 @@
    "summary": "What goes wrong when AI agents share a person's or a team's credentials, and how to give each agent its own short-lived, scoped credentials instead.",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -412,7 +619,7 @@
    "summary": "A privacy-safe case study on bringing an AI assistant into a team as a coworker: what it may read, do and decide, and how people stay accountable.",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -421,7 +628,7 @@
    "summary": "AI made producing work nearly free, but not deciding on it. Who pays that cost, and a decision-package gate that keeps it off the people with least ca",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -430,7 +637,7 @@
    "summary": "A privacy-safe IAM audit case study connecting control intent, platform responsibility, evidence and sustainable ownership.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -439,7 +646,7 @@
    "summary": "A privacy-safe case study on designing emergency access that stays usable under pressure without becoming a permanent bypass.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -448,7 +655,7 @@
    "summary": "A privacy-safe case study on finding the toxic entitlement combinations that individual cloud IAM rules miss.",
    "type": "Case study",
    "collection": "nhi",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -457,7 +664,7 @@
    "summary": "A practitioner guide to rolling out SSO, phishing-resistant MFA and conditional access in risk order, with report-only testing and the recovery proble",
    "type": "Case study",
    "collection": "signin",
-   "updated": "2026-11-04",
+   "updated": "2026-11-23",
    "reviewed": "4 Nov 2026"
   },
   {
@@ -466,7 +673,7 @@
    "summary": "A privacy-safe case study on turning fragmented credential use cases into a coherent, governable enterprise service.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -475,7 +682,7 @@
    "summary": "Why Tier 0–3 works as a containment mechanism, the guardrails that make it hold, and how the PAM market maps to audit, compliance and cost needs.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -484,7 +691,7 @@
    "summary": "A privacy-safe case study on replacing standing administrative access with time-boxed, scope-limited elevation that closes automatically.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -493,7 +700,7 @@
    "summary": "A privacy-safe case study on planning privileged-access platform migrations through risk, dependency and control assurance.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-22",
+   "updated": "2026-11-23",
    "reviewed": "22 Oct 2026"
   },
   {
@@ -502,7 +709,7 @@
    "summary": "A privacy-safe case study on finding, owning, scoring and reducing risk across service accounts, keys, tokens, workload identities and AI agents.",
    "type": "Case study",
    "collection": "nhi",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -511,7 +718,7 @@
    "summary": "How to move privileged access from permanent admin rights to short, approved, recorded sessions, and how to prove it works to an auditor.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-09-30",
+   "updated": "2026-11-23",
    "reviewed": "30 Sep 2026"
   },
   {
@@ -520,7 +727,7 @@
    "summary": "A privacy-safe case study on sequencing a passwordless migration by risk instead of rolling it out to everyone at once.",
    "type": "Case study",
    "collection": "signin",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -529,7 +736,7 @@
    "summary": "A privacy-safe case study on evaluating PAM, non-human identity and cloud-security platforms through durable product criteria.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-22",
+   "updated": "2026-11-23",
    "reviewed": "22 Oct 2026"
   },
   {
@@ -538,7 +745,7 @@
    "summary": "How I run a privileged access or credential program: start with the organization's pain, prove the tools, then design, plan, test and train.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -547,7 +754,7 @@
    "summary": "A privacy-safe case study on turning credentials scattered across code, CI/CD and config files into a single governed vault.",
    "type": "Case study",
    "collection": "nhi",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -556,7 +763,7 @@
    "summary": "How to find the AI tools people use that nobody approved, classify the data exposure, respond without driving use underground, and measure the gap clo",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -565,7 +772,7 @@
    "summary": "A privacy-safe case study on governing external vendor access with the same scrutiny as internal privileged accounts.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-10-01",
+   "updated": "2026-11-23",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -574,7 +781,7 @@
    "summary": "Roshan Trivedi's contact card: LinkedIn, email, GitHub and a contact file to save to your phone, plus the labs and free books.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -583,7 +790,7 @@
    "summary": "How you may reuse the writing, books, diagrams and code on this site: CC BY 4.0 with credit, MIT for code, and what to do if you find an uncredited co",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -592,7 +799,7 @@
    "summary": "The design system behind roshantrivedi.co.in: tokens, components and rules, with measured contrast. Colour says who acts.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -601,7 +808,7 @@
    "summary": "42 identity and access terms in plain words, from PAM and MFA to MCP and zero standing privilege, each linked to where this site uses it.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -610,16 +817,16 @@
    "summary": "Identity-security ideas tested in the open: the HumanGate MCP approval lab, research on securing India's national exams, and a credential tiering self",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
-   "reviewed": "15 November 2026"
+   "updated": "2026-11-23",
+   "reviewed": "28 November 2026"
   },
   {
    "url": "/labs/cases/",
    "title": "Every lab case in one list",
-   "summary": "All 442 cases from the four identity security labs, filterable by lab, topic and whether my locked guess was right.",
+   "summary": "All 485 cases from the five identity security labs, filterable by lab, topic and whether my locked guess was right.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -628,7 +835,7 @@
    "summary": "Every page on roshantrivedi.co.in by subject: privileged access, machine identity, sign-in and MFA, and AI agents.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -645,7 +852,7 @@
    "summary": "I built a small approval gate for MCP tool calls, then tried to break it. What held, what did not, and what I still do not know.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -654,7 +861,7 @@
    "summary": "A 10-minute guided route through the MCP lab: three real cases, a question each, and the answer. No sign-up, nothing to install.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -663,7 +870,7 @@
    "summary": "The full story of the MCP approval lab: what I did, why, what I followed, what it found over three rounds, and what a firm can take from it.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -672,7 +879,7 @@
    "summary": "Three rounds of trying to break a human approval gateway for MCP tool calls: the request path, a risk score to play with, 161 case cards and the full ",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -681,7 +888,7 @@
    "summary": "Every HumanGate MCP use case I ran, what I expected, and what actually happened. 76 cases, six surprises.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -690,7 +897,7 @@
    "summary": "81 use cases I tested against my own MCP approval gateway, each with what I did, what I expected, what happened and why it matters.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -699,7 +906,7 @@
    "summary": "How every lab on this site works: guesses locked before the test, what each count means, the evidence labels, and how mistakes are corrected.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -708,7 +915,7 @@
    "summary": "67 non-human identity cases on made-up data. Guesses written and hashed before the code, every control switched off once. Framework, market view, audi",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -717,7 +924,7 @@
    "summary": "All 67 non-human identity lab cases in one table: guess hashes, commit record, wrong guesses, controls no check noticed, and a script to verify the ha",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "10 November 2026"
   },
   {
@@ -726,196 +933,196 @@
    "summary": "The machine identity lab book, chapter by chapter on the web: 67 cases, a seven-step framework, the 2026 market and what is missing.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/about-the-author/",
-   "title": "About the author · Machine identity lab book",
-   "summary": "Roshan Trivedi, Bengaluru. From the machine identity lab book.",
+   "title": "About the author · NHI lab book",
+   "summary": "Roshan Trivedi, Bengaluru. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/appendix-a/",
-   "title": "Appendix A: Guess files and hashes · Machine identity lab book",
-   "summary": "The evidence that the guesses came first. From the machine identity lab book.",
+   "title": "Appendix A: Guess files and hashes · NHI lab book",
+   "summary": "The evidence that the guesses came first. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/appendix-b/",
-   "title": "Appendix B: Audit table · Machine identity lab book",
-   "summary": "All 67 cases in one table. The same data is on the website as CSV and JSON. From the machine identity lab book.",
+   "title": "Appendix B: Audit table · NHI lab book",
+   "summary": "All 67 cases in one table. The same data is on the website as CSV and JSON. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/appendix-c/",
-   "title": "Appendix C: Sources · Machine identity lab book",
-   "summary": "Every source used in the market chapter. Retrieved 2 November 2026 unless noted. From the machine identity lab book.",
+   "title": "Appendix C: Sources · NHI lab book",
+   "summary": "Every source used in the market chapter. Retrieved 2 November 2026 unless noted. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/appendix-d/",
-   "title": "Appendix D: Glossary · Machine identity lab book",
-   "summary": "The words used in this book. From the machine identity lab book.",
+   "title": "Appendix D: Glossary · NHI lab book",
+   "summary": "The words used in this book. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/before-you-start/",
-   "title": "Before you start · Machine identity lab book",
-   "summary": "Who it is for, how to read it, and how to read a case diagram. From the machine identity lab book.",
+   "title": "Before you start · NHI lab book",
+   "summary": "Who it is for, how to read it, and how to read a case diagram. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-1/",
-   "title": "Chapter 1: The problem and what I tested · Machine identity lab book",
-   "summary": "Why machine identities, what I asked, and what is in and out of scope. From the machine identity lab book.",
+   "title": "Chapter 1: The problem and what I tested · NHI lab book",
+   "summary": "Why machine identities, what I asked, and what is in and out of scope. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-10/",
-   "title": "Chapter 10: Step 6: Watch · Machine identity lab book",
-   "summary": "Use is logged and the odd use is noticed. From the machine identity lab book.",
+   "title": "Chapter 10: Step 6: Watch · NHI lab book",
+   "summary": "Use is logged and the odd use is noticed. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-11/",
-   "title": "Chapter 11: Step 7: Retire and respond · Machine identity lab book",
-   "summary": "Remove what is unused, cut access fast after a breach. From the machine identity lab book.",
+   "title": "Chapter 11: Step 7: Retire and respond · NHI lab book",
+   "summary": "Remove what is unused, cut access fast after a breach. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-12/",
-   "title": "Chapter 12: Results · Machine identity lab book",
-   "summary": "What matched, what was wrong, what nothing noticed, and what each control cannot see. From the machine identity lab book.",
+   "title": "Chapter 12: Results · NHI lab book",
+   "summary": "What matched, what was wrong, what nothing noticed, and what each control cannot see. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-13/",
-   "title": "Chapter 13: The market in 2026 · Machine identity lab book",
-   "summary": "Four deals, one new identity type and a standards project. Checked on 2 November 2026. From the machine identity lab book.",
+   "title": "Chapter 13: The market in 2026 · NHI lab book",
+   "summary": "Four deals, one new identity type and a standards project. Checked on 2 November 2026. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-14/",
-   "title": "Chapter 14: What is missing · Machine identity lab book",
-   "summary": "The gaps I know about. A book that hid them would be weaker. From the machine identity lab book.",
+   "title": "Chapter 14: What is missing · NHI lab book",
+   "summary": "The gaps I know about. A book that hid them would be weaker. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-15/",
-   "title": "Chapter 15: Roadmap · Machine identity lab book",
-   "summary": "What is done, what I am checking, and what comes next. No invented deadlines. From the machine identity lab book.",
+   "title": "Chapter 15: Roadmap · NHI lab book",
+   "summary": "What is done, what I am checking, and what comes next. No invented deadlines. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-2/",
-   "title": "Chapter 2: The short version · Machine identity lab book",
-   "summary": "The findings in plain words, and a map of every case. From the machine identity lab book.",
+   "title": "Chapter 2: The short version · NHI lab book",
+   "summary": "The findings in plain words, and a map of every case. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-3/",
-   "title": "Chapter 3: What I did · Machine identity lab book",
-   "summary": "The procedure, the dates and the mistakes. Enough detail to repeat it. From the machine identity lab book.",
+   "title": "Chapter 3: What I did · NHI lab book",
+   "summary": "The procedure, the dates and the mistakes. Enough detail to repeat it. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-4/",
-   "title": "Chapter 4: A framework for machine identities · Machine identity lab book",
-   "summary": "Seven steps, drawn from what the cases showed. Targets and thresholds are yours to set. From the machine identity lab book.",
+   "title": "Chapter 4: A framework for machine identities · NHI lab book",
+   "summary": "Seven steps, drawn from what the cases showed. Targets and thresholds are yours to set. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-5/",
-   "title": "Chapter 5: Step 1: Find · Machine identity lab book",
-   "summary": "List every machine identity and where it lives. From the machine identity lab book.",
+   "title": "Chapter 5: Step 1: Find · NHI lab book",
+   "summary": "List every machine identity and where it lives. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-6/",
-   "title": "Chapter 6: Step 2: Own · Machine identity lab book",
-   "summary": "A named person, a purpose and an end date for each. From the machine identity lab book.",
+   "title": "Chapter 6: Step 2: Own · NHI lab book",
+   "summary": "A named person, a purpose and an end date for each. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-7/",
-   "title": "Chapter 7: Step 3: Limit · Machine identity lab book",
-   "summary": "Least privilege and a front door that refuses the wrong caller. From the machine identity lab book.",
+   "title": "Chapter 7: Step 3: Limit · NHI lab book",
+   "summary": "Least privilege and a front door that refuses the wrong caller. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-8/",
-   "title": "Chapter 8: Step 4: Store and issue · Machine identity lab book",
-   "summary": "Secrets in an approved place, short-lived, never in code. From the machine identity lab book.",
+   "title": "Chapter 8: Step 4: Store and issue · NHI lab book",
+   "summary": "Secrets in an approved place, short-lived, never in code. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/nhi-lab/book/chapter-9/",
-   "title": "Chapter 9: Step 5: Rotate and expire · Machine identity lab book",
-   "summary": "Change on a schedule, consumers first, old value proven dead. From the machine identity lab book.",
+   "title": "Chapter 9: Step 5: Rotate and expire · NHI lab book",
+   "summary": "Change on a schedule, consumers first, old value proven dead. From the NHI lab book.",
    "type": "Books",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -924,7 +1131,7 @@
    "summary": "A one-minute animated explainer of the non-human identity lab: owners, a front door for new identities, ordered secret changes, and each control off o",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -933,7 +1140,7 @@
    "summary": "A seven-step lifecycle for non-human identities and secrets: inventory, owners, tiers, decisions, retirement, leak response and metrics, tied to lab c",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "reviewed": "2 November 2026"
   },
   {
@@ -942,7 +1149,7 @@
    "summary": "A 10-minute guided route through the Non-human identity lab: three real cases, a question each, and the answer. No sign-up, nothing to install.",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -951,7 +1158,7 @@
    "summary": "Four identity and NHI acquisitions closed in 2026, Microsoft documented agent identity objects, and NIST opened a project. Each fact is dated and sour",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -960,7 +1167,7 @@
    "summary": "The full procedure for the 67-case non-human identity lab: guesses hashed before code, each control switched off alone, dates, steps and every mistake",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "reviewed": "2 November 2026"
   },
   {
@@ -969,7 +1176,7 @@
    "summary": "The non-human identity lab catalogue, row by row: 193 rows, each with a final status. Run, tested in an earlier lab, partly tested, or not run with a ",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-10",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -978,7 +1185,7 @@
    "summary": "The non-human identity lab roadmap: what is done with dates, what is being checked now, and the next and later items, without invented deadlines.",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-02",
+   "updated": "2026-11-23",
    "reviewed": "10 November 2026"
   },
   {
@@ -987,7 +1194,7 @@
    "summary": "Round 18 of the non-human identity lab: a key copied from another network and a test credential that opens production. Guesses first, one wrong, recor",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-10",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -996,7 +1203,7 @@
    "summary": "Round 19 of the non-human identity lab: 19 cases on secrets, privileged access and shadow AI. Guesses first, five wrong, 14 controls that changed noth",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-10",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -1005,7 +1212,7 @@
    "summary": "Stage 2 of the non-human identity lab: tool fit, capability matrix, risk scores, requirements, a SIT and UAT plan, and control mapping to the OWASP NH",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-11-10",
+   "updated": "2026-11-23",
    "reviewed": "10 November 2026"
   },
   {
@@ -1014,7 +1221,16 @@
    "summary": "What Roshan Trivedi is focused on now: credential-platform ownership, moving from standing privilege to time-bound access, non-human identity and AI a",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15"
+   "updated": "2026-11-23"
+  },
+  {
+   "url": "/pam-lab/",
+   "title": "The privileged access map: 41 exact predictions, 37 right, every miss explained",
+   "summary": "A vendor-neutral privileged access architecture, mapped to four PAM vendors and the whole estate, tested in an open lab: 41 exact predictions locked b",
+   "type": "Page",
+   "collection": "pam",
+   "updated": "2026-11-28",
+   "reviewed": "28 Nov 2026"
   },
   {
    "url": "/privacy/",
@@ -1022,17 +1238,8 @@
    "summary": "What this site collects, why, who processes it and how to unsubscribe or ask for deletion. No cookies, no ad trackers.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
-  },
-  {
-   "url": "/background/",
-   "title": "Background",
-   "summary": "Background of Roshan Trivedi: credential management platform owner with 14+ years in IAM and privileged access.",
-   "type": "Page",
-   "collection": "site",
-   "updated": "2026-11-15",
-   "reviewed": "16 Nov 2026"
   },
   {
    "url": "/search/",
@@ -1040,7 +1247,7 @@
    "summary": "Search the full text of every page on roshantrivedi.co.in: labs, case studies, books and articles.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1049,7 +1256,7 @@
    "summary": "A zero-trust reference architecture to prevent exam paper leaks, protect merit, and rebuild public trust in India's national examination system.",
    "type": "Research",
    "collection": "pam",
-   "updated": "2026-09-28"
+   "updated": "2026-11-23"
   },
   {
    "url": "/speaking/",
@@ -1057,7 +1264,7 @@
    "summary": "Talks and workshops Roshan Trivedi gives on privileged access, machine identities and keeping a person in the loop when AI agents act, based on his pu",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -1066,7 +1273,7 @@
    "summary": "New to this site? Four short reading paths: for security leaders, identity architects, engineers and auditors. Five links each.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -1075,7 +1282,7 @@
    "summary": "How to reach Roshan Trivedi: senior identity and privileged-access roles, feedback on the AI Governance Lab, and questions about the free books.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1084,7 +1291,7 @@
    "summary": "A three-minute self-check against the Tier 0–3 guardrails: where would one stolen credential stop, and where would it keep going?",
    "type": "Tool",
    "collection": "pam",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
   },
   {
@@ -1093,7 +1300,7 @@
    "summary": "Every lab, case study, article and book on this site, sorted by subject: privileged access, non-human identity, MFA and SSO, AI agents, governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
+   "updated": "2026-11-23",
    "reviewed": "14 November 2026"
   },
   {
@@ -1102,17 +1309,35 @@
    "summary": "Writing by Roshan Trivedi on AI security, agentic AI governance, identity and privileged access.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "16 Nov 2026"
   },
   {
    "url": "/writing/130-conditional-access-mfa-and-ai-agent-cases/",
    "title": "I Tested 130 Conditional Access, MFA and AI Agent Cases. Six of My Guesses Were Wrong.",
-   "summary": "I wrote every guess down before any code ran. 118 of 124 matched, 6 did not. MFA was often not the deciding control, and for AI agents the answer kept",
+   "summary": "I wrote every guess down before any code ran. 118 of 124 matched, 6 did not. MFA often was not the deciding control, and for AI agents one assumption ",
    "type": "Article",
    "collection": "signin",
    "updated": "2026-11-14",
    "published": "2026-11-14"
+  },
+  {
+   "url": "/writing/break-glass-architecture-tested/",
+   "title": "A Break-Glass Architecture, Tested: Six Cases and One Wrong Guess About the Drill",
+   "summary": "Six tested cases on break-glass access. Five matched my guess. The drill found one fault, not two, because another control made the second one harmles",
+   "type": "Article",
+   "collection": "pam",
+   "updated": "2026-11-20",
+   "published": "2026-11-20"
+  },
+  {
+   "url": "/writing/break-glass-eight-ways/",
+   "title": "Break Glass: Eight Ways to Build It, and What to Do When the Tool Is the Thing That Is Down",
+   "summary": "Eight ways to build break-glass access, what to do when the PAM tool is down, what four vendors document, what auditors need, and where AI agents fit.",
+   "type": "Article",
+   "collection": "ai",
+   "updated": "2026-11-22",
+   "published": "2026-11-20"
   },
   {
    "url": "/writing/can-a-person-stay-in-control-of-an-ai-agent/",
@@ -1144,7 +1369,7 @@
   {
    "url": "/writing/non-human-identity-lab-46-cases/",
    "title": "I Tested 46 Non-Human Identity Cases. My Guesses Were Wrong in Four.",
-   "summary": "46 machine identity cases on made-up data, with every guess hashed before the code ran. Four guesses were wrong, and in eight cases my tests could not",
+   "summary": "46 machine identity cases on made-up data, each guess hashed before the code ran. Four guesses were wrong, and in eight my tests could not see a contr",
    "type": "Article",
    "collection": "nhi",
    "updated": "2026-11-03",
@@ -1189,7 +1414,7 @@
   {
    "url": "/writing/pam-modernization-and-zero-standing-privilege/",
    "title": "From Permanent Admin Rights to Zero Standing Privilege: A Practical PAM Modernization Path",
-   "summary": "Most PAM programs stop once passwords are in a vault. Here is the path from standing admin rights to short, approved, recorded sessions, and how to pr",
+   "summary": "Most PAM programs stop at the vault. This is the path from standing admin rights to short, approved, recorded sessions, with the proof an auditor will",
    "type": "Article",
    "collection": "pam",
    "updated": "2026-10-29",
@@ -1210,8 +1435,17 @@
    "summary": "A three-part series by Roshan Trivedi on privileged access management: the framework, the project plan by organization size, and PAM as an identity.",
    "type": "Article",
    "collection": "pam",
-   "updated": "2026-11-15",
+   "updated": "2026-11-23",
    "reviewed": "15 November 2026"
+  },
+  {
+   "url": "/writing/privilege-is-power-pam-lab/",
+   "title": "Privilege Is Power. After a Decade in PAM, I Tested Where It Breaks",
+   "summary": "60 predictions locked before any code, run on rule models, real open-source software and two AI approvers. 47 held. The breaks were in the extras and ",
+   "type": "Article",
+   "collection": "pam",
+   "updated": "2026-11-29",
+   "published": "2026-11-29"
   }
  ]
 }

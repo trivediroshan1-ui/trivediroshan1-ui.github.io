@@ -57,8 +57,16 @@
     "book_pages": 72
   },
   "catalogue": {
-    "cases": 442,
-    "library_pages": 132
+    "cases": 485,
+    "library_pages": 158
   },
-  "case_studies": 22
+  "case_studies": 22,
+  "pam_lab": {
+    "cases": 31,
+    "catalogue_rows": 43,
+    "exact_predictions": 41,
+    "exact_right": 37,
+    "range_guesses": 19,
+    "range_right": 10
+  }
 }

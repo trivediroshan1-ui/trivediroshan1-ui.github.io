@@ -807,6 +807,7 @@ html[data-theme="light"] .bl.ca{--k:#1d4ed8}
 .bl.pam{--k:var(--pal-amber)}
 html[data-theme="light"] .bl.pam{--k:#b45309}
 @media (min-width:901px){.bl.pam{grid-column:1/-1}}
+.bl.pam .rstrip svg{max-width:380px!important}
 
 /* nav.css */
 /* Mega menus (assets/nav.js) and logo marks.
