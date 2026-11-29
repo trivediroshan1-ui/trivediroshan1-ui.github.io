@@ -17,7 +17,7 @@ import json, math, re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 cat = json.loads((ROOT / "data/catalogue.json").read_text(encoding="utf-8"))
-WRONG_URL = {"ca": "/ca-mfa-lab/what-i-got-wrong/", "agl": "/ai-governance-lab/what-i-got-wrong/", "nhi": "/nhi-lab/audit/#wrong"}
+WRONG_URL = {"ca": "/ca-mfa-lab/what-i-got-wrong/", "agl": "/ai-governance-lab/what-i-got-wrong/", "nhi": "/nhi-lab/audit/#wrong", "pam": "/pam-lab/#results"}
 KIND = {"As guessed": "ok", "Guess was wrong": "bad", "Not run here": "off"}
 SHORT, TALL = 10, 20              # mark heights
 

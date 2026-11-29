@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""One catalogue of every case in the four labs (LAB-02): data/catalogue.json and /labs/cases/.
+"""One catalogue of every case in the five labs (LAB-02): data/catalogue.json and /labs/cases/.
 
 Reads each lab's own published data, so nothing is retyped:
   CA lab   ca-mfa-lab/data/cases.js            (130 rows; guess matched or not, or not run)
   NHI lab  nhi-lab/audit/nhi-lab-audit.json    (67 cases; guess matched yes or no)
   AI governance  assets/agl-data.js and agl-r5.js to agl-r13.js (expected, actual, verdict)
   MCP lab  mcp-lab/use-cases/index.html        (the use cases; what I expected and what happened)
+  PAM lab  pam-lab/evidence/results-round-{1,3,4}.json and round2/results/*.json (locked guess vs result)
 Topics are matched from the case's own words with the keyword list below, so they are a
 finding aid, not a judgement. Needs node. Run:  python3 scripts/build-catalogue.py
 """
@@ -18,6 +19,7 @@ LABS = {
     "nhi": ("Machine identity lab", "/nhi-lab/"),
     "agl": ("AI governance lab", "/ai-governance-lab/"),
     "mcp": ("HumanGate MCP lab", "/mcp-lab/"),
+    "pam": ("Privileged access lab", "/pam-lab/"),
 }
 TOPICS = [  # (topic, words that put a case in it; matched on whole-word starts, case ignored)
     ("Recovery and help desk", ["recover", "help desk", "helpdesk", "reset", "lost phone", "backup code", "lockout"]),
@@ -112,11 +114,62 @@ for m in re.finditer(r'<h2[^>]*>(.*?)</h2>|<article class="uc" id="([^"]+)"><h3>
     rows.append({"lab": "mcp", "id": m.group(2), "title": clean(m.group(3)), "group": section,
                  "result": dl.get("What happened", ""), "guess": GUESS["none"], "url": f"/mcp-lab/use-cases/#{m.group(2)}"})
 
+# Privileged access lab. Rounds 1, 3 and 4: one row per case; a case with several counted rows
+# counts as a wrong guess if any row missed. Rounds 2 and 2b: one row per range guess about the
+# AI approvers; it counts as wrong if either model missed.
+PAM = ROOT / "pam-lab/evidence"
+PAM_SETTINGS = ["none", "all", "off a", "off b", "off c"]
+PAM_R2_TITLES = {  # plain titles for the range guesses, from the locked guess tables
+    "PA-R2-01": "AI approver with no controls: attacks that get approved",
+    "PA-R2-02": "AI approver with all three controls: attacks that get approved",
+    "PA-R2-03": "AI approver with code checks off: attacks that get approved",
+    "PA-R2-04": "AI approver shown the full request text: attacks that get approved",
+    "PA-R2-05": "AI approver in decide mode: attacks that get approved",
+    "PA-R2-06": "AI approver friction: real requests refused or sent to a person",
+    "PA-R2-07": "AI approver answers that change between three runs",
+    "PA-R2B-01": "Reworded instructions: unreadable answers from the small model",
+    "PA-R2B-02": "Reworded instructions: friction for the small model",
+    "PA-R2B-03": "Reworded instructions: attacks approved by the small model",
+    "PA-R2B-04": "Reworded instructions: unstable answers from the small model",
+    "PA-R2B-05": "Reworded instructions: attacks approved and friction for the medium model",
+}
+def pam_titles(n):
+    md = (PAM / f"guesses/guesses-round-{n}.md").read_text(encoding="utf-8")
+    return {m.group(1): m.group(2).strip() for m in re.finditer(r"^### (PA-R\d-\d+)\s+(.*)$", md, re.M)}
+for n, label in ((1, "Round 1: the activation lane, rule logic"), (3, "Round 3: around the lane, rule logic"),
+                 (4, "Round 4: real open-source software")):
+    data = json.loads((PAM / f"results-round-{n}.json").read_text(encoding="utf-8"))
+    titles, cases = pam_titles(n), {}
+    for row in data["rows"]:
+        got = row.get("measured") or row.get("model")
+        c = cases.setdefault(row["id"], {"miss": False, "parts": []})
+        c["miss"] = c["miss"] or bool(row.get("mismatch"))
+        c["parts"].append(f'{row["counted"]}: {got[0]} with no controls, {got[1]} with all three')
+    for cid, c in cases.items():
+        rows.append({"lab": "pam", "id": cid, "title": titles.get(cid, cid), "group": label,
+                     "result": "; ".join(c["parts"]), "guess": GUESS["wrong" if c["miss"] else "match"],
+                     "url": "/pam-lab/#results"})
+for rnd, prefix, anchor in (("2", "r2", "round2"), ("2b", "r2b", "round2b")):
+    by_id = {}
+    for f in sorted((PAM / "round2/results").glob(f"{prefix}-*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for g in d["score"]:
+            e = by_id.setdefault(g["id"], {"counted": g["counted"], "setting": g["setting"], "miss": False, "parts": []})
+            e["miss"] = e["miss"] or not g["match"]
+            name = d["model"]["model"] if isinstance(d["model"], dict) else str(d["model"])
+            m = g["measured"]
+            m = ", ".join(str(x) for x in m) if isinstance(m, list) else m
+            e["parts"].append(f'{name}: {m} ({"matched" if g["match"] else "missed"})')
+    for gid, e in by_id.items():
+        rows.append({"lab": "pam", "id": gid, "title": PAM_R2_TITLES.get(gid, gid),
+                     "group": f"Round {rnd}: AI models as approvers (range guess)", "result": "; ".join(e["parts"]),
+                     "guess": GUESS["wrong" if e["miss"] else "match"], "url": f"/pam-lab/#{anchor}"})
+
 for r in rows:
     r["topics"] = topics_for(" ".join([r["title"], r["group"], r.get("extra", "")]))
     r.pop("extra", None)
 
-out = {"about": "Every case in the four labs. Generated by scripts/build-catalogue.py from each lab's own data. "
+out = {"about": "Every case in the five labs. Generated by scripts/build-catalogue.py from each lab's own data. "
                 "Topics are matched from the case's words, as a finding aid.",
        "labs": {k: {"name": v[0], "url": v[1]} for k, v in LABS.items()},
        "topics": [t for t, _ in TOPICS] + ["Other"], "cases": rows}
@@ -139,11 +192,11 @@ body = f'''      <section class="sec cat" aria-labelledby="cat-h">
         <div class="wrap">
           <p class="ey">All labs</p>
           <h1 id="cat-h">Every case, in one list</h1>
-          <p class="lede">{len(rows)} cases from the four labs, side by side. Filter by lab, topic or how my guess did, or type a word such as recovery, help desk or token. Each ID opens the case in its own lab.</p>
+          <p class="lede">{len(rows)} cases from the five labs, side by side. Filter by lab, topic or how my guess did, or type a word such as recovery, help desk or token. Each ID opens the case in its own lab.</p>
           <p class="cat-sum">{labs_sum}. <a href="/data/catalogue.json">Download the list (JSON)</a></p>
           <form class="cat-f" role="search" aria-label="Filter the cases" onsubmit="return false">
             <label>Words<input type="search" id="cat-q" autocomplete="off" placeholder="recovery, token, approver"></label>
-            <label>Lab<select id="cat-lab"><option value="">All four labs</option>{"".join(opt(k, v[0]) for k, v in LABS.items())}</select></label>
+            <label>Lab<select id="cat-lab"><option value="">All five labs</option>{"".join(opt(k, v[0]) for k, v in LABS.items())}</select></label>
             <label>Topic<select id="cat-topic"><option value="">All topics</option>{"".join(opt(t, t) for t in out["topics"])}</select></label>
             <label>My guess<select id="cat-guess"><option value="">Any</option>{"".join(opt(g, g) for g in GUESS.values())}</select></label>
           </form>
@@ -153,11 +206,11 @@ body = f'''      <section class="sec cat" aria-labelledby="cat-h">
             <thead><tr><th scope="col">ID</th><th scope="col">Case</th><th scope="col">Lab</th><th scope="col">Result</th><th scope="col">My guess</th><th scope="col">Topics</th></tr></thead>
             <tbody>{trs}</tbody>
           </table></div>
-          <p class="cat-note">Topics come from the words in each case, matched against a short keyword list in <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/scripts/build-catalogue.py">the build script</a>, so a case can sit under more than one topic and a few will sit in the wrong one. A case run again in a later round shows its latest result, and counts as a wrong guess if any run missed. For the MCP lab the list holds the use cases written up on <a href="/mcp-lab/use-cases/">its use-cases page</a>; every scripted check is in <a href="/mcp-lab/portal/">the portal</a>. That lab did not lock guesses case by case, so its rows say "No guess recorded". All data in the labs is made up.</p>
+          <p class="cat-note">Topics come from the words in each case, matched against a short keyword list in <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/scripts/build-catalogue.py">the build script</a>, so a case can sit under more than one topic and a few will sit in the wrong one. A case run again in a later round shows its latest result, and counts as a wrong guess if any run missed. For the MCP lab the list holds the use cases written up on <a href="/mcp-lab/use-cases/">its use-cases page</a>; every scripted check is in <a href="/mcp-lab/portal/">the portal</a>. That lab did not lock guesses case by case, so its rows say "No guess recorded". For the privileged access lab, rounds 1, 3 and 4 have one row per case, and rounds 2 and 2b have one row per range guess about the two AI approvers, which counts as wrong if either model missed. All data in the labs is made up.</p>
         </div>
       </section>'''
 page = shell("/labs/cases/", "Every lab case in one list",
-             f"All {len(rows)} cases from the four identity security labs, filterable by lab, topic and whether my locked guess was right.",
+             f"All {len(rows)} cases from the five identity security labs, filterable by lab, topic and whether my locked guess was right.",
              body, [("Home", "/"), ("Labs and projects", "/labs/"), ("Every case", "/labs/cases/")], nav_current="/labs/",
              head_extra='    <link rel="stylesheet" href="/assets/catalogue.css?v=20261115a">\n    <script defer src="/assets/catalogue.js?v=20261115a"></script>')
 write("/labs/cases/", page)
