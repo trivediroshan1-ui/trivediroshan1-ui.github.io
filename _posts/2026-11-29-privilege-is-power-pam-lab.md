@@ -48,7 +48,7 @@ I drew one vendor-neutral map of privileged access. It follows a single request 
 
 Then I tried to break it. Before every test I wrote down what I expected, hashed the file and published it. Only then did I write the code. If I was wrong, the page says so.
 
-- Rounds 1 and 3 modelled the rule logic of 24 cases: just-in-time grants, approvals, agents asking for admin, help desk resets, vendor sessions, OT during an outage. 33 of 36 guesses were exactly right.
+- Rounds 1 and 3 modelled the rule logic of 26 cases: just-in-time grants, approvals, agents asking for admin, help desk resets, vendor sessions, OT during an outage. 33 of 36 guesses were exactly right.
 - Round 4 ran 5 of those ideas on real open-source software: Keycloak, OpenBao with PostgreSQL, OpenSSH with sudo, and Kubernetes. 4 of 5 were right.
 - Rounds 2 and 2b put two small open AI models in the approver's seat for 120 made-up requests, half of them attacks. 10 of my 19 range guesses were right, and most misses were in the safe direction.
 
