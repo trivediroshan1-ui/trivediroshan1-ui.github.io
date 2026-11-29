@@ -118,6 +118,7 @@ If I were setting a PAM strategy tomorrow, this is where I'd put the effort:
 
 ## Everything is public
 
+- The free book built from this lab, 110 pages as a PDF or an EPUB: [*Privilege Is Power*](/pam-lab/book/)
 - The map, 20 animated workflows and every result: [the privileged access lab](/pam-lab/)
 - The guesses, code and logs: [pam-lab/evidence on GitHub](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/pam-lab/evidence)
 - Test your own AI model as an approver: [the round 2 guide](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/pam-lab/evidence/round2/community)

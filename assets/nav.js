@@ -47,7 +47,7 @@
       feature: { kicker: "Try it", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
       groups: [
         { title: "Privileged access lab", k: "pam", items: [
-          ["/pam-lab/", "Overview: 41 predictions, 37 right", "shield"],
+          ["/pam-lab/", "Overview: 60 guesses, 47 held", "shield"],
           ["/pam-lab/#map", "The map: six lines, one route", "layers"],
           ["/pam-lab/#flows", "20 animated workflows", "spark"],
           ["/pam-lab/#results", "Results, round by round", "check"],
