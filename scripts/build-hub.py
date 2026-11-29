@@ -6,12 +6,14 @@ Every link is to a page that already exists. scripts/check-links.py will fail if
 import re, html, pathlib, json
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHELL = (ROOT / "now" / "index.html").read_text(encoding="utf-8")
-REVIEWED = "14 November 2026"
+REVIEWED = "29 November 2026"
 
 CS = "/case-studies/"
 # (topic id, name, one line, [(url, label, kind)])   kind: Lab, Case study, Article, Book, Tool, Paper
 TOPICS = [
  ("pam", "Privileged access (PAM)", "Who can use powerful accounts, how they get them, and what is recorded.", [
+    ("/pam-lab/", "Privileged access lab: 60 guesses, 47 held", "Lab"),
+    ("/pam-lab/book/", "Privilege Is Power (110 pages)", "Book"),
     (CS + "privileged-access-program/", "Running a privileged access program", "Case study"),
     (CS + "pam-modernization/", "PAM modernization and zero standing privilege", "Case study"),
     (CS + "credential-platform/", "Credential management platform strategy", "Case study"),
@@ -22,11 +24,14 @@ TOPICS = [
     ("/writing/pam-framework-and-design/", "PAM series 1: framework and design", "Article"),
     ("/writing/pam-project-plan-by-organization-tier/", "PAM series 2: project plan by tier", "Article"),
     ("/writing/pam-as-an-identity/", "PAM series 3: PAM as an identity", "Article"),
+    ("/writing/privilege-is-power-pam-lab/", "Privilege is power: where PAM breaks", "Article"),
     ("/tools/tier-check/", "Credential tier self-check", "Tool")]),
  ("jit", "Just-in-time access, PIM and break-glass", "Access that is granted for a task and removed on its own, and the emergency path when that fails.", [
     (CS + "jit-jea-elevation/", "Just-in-time and just-enough elevation", "Case study"),
     (CS + "break-glass-access/", "Break-glass access", "Case study"),
-    ("/writing/pam-modernization-and-zero-standing-privilege/", "PAM modernization and zero standing privilege", "Article")]),
+    ("/writing/pam-modernization-and-zero-standing-privilege/", "PAM modernization and zero standing privilege", "Article"),
+    ("/writing/break-glass-eight-ways/", "Break glass: eight ways to build it", "Article"),
+    ("/writing/break-glass-architecture-tested/", "A break-glass architecture, tested", "Article")]),
  ("nhi", "Non-human identity (NHI) and secrets", "Service accounts, API keys, tokens and workloads: who owns them, what they reach and when they end.", [
     ("/nhi-lab/", "Non-human identity lab: 67 cases", "Lab"),
     ("/nhi-lab/framework/", "The seven-step framework", "Lab"),
@@ -46,6 +51,7 @@ TOPICS = [
  ("agents", "AI agents and MCP", "An agent is an identity that acts. Who approved the action, with what credential, and what was recorded?", [
     ("/mcp-lab/", "HumanGate MCP lab: a person in the loop", "Lab"),
     ("/mcp-lab/portal/", "MCP lab portal: 161 case cards", "Lab"),
+    ("/pam-lab/#round2", "PAM lab: AI models as approvers", "Lab"),
     ("/assets/who-approved-that-book.pdf", "Who Approved That? (138 pages)", "Book"),
     (CS + "agentic-ai-identity-governance/", "Agentic AI identity governance", "Case study"),
     (CS + "ai-agent-credential-sharing/", "One key, every agent", "Case study"),
@@ -99,7 +105,7 @@ GLOSSARY = [
  ("MFA", "Multi-factor authentication. Signing in with two or more different kinds of proof. Not all methods are equal: codes and push prompts can be relayed by a phishing page.", "/ca-mfa-lab/"),
  ("Non-human identity (NHI)", "Any identity that is not a person: service accounts, API keys, workloads, bots and agents.", "/nhi-lab/"),
  ("OAuth and OpenID Connect", "OAuth lets an app act with limited rights without seeing the password. OpenID Connect adds sign-in on top of it.", None),
- ("PAM", "Privileged access management. Controlling, recording and limiting the use of powerful accounts.", CS + "privileged-access-program/"),
+ ("PAM", "Privileged access management. Controlling, recording and limiting the use of powerful accounts.", "/pam-lab/book/"),
  ("Passkey", "A sign-in credential tied to the real site and held on a device or security key. A fake site cannot reuse it, which is what phishing-resistant means.", CS + "passwordless-authentication/"),
  ("Phishing-resistant MFA", "Methods such as passkeys and FIDO2 security keys, where the proof only works on the genuine site.", "/ca-mfa-lab/framework/"),
  ("PIM", "Privileged identity management. Used mainly for time-limited activation of admin roles in a directory or cloud.", CS + "jit-jea-elevation/"),
@@ -124,25 +130,25 @@ PATHS = [
     ("/nhi-lab/", "Machine identities, tested", "67 cases. Ten of my own guesses were wrong, and which ones."),
     ("/mcp-lab/", "A person in the loop for AI agents", "What an approval step stops, and what it does not."),
     (CS + "privileged-access-program/", "Running a privileged access program", "How I structure the work and the evidence."),
-    ("/background/", "Background", "Roles, dates and certifications.")]),
+    ("/pam-lab/book/", "Privilege Is Power, the PAM book", "110 pages: what held, what broke, a roadmap and the cost by tier.")]),
  ("If you design identity systems", "The models and the reasoning behind them.", [
     ("/ca-mfa-lab/framework/", "The access chain", "Seven links, with 15 attack patterns you can play."),
     ("/nhi-lab/framework/", "A seven-step framework for machine identity", "From inventory to retirement."),
     (CS + "credential-tiering-model/", "The credential tiering model", "Rank credentials by what they can reach."),
-    ("/writing/pam-framework-and-design/", "PAM framework and design", "Part one of a three-part series."),
+    ("/pam-lab/#map", "The privileged access map", "One route for every privileged action, six lines, four vendors mapped onto it."),
     (CS + "agentic-ai-identity-governance/", "Agentic AI identity governance", "A target state for agents that change shape at run time.")]),
  ("If you build and run it", "Things you can run, change and break.", [
     ("/ca-mfa-lab/virtual-lab/run/", "Run the conditional access, MFA and AI agent lab in your browser", "Nothing to install. Change an assumption and rerun."),
     ("/ai-governance-lab/try/", "Try the AI governance lab", "The same cases, in your own hands."),
     ("/mcp-lab/portal/", "MCP lab portal", "161 case cards with the request, the decision and the receipt."),
-    ("/nhi-lab/audit/", "Audit data as CSV and JSON", "Every case, machine readable."),
+    ("/pam-lab/#round2", "Put your own AI model in the approver seat", "Run the privileged access lab's AI approver cases on a model you choose."),
     ("/tools/tier-check/", "Credential tier self-check", "Three minutes, runs in your browser.")]),
  ("If you audit or assess controls", "Evidence first: what was claimed, what was tested, what failed.", [
     (CS + "audit-mapping/", "IAM audit and control mapping", "From control intent to evidence and owner."),
     ("/ca-mfa-lab/register/", "Conditional access, MFA and AI agent lab register", "All 130 cases with status and source."),
     ("/nhi-lab/register/", "Machine identity register", "Every catalogue row with its result."),
     ("/ai-governance-lab/", "AI governance lab", "Controls mapped to ISO 27001, NIST, PCI and HIPAA, then tested."),
-    (CS + "access-recertification/", "Access recertification", "Reviews backed by usage, not habit.")]),
+    ("/pam-lab/#results", "Privileged access lab results", "60 guesses locked before any code, every miss explained.")]),
 ]
 
 def page(path, title, desc, eyebrow, h1, dek, body, ld_type="CollectionPage"):
@@ -224,6 +230,6 @@ how = ('<section class="hub-topic" aria-labelledby="how-h"><h2 id="how-h">How th
 page("/start/", "Start here",
      "New to this site? Four short reading paths: for security leaders, identity architects, engineers and auditors. Five links each.",
      "Start here", "Pick the path that fits you.",
-     "Four short paths through four labs, 22 case studies and four free books. Five links each.",
+     "Four short paths through five labs, 22 case studies and five free books. Five links each.",
      "\n      ".join(secs) + "\n      " + how)
 print("hub pages: topics", len(TOPICS), "subjects,", n_links, "links; glossary", len(GLOSSARY), "terms; start", len(PATHS), "paths")
