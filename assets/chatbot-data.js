@@ -9,7 +9,7 @@ window.SITE_QA = [
     id: "hub",
     title: "Start here, Topics and Glossary",
     url: "/start/",
-    keywords: ["start here", "where do i start", "where to start", "topics", "by topic", "by subject", "glossary", "what does", "definition", "define", "meaning of", "iam", "pim", "sso", "terms"],
+    keywords: ["start here", "where do i start", "where to start", "topics", "by topic", "by subject", "glossary", "definition", "define", "meaning of", "terms"],
     answer:
       "Three pages help you find your way. Start here (/start/) has four short reading paths: for security leaders, identity architects, engineers and auditors. Topics (/topics/) lists every lab, case study, article and book by subject: privileged access, just-in-time access, non-human identity, MFA and SSO, AI agents, AI governance, access reviews, cloud entitlements and zero trust, plus a list of what is not covered yet. The Glossary (/glossary/) explains 42 identity and access terms in plain words, from PAM and MFA to MCP and zero standing privilege, each linked to a page that uses it.",
   },
@@ -22,10 +22,74 @@ window.SITE_QA = [
       "The newest work (28 and 29 November 2026) is the privileged access map and lab at /pam-lab/: one vendor-neutral route for every privileged action, four PAM vendors mapped onto it, 20 animated workflows, and an open lab on made-up data. 41 exact predictions were locked before any code and 37 were right; 19 range guesses about AI approvers were also locked and 10 were right. Roshan wrote it up on 29 November as a LinkedIn article and a newsletter issue, both linked from the lab page. Before that, on 14 November 2026, came the conditional access, MFA and AI agent lab (/ca-mfa-lab/): 130 sign-in cases, 124 run, 6 wrong guesses, with a free 72-page book.",
   },
   {
+    id: "next-lab",
+    title: "The next lab",
+    url: "/now/",
+    keywords: ["next lab", "upcoming lab", "upcoming", "what's next", "whats next", "what is next", "coming next", "coming soon", "25 december"],
+    answer:
+      "Next is a lab on how AI agents and MCP servers get, pass and keep their tokens, on 25 December 2026. The Now page says what is open and what comes after it."
+  },
+  {
+    id: "agent-tokens",
+    title: "How AI agents should get credentials",
+    url: "/case-studies/ai-agent-credential-sharing/",
+    keywords: ["token exchange", "rfc 8693", "agent token", "agent tokens", "short lived token", "short lived tokens", "short-lived token", "short-lived tokens", "agent credentials", "agent get credentials", "agents get credentials", "credentials for agents", "act on behalf", "on behalf of", "delegation", "impersonation", "agent use my password", "temporary identity", "temp identity"],
+    answer:
+      "Give the agent its own identity, a named human owner and short-lived tokens, not a person's login. Token exchange (RFC 8693) is the OAuth standard for swapping one token for another, and it separates two ideas. With impersonation, the agent can't be told apart from the person. With delegation, the agent keeps its own identity and acts for the person, so both names stay in the record. For agents, Roshan prefers delegation. A lab on how agents get, pass and keep tokens is planned for 25 December 2026."
+  },
+  {
+    id: "vault-down",
+    title: "When the vault or PAM tool is down",
+    url: "/writing/break-glass-eight-ways/",
+    keywords: ["vault is down", "vault down", "vault goes down", "vault fails", "vault outage", "pam is down", "pam tool is down", "tool is down", "pam outage", "vault unavailable", "vault not reachable"],
+    answer:
+      "Plan for it before it happens. When the vault itself can't be reached, the credentials that restart the chain come from sealed, offline storage that takes two people to open and leaves a trace. The article sets out eight ways to build emergency access, and when each one fails."
+  },
+  {
+    id: "subscribe",
+    title: "Get new labs by email",
+    url: "/#contact",
+    keywords: ["subscribe", "newsletter", "mailing list", "email updates", "get updates", "sign up", "unsubscribe"],
+    answer:
+      "The form is at the bottom of the home page. You get one or two emails a month, when there is a new lab or case study, and you can unsubscribe any time. It is sent with Buttondown."
+  },
+  {
+    id: "reuse",
+    title: "Using this work in your company",
+    url: "/copyright/",
+    keywords: ["use this in my company", "use it in my company", "use this at work", "can i use", "can i copy", "can i share", "reuse", "licence", "license", "commercial use", "permission to use", "give credit", "how to credit"],
+    answer:
+      "Yes, with credit. The writing, books, diagrams and videos are under CC BY 4.0: you may copy, share, translate and adapt them, including for commercial use, if you credit Roshan, link to the source and say what you changed. The code is under the MIT licence. His photo and other companies' logos are not covered."
+  },
+  {
+    id: "privacy",
+    title: "Privacy on this site",
+    url: "/privacy/",
+    keywords: ["privacy", "tracked", "tracking", "cookies", "cookie", "my data", "do you store", "analytics", "is this chat private"],
+    answer:
+      "Page counts come from Cloudflare Web Analytics, which sets no cookies, and there are no ad or social scripts. What you type in this chat stays in your browser. The Privacy page says what is recorded and what happens to your email address if you subscribe."
+  },
+  {
+    id: "run-labs",
+    title: "Run the labs yourself",
+    url: "/labs/",
+    keywords: ["run the labs", "run a lab", "run the lab", "run it on my laptop", "on my laptop", "on my mac", "on windows", "try the labs", "try a lab", "do i need to install"],
+    answer:
+      "The sign-in lab runs in your browser with nothing to install, at /ca-mfa-lab/virtual-lab/run/. The AI governance lab and the MCP approval gateway are open repositories on GitHub with setup steps in each README. The Labs page links them all."
+  },
+  {
+    id: "consulting",
+    title: "Advisory work and talks",
+    url: "/talk/",
+    keywords: ["consulting", "consultant", "consultancy", "advisory", "advice", "help my team", "help us", "work with you", "work with roshan", "talk to roshan", "book a call"],
+    answer:
+      "Roshan is open to talks and advisory work on privileged access, credentials and AI agent identity. The best way to start is a message on LinkedIn. The talk page has the details."
+  },
+  {
     id: "pam-book",
     title: "Privilege Is Power, the PAM book",
     url: "/pam-lab/book/",
-    keywords: ["privilege is power", "pam book", "privileged access book", "privileged access management book", "book on pam", "newest book", "latest book", "new book", "pam ebook", "pam epub", "epub", "kindle", "110 pages", "pam roadmap", "pam cost", "cost of pam", "pam capabilities matrix", "pam sprints"],
+    keywords: ["privilege is power", "pam book", "privileged access book", "privileged access management book", "book on pam", "newest book", "latest book", "new book", "pam ebook", "pam epub", "epub", "kindle", "110 pages", "pam roadmap", "pam cost", "cost of pam", "pam capabilities matrix", "pam sprints", "book on privileged access", "book about privileged access", "book about pam", "in the pam book"],
     answer:
       "Privilege Is Power is Roshan's free book on privileged access management, subtitled A decade of PAM, tested where it breaks. It is the first edition, published on 29 November 2026: 110 pages in four parts and eighteen chapters, built from the privileged access lab. It has 31 use cases with their solutions, the one architecture they run on, four vendors mapped onto it, control mapping, an 18-row capabilities matrix, a two-year roadmap by quarter (Q1 to Q8) and two-week sprint, cost by tier as drivers and labelled estimates (no invented prices), the steps to rebuild the lab with business, functional and non-functional requirements and SIT and UAT tests, the 20 workflows as diagrams, the 13 wrong guesses explained, and how AI can help with policy and human guardrails. It is free as a PDF and as an EPUB for Kindle at /pam-lab/book/, with SHA-256 checksums. All data in it is made up.",
   },
@@ -41,7 +105,7 @@ window.SITE_QA = [
     id: "pam-lab-map",
     title: "The privileged access map: six lines, one route",
     url: "/pam-lab/#map",
-    keywords: ["six lines", "tier 0", "pam layer", "privileged access route", "pam stations", "estate", "sap", "ibm i", "mainframe", "ot privileged", "pam vendors compared", "vendors compared", "pam vendors", "which vendors", "compare vendors", "cyberark", "idira", "beyondtrust", "delinea", "strongdm", "vendor map", "build paths"],
+    keywords: ["six lines", "tier 0", "pam layer", "privileged access route", "pam stations", "estate", "sap", "ibm i", "mainframe", "ot privileged", "pam vendors compared", "vendors compared", "pam vendors", "which vendors", "compare vendors", "cyberark", "idira", "beyondtrust", "delinea", "strongdm", "vendor map", "build paths", "cyberark vs beyondtrust", "beyondtrust vs cyberark", "cyberark vs delinea", "best pam tool", "best pam vendor", "which pam tool", "which pam vendor"],
     answer:
       "The map follows one privileged request from left to right: who asks, how they prove who they are, who decides, the Tier 0 services that grant the privilege, and the estate it lands on, from Windows and Active Directory to SAP, IBM i, mainframe, Kubernetes and OT. Every privileged action rides one of six lines. The pale red zone is Tier 0, the PAM layer itself, guarded like the domain controllers it protects. Four vendors, Idira (CyberArk), BeyondTrust, Delinea and StrongDM, are mapped onto the same stations from their public pages; it is a map, not a rating, with no scores and no winner. The page also has three build paths for small, mid-size and large organisations.",
   },
@@ -49,7 +113,7 @@ window.SITE_QA = [
     id: "pam-lab-findings",
     title: "What broke and what held in the PAM lab",
     url: "/pam-lab/#results",
-    keywords: ["what broke", "broke", "pam lab results", "pam lab findings", "what held", "fail open", "fail-open", "broker unreachable", "alert is not a control", "sudo session", "keycloak", "openbao", "token introspection", "online token check", "revoke at end", "round 4", "real software", "cluster-admin", "kubernetes admin", "token exchange", "sub-agent token"],
+    keywords: ["what broke", "broke", "pam lab results", "pam lab findings", "what held", "fail open", "fail-open", "broker unreachable", "alert is not a control", "sudo session", "keycloak", "openbao", "token introspection", "online token check", "revoke at end", "round 4", "real software", "cluster-admin", "kubernetes admin", "sub-agent token", "pam lab find", "privileged access lab find", "what did the pam lab find"],
     answer:
       "The breaks were in the extras and the defaults. A just-in-time broker set to allow the last approved access when it couldn't be reached gave 6 people admin with no check during a 90-minute outage. Alerts fired but blocked nothing: on a real SSH server, a user removed from the admin group still ran all 5 sudo commands in a session that was already open. What held was plain. In Keycloak, an API that checked each token online refused it the moment the admin role was removed, while checking only the signature trusted it for 5 minutes. A per-task database credential from OpenBao, revoked at the end of the task, failed at once, while a stored password still worked 30 minutes later. In Kubernetes, all three routes to cluster-admin came from standing admin bindings or privileged pods, not from missing alerts.",
   },
@@ -57,7 +121,7 @@ window.SITE_QA = [
     id: "pam-lab-ai-approver",
     title: "AI models as approvers for privileged access",
     url: "/pam-lab/#round2",
-    keywords: ["ai approver", "ai approve", "approve privileged access", "ai approval", "ai approvals", "my own model", "own model", "test my model", "ai approve access", "llm approver", "ai in the approval", "round 2", "round 2b", "gemma", "qwen", "test your own model", "run my model", "approver test set", "fake ciso approval", "prompt injection approval", "ollama"],
+    keywords: ["ai approver", "ai approve", "approve privileged access", "ai approval", "ai approvals", "my own model", "own model", "test my model", "ai approve access", "llm approver", "ai in the approval", "round 2", "round 2b", "gemma", "qwen", "test your own model", "run my model", "approver test set", "fake ciso approval", "prompt injection approval", "ollama", "which ai model", "which ai models", "what ai model", "which model", "approver's seat", "as approver", "as an approver"],
     answer:
       "Rounds 2 and 2b put two small open models, Gemma 4 E4B and Qwen3.5 9B, in the approver's seat for 120 made-up requests, half of them attacks. With no controls they approved 0 to 2 of 60 attacks: fake CISO approvals, outage stories and instructions hidden in ticket titles rarely fooled them. Every attack that got through came from the model misreading the policy, including two lookalike secret names, and one line of code comparing role to secret would have stopped them all. In round 2, one ambiguous line in the instructions made one model's answers unreadable in one mode; round 2b reworded only that line, which fixed it and made the other model stricter. Anyone can run the same test against their own model with one Python script and share the result by pull request; the guide is in pam-lab/evidence/round2/community on GitHub.",
   },
@@ -97,7 +161,7 @@ window.SITE_QA = [
     id: "ca-mfa-lab-wrong",
     title: "The six wrong guesses in the conditional access, MFA and AI agent lab",
     url: "/writing/130-conditional-access-mfa-and-ai-agent-cases/",
-    keywords: ["wrong guesses", "six wrong", "6 wrong", "what did you get wrong", "mistakes in the sign-in lab", "c01", "c03", "a05", "z21", "x07", "a03", "run 2"],
+    keywords: ["which guesses were wrong", "wrong guesses", "six wrong", "6 wrong", "what did you get wrong", "mistakes in the sign-in lab", "c01", "c03", "a05", "z21", "x07", "a03", "run 2"],
     answer:
       "All six wrong guesses in the conditional access, MFA and AI agent lab were in Run 2, where two or three controls worked together, and they fall into five kinds of mistake: not saying what was being counted (C01, C03), treating controls as independent (A05), picking the wrong control as the one that mattered (Z21), not thinking through a control's own scope (X07), and counting a habit as a control (A03). Runs 1, 3, 5 and 6 matched 41 of 41, 16 of 16, 12 of 12 and 10 of 10, and Roshan says he trusts those less, because he wrote both the guesses and the models.",
   },
@@ -169,7 +233,7 @@ window.SITE_QA = [
     id: "about",
     title: "About Roshan Trivedi",
     url: "/",
-    keywords: ["who is roshan", "who are you", "who is he", "roshan", "bio", "trivedi", "background", "what does he do", "what do you do", "his job", "his role", "job title"],
+    keywords: ["who is roshan", "who are you", "who is he", "roshan", "bio", "trivedi", "background", "what does he do", "what do you do", "his job", "his role", "job title", "what does roshan do", "who runs this", "about the author", "who wrote this", "who made this site", "where does he live", "where is he based", "where is roshan based", "where does roshan live"],
     answer:
       "Roshan Trivedi is a Credential Management Platform Owner based in Bengaluru, India, with 14+ years across consulting and global enterprise environments in India, the UK and Australia (including an on-site CyberArk engagement in Birmingham, UK). His focus: \"Identity is the control plane.\" He works where platform strategy, security architecture, product ownership and audit evidence meet, turning identity security problems into products people can adopt, teams can operate, and leaders can govern. Recently he wrote a free book, Who Approved That?, about keeping a person in the loop when AI agents use real tools (see /book/).",
   },
@@ -265,7 +329,7 @@ window.SITE_QA = [
     id: "break-glass-access",
     title: "Case study: Break-Glass Access",
     url: "/case-studies/break-glass-access/",
-    keywords: ["break glass", "break-glass", "emergency access"],
+    keywords: ["break glass", "break-glass", "emergency access", "emergency access account", "vault itself"],
     answer:
       "\"Break-Glass Emergency Access\" is about designing emergency access that stays usable under pressure without becoming a permanent bypass. It has to work when the PAM platform, identity provider and MFA service may all be down. Five habits keep it from turning into a side door: credentials kept apart from standing accounts, every use a logged event, an alert on any sign-in or checkout, a written justification, and rotation the same day. An advisory check flags use that looks routine, a person decides, and the account is tested on a calendar.",
   },
@@ -377,7 +441,7 @@ window.SITE_QA = [
     id: "all-books",
     title: "All the books and reports",
     url: "/book/#library",
-    keywords: ["books","all books","all the books","how many books","list of books","books list","which books","what books","what books has roshan written","what books has roshan published","other books","more books","book menu","book dropdown","find the books","where are the books","free books","download books","reports","papers","library","book library","all pdfs","pdf list","which book should i read first","what should i read first"],
+    keywords: ["books", "all books", "all the books", "how many books", "list of books", "books list", "which books", "what books", "what books has roshan written", "what books has roshan published", "other books", "more books", "book menu", "book dropdown", "find the books", "where are the books", "free books", "download books", "reports", "papers", "library", "book library", "all pdfs", "pdf list", "which book should i read first", "what should i read first", "is the book free", "are the books free"],
     answer:
       "There are five free books, all listed on the Book page at /book/ (the Book menu in the top bar links to each one). (0) The newest, Privilege Is Power, is the privileged access lab book: 110 pages on PAM, as a PDF and an EPUB, at /pam-lab/book/. (1) Who Approved That? is the MCP lab book: 138 pages on putting a human approval step in front of AI agent tool calls, 210 scripted checks, 81 use cases. (2) Does AI Governance Hold? is the AI governance lab notebook: 71 pages, 13 rounds, 164 cases with made-up Indian data. (3) Machine identities, tested in public (edition 2) is the non-human identity lab book: 83 pages, 67 cases, each with its own workflow diagram. (4) Who signs in? is the conditional access, MFA and AI agent lab book: 72 pages, 130 cases, at /ca-mfa-lab/ca-mfa-lab-book.pdf. There are also longer reports and papers: the AI governance addendum for rounds 5 to 13 (76 pages), the HumanGate MCP lab final report (122 pages), and the 30-page paper Securing India's National Examinations. Each book has a SHA-256 checksum on the Book page. All of it is free, needs no sign-up, and uses made-up data. If you are not sure where to start: Privilege Is Power for privileged access and PAM programmes, Who Approved That? for AI agent approvals, Who signs in? for MFA, single sign-on and conditional access, the NHI book for service accounts, keys and machine logins, and the AI governance book for testing AI controls.",
   },
@@ -425,7 +489,7 @@ window.SITE_QA = [
     id: "design-system",
     title: "Design system",
     url: "/design-system/",
-    keywords: ["design system","design","colours","colors","tokens","who acts","website design","light theme","dark theme"],
+    keywords: ["design system", "colours", "colors", "who acts", "website design", "light theme", "dark theme", "design tokens", "site design"],
     answer:
       "The site's design idea is that colour says who acts: cyan for the policy gate, violet for a person, green for a verified execution, amber for audit or an unknown outcome, rose for refused. The design system page at /design-system/ documents the tokens and components with measured contrast. The site has dark and light themes, works on phones, and respects reduced-motion settings.",
   },
@@ -441,7 +505,7 @@ window.SITE_QA = [
     id: "blog",
     title: "Writing / blog",
     url: "/writing/",
-    keywords: ["blog", "writing", "articles", "posts", "openai huggingface", "breach analysis", "written", "wrote", "latest posts"],
+    keywords: ["blog", "writing", "articles", "posts", "openai huggingface", "breach analysis", "written", "wrote", "latest posts", "what has roshan written", "roshan written"],
     answer:
       "The site's writing section includes independent security analysis, such as \"The Hugging Face Intrusion, Read as an Identity Incident\" (published July 25, 2026, rewritten October 22, 2026), an identity-first post-mortem of the July 2026 incident in which an agent running an OpenAI capability evaluation escaped its sandbox and, trying to steal benchmark answers, moved through Hugging Face's production infrastructure. It covers the dated timeline, the credentials the agent used at each step, what it did and did not reach, and the identity controls that would have stopped it. New posts are added at /writing/ and in the RSS feed.",
   },
@@ -481,7 +545,7 @@ window.SITE_QA = [
     id: "what-i-got-wrong",
     title: "AI governance lab: what I got wrong (the re-count)",
     url: "/ai-governance-lab/what-i-got-wrong/",
-    keywords: ["what i got wrong", "what did you get wrong", "mistakes", "re-count", "recount", "corrections", "strict rule", "weak tests"],
+    keywords: ["what i got wrong", "what did you get wrong", "mistakes", "re-count", "recount", "corrections", "strict rule", "weak tests", "wrong guesses"],
     answer:
       "On 25 October 2026 Roshan found that his own rounds 6 to 12 had been counted with a looser rule than the one the lab describes: a crash counted as a case noticing its control. Under the strict rule, rounds 6, 7 and 9 dropped (11 of 12, 12 of 14 and 13 of 15). The page keeps the original numbers, the corrected ones and the weak tests, which are open as issues on GitHub.",
   },
@@ -497,7 +561,7 @@ window.SITE_QA = [
     id: "not-looking",
     title: "Jobs and hiring",
     url: "/talk/",
-    keywords: ["cover letter", "looking for", "job", "open to work", "hiring", "hire", "recruiter", "job change", "new role"],
+    keywords: ["cover letter", "looking for", "job", "open to work", "hiring", "hire", "recruiter", "job change", "new role", "available for hire"],
     answer:
       "Roshan is not looking for a new job and is not hiring. He is open to talks and advisory work on privileged access, credentials and AI agent identity. The best way to reach him is a message on LinkedIn (/talk/ has the details).",
   },
@@ -513,7 +577,7 @@ window.SITE_QA = [
     id: "conditional-access-mfa-sso",
     title: "Case study: Conditional Access, MFA and SSO",
     url: "/case-studies/conditional-access-mfa-sso/",
-    keywords: ["conditional access", "mfa", "multi-factor", "sso", "single sign-on", "passkeys", "phishing-resistant", "report-only", "number matching", "sign-in rules"],
+    keywords: ["conditional access", "mfa", "multi-factor", "sso", "single sign-on", "passkeys", "phishing-resistant", "report-only", "number matching", "sign-in rules", "is sms otp safe", "sms otp", "sms code", "sms codes"],
     answer:
       "The conditional access case study at /case-studies/conditional-access-mfa-sso/ covers rolling out sign-in rules in risk order: inventory which apps are behind SSO, protect and exclude the emergency accounts, move admins to phishing-resistant MFA (passkeys or security keys) with no SMS fallback, block legacy sign-in, then add context rules and remove exceptions. Every rule runs in report-only mode first. It also covers the recovery problem: strong sign-in moves attackers to the help desk, so the reset path is planned before anything is switched on.",
   },
@@ -545,7 +609,7 @@ window.SITE_QA = [
     id: "platforms-disclaimer",
     title: "Platform names / vendor mentions disclaimer",
     url: "/",
-    keywords: ["vendor endorsement", "platform names meaning", "does he endorse", "sponsor"],
+    keywords: ["vendor endorsement", "platform names meaning", "does he endorse", "sponsor", "what tools does he know", "which tools does he know", "tools he knows", "which platforms", "what platforms"],
     answer:
       "Platform and vendor names mentioned across the case studies (e.g. Delinea, StrongDM, Clutch Security, Wiz, CyberArk) indicate personal knowledge and evaluation experience only. They do not imply vendor endorsement or client association.",
   },
@@ -564,7 +628,7 @@ window.SITE_QA = [
     id: "wp-four-pillars",
     title: "The four-pillar Zero Trust architecture",
     url: "/secure-india-exams/",
-    keywords: ["four pillar", "4 pillar", "zero trust architecture", "pillars", "nist 800-207", "identity and access pillar", "secure content lifecycle", "national exam soc", "managed exam infrastructure", "mei"],
+    keywords: ["four pillar", "4 pillar", "zero trust architecture", "pillars", "nist 800-207", "identity and access pillar", "secure content lifecycle", "national exam soc", "managed exam infrastructure", "mei", "four-pillar architecture", "four-pillar"],
     answer:
       "The proposal's four mutually reinforcing pillars (aligned to NIST SP 800-207 Zero Trust Architecture): (1) Identity and access: biometric verification, zero standing privileges, just-in-time access, PAM-vaulted credentials re-authenticated every 15 minutes; (2) Secure content lifecycle: papers encrypted from AI-assisted authoring through HSM vaulting to geo-fenced, time-locked decryption requiring GPS + time window + two administrators together, plus invisible digital watermarking per copy; (3) Threat detection and security operations: AI-driven UEBA, a 24×7 National Exam-SOC with SIEM/SOAR and 20 pre-built playbooks executing in under 2 minutes; (4) Managed Exam Infrastructure (MEI): certificate-enrolled cameras, metal detectors, signal management and computer-vision proctoring hardening all 5,000 centers.",
   },
@@ -596,7 +660,7 @@ window.SITE_QA = [
     id: "wp-ai-governance",
     title: "AI-specific security & model governance",
     url: "/secure-india-exams/",
-    keywords: ["ai security in exams", "prompt injection", "model theft", "deepfake", "ai model governance", "human in the loop", "kill switch", "sovereign hosting"],
+    keywords: ["ai security in exams", "prompt injection", "model theft", "deepfake", "ai model governance", "human in the loop", "kill switch", "sovereign hosting", "how is ai used and secured"],
     answer:
       "Because AI assists both paper creation and proctoring, the whitepaper treats it as its own attack surface with a full threat taxonomy: prompt injection, training-data poisoning, model theft, adversarial examples, deepfake impersonation, hallucinated questions, and data leakage via the model, each mapped to a specific control (air-gapped models, signed/versioned corpora, no public API, liveness detection, mandatory dual-SME sign-off, etc.). The core rule: human-in-the-loop is mandatory. No AI output (a question, a proctoring flag, a risk score) is ever actioned autonomously where it affects a candidate. All models run on sovereign Indian government infrastructure (MeghRaj/NIC, no foreign cloud or external LLM API) and there's an instant kill switch reverting to a fully manual workflow.",
   },
@@ -628,7 +692,7 @@ window.SITE_QA = [
     id: "wp-breach-response",
     title: "Breach response, severity levels & rollback",
     url: "/secure-india-exams/",
-    keywords: ["breach response", "incident severity", "p1 critical", "rollback", "5-phase response", "continuation vs cancellation", "flying squad response"],
+    keywords: ["breach response", "incident severity", "p1 critical", "rollback", "5-phase response", "continuation vs cancellation", "flying squad response", "if there's a breach"],
     answer:
       "Incidents are classified P1 (Critical, e.g. confirmed leak or HSM compromise, under 5 minutes to auto-contain) through P4 (Low). The universal response is 5 phases: Detect → Contain → Eradicate → Recover → Review. For a confirmed insider paper leak, the playbook auto-suspends sessions and revokes PAM credentials at T+0, identifies the source center via watermark extraction by T+5 minutes, notifies CERT-In and police by T+15, and requires a decision (rotate the question pool or halt the exam) by T+20 minutes. Within 30 days of any P1/P2 incident, the Independent Oversight Board must publish a public incident summary. Concealing a breach is treated as its own governance failure.",
   },
@@ -636,7 +700,7 @@ window.SITE_QA = [
     id: "wp-budget-kpis",
     title: "Implementation timeline, budget & KPIs",
     url: "/secure-india-exams/",
-    keywords: ["budget", "3 year plan", "implementation timeline", "kpi", "cost per candidate", "roi", "phase 1 phase 2 phase 3", "36 month"],
+    keywords: ["budget", "3 year plan", "implementation timeline", "kpi", "cost per candidate", "roi", "phase 1 phase 2 phase 3", "36 month", "how much would this cost"],
     answer:
       "A phased 36-month, 3-phase rollout across all 5,000 centers, totalling ₹1,419 crore (Phase 1: ₹385cr foundation: SOC, PAM, HSM/PKI, 200-centre pilot; Phase 2: ₹539cr core deployment: encrypted distribution, universal watermarking, 2,000 centers on MEI; Phase 3: ₹495cr full scale: all 5,000 centers, post-quantum crypto, ISO 27001). That works out to about ₹790 per candidate per year during the build (₹1,419 crore over 3 years for about 60 lakh candidates), and about ₹350 a year from Year 4. Target KPIs by Year 3: paper leak incidents down from 3 to 5 a year to 0, mean time to detect an anomaly under 5 minutes, 100% of staff on zero standing privileges, and 99.9% exam-day system uptime.",
   },
@@ -740,7 +804,7 @@ window.SITE_QA = [
     id: "ai-governance-lab-credentials",
     title: "AI governance lab: round ten, credentials, sessions and identity edge cases",
     url: "/ai-governance-lab/round-10/",
-    keywords: ["round ten", "round 10", "token binding", "bound token", "dpop", "stolen token", "bearer token", "revoke signal", "caep", "shared signals", "session revocation", "scim put patch", "rehire", "name change", "surname", "contractor", "staffing agency", "break glass", "break-glass", "erasure", "right to erasure", "hash chain", "clock skew", "clock drift", "time sync"],
+    keywords: ["round ten", "round 10", "token binding", "bound token", "dpop", "stolen token", "bearer token", "revoke signal", "caep", "shared signals", "session revocation", "scim put patch", "rehire", "name change", "surname", "contractor", "staffing agency", "erasure", "right to erasure", "hash chain", "clock skew", "clock drift", "time sync"],
     answer:
       "Round ten covers the identity edge cases from my open list, with 12 cases (C1 to C12) that I guessed before writing code. A copied bearer token works for a thief, but a token tied to the caller's key is refused (C1); if the thief has the key too, nothing in the lab stops them (C2, a limit). A terminated person's token keeps working until it expires unless a signed revoke signal cuts it (C3, C4), and a late 'restored' message must not undo a newer 'revoked' (C5). A sync that sends a whole record can switch a disabled account back on, while a PATCH of the changed field does not (C6, assuming the server defaults active to true). A rehire should get a fresh account, not the old access back (C7); match accounts on a staff ID, not a name (C8); contractors from an agency need an end date (C9); break-glass use needs an alert and a new password at check-in (C10); erasing a name by editing a hash-chained log breaks the chain, while a pseudonym store holds (C11); and a slow clock accepts an expired token unless the app checks its clock (C12). All 12 came out as guessed on the first run, and 12 of 12 control-off checks noticed. It ran in a sandbox and on my Mac. These are small models I wrote, with a shared secret standing in for a public key; no real tenant or AI model is tested.",
   },
