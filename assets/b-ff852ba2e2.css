@@ -1335,7 +1335,7 @@ html{scroll-padding-top:72px}
 .pamx .alt{background:var(--soft)}
 .pamx .dark{background:#0b0b10;color:#eef1f6}
 .pamx .dark .card{background:#151923;border-color:#2b3140;color:#eef1f6}
-.pamx .dark .mute,.pamx .dark .src{color:#a4aab8}
+.pamx .dark .mute,.pamx .dark .src,.pamx .dark .fh{color:#a4aab8}
 .pamx .mute{color:var(--mute)}
 .pamx .theory li{margin:0 0 12px}
 .pamx .theory b{font-size:17px}
@@ -1460,3 +1460,79 @@ main#main.pamx{max-width:none;width:100%;margin:0;padding:0;border:0;border-radi
 .pamx .cell small,.pamx .ctrls li.n::after{font-size:12px}
 .pamx #srcs li{margin:2px 0}.pamx #srcs a{display:inline-block;padding:5px 0;min-height:24px}
 .pamx .cell s{color:var(--ink);font-weight:700}
+
+/* pam-hero.css */
+/* Privileged access lab: the opening picture (the six lines of the map) and the folded reference sections. */
+body > main.pamx#main { width: calc(100% + 32px); max-width: none; margin-inline: -16px; }
+.pamx .phero { position: relative; margin: 0; padding: clamp(36px, 5vw, 72px) max(5vw, 16px) clamp(22px, 3vw, 36px); overflow: clip; border-bottom: 1px solid var(--line);
+  background: radial-gradient(620px 420px at 88% 8%, color-mix(in srgb, var(--red) 26%, transparent), transparent 70%), radial-gradient(640px 460px at 52% 110%, color-mix(in srgb, var(--blue) 30%, transparent), transparent 72%), radial-gradient(520px 380px at 0 0, color-mix(in srgb, var(--pal-violet) 34%, transparent), transparent 70%), var(--bg); }
+.pamx .phero .wrap { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 20px clamp(24px, 3vw, 48px); align-items: center; }
+.pamx .phero h1 { font-size: clamp(38px, 5vw, 66px); line-height: 1; }
+.pamx .ph-k { margin: 0 0 12px; font-weight: 700; font-size: 15px; color: var(--amber); }
+:root[data-theme="light"] .pamx .ph-k { color: var(--red); }
+.pamx .phero .lede { color: var(--ink); opacity: 0.86; margin-top: 18px; max-width: 42ch; }
+.pamx .ph-a { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 0; }
+.pamx .ph-a a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 700; font-size: 15.5px; text-decoration: none; color: var(--ink); border: 1.5px solid color-mix(in srgb, var(--ink) 34%, transparent); }
+.pamx .ph-a .ph-b1 { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.pamx .ph-a a:hover { border-color: var(--ink); }
+.pamx .ph-a a:focus-visible, .pamx .fold > summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+.pamx .ph-art { display: block; width: 100%; height: auto; }
+.pamx .ph-art path { fill: none; stroke: var(--c); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.pamx .ph-art .st { fill: var(--bg); stroke: var(--c); stroke-width: 4; }
+.pamx .ph-art .tk { fill: var(--bg); stroke: var(--c); stroke-width: 4; offset-distance: 100%; offset-rotate: 0deg; opacity: 0; }
+.pamx .ph-art .sn { fill: var(--bg); stroke: var(--ink); stroke-width: 4; }
+.pamx .ph-art .t0 { fill: color-mix(in srgb, var(--red) 22%, transparent); stroke: var(--red); stroke-width: 2; stroke-dasharray: 5 5; }
+.pamx .ph-art text { font: 600 16px "DM Sans", "DM Sans Fallback", system-ui, sans-serif; fill: var(--ink); }
+.pamx .ph-art .sl { font-weight: 800; }
+.pamx .ph-art .nt { font-weight: 500; font-size: 15px; fill: var(--mute); }
+@media (prefers-reduced-motion: no-preference) {
+  .pamx .ph-art .ln { stroke-dasharray: 1; animation: ph-draw 1.1s ease-out calc(0.12s * var(--i)) backwards; }
+  .pamx .ph-art .tk { animation: ph-ride 3.4s cubic-bezier(0.45, 0.05, 0.4, 1) calc(1.2s + 0.35s * var(--i)) 3; }
+}
+@keyframes ph-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes ph-ride { 0% { offset-distance: 0%; opacity: 0; } 8%, 88% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+
+.pamx .ph-n { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px clamp(24px, 4vw, 56px); align-items: center; padding: 20px 0 4px; border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); }
+.pamx .ph-big { display: flex; gap: clamp(20px, 3vw, 40px); }
+.pamx .ph-big p { margin: 0; font-size: 15px; color: var(--mute); }
+.pamx .ph-big b { display: block; font: 800 clamp(40px, 5vw, 60px)/1 Manrope, "Manrope Fallback", system-ui, sans-serif; letter-spacing: -0.03em; color: var(--ink); }
+.pamx .ph-big .g b { color: var(--green); } .pamx .ph-big .r b { color: var(--miss, var(--red)); }
+.pamx .phero { --miss: light-dark(var(--red), var(--hg-refuse)); }
+.pamx .ph-sq { display: grid; grid-template-columns: 41fr 19fr; gap: 22px; }
+.pamx .ph-sq p { margin: 0 0 8px; font-size: 14px; color: var(--mute); }
+.pamx .ph-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(15px, 1fr)); gap: 5px; }
+.pamx .ph-g i { aspect-ratio: 1; border-radius: 4px; background: var(--green); } .pamx .ph-g .miss { background: var(--miss); }
+.pamx .phero .by { grid-column: 1 / -1; margin: 6px 0 0; max-width: 110ch; }
+
+/* Folded reference sections */
+.pamx .fold { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); padding: 0 18px; }
+.pamx .fold > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 18px; min-height: 60px; padding: 12px 0; border-radius: 10px; }
+.pamx .fold > summary::-webkit-details-marker { display: none; }
+.pamx .fold > summary::after { content: "Open"; grid-column: 2; grid-row: 1 / span 2; font-weight: 700; font-size: 14px; padding: 7px 16px; border-radius: 999px; border: 1.5px solid var(--k, var(--ink)); }
+.pamx .fold[open] > summary::after { content: "Close"; }
+.pamx .fold > summary h2, .pamx .fold > summary h3 { margin: 0; grid-column: 1; }
+.pamx .fh { grid-column: 1; font-size: 14px; color: var(--mute); }
+.pamx .fold[open] { padding-bottom: 18px; }
+.pamx .fold[open] > summary { margin-bottom: 8px; }
+.pamx .fold.big { border: 0; background: none; padding: 0; margin: 0; }
+.pamx .fold.big .fh { padding-left: 38px; }
+.pamx #sources .fold.big .fh { padding-left: 0; }
+.pamx .sec:has(> .wrap > .fold.big:not([open])), .pamx #sources:has(> .wrap > .fold.big:not([open])) { padding-block: 12px; }
+
+@media (max-width: 900px) {
+  .pamx .phero .wrap { grid-template-columns: minmax(0, 1fr); }
+  .pamx .ph-n { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .pamx .ph-art { width: calc(100% + 24px); margin-inline: -12px; }
+  .pamx .ph-art text { font-size: 21px; }
+  .pamx .ph-art .nt { font-size: 20px; }
+  .pamx .ph-sq { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .pamx .ph-big { justify-content: space-between; }
+  .pamx .fold { padding: 0 14px; }
+  .pamx .fold.big > summary h2 { font-size: 22px; }
+  /* Reasons and cards in a row you swipe */
+  .pamx #why .cols3 { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .pamx #why .cols3 > * { scroll-snap-align: start; }
+}

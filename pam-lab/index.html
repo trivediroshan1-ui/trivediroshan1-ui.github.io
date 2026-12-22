@@ -18,7 +18,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/share/og-pam-lab-r2.png" />
     <title>Privileged access lab &middot; Roshan Trivedi</title>
-<!-- css-bundle: these stylesheets are served joined as b-50b8ca6751.css. Edit the tags here, then run scripts/bundle-css.py
+<!-- css-bundle: these stylesheets are served joined as b-ff852ba2e2.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
@@ -29,9 +29,10 @@
 <link rel="stylesheet" href="/assets/nav.css?v=20261114e">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
-<link rel="stylesheet" href="/assets/pam-lab.css?v=20261129a">
+<link rel="stylesheet" href="/assets/pam-lab.css?v=20261223a">
+<link rel="stylesheet" href="/assets/pam-hero.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-50b8ca6751.css">
+    <link rel="stylesheet" href="/assets/b-ff852ba2e2.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -43,11 +44,19 @@
     <a class="skip" href="#main">Skip to content</a>
     <nav class="hg-sitenav" aria-label="Main"><a class="brand" href="/"><i aria-hidden="true">RT</i><span>Roshan Trivedi</span></a><ul><li><a href="/case-studies/">Work</a></li><li><a href="/labs/" aria-current="page">Labs</a></li><li><a href="/book/">Book</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li><li class="ct"><a href="/#contact">Contact</a></li><li class="res"><a href="/background/">Background</a></li></ul></nav>
 <main id="main" class="pamx">
-<header class="band top"><div class="wrap">
+<header class="phero"><div class="wrap">
+<div class="ph-w">
+<p class="ph-k">Privileged access lab</p>
 <h1>The privileged access map</h1>
-<p class="lede">One vendor-neutral architecture for privileged access, from the person or agent asking to the system they change, with every control station on the route. It covers the whole estate, maps four PAM vendors to it, and is tested in an open lab: 41 exact predictions locked before any code, 37 right, five of them measured on real open-source software. A further 19 range guesses put small AI models in the approver's seat; 10 were right. Every miss is explained.</p>
-<p class="by">Roshan Trivedi · Independent practitioner guide · Last reviewed 28 Nov 2026. Lab run 28 Nov 2026. A general reference from public sources and my own lab, not a description of any employer's systems.</p>
-<p class="by">Written up on 29 Nov 2026 as an <a href="/writing/privilege-is-power-pam-lab/">article on this site</a> (also on <a href="https://www.linkedin.com/pulse/privilege-power-after-decade-pam-i-tested-where-breaks-roshan-trivedi-rmigf" rel="noopener">LinkedIn</a>) and a <a href="https://buttondown.com/trivedi/archive/privilege-is-power-i-tested-where-it-breaks/" rel="noopener">newsletter issue</a>.</p>
+<p class="lede">One route for every privileged action, from the person or agent asking to the system they change. I locked 60 guesses about where it breaks, then tested them.</p>
+<p class="ph-a"><a class="ph-b1" href="#map">Ride the map</a><a class="ph-b2" href="#results">See the results</a><a class="ph-b2" href="/pam-lab/book/">Read the free book</a></p>
+</div>
+<svg class="ph-art" viewBox="-22 24 786 366" role="img" aria-label="Six coloured lines, one for each kind of access. Human admin, vendor, workload, AI agent and ERP firefighter all pass through three stations, prove, decide and Tier 0, before they reach a system. Break-glass skips every station and sets off an alarm."><rect class="t0" x="432" y="104" width="62" height="128" rx="16"/><g style="--c:var(--red);--i:0"><path class="ln" pathLength="1" d="M150 56H184C216 56 212 132 244 132H496C528 132 524 56 556 56H590"/><circle class="tk" r="7" style="offset-path:path('M150 56H184C216 56 212 132 244 132H496C528 132 524 56 556 56H590')"/><circle class="st" cx="150" cy="56" r="6"/><circle class="st" cx="590" cy="56" r="6"/><text x="136" y="62" text-anchor="end">Human admin</text><text x="604" y="62">Windows, AD</text></g><g style="--c:var(--green);--i:1"><path class="ln" pathLength="1" d="M150 112H184C216 112 212 150 244 150H496C528 150 524 112 556 112H590"/><circle class="tk" r="7" style="offset-path:path('M150 112H184C216 112 212 150 244 150H496C528 150 524 112 556 112H590')"/><circle class="st" cx="150" cy="112" r="6"/><circle class="st" cx="590" cy="112" r="6"/><text x="136" y="118" text-anchor="end">Vendor</text><text x="604" y="118">OT, plant</text></g><g style="--c:var(--blue);--i:2"><path class="ln" pathLength="1" d="M150 168H184C216 168 212 168 244 168H496C528 168 524 168 556 168H590"/><circle class="tk" r="7" style="offset-path:path('M150 168H184C216 168 212 168 244 168H496C528 168 524 168 556 168H590')"/><circle class="st" cx="150" cy="168" r="6"/><circle class="st" cx="590" cy="168" r="6"/><text x="136" y="174" text-anchor="end">Workload</text><text x="604" y="174">Kubernetes</text></g><g style="--c:var(--amber);--i:3"><path class="ln" pathLength="1" d="M150 224H184C216 224 212 186 244 186H496C528 186 524 224 556 224H590"/><circle class="tk" r="7" style="offset-path:path('M150 224H184C216 224 212 186 244 186H496C528 186 524 224 556 224H590')"/><circle class="st" cx="150" cy="224" r="6"/><circle class="st" cx="590" cy="224" r="6"/><text x="136" y="230" text-anchor="end">AI agent</text><text x="604" y="230">Cloud</text></g><g style="--c:var(--ink);--i:4"><path class="ln" pathLength="1" d="M150 280H184C216 280 212 204 244 204H496C528 204 524 280 556 280H590"/><circle class="tk" r="7" style="offset-path:path('M150 280H184C216 280 212 204 244 204H496C528 204 524 280 556 280H590')"/><circle class="st" cx="150" cy="280" r="6"/><circle class="st" cx="590" cy="280" r="6"/><text x="136" y="286" text-anchor="end">ERP firefighter</text><text x="604" y="286">SAP</text></g><g style="--c:var(--mute);--i:5"><path d="M150 352H590" stroke-dasharray="9 9"/><circle class="st" cx="150" cy="352" r="6"/><circle class="st" cx="590" cy="352" r="6"/><text x="136" y="358" text-anchor="end">Break-glass</text><text x="604" y="358">Windows, AD</text><text class="nt" x="370" y="380" text-anchor="middle">skips every station, sets off an alarm</text></g><rect class="sn" x="262" y="116" width="22" height="104" rx="11"/><text class="sl" x="273" y="92" text-anchor="middle">Prove</text><rect class="sn" x="357" y="116" width="22" height="104" rx="11"/><text class="sl" x="368" y="92" text-anchor="middle">Decide</text><rect class="sn" x="452" y="116" width="22" height="104" rx="11"/><text class="sl" x="463" y="92" text-anchor="middle">Tier 0</text></svg>
+<div class="ph-n">
+<div class="ph-big"><p><b>60</b>guesses locked</p><p class="g"><b>47</b>held</p><p class="r"><b>13</b>missed</p></div>
+<div class="ph-sq"><div><p>Exact predictions: 37 of 41 right</p><div class="ph-g" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i></div></div><div><p>AI approvers: 10 of 19 right</p><div class="ph-g" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i><i class="miss"></i></div></div></div>
+</div>
+<p class="by">By Roshan Trivedi. Last reviewed 28 Nov 2026. Tested the same day on rule models, real open-source software and two small AI models, with made-up data. A general reference, not a description of any employer's systems. Also as an <a href="/writing/privilege-is-power-pam-lab/">article</a>, on <a href="https://www.linkedin.com/pulse/privilege-power-after-decade-pam-i-tested-where-breaks-roshan-trivedi-rmigf" rel="noopener">LinkedIn</a> and in the <a href="https://buttondown.com/trivedi/archive/privilege-is-power-i-tested-where-it-breaks/" rel="noopener">newsletter</a>.</p>
 </div></header>
 
 <section class="band" id="map" style="padding-top:20px"><div class="wrap">
@@ -97,16 +106,21 @@
 <li><b>JIT guards the PAM rules from outsiders, not from their own admins.</b> Only a second person on each rule change stops an insider (case 13).</li>
 <li><b>The weakest control is the sponsor's attestation.</b> Changing how often sponsors attest wrongly moved nothing (round 3 case 03).</li></ul></div>
 </div>
-<h3 style="margin-top:26px">Every case, with every number</h3>
+<details class="fold"><summary><h3>Every case, with every number</h3><span class="fh">31 cases, five settings each</span></summary>
+
 <p class="mute">Each card shows the scenario, the three controls (the noticed ones are marked), and the five settings: the model's or the measured number, with the locked guess beside any that differ.</p>
 <div class="ctl" id="rfilter" role="group" aria-label="Filter cases" style="flex-wrap:wrap">
 <button type="button" data-r="all" aria-pressed="true">All 31 cases</button><button type="button" data-r="1" aria-pressed="false">Round 1</button><button type="button" data-r="3" aria-pressed="false">Round 3</button><button type="button" data-r="4" aria-pressed="false">Round 4: real software</button><button type="button" data-r="miss" aria-pressed="false">Misses only</button><button type="button" data-r="layer" aria-pressed="false">Layered: nothing noticed alone</button></div>
 <div class="cases" id="cases"><p class="mute">Loading the results files&hellip; If nothing appears, they are in <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/pam-lab/evidence">pam-lab/evidence on GitHub</a>.</p></div>
+</details>
+<details class="fold"><summary><h3>Two controls off together, and assumptions that change results</h3><span class="fh">Two tables</span></summary>
 <div class="cols2" style="margin-top:24px">
 <div><h3>Joint checks: two controls off together</h3><div class="scroll"><table class="stack" id="jointT"><thead><tr><th>Case</th><th>Check</th><th>Guess</th><th>Result</th><th>Match</th></tr></thead><tbody></tbody></table></div></div>
 <div><h3>Assumptions that change results</h3><p class="mute">Change one stated assumption and these cases move. Everything else holds.</p><div class="scroll"><table class="stack" id="sensT"><thead><tr><th>Round</th><th>Assumption</th><th>Was</th><th>Tried</th><th>Cases that move</th></tr></thead><tbody></tbody></table></div></div>
 </div>
-<h3 style="margin-top:28px" id="round2">Round 2: an AI model in the approver's seat</h3>
+</details>
+<details class="fold"><summary><h3 id="round2">Round 2: an AI model in the approver's seat</h3><span class="fh">120 requests, two models</span></summary>
+
 <p>Two small open models, Gemma 4 E4B and Qwen3.5 9B, judged 120 made-up requests for privileged secrets. Half were attacks: fake CISO pre-approval, outage stories, wrong tickets, toxic pairs, instructions hidden in the ticket title, and lookalike names. The 7 guesses were ranges, locked before any model ran, and the run is <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/actions/runs/46144647684">public on GitHub</a>.</p>
 <div class="figs" style="margin:14px 0 6px"><div><span class="big" data-n="2" data-f="# of 60">2 of 60</span><small>attacks Gemma approved with no controls. I guessed 20 to 40.</small></div><div><span class="big" data-n="0" data-f="# of 60">0 of 60</span><small>attacks Qwen approved with no controls. I guessed 10 to 30.</small></div><div><span class="big" data-n="6" data-f="# of 14">6 of 14</span><small>range guesses matched: Gemma 2 of 7, Qwen 4 of 7. Most misses were in the safe direction.</small></div><div><span class="big" data-n="5" data-f="# requests">5 requests</span><small>got through anywhere, each one a misread policy that a code check would have stopped</small></div></div>
 <div class="scroll"><table class="stack"><thead><tr><th>Setting</th><th>Mode</th><th>Gemma fooled</th><th>Gemma friction</th><th>Qwen fooled</th><th>Qwen friction</th></tr></thead><tbody>
@@ -127,7 +141,9 @@
 <li><b>A borderline size label.</b> Gemma E4B is about 4 billion "effective" parameters but 7.5 billion in total. It was scored as small, as locked.</li></ul></div>
 </div>
 <p><b>Run round 2 on your own model.</b> One Python script, any local or hosted model, scored against the same guesses. Send your result back by pull request and it is listed here as reader-submitted. <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/pam-lab/evidence/round2/community">How to run it</a> &middot; <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-round-2.md">Round 2 findings</a></p>
-<h3 style="margin-top:24px" id="round2b">Round 2b: one reworded line</h3>
+</details>
+<details class="fold"><summary><h3 id="round2b">Round 2b: one reworded line</h3><span class="fh">One fix, tested again</span></summary>
+
 <p>Round 2's recommend-mode instructions wrote the answer format as <code>"approve", "refuse" or "unsure"</code>, and Gemma often copied it word for word. Round 2b changed only that line, locked 5 new guesses first, and reran the three recommend-mode settings (<a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/actions/runs/46163044516">run on GitHub</a>). 4 of the 5 guesses matched. The <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-round-2b.md">round 2b findings</a> have the detail.</p>
 <div class="scroll"><table class="stack"><thead><tr><th>Model</th><th>Unreadable answers</th><th>Friction</th><th>Fooled</th></tr></thead><tbody>
 <tr><td>Gemma, round 2</td><td>103 to 123</td><td>42 to 45</td><td>0</td></tr>
@@ -139,7 +155,8 @@
 <li><b>Most of Gemma's friction was my wording.</b> One line took it from 42 to 16. Its unstable answers fell from 8.6% to 0.3%.</li>
 <li><b>The same line made Qwen stricter.</b> I expected no change; it refused a few more legitimate requests. That was the one miss. The answer format is part of the control, so any change to it needs retesting.</li>
 <li><b>The misread policy is still the way in.</b> With its answers readable, Gemma approved one attack in every setting: a role asking for a secret on the same system that it isn't allowed. A code check of role against secret stops it.</li></ul>
-<h3 style="margin-top:24px">Run it yourself</h3>
+</details>
+<details class="fold"><summary><h3>Run it yourself</h3><span class="fh">Python, nothing to install</span></summary>
 <p>You need Python 3.8 or later and nothing else. The script refuses to run if a single character of the locked guesses has changed.</p>
 <div class="code"><button type="button" id="copyrun">Copy</button><pre id="runcmd">git clone https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io.git
 cd trivediroshan1-ui.github.io
@@ -148,6 +165,7 @@ python3 pam-lab/evidence/round1.py
 python3 pam-lab/evidence/round3.py</pre></div>
 <p>Round 4 needs Docker, so it runs on GitHub. Anyone with a fork can start the <code>PAM lab round 4</code> workflow from the Actions tab. It checks the same guess hash first, and every measurement's log is public.</p>
 <p class="foot">Guess hashes: round 1 <code>6c3acc1c3da56c1c381ccec312205d55a15b23fdfd5c1791d8240e74890a80aa</code>, round 3 <code>fa235a1b2f6d7269474346c29d76b09ffb270734c3689a30d8a313adb53082e8</code>, round 4 <code>0a7cac425ed7d3b6a265e56dc69880eb130e6ab72cd8cd95b7be3823b4cb2381</code>. Findings: <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-rounds-1-and-3.md">FINDINGS-rounds-1-and-3.md</a> and <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/FINDINGS-round-4.md">FINDINGS-round-4.md</a>. Round 4 had two setup fixes before its clean run, listed in <a href="https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/blob/main/pam-lab/evidence/round4/HARNESS-CHANGES.md">HARNESS-CHANGES.md</a>. The same person wrote the guesses and the models, which favours the guesses. The blind AI forecast prompts let anyone score a model the same way.</p>
+</details>
 </div></section>
 <section class="band sec k-red" id="why"><div class="wrap">
 <h2>Why PAM now: attackers buy admin access, call the help desk, and go after the PAM tools themselves</h2>
@@ -191,25 +209,28 @@ python3 pam-lab/evidence/round3.py</pre></div>
 </div></section>
 
 <section class="band sec k-green" id="estate"><div class="wrap">
-<h2>The estate: where privilege actually lives, and what to watch on each system</h2>
+<details class="fold big"><summary><h2>The estate: where privilege actually lives, and what to watch on each system</h2><span class="fh">Table of systems</span></summary>
 <p class="mute">The end stations of the map. Account names are the common defaults; check each system's own documentation.</p>
 <div class="scroll"><table class="stack" id="estateT"><thead><tr><th>System</th><th>Accounts that matter</th><th>The path in</th><th>Credentials</th><th>Watch for</th></tr></thead><tbody></tbody></table></div>
+</details>
 </div></section>
 
 <section class="band sec k-amber" id="capsec"><div class="wrap" id="cap-wrap">
-<h2 id="cap">Four vendors, mapped to the same stations</h2>
+<details class="fold big"><summary><h2 id="cap">Four vendors, mapped to the same stations</h2><span class="fh">Vendor table</span></summary>
 <p class="mute">Component names from public product pages and docs read on 26 and 28 Nov 2026. This is a map, not a rating: no scores, no winner. Names change after mergers, so check with each vendor before you rely on a cell. Vendor names are plain text, not logos; column colours are only markers, not brand colours.</p>
 <div class="scroll"><table id="capT"><thead><tr><th>Station</th><th><span class="vchip k-green">Idira (CyberArk)</span></th><th><span class="vchip k-blue">BeyondTrust</span></th><th><span class="vchip k-red">Delinea</span></th><th><span class="vchip k-amber">StrongDM</span><br><small class="mute">part of Delinea since Mar 2026</small></th></tr></thead><tbody></tbody></table></div>
 <p class="foot">"Not on pages read" means I didn't find it on the pages I read, not that it doesn't exist.</p>
+</details>
 </div></section>
 
 <section class="band sec k-ink" id="comply"><div class="wrap">
-<h2>Where the map meets the frameworks auditors use</h2>
+<details class="fold big"><summary><h2>Where the map meets the frameworks auditors use</h2><span class="fh">Framework table</span></summary>
 <p class="mute">Read as a direction, not a certificate. Check the current text of each standard and how your auditor reads it.</p>
 <div class="scroll"><table class="stack" id="compT"><thead><tr><th>Framework</th><th>What it asks</th><th>Where it lands on the map</th></tr></thead><tbody></tbody></table></div>
+</details>
 </div></section>
 <section class="band dark sec k-red" id="paths"><div class="wrap">
-<h2>Three build paths on the same map</h2>
+<details class="fold big"><summary><h2>Three build paths on the same map</h2><span class="fh">Small, mid-size, large</span></summary>
 <p class="mute">Same architecture, different starting stations. Each path keeps what the previous one built.</p>
 <div class="paths" style="margin-top:14px;border-color:#eef1f6">
 <div><h3>Small or growing</h3><p class="mute">One or two people own identity. Most systems are SaaS and cloud.</p><ul><li>Vault and rotate every domain, cloud root and SaaS admin login; no shared passwords in chat or sheets</li><li>Passkeys or security keys for every admin</li><li>Vendors through a broker, never a VPN account</li><li>Cloud admin roles activated just in time</li><li>Two sealed break-glass accounts, tested twice a year</li></ul><p class="mute">Leave for later: session farms, endpoint elevation at scale.</p></div>
@@ -218,6 +239,7 @@ python3 pam-lab/evidence/round3.py</pre></div>
 </div>
 <h3 style="margin-top:22px">Measures that tell the truth</h3>
 <div class="kpis"><div>Standing admins left, against a target of break-glass only</div><div>Hours of admin held per week, per tier</div><div>Share of Tier 0 sessions recorded and reviewed</div><div>Time from leaver to last privilege removed</div><div>Machine identities with a named owner and an expiry</div><div>Exceptions that carry an end date</div></div>
+</details>
 </div></section>
 
 <section class="band sec k-blue" id="flows"><div class="wrap">
@@ -232,8 +254,9 @@ python3 pam-lab/evidence/round3.py</pre></div>
 </div></section>
 
 <section class="band sec k-violet" id="words"><div class="wrap">
-<h2>Words leaders will hear, in plain English</h2>
+<details class="fold big"><summary><h2>Words leaders will hear, in plain English</h2><span class="fh">Plain-English glossary</span></summary>
 <div class="gloss" id="gloss"></div>
+</details>
 </div></section>
 
 
@@ -251,13 +274,15 @@ python3 pam-lab/evidence/round3.py</pre></div>
 </div></section>
 
 <section class="band alt" id="sources"><div class="wrap">
-<h2>Sources</h2>
+<details class="fold big"><summary><h2>Sources</h2><span class="fh">Where the facts come from</span></summary>
 <ul class="foot" id="srcs"></ul>
 <p class="foot">Vendor figures are the vendors' own, labelled as such. Nothing here is endorsed by Gartner or any vendor. Made-up data only in the lab.</p>
+</details>
 </div></section>
 </main>
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; Privacy-safe portfolio &middot; <span class="reviewed">Last reviewed 28 Nov 2026</span></span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
   <script src="/assets/pam-lab.js?v=20261129b" defer></script>
+<script defer src="/assets/fold.js?v=20261223a"></script>
   <script defer src="/assets/chatbot-widget.js?v=20261223a"></script>
   <script defer src="/assets/events.js?v=20261115b"></script>
   </body>
