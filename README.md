@@ -1,6 +1,4 @@
-<p align="center">
-  <a href="https://roshantrivedi.co.in"><img src=".github/social-preview.png" width="100%" alt="Roshan Trivedi. Identity security, tested in public. Labs, free books and case studies. Every guess written down first, and the wrong ones kept. One mark per lab case: sign-in and MFA 130 cases with 6 wrong guesses, machine identity 67 cases with 10 wrong, AI governance 164 cases with 3 wrong."></a>
-</p>
+<a href="https://roshantrivedi.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.svg"><img src=".github/banner-light.svg" width="100%" alt="roshantrivedi.co.in. Identity security, tested in public. Five labs, five free books, 22 case studies. 398 results from four labs checked against a guess written first; 29 were wrong and are drawn as larger red dots."></picture></a>
 
 <p align="center">
   <a href="https://roshantrivedi.co.in"><img alt="Website" src="https://img.shields.io/badge/website-roshantrivedi.co.in-4de2ff?style=flat-square"></a>
@@ -10,17 +8,18 @@
   <img alt="Licence" src="https://img.shields.io/badge/code-MIT%20·%20writing%20CC%20BY%204.0-f7c873?style=flat-square">
 </p>
 
-The source of [roshantrivedi.co.in](https://roshantrivedi.co.in), Roshan Trivedi's site on privileged access, machine identity, sign-in and AI agents. It holds four public labs, five free books, 22 case studies and the writing. Every lab follows the same rule: the guess is written down and committed before the test runs, and the wrong guesses stay on the page.
+The source of [roshantrivedi.co.in](https://roshantrivedi.co.in), Roshan Trivedi's site on privileged access, machine identity, sign-in and AI agents. It holds five public labs, five free books, 22 case studies and the writing. Every lab follows the same rule: the guess is written down and committed before the test runs, and the wrong guesses stay on the page.
 
 ## What is in it
 
 | | Where | What it is |
 |---|---|---|
+| 🗝️ | [`pam-lab/`](pam-lab/) | Privileged access lab: 31 cases, 60 guesses, 47 held. Rule models, real open-source software and two AI approvers. Code and logs in [`evidence/`](pam-lab/evidence/). |
 | 🔐 | [`ca-mfa-lab/`](ca-mfa-lab/) | Conditional access, MFA and AI agent lab: 130 cases, 124 run, 6 wrong guesses. Runs in the browser. |
 | 🤖 | [`nhi-lab/`](nhi-lab/) | Machine identity lab: 67 cases on service accounts, keys, tokens and break-glass. 10 wrong guesses. |
 | 🧭 | [`ai-governance-lab/`](ai-governance-lab/) | AI governance lab: 13 rounds, 164 cases on made-up Indian data. |
 | ✋ | [`mcp-lab/`](mcp-lab/) | HumanGate MCP lab: a human approval gate for AI tool calls, 81 use cases and 210 scripted checks. |
-| 📚 | [`book/`](book/), the lab folders | Five free books, 71 to 138 pages, as PDFs and on the web. |
+| 📚 | [`book/`](book/), the lab folders | Five free books, 71 to 138 pages, as PDFs, some also as web pages or EPUB. The newest is [*Privilege Is Power*](pam-lab/book/). |
 | 🗂️ | [`case-studies/`](case-studies/) | 21 practitioner guides, written without employer or client data. With the exam security research in [`secure-india-exams/`](secure-india-exams/), they make the 22 case studies. |
 | ✍️ | [`_posts/`](_posts/) | The writing, built by Jekyll and served under `/writing/`. |
 | 🧰 | [`scripts/`](scripts/) | The Python that builds pages, books, share images, bundles and checks. |
@@ -28,7 +27,9 @@ The source of [roshantrivedi.co.in](https://roshantrivedi.co.in), Roshan Trivedi
 
 Every case in every lab is in one filterable list at [/labs/cases/](https://roshantrivedi.co.in/labs/cases/).
 
-## How it is built
+<details>
+<summary><b>How it is built</b></summary>
+<br>
 
 - **Plain HTML first.** Most pages are hand-editable HTML. Only the posts go through Jekyll, which GitHub Pages runs on every push to `main`.
 - **Generated parts are marked.** Anything a script writes sits between comment markers, for example `<!-- cs-glance:start -->`. Edit the script or its data, not the marked block.
@@ -37,7 +38,11 @@ Every case in every lab is in one filterable list at [/labs/cases/](https://rosh
 - **Cloudflare sits in front.** It serves the security headers (the source copy is `_headers`) and a managed robots.txt that blocks AI training crawlers and AI assistants. Search engines are allowed.
 - **Light on readers.** Page counts come from Cloudflare Web Analytics, which sets no cookies; the [privacy page](https://roshantrivedi.co.in/privacy/) says what it records. There are no ad or social scripts. The chat helper answers from the site's own pages in the browser, with no API behind it.
 
-## Checks on every pull request
+</details>
+
+<details>
+<summary><b>Checks on every pull request</b></summary>
+<br>
 
 [`.github/workflows/links.yml`](.github/workflows/links.yml) runs these. The same scripts run locally from the repo root.
 
@@ -55,13 +60,23 @@ Every case in every lab is in one filterable list at [/labs/cases/](https://rosh
 | Pages lay out at 320, 390 and 1280 px with no new problems | `scripts/check-pages.py` (Playwright) |
 | The Jekyll build works | `jekyll build` |
 
-## Editing
+</details>
+
+<details>
+<summary><b>Editing the site</b></summary>
+<br>
 
 - **Change words on a page:** edit the HTML and commit. Pages redeploys in a minute or two.
 - **Add a post:** add `_posts/YYYY-MM-DD-slug.md` with a `description:` line, then run `python3 scripts/build-sitemap.py`.
 - **Change a lab number:** change `data/stats.json` first, then the pages. `check-numbers.py` fails until they agree.
 - **After a content change, run these in order:** `add-structured-data.py`, `set-security-meta.py`, `inline-home-css.py`, `build-chat-index.py`, `build-sitemap.py`, then `bundle-css.py`.
 - **When `chatbot-widget.js` or `nav.js` changes,** bump its `?v=` stamp on every page so browsers fetch the new file.
+
+</details>
+
+## Found a mistake?
+
+[Report a mistake on the site](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/issues/new/choose) or read [how to contribute](CONTRIBUTING.md). For a security problem, see [SECURITY.md](SECURITY.md).
 
 ## Licence
 
