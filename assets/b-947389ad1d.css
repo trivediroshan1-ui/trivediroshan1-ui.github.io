@@ -1703,3 +1703,4 @@ html[data-theme="light"] .soon-acts a { color: #5b3fc4; }
 @media (max-width: 720px) { .soon { padding: 16px; } .soon ul { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .soon-k i { animation: none; } }
 html.motion-off .soon-k i { animation: none; }
+.soon li b a { display: inline-block; padding: 4px 0; }
