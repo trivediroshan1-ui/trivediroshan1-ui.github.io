@@ -26,7 +26,10 @@
       label();
     });
     label();
-    document.body.appendChild(b);
+    // On the home page the button sits under the results field, so it covers nothing.
+    var slot = document.querySelector("[data-motion-slot]");
+    if (slot) { b.classList.add("in-slot"); slot.appendChild(b); }
+    else document.body.appendChild(b);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();

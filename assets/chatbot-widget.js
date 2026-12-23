@@ -2,8 +2,10 @@
  * Site chatbot for roshantrivedi.co.in
  * Answers visitor questions from the site's own content, entirely in the browser:
  *  1. hand-written answers in chatbot-data.js (used first when a keyword matches), then
- *  2. passage search over chatbot-index.json, built from every page by scripts/build-chat-index.py.
- * No server, no API key and no cost. It quotes the site; it does not write new text.
+ *  2. the glossary page, for "what is X" and "difference between X and Y", then
+ *  3. passage search over chatbot-index.json, built from every page by scripts/build-chat-index.py.
+ *     A search match is offered as links, never quoted as if it were the answer.
+ * No server, no API key and no cost.
  *
  * If AI_ENDPOINT below is set to a deployed Cloudflare Worker URL (see
  * worker/README.md), the bot calls it for natural, conversational Claude
@@ -62,17 +64,17 @@
     var haystack = (entry.title + " " + entry.keywords.join(" ") + " " + entry.answer).toLowerCase();
 
     // phrase / keyword substring matches (strong signal)
-    entry.keywords.forEach(function (kw) {
-      if (hasPhrase(rawQuery, kw)) score += 6;
+    // A longer phrase says more about the question, so "pam book" beats "book".
+    entry.keywords.concat(entry.title).forEach(function (kw) {
+      if (hasPhrase(rawQuery, kw)) score = Math.max(score, 6 + 3 * (kw.trim().split(/\s+/).length - 1));
     });
-    if (hasPhrase(rawQuery, entry.title)) score += 8;
 
-    // token overlap
+    // Shared words only break ties. On their own they never make an answer strong (see answerLocally).
+    var shared = 0;
     queryTokens.forEach(function (t) {
-      if (hasPhrase(haystack, t)) score += 1;
+      if (hasPhrase(haystack, t)) shared += 1;
     });
-
-    return score;
+    return score + (score ? Math.min(shared, 5) * 0.5 : Math.min(shared, 5));
   }
 
   function search(query) {
@@ -81,13 +83,70 @@
     if (qTokens.length === 0) return [];
 
     var scored = (window.SITE_QA || []).map(function (entry) {
-      return { entry: entry, score: scoreEntry(entry, qTokens, rawQuery) };
+      var s = scoreEntry(entry, qTokens, rawQuery), at = (entry.url || "/").split("#")[0];
+      // On a lab or project page, "how much would this cost?" means that page.
+      if (s >= 6 && at !== "/" && (window.location.pathname || "/").indexOf(at) === 0) s += 4;
+      return { entry: entry, score: s };
     });
 
     scored.sort(function (a, b) { return b.score - a.score; });
     return scored.filter(function (s) { return s.score > 0; }).slice(0, 2);
   }
 
+
+  // ---------- greetings and thanks ----------
+  var SMALLTALK = [
+    [/^(hi|hii+|hello|hey|hey there|hi there|hello there|namaste|good (morning|afternoon|evening))$/,
+      "Hello! Ask me about privileged access, machine identities, sign-in and MFA, or AI agents. I can also point you to the labs, the five free books, or a way to reach Roshan."],
+    [/^(thanks|thank you|thanks a lot|thank you so much|thx|ok|okay|ok thanks|cool|great|nice)$/,
+      "You're welcome. Ask me anything else, or pick a place to begin on the Start here page.", "/start/"],
+    [/^(bye|goodbye|see you)$/, "Bye, and thanks for visiting."],
+    [/^(who|what) are you$|^are you (a |an )?(bot|ai|human|real)( person)?$/,
+      "I'm the search helper for this site. I find answers in what Roshan has published and link to the page. I'm not an AI model, and nothing you type leaves your browser."]
+  ];
+  function smallTalk(query) {
+    var q = query.toLowerCase().replace(/[^a-z\s]/g, " ").replace(/\s+/g, " ").trim();
+    for (var i = 0; i < SMALLTALK.length; i++) if (SMALLTALK[i][0].test(q)) return SMALLTALK[i];
+    return null;
+  }
+
+  // ---------- "what is X": answered from the site's own glossary page, read once when first needed ----------
+  var TERMS = null;
+  function termKey(s) {
+    return s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ").map(function (w) {
+      return w.length > 3 ? w.replace(/ies$/, "y").replace(/([^s])s$/, "$1") : w;
+    }).join(" ");
+  }
+  function askedTerm(query) {
+    var m = query.trim().replace(/[?.!\s]+$/, "").match(/^(?:can you |could you |please )*(?:what(?:'s|\u2019s| is| are| does)|whats|define|explain|meaning of|definition of)\s+(?:an? |the )?(.+)$/i);
+    if (!m) return "";
+    return termKey(m[1].replace(/\s+(in (simple|plain|easy) (words|terms|english|language)|simply|mean|to me)$/i, ""));
+  }
+  function askedPair(query) {
+    var q = query.trim().replace(/[?.!\s]+$/, "");
+    var m = q.match(/^(?:what(?:'s|\u2019s| is) the |explain the )?differences? between (.+?) and (.+)$/i) || q.match(/^(.+?) (?:vs\.?|versus) (.+)$/i);
+    return m ? [termKey(m[1].replace(/^(an?|the) /i, "")), termKey(m[2].replace(/^(an?|the) /i, ""))] : null;
+  }
+  function loadTerms(cb) {
+    if (TERMS) { cb(); return; }
+    fetch("/glossary/").then(function (r) { if (!r.ok) throw new Error("status " + r.status); return r.text(); }).then(function (h) {
+      TERMS = {};
+      new DOMParser().parseFromString(h, "text/html").querySelectorAll("dt[id]").forEach(function (dt) {
+        var dd = dt.nextElementSibling, name = dt.textContent.trim();
+        if (!dd) return;
+        var a = dd.querySelector("a[href^='/']"), link = a ? a.getAttribute("href") : "/glossary/#" + dt.id;
+        if (a) a.remove();
+        var text = dd.textContent.trim(), entry = { name: name, text: text, link: link };
+        var names = [name, name.replace(/\s*\([^)]*\)/, "")], inside = name.match(/\(([^)]*)\)/);
+        if (inside) names.push(inside[1]);
+        // Short forms are written out in the first sentence: "PAM: Privileged access management. ..."
+        if (/^[A-Z]{2,6}$/.test(name)) names.push(text.split(".")[0]);
+        if (/ account$/i.test(name)) names.push(name.replace(/ account$/i, ""), name.replace(/ account$/i, " access"));
+        if (/ access \(/i.test(name)) names.push(name.replace(/ access \(.*$/i, ""));
+        names.forEach(function (n) { var k = termKey(n); if (k && !TERMS[k]) TERMS[k] = entry; });
+      });
+    }).catch(function () { TERMS = {}; }).then(cb);
+  }
 
   // ---------- passage search over the whole site (loaded on first use) ----------
   var INDEX = null, INDEX_STATE = "idle", INDEX_WAITERS = [];
@@ -133,7 +192,7 @@
     INDEX_WAITERS.push(cb);
     if (INDEX_STATE === "loading") return;
     INDEX_STATE = "loading";
-    fetch("/assets/chatbot-index.json?v=20261129b")
+    fetch("/assets/chatbot-index.json?v=20261223a")
       .then(function (res) { if (!res.ok) throw new Error("status " + res.status); return res.json(); })
       .then(function (raw) { buildIndex(raw); INDEX_STATE = "ready"; })
       .catch(function () { INDEX_STATE = "failed"; })
@@ -163,7 +222,9 @@
       if (!score) return;
       var needed = Math.min(2, base.length);
       if (matched < needed) return;
-      hits.push({ d: d, score: score + matched * 0.6 });
+      // A heading that uses the visitor's words is the best sign that the page is about the question.
+      var inHead = base.filter(function (t) { return d.head.indexOf(stem(t)) > -1; }).length;
+      hits.push({ d: d, score: score + matched * 0.6 + inHead * 1.5 });
     });
     hits.sort(function (a, b2) { return b2.score - a.score; });
     if (!hits.length || hits[0].score < 4.2) return [];
@@ -174,27 +235,19 @@
     }
     return out;
   }
-  function passageHtml(hits) {
-    var top = hits[0].d.r;
-    var html = escapeHtml(top.x);
-    html += ' <a class="sc-link" href="' + top.u + (top.a ? "#" + top.a : "") + '">' +
-      escapeHtml(top.t + (top.h && top.h !== top.t ? " › " + top.h : "")) + " →</a>";
-    if (hits.length > 1) {
-      html += '<br><span class="sc-more">Also relevant: ' + hits.slice(1).map(function (h) {
-        var r = h.d.r;
-        return '<a class="sc-link" href="' + r.u + (r.a ? "#" + r.a : "") + '">' +
-          escapeHtml(r.h && r.h !== r.t ? r.t + " › " + r.h : r.t) + "</a>";
-      }).join(" · ") + "</span>";
-    }
-    return html;
+  function linkList(hits) {
+    return "I don't have a ready answer for that. These parts of the site look closest:<br>" + hits.map(function (h) {
+      var r = h.d.r;
+      return '<a class="sc-link" href="' + r.u + (r.a ? "#" + r.a : "") + '">' +
+        escapeHtml(r.h && r.h !== r.t ? r.t + " \u203a " + r.h : r.t) + " \u2192</a>";
+    }).join("<br>");
   }
-
   var FALLBACK =
-    "I couldn't find anything about that on this site. Try asking about the conditional access, MFA and AI agent lab, the case studies, the Secure India Exams project, Roshan's background, or how to contact him — or reach out directly at trivedi.roshan1@gmail.com.";
+    "I couldn't find that on this site. Try a term such as PAM, break-glass or just-in-time access, ask what a lab found or which books are free, or write to Roshan at trivedi.roshan1@gmail.com.";
 
   var DEFAULT_SUGGESTIONS = [
     "What's new on the site?",
-    "What did the conditional access, MFA and AI agent lab find?",
+    "What did the privileged access lab find?",
     "Which free books are there?",
     "Who is Roshan?",
   ];
@@ -202,6 +255,15 @@
   // Page-aware suggestions: shown instead of the defaults when the visitor
   // opens the widget from a page this section matches (checked in order).
   var PAGE_SUGGESTIONS = [
+    {
+      test: /^\/pam-lab\/?/,
+      suggestions: [
+        "What did the privileged access lab find?",
+        "Which AI models sat in the approver's seat?",
+        "What is in the PAM book?",
+        "What is standing privilege?",
+      ],
+    },
     {
       test: /^\/ca-mfa-lab\/?/,
       suggestions: [
@@ -221,7 +283,7 @@
       ],
     },
     {
-      test: /^\/(background\/?)?$/,
+      test: /^\/background\/?$/,
       suggestions: [
         "Years and roles",
         "Certifications",
@@ -268,7 +330,7 @@
       test: /^\/case-studies\//,
       suggestions: [
         "What case studies are here?",
-        "What was the outcome of this one?",
+        "Which free books are there?",
         "Who is Roshan?",
         "How do I contact him?",
       ],
@@ -334,7 +396,7 @@
     if (DATA_STATE === "loading") return;
     DATA_STATE = "loading";
     var s = document.createElement("script");
-    s.src = "/assets/chatbot-data.js?v=20261129d";
+    s.src = "/assets/chatbot-data.js?v=20261223a";
     s.onload = s.onerror = function () { DATA_STATE = "ready"; var w = DATA_WAITERS; DATA_WAITERS = []; w.forEach(function (f) { f(); }); };
     document.head.appendChild(s);
   }
@@ -343,16 +405,16 @@
   // piece of news; a new id shows it again to people who closed the old one.
   // It stops showing after `until`, and never on the pages it points to.
   var NOTICE = {
-    id: "ca-mfa-lab-2026-11",
-    until: "2026-12-31",
+    id: "pam-book-2026-12",
+    until: "2027-01-31",
     // The home and lab pages have their own banner. Long reading pages (case studies, articles, books)
     // are skipped too: the card sits over the contents list and the diagrams there.
-    skip: /^\/((ca-mfa-lab|labs|writing|case-studies|book|nhi-lab\/book|mcp-lab)\/.*|book|writing|case-studies)?$/,
+    skip: /^\/((ca-mfa-lab|pam-lab|labs|writing|case-studies|book|nhi-lab\/book|mcp-lab)\/.*|book|writing|case-studies)?$/,
     kicker: "New",
-    text: "I tested 130 conditional access, MFA and AI agent cases. Free book, video and a lab you can run.",
-    href: "/ca-mfa-lab/",
-    linkText: "See the lab",
-    ask: "What did the conditional access, MFA and AI agent lab find?",
+    text: "Privilege Is Power: 60 guesses about privileged access, 47 held. A free 110-page book, and the lab behind it.",
+    href: "/pam-lab/book/",
+    linkText: "Read the book",
+    ask: "What did the privileged access lab find?",
   };
 
   var DOODLE_BOX =
@@ -474,7 +536,7 @@
       if (greeted) return;
       greeted = true;
       addMessage(
-        "Hi, ask me anything about this site: the new conditional access, MFA and AI agent lab, the case studies, the MCP lab, the AI governance lab, the writing, the Secure India Exams project, Roshan’s background, or how to get in touch. I answer from the text on the site, so I quote it rather than make anything up.",
+        "Hi! Ask me about privileged access, machine identities, sign-in and MFA, or AI agents, or about the labs and free books. I answer from what is on this site and link to the page.",
         "bot"
       );
       renderSuggestions();
@@ -482,10 +544,24 @@
 
     function answerLocally() {
       var lastUser = history.length ? history[history.length - 1].content : "";
+      var chat = smallTalk(lastUser);
+      if (chat) { addMessage(linkify(chat[1], chat[2]), "bot"); if (!chat[2]) renderSuggestions(); return; }
+      var wanted = askedPair(lastUser) || (askedTerm(lastUser) ? [askedTerm(lastUser)] : []);
+      if (!wanted.length) { answerFromSite(lastUser); return; }
+      loadTerms(function () {
+        var found = wanted.map(function (k) { return TERMS[k]; });
+        if (!found.every(Boolean)) { answerFromSite(lastUser); return; }
+        addMessage(found.map(function (f) {
+          return "<strong>" + escapeHtml(f.name) + "</strong><br>" + linkify(f.text, f.link);
+        }).join("<br><br>"), "bot");
+      });
+    }
+
+    function answerFromSite(lastUser) {
       var results = search(lastUser);
       var strong = results.length && results[0].score >= 6;
       function showCurated() {
-        results.filter(function (r, i) { return i === 0 || r.score >= results[0].score * 0.85; }).forEach(function (r) {
+        results.filter(function (r, i) { return i === 0 || r.score >= results[0].score * 0.95; }).forEach(function (r) {
           var html = linkify(r.entry.answer, r.entry.url);
           if (CONTACT_ENTRY_IDS[r.entry.id]) html += contactActionsHtml();
           addMessage(html, "bot");
@@ -494,8 +570,8 @@
       if (strong) { showCurated(); return; }
       function viaIndex() {
         var hits = retrieve(lastUser);
-        if (hits.length) { addMessage(passageHtml(hits), "bot"); return; }
-        if (results.length && results[0].score >= 3) { showCurated(); return; }
+        if (hits.length) { addMessage(linkList(hits), "bot"); return; }
+        if (results.length && results[0].score >= 4) { showCurated(); return; }
         addMessage(FALLBACK, "bot");
       }
       if (INDEX_STATE === "ready" || INDEX_STATE === "failed") { viaIndex(); return; }

@@ -55,7 +55,7 @@ html{scroll-padding-top:72px}
 .pamx .alt{background:var(--soft)}
 .pamx .dark{background:#0b0b10;color:#eef1f6}
 .pamx .dark .card{background:#151923;border-color:#2b3140;color:#eef1f6}
-.pamx .dark .mute,.pamx .dark .src{color:#a4aab8}
+.pamx .dark .mute,.pamx .dark .src,.pamx .dark .fh{color:#a4aab8}
 .pamx .mute{color:var(--mute)}
 .pamx .theory li{margin:0 0 12px}
 .pamx .theory b{font-size:17px}

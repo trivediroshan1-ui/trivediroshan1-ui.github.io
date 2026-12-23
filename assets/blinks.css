@@ -26,7 +26,7 @@
 .bl .acts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
 .bl .acts a{display:inline-block;padding:4px 0;font-weight:600;font-size:14px;color:var(--k);text-decoration:none}
 .bl .acts a:not(.btn-bl):hover,.bl .acts a:not(.btn-bl):focus-visible{text-decoration:underline;text-underline-offset:3px}
-.bl .btn-bl{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--k);color:#04121a!important;font-weight:700}
+.bl .acts .btn-bl{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--k);color:#04121a!important;font-weight:700}
 .bl .btn-bl:hover,.bl .btn-bl:focus-visible{filter:brightness(1.08)}
 .bl a:focus-visible{outline:2px solid var(--k);outline-offset:3px;border-radius:6px}
 /* MCP: a gate bar slides across the request path, then the tick draws */
