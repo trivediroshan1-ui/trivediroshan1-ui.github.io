@@ -169,6 +169,10 @@
   "#1d4ed8",
   "#864a08"
  ],
+ "assets/book3d.css": [
+  "#cfc8b6",
+  "#e9e4d6"
+ ],
  "assets/ca-chain.css": [
   "#2a3350",
   "#9aa3b8"
@@ -369,11 +373,6 @@
   "#e7f6f9",
   "#f2b84b",
   "#fdf3dc",
-  "#ffffff"
- ],
- "assets/next-step.css": [
-  "#5a5280",
-  "#a9b6d3",
   "#ffffff"
  ],
  "assets/nhi-lab.css": [

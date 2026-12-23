@@ -22,10 +22,20 @@ html[data-theme="light"] .rf-pam { --k: #b45309; } html[data-theme="light"] .rf-
 .rf-t b { color: var(--ink); font-family: var(--display); font-size: 1.15em; }
 .rf-t .rf-n { color: var(--bad); }
 .rfield > svg { display: block; width: 100%; height: auto; cursor: pointer; touch-action: manipulation; overflow: visible; }
-.rfield > svg path { fill: none; stroke: var(--k); stroke-width: 9; stroke-linecap: round; opacity: 0.8; }
-.rf-x circle { fill: var(--bad); transform-box: fill-box; transform-origin: center; }
+.rfield > svg path { fill: none; stroke-linecap: round; }
+.rfield > svg .rf-top { fill: color-mix(in srgb, var(--pal-violet) 13%, var(--bg)); stroke: color-mix(in srgb, var(--pal-violet) 45%, transparent); stroke-width: 1.2; stroke-linejoin: round; }
+.rfield > svg .rf-edge { fill: color-mix(in srgb, var(--pal-violet-deep) 78%, black); stroke: color-mix(in srgb, var(--pal-violet-deep) 78%, black); stroke-width: 1.2; stroke-linejoin: round; }
+.rfield > svg .rf-shade { stroke: black; stroke-width: 9; opacity: 0.3; }
+.rfield > svg .rf-pb { stroke: color-mix(in srgb, var(--k) 50%, black); }
+.rfield > svg .rf-pc { stroke: var(--k); }
+.rfield > svg .rf-tb { stroke: color-mix(in srgb, var(--bad) 62%, black); }
+.rfield > svg .rf-tl { stroke: color-mix(in srgb, var(--bad) 88%, white); opacity: 0.55; }
+.rfield > svg .rf-tc { stroke: color-mix(in srgb, var(--bad) 90%, white); }
+html[data-theme="light"] .rfield > svg .rf-top { fill: color-mix(in srgb, var(--pal-violet) 24%, white); }
+html[data-theme="light"] .rfield > svg .rf-edge { fill: color-mix(in srgb, var(--pal-violet) 55%, white); stroke: color-mix(in srgb, var(--pal-violet) 55%, white); }
+html[data-theme="light"] .rfield > svg .rf-shade { opacity: 0.14; }
 .rf-on { fill: none; stroke: var(--ink); stroke-width: 2.4; }
-.rf-l { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; font-size: 14px; color: var(--muted); }
+.rf-l { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 8px 0 0; padding: 0; font-size: 14px; color: var(--muted); }
 .rf-l li { display: inline-flex; align-items: center; gap: 7px; }
 .rf-l i { width: 9px; height: 9px; border-radius: 50%; background: var(--k); }
 .rf-l .rf-bad i { width: 13px; height: 13px; background: var(--bad); }
@@ -42,22 +52,14 @@ html[data-theme="light"] .rf-card { background: rgba(255, 255, 255, 0.75); }
 .rf-b button[data-rf]:hover { background: rgba(167, 139, 250, 0.14); }
 .rf-b button:focus-visible, .rf-a:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; }
 .motion-toggle.in-slot { position: static !important; width: 44px !important; height: 44px !important; margin: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  html:not(.motion-off) .rfield > svg path { animation: rf-in 0.6s ease-out calc(0.12s * var(--d)) backwards; }
-  html:not(.motion-off) .rf-x circle { animation: rf-pop 0.55s cubic-bezier(0.3, 1.6, 0.5, 1) calc(0.55s + 0.14s * var(--d)) backwards; }
-}
-@keyframes rf-in { from { opacity: 0; } }
-@keyframes rf-pop { from { transform: scale(0); } }
-
 /* 3  Labs first, straight after the hero. */
 .blinks-top { padding-top: 8px; }
 .blinks-top .wrap { width: auto; }
 
 /* 4  Book band with the other four books on a shelf. */
 .shelf { grid-column: 1 / -1; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 26px 0 0; border-top: 1px solid var(--line); }
-.shelf a { display: grid; grid-template-columns: 62px minmax(0, 1fr); column-gap: 14px; align-content: center; text-decoration: none; color: var(--ink); }
-.shelf img { grid-row: 1 / 3; width: 62px; height: auto; border-radius: 4px; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45); transition: transform 0.25s ease; }
-.shelf a:hover img { transform: translateY(-4px) rotate(-1.5deg); }
+.shelf a { display: grid; grid-template-columns: 80px minmax(0, 1fr); column-gap: 24px; align-content: center; text-decoration: none; color: var(--ink); }
+.shelf .bk3 { grid-row: 1 / 3; width: 80px; --t: 14px; }
 .shelf b { align-self: end; font-size: 15px; line-height: 1.3; } .shelf span { font-size: 14px; color: var(--muted); }
 @media (max-width: 960px) { .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
@@ -85,7 +87,7 @@ html[data-theme="light"] .rf-card { background: rgba(255, 255, 255, 0.75); }
   .area-list { display: none; }
   .card.area { padding: 16px 18px; }
   .book-band { grid-template-columns: 104px minmax(0, 1fr); gap: 18px; align-items: start; padding: 20px 16px; }
-  .bb-cover { width: 104px; }
+  .bb-cover { width: 96px; }
   .bb-text { display: contents; }
   .bb-text .ey { grid-column: 2; align-self: end; margin: 0; }
   .book-band { grid-template-rows: auto auto; }
@@ -93,8 +95,8 @@ html[data-theme="light"] .rf-card { background: rgba(255, 255, 255, 0.75); }
   .bb-text h2 { grid-column: 2; align-self: start; margin: 0; }
   .bb-dek, .bb-facts, .bb-text .acts, .bb-note { grid-column: 1 / -1; margin: 0; }
   .shelf { gap: 16px 12px; padding-top: 20px; }
-  .shelf a { grid-template-columns: 44px minmax(0, 1fr); column-gap: 10px; }
-  .shelf img { width: 44px; } .shelf b { font-size: 14px; }
+  .shelf a { grid-template-columns: 54px minmax(0, 1fr); column-gap: 16px; }
+  .shelf .bk3 { width: 54px; --t: 10px; } .shelf b { font-size: 14px; }
   .creds li > a, .creds li > span { min-height: 44px; padding-block: 4px; }
   .creds small { display: none; }
   .posts li:nth-child(4), .blinks-top .subs { display: none; }
