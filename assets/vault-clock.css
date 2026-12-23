@@ -15,12 +15,13 @@
 .vc-t { font-weight: 700; font-size: 25px; font-size: 17.5cqw; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.1; }
 .vc-d { font-size: 13px; font-size: max(12px, 8.4cqw); } .vc-d b { display: block; color: var(--pal-amber); }
 .stop .vc-ask { margin: 0 0 8px; font-weight: 700; }
-.vc-keys { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; min-height: 58px; }
+.vc-keys { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; min-height: 58px; }
 .vc-key { min-height: 54px; padding: 7px 6px; border-radius: 12px; cursor: pointer; font: inherit; font-size: 15px; line-height: 1.25; color: var(--w-ink); border: 1px solid var(--m-line); background: linear-gradient(var(--m-key-top), var(--m-key)); box-shadow: 0 5px 0 var(--m-side); transition: transform .12s, box-shadow .12s; }
 .vc-key b, .vc-key span { display: block; } .vc-key span { font-size: 14px; opacity: .84; }
 .vc-key:hover { transform: translateY(1px); box-shadow: 0 4px 0 var(--m-side); } .vc-key:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--m-side); }
 .vc-key:focus-visible { outline: 3px solid var(--lab-mcp); outline-offset: 2px; }
-.vc-done, .vc-open .vc-key { display: none; } .vc-open .vc-done { display: block; grid-column: 1 / -1; font-weight: 700; }
+/* the tasks keep their space while the door is open, so the card does not change height */
+.vc-done { visibility: hidden; position: absolute; inset: 0; width: 100%; font-weight: 700; } .vc-open .vc-key { visibility: hidden; } .vc-open .vc-done { visibility: visible; }
 .stop .vc-say { margin: 16px 0 0; min-height: 3.1em; font-size: 16px; } .vc-say b { color: var(--sc); } .vc-no .vc-say b { color: var(--hg-refuse); } .vc-open .vc-say b { color: var(--sc); }
 .vc-no .vc-dial { animation: vc-no .34s 2; } @keyframes vc-no { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 .pic-door { background-image: url(/assets/world/door-night.webp); } html[data-theme="light"] .pic-door { background-image: url(/assets/world/door-day.webp); }
