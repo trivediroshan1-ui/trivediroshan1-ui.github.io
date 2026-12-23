@@ -1336,7 +1336,7 @@
    "summary": "Six tested cases on break-glass access. Five matched my guess. The drill found one fault, not two, because another control made the second one harmles",
    "type": "Article",
    "collection": "pam",
-   "updated": "2026-11-20",
+   "updated": "2026-12-23",
    "published": "2026-11-20"
   },
   {
@@ -1408,7 +1408,7 @@
    "summary": "Why a privileged account should be managed as an identity with an owner and a lifecycle, and how the plan changes when PAM is linked to IGA.",
    "type": "Article",
    "collection": "pam",
-   "updated": "2026-10-10",
+   "updated": "2026-12-23",
    "published": "2026-10-10"
   },
   {
@@ -1417,7 +1417,7 @@
    "summary": "A layered reference framework for privileged access management, from discovery and tiering to vaulting, machine identities, monitoring and governance.",
    "type": "Article",
    "collection": "pam",
-   "updated": "2026-10-10",
+   "updated": "2026-12-23",
    "published": "2026-10-10"
   },
   {
@@ -1435,7 +1435,7 @@
    "summary": "How I size a privileged access management project from readiness gates and capacity, and turn it into a 90, 180 or 365 day plan.",
    "type": "Article",
    "collection": "pam",
-   "updated": "2026-10-10",
+   "updated": "2026-12-23",
    "published": "2026-10-10"
   },
   {

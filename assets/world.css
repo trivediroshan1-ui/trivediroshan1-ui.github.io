@@ -240,9 +240,30 @@ html.eink[data-w="home"] .hello { margin-top: 28px; }
 html[data-w][data-theme="light"] body.post { --accent: var(--lab-governance); --post-ink: var(--w-ink); }
 html[data-w][data-theme="light"] .post-glow { display: none; }
 html[data-w][data-theme="light"] :is(.hg-series b, .hg-series .more a) { color: var(--lab-governance); } html[data-w][data-theme="light"] .hg-next .grid a span { color: color-mix(in srgb, var(--w-ink) 80%, transparent); opacity: 1; }
+/* articles: the pause button looks like the ones on the lab pages, and small targets and code are big enough to tap and read */
+body.post .anim-toggle { display: block; margin: 0 0 10px auto; padding: 5px 14px; min-height: 30px; font: 600 12px var(--font-mono, "JetBrains Mono", monospace); color: var(--w-ink); background: var(--m-panel); border: 1px solid var(--m-line); border-radius: 999px; cursor: pointer; }
+body.post .anim-toggle:hover { border-color: var(--accent); }
+body.post .prose td code { font-size: 12.5px; } body.post .prose td > a { min-width: 28px; } body.post .prose li > a:first-child { padding-block: 3px; }
+html[data-theme="light"] body.post [style*="--c:var(--pal-mint)"] { --c: var(--lab-machine) !important; }
+html[data-theme="light"] body.post [style*="--c:var(--pal-amber)"] { --c: var(--lab-pam) !important; }
+html[data-theme="light"] body.post [style*="--c:var(--pal-cyan)"] { --c: var(--lab-mcp) !important; }
+@media print { body.post .anim-toggle { display: none; } }
 /* browsers from before 2023 cannot mix colours, so they cannot calm the city behind the words: they get a plain page */
 @supports not (color: color-mix(in srgb, red, blue)) {
   html[data-w]::before { background: var(--w-base) !important; } html[data-w] body::after, html[data-w] .hero::before, .go-tour::before { display: none !important; }
   html[data-w="home"] .hello { margin-top: 28px; }
   html[data-w] :is(.stop-card, .tour-h, .hello, .proof, .rt-toc, .view-pop) { background: var(--m-panel) !important; }
+}
+/* a page printed or saved as PDF: words first, nothing cut in half */
+@media print {
+  .page-emblem, .hg-foot, #site-chatbot-root, .cred-img { display: none !important; }
+  h1, h2, h3 { text-shadow: none !important; break-after: avoid; }
+  html, body, main { min-height: 0 !important; } body { padding-bottom: 0 !important; } main { padding-bottom: 0 !important; margin-bottom: 0 !important; } main > section:last-of-type { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+  .cred, .rs-card, .chips > p { break-inside: avoid; }
+  /* paper is white in the evening too */
+  html main :is(h1, h2, h3, h4, p, li, dt, dd, td, th, b, strong, small, span, figcaption, blockquote), html article :is(h1, h2, h3, h4, p, li, td, th, b, strong, small, figcaption, blockquote) { color: black !important; -webkit-text-fill-color: currentColor; }
+  .job-h, .job .loc { break-after: avoid; } .job li { break-inside: avoid; }
+  ul:has(> .cred) { display: block !important; columns: 2; column-gap: 28px; }
+  .cred { display: block !important; margin: 0 0 10px !important; padding: 0 0 8px !important; border: 0 !important; border-bottom: 1px solid silver !important; border-radius: 0 !important; box-shadow: none !important; background: none !important; }
+  .cred small { display: block; } .cred .st { font-size: 11px; }
 }

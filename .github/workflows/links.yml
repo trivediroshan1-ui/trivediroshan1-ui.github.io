@@ -69,7 +69,7 @@ jobs:
         run: python3 scripts/check-pages.py
 
   build:
-    # Builds the site the way GitHub Pages does and fails if the build fails. It does not deploy.
+    # Builds the site the way GitHub Pages does, fails if the build fails, then checks the articles. It does not deploy.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
@@ -78,3 +78,10 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Install Playwright and Chromium
+        run: |
+          python3 -m pip install --user --break-system-packages playwright==1.63.0
+          python3 -m playwright install --with-deps chromium
+      - name: Check every article, day and night
+        # The articles only exist after the build, so the pages job cannot see them.
+        run: python3 scripts/check-pages.py --site _site
