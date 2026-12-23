@@ -2,7 +2,10 @@
  * so the artwork is original and can be redrawn at any size.
  *   gcc -O3 -march=native -ffast-math -fopenmp render.c -lm -o render && ./render <id> <size> <samples> out.ppm out.pgm
  * scripts/build-emblems.py builds it, runs it for each emblem and writes assets/emblems/. Scenes 30 to 36 are the parts
- * of the vault clock on the home page, seen from the front; scripts/build-clock.py writes those to assets/clock/. */
+ * of the vault clock on the home page, seen from the front; scripts/build-clock.py writes those to assets/clock/.
+ * Scene 37 is the whole clock and 38 is the results board, both for models/. A turn in degrees can follow the file names.
+ *   ./render <id> mesh <n> out.bin   writes n x n x n distances instead of a picture, so scripts/build-models.py can
+ *                                    make a solid model from the same formulas. */
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -21,7 +24,9 @@ static inline float mx(float a, float b) { return a > b ? a : b; }
 static inline float mn(float a, float b) { return a < b ? a : b; }
 static inline float cl(float a, float l, float h) { return a < l ? l : a > h ? h : a; }
 
-static int ID; static V ACC, ACD;                     /* emblem, accent colour, darker accent */
+static int ID; static V ACC, ACC1, ACD;                    /* emblem, accent colour, darker accent */
+static float TURN; static unsigned char PIN[32][26]; static int ROWS;   /* degrees turned; the results board: 0 no pin, 1 to 4 the lab, plus 8 when the guess was wrong */
+static const V OTHER[7] = {{0, 0, 0}, {.42f, .26f, .95f}, {.55f, .32f, 1.f}, {.06f, .66f, .86f}, {.12f, .42f, 1.f}, {.04f, .62f, .40f}, {.95f, .07f, .13f}};   /* more accents, for scenes with several colours: material + 16 times the row */
 enum { WHITE = 1, ACCENT, DARK, GLOW, BASE, GOLD, PAPER, INK };
 typedef struct { float d; int m; } H;
 static inline H un(H a, float d, int m) { if (d < a.d) { a.d = d; a.m = m; } return a; }
@@ -47,7 +52,7 @@ static float bust(V p, float k) {                     /* head and shoulders */
   float s = len(v(p.x / .56f, (p.y + .12f) / .40f, p.z / .36f)); s = (s - 1) * .34f; s = mx(s, -(p.y + .10f)); s = mx(s - .02f, -(p.y + .12f));
   return mn(d, s) * k;
 }
-static H map(V p) {
+static H scene(V p, int ID) {
   H h; int i; if (ID >= 30) { h.d = 1e3f; h.m = WHITE; } else h = base(p);
   switch (ID) {
   case 0: {                                           /* sign-in: a gate, and someone in it */
@@ -184,6 +189,18 @@ static H map(V p) {
   }
   return h;
 }
+static H part(H h, V p, int id, int other) { H k = scene(p, id); if (k.d < h.d) { h.d = k.d; h.m = k.m + 16 * other; } return h; }
+static H board(V p) {                                 /* one pin for each lab result, a tall red one where the guess was wrong */
+  const float S = 2.94f / 26; H h = {box(sub(p, v(0, -.34f, 0)), v(1.55f, .085f, S * ROWS / 2 + .08f), .05f), WHITE};
+  h = un(h, box(sub(p, v(0, -.255f, 0)), v(1.50f, .012f, S * ROWS / 2 + .03f), .01f), DARK); float far = box(sub(p, v(0, 0, 0)), v(1.5f, .30f, S * ROWS / 2), 0); if (far > .12f) { h = un(h, far, DARK); return h; }
+  float gx = p.x / S + 12.5f, gz = p.z / S + (ROWS - 1) * .5f; int cx = (int)roundf(gx), cz = (int)roundf(gz); h = un(h, S, WHITE);
+  for (int j = cz - 1; j <= cz + 1; j++) for (int i = cx - 1; i <= cx + 1; i++) if (i >= 0 && i < 26 && j >= 0 && j < ROWS && PIN[j][i]) {
+    int k = PIN[j][i], bad = k & 8; V q = v((gx - i) * S, p.y + .25f, (gz - j) * S); static const int COL[5] = {0, 0, 4, 5, 1};
+    float d = bad ? cap(q, v(0, 0, 0), v(0, .46f, 0), .040f) : cap(q, v(0, 0, 0), v(0, .035f, 0), .036f); h = un(h, d, ACCENT + 16 * (bad ? 6 : COL[k & 7])); }
+  return h; }
+static H map(V p) {
+  if (TURN) p = ry(p, TURN); if (ID == 38) return board(p); if (ID != 37) return scene(p, ID);
+  H h = {1e3f, WHITE}; h = part(h, p, 30, 0); h = part(h, p, 31, 1); h = part(h, p, 36, 2); h = part(h, rz(p, 5.3233f), 32, 0); h = part(h, rz(p, 1.0472f), 33, 3); return part(h, p, 34, 0); }   /* ten past ten */
 static V nrm(V p) { float e = .0012f; V k1 = v(1, -1, -1), k2 = v(-1, -1, 1), k3 = v(-1, 1, -1), k4 = v(1, 1, 1);
   return norm(add(add(mul(k1, map(add(p, mul(k1, e))).d), mul(k2, map(add(p, mul(k2, e))).d)), add(mul(k3, map(add(p, mul(k3, e))).d), mul(k4, map(add(p, mul(k4, e))).d)))); }
 static int hit(V o, V d, float tmax, float *T, int *M) {
@@ -196,6 +213,7 @@ static V sky(V d) {                                   /* a photo studio: a soft 
   V r = norm(v(.92f, .28f, -.10f)); a = dot(d, r); if (a > .90f) c = add(c, mul(add(mul(ACC, .7f), v(.35f, .35f, .4f)), 3.4f * cl((a - .90f) / .04f, 0, 1)));
   return c; }
 static void mat(int m, V p, V *al, float *spec, float *rough, V *em) {
+  V ACC = m < 16 ? ACC1 : OTHER[m >> 4]; m &= 15;
   *em = v(0, 0, 0); *spec = .05f; *rough = .22f;
   switch (m) { case WHITE: *al = v(.86f, .88f, .93f); break; case ACCENT: *al = ACC; *spec = .06f; *rough = .12f; break; case DARK: *al = v(.10f, .12f, .20f); *spec = .08f; *rough = .18f; break;
     case GLOW: *al = mul(ACC, .5f); *em = add(mul(ACC, 2.1f), v(.22f, .22f, .22f)); break; case GOLD: *al = v(1.f, .44f, .05f); *spec = .06f; *rough = .16f; break; case PAPER: *al = v(.93f, .93f, .95f); *spec = .03f; *rough = .5f; break;
@@ -203,10 +221,18 @@ static void mat(int m, V p, V *al, float *spec, float *rough, V *em) {
 int main(int c, char **a) {
   ID = atoi(a[1]); int S = atoi(a[2]), N = atoi(a[3]);
   static const float A[24][3] = {{.12f, .42f, 1.f}, {.04f, .62f, .40f}, {1.f, .40f, .02f}, {.06f, .66f, .86f}, {.42f, .26f, .95f}, {.4f, .5f, 1.f}, {.86f, .16f, .30f}, {.95f, .36f, .10f}, {.10f, .52f, .30f}, {.36f, .30f, .95f}, {.10f, .55f, .80f}, {.05f, .62f, .84f}, {.42f, .26f, .95f}, {1.f, .40f, .02f}, {.12f, .42f, 1.f}, {.86f, .16f, .30f}, {.05f, .62f, .84f}, {.42f, .26f, .95f}, {.95f, .36f, .10f}, {.12f, .42f, 1.f}, {.04f, .62f, .40f}, {.92f, .10f, .20f}, {.42f, .26f, .95f}, {.05f, .62f, .84f}};
-  static const float A2[7][3] = {{1.f, .40f, .02f}, {.42f, .26f, .95f}, {1.f, .40f, .02f}, {.06f, .66f, .86f}, {1.f, .52f, .10f}, {.42f, .26f, .95f}, {.55f, .32f, 1.f}};
+  static const float A2[9][3] = {{1.f, .40f, .02f}, {.42f, .26f, .95f}, {1.f, .40f, .02f}, {.06f, .66f, .86f}, {1.f, .52f, .10f}, {.42f, .26f, .95f}, {.55f, .32f, 1.f}, {1.f, .40f, .02f}, {1.f, .40f, .02f}};
   if (ID >= 30) ACC = v(A2[ID - 30][0], A2[ID - 30][1], A2[ID - 30][2]); else ACC = v(A[ID][0], A[ID][1], A[ID][2]); ACD = v(.06f + ACC.x * .16f, .07f + ACC.y * .16f, .14f + ACC.z * .20f);
+  ACC1 = ACC; int grid = !strcmp(a[2], "mesh");
+  if (ID == 38) { int k; FILE *f = fopen(getenv("PINS"), "r"); if (!f) return 1; for (int i = 0; i < 26 * 32 && fscanf(f, "%d", &k) == 1; i++) { PIN[i / 26][i % 26] = k; ROWS = i / 26 + 1; } fclose(f); }
+  if (grid) { float *D = malloc(sizeof(float) * N * N * N);
+#pragma omp parallel for
+    for (int z = 0; z < N; z++) for (int y = 0; y < N; y++) for (int x = 0; x < N; x++) D[((size_t)z * N + y) * N + x] = map(v(-1.6f + 3.2f * x / (N - 1), -1.6f + 3.2f * y / (N - 1), -1.6f + 3.2f * z / (N - 1))).d;
+    FILE *f = fopen(a[4], "wb"); fwrite(D, sizeof(float), (size_t)N * N * N, f); fclose(f); return 0; }
+  if (c > 6) TURN = atof(a[6]) * 3.14159265f / 180;
   float *I = calloc(S * S * 4, sizeof(float));
   V ta = v(0, ID == 5 ? 0 : ID == 11 ? -.02f : -.16f, 0), ro = ID == 5 ? v(-1.9f, 1.35f, 6.6f) : ID == 11 ? v(1.5f, 1.2f, 6.8f) : v(2.35f, 2.05f, 6.1f); if (ID >= 30) { ta = v(0, 0, 0); ro = v(0, 0, 7.5f); } float fov = ID >= 30 ? 7.5f / 1.46f : ID == 5 ? 4.9f : ID == 11 ? 5.2f : 4.5f;
+  if (ID == 37) { ro = v(1.9f, 1.25f, 6.6f); fov = 4.55f; } if (ID == 38) { ta = v(0, -.12f, 0); ro = v(-.7f, 4.0f, 5.5f); fov = 3.95f; }
   V w = norm(sub(ta, ro)), u = norm(cross(w, v(0, 1, 0))), q = cross(u, w);
 #pragma omp parallel for schedule(dynamic, 4)
   for (int y = 0; y < S; y++) for (int x = 0; x < S; x++) {
@@ -216,7 +242,7 @@ int main(int c, char **a) {
       float px = (2 * (x + rnd(&s)) / S - 1), py = 1 - 2 * (y + rnd(&s)) / S; V d = norm(add(mul(w, fov), add(mul(u, px), mul(q, py)))), o = ro; V th = v(1, 1, 1), L = v(0, 0, 0); int got = 0;
       for (int b = 0; b < 4; b++) {
         float t; int m; if (!hit(o, d, 14, &t, &m)) { if (b) L = add(L, had(th, sky(d))); break; }
-        got = 1; V p = add(o, mul(d, t)), nn = nrm(p), al, em; float sp, ro2; mat(m, p, &al, &sp, &ro2, &em); L = add(L, had(th, em)); if (m == GLOW && b) break;
+        got = 1; V p = add(o, mul(d, t)), nn = nrm(p), al, em; float sp, ro2; mat(m, p, &al, &sp, &ro2, &em); L = add(L, had(th, em)); if ((m & 15) == GLOW && b) break;
         float cs = mx(-dot(d, nn), 0), F = sp + (1 - sp) * powf(1 - cs, 5) * .8f; V rd = v(rnd(&s) * 2 - 1, rnd(&s) * 2 - 1, rnd(&s) * 2 - 1); while (dot(rd, rd) > 1) rd = v(rnd(&s) * 2 - 1, rnd(&s) * 2 - 1, rnd(&s) * 2 - 1);
         if (rnd(&s) < F) { V rf = sub(d, mul(nn, 2 * dot(d, nn))); d = norm(add(rf, mul(rd, ro2))); if (dot(d, nn) < 0) break; } else { d = norm(add(nn, norm(rd))); th = had(th, al); }
         o = add(p, mul(nn, .004f));
