@@ -1,7 +1,8 @@
 /* Draws the site's 3D emblems. A small path tracer over signed distance fields: every shape is a formula in map(),
  * so the artwork is original and can be redrawn at any size.
  *   gcc -O3 -march=native -ffast-math -fopenmp render.c -lm -o render && ./render <id> <size> <samples> out.ppm out.pgm
- * scripts/build-emblems.py builds it, runs it for each emblem and writes assets/emblems/. */
+ * scripts/build-emblems.py builds it, runs it for each emblem and writes assets/emblems/. Scenes 30 to 36 are the parts
+ * of the vault clock on the home page, seen from the front; scripts/build-clock.py writes those to assets/clock/. */
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -47,7 +48,7 @@ static float bust(V p, float k) {                     /* head and shoulders */
   return mn(d, s) * k;
 }
 static H map(V p) {
-  H h = base(p); int i;
+  H h; int i; if (ID >= 30) { h.d = 1e3f; h.m = WHITE; } else h = base(p);
   switch (ID) {
   case 0: {                                           /* sign-in: a gate, and someone in it */
     float w = box(sub(p, v(0, -.08f, 0)), v(.86f, .82f, .24f), .07f), o = mx(fabsf(p.x) - .42f, p.y - .10f); V q = sub(p, v(0, .10f, 0)); o = mn(o, sqrtf(q.x * q.x + q.y * q.y) - .42f);
@@ -147,6 +148,39 @@ static H map(V p) {
   case 23: {                                          /* putting it to work: a building */
     h = un(h, box(sub(p, v(-.28f, -.04f, 0)), v(.46f, .86f, .42f), .05f), WHITE); h = un(h, box(sub(p, v(.48f, -.38f, .06f)), v(.36f, .52f, .40f), .05f), ACCENT); { V q = sub(p, v(-.28f, .06f, .425f)); int cx = (int)cl(roundf(q.x / .28f), -1, 1), cy = (int)cl(roundf(q.y / .28f), -1, 2); q.x -= .28f * cx; q.y -= .28f * cy; h = un(h, box(q, v(.075f, .08f, .015f), .01f), ((cx + 4) * 5 + (cy + 4) * 3) % 4 < 2 ? GLOW : DARK); }
     h = un(h, box(sub(p, v(.48f, -.64f, .47f)), v(.12f, .22f, .015f), .01f), DARK); h = un(h, box(sub(p, v(-.28f, .84f, 0)), v(.36f, .05f, .32f), .02f), DARK); break; }
+  case 30: {                                          /* the vault door: frame, face, hours */
+    float r = sqrtf(p.x * p.x + p.y * p.y), a = atan2f(p.y, p.x);
+    float f = cylZ(p, 1.12f, .24f, .07f); f = mx(f, -cylZ(sub(p, v(0, 0, .30f)), .92f, .285f, .03f)); h = un(h, f, WHITE); h = un(h, torZ(sub(p, v(0, 0, .225f)), .955f, .020f), ACCENT);
+    h = un(h, cylZ(p, .95f, .05f, .01f), DARK); h = un(h, torZ(sub(p, v(0, 0, .055f)), .885f, .016f), GLOW);
+    float s = 6.28318f / 12, k = roundf(a / s), b = a - s * k; V q = v(r * cosf(b), r * sinf(b), p.z); int n = ((int)k + 24) % 3;
+    if (n == 0 && (int)k != 0) h = un(h, box(sub(q, v(.70f, 0, .08f)), v(.115f, .036f, .05f), .018f), ACCENT); else if (n) h = un(h, box(sub(q, v(.75f, 0, .075f)), v(.062f, .020f, .035f), .012f), WHITE);
+    s = 6.28318f / 60; b = a - s * roundf(a / s); h = un(h, box(v(r * cosf(b) - .835f, r * sinf(b), p.z - .055f), v(.014f, .0055f, .012f), .004f), PAPER);
+    s = 6.28318f / 12; b = a - s * (floorf(a / s) + .5f); q = v(r * cosf(b), r * sinf(b), p.z); h = un(h, cylZ(sub(q, v(1.02f, 0, .235f)), .047f, .035f, .015f), DARK); h = un(h, box(sub(q, v(1.02f, 0, .275f)), v(.030f, .007f, .008f), .003f), WHITE);
+    { V w = sub(p, v(.655f, 0, .075f)); float o = box(w, v(.172f, .122f, .045f), .030f); o = mx(o, -box(sub(w, v(0, 0, .05f)), v(.140f, .090f, .055f), .015f)); h = un(h, o, GOLD); h = un(h, box(sub(p, v(.655f, 0, .062f)), v(.145f, .095f, .010f), .004f), PAPER); }
+    h = un(h, fabsf(r - .40f) - .012f > fabsf(p.z - .05f) - .012f ? fabsf(r - .40f) - .012f : fabsf(p.z - .05f) - .012f, ACCENT);
+    break; }
+  case 31: {                                          /* the ring of record */
+    float r = sqrtf(p.x * p.x + p.y * p.y), d = mx(fabsf(r - 1.31f) - .028f, fabsf(p.z) - .045f); h = un(h, d - .012f, ACCENT);
+    float s = 6.28318f / 12, a = atan2f(p.y, p.x), k = roundf(a / s), b = a - s * k; V q = v(r * cosf(b) - 1.31f, r * sinf(b), p.z); h = un(h, box(q, v(.056f, .070f, .080f), .022f), WHITE);
+    break; }
+  case 32: {                                          /* hour hand: a key */
+    V q = sub(p, v(0, 0, .17f)); h = un(h, torZ(q, .150f, .034f), GOLD); h = un(h, cap(q, v(0, .17f, 0), v(0, .56f, 0), .030f), GOLD);
+    h = un(h, box(sub(q, v(.062f, .52f, 0)), v(.056f, .024f, .022f), .010f), GOLD); h = un(h, box(sub(q, v(.050f, .43f, 0)), v(.044f, .020f, .022f), .010f), GOLD); h = un(h, torZ(sub(q, v(0, .215f, 0)), .036f, .014f), GOLD);
+    break; }
+  case 33: {                                          /* minute hand: a beam */
+    V q = sub(p, v(0, 0, .25f)); float w = .034f - .018f * cl((q.y - .1f) / .7f, 0, 1); h = un(h, mx(mx(fabsf(q.x) - w, fabsf(q.z) - .020f), fabsf(q.y - .34f) - .44f) - .006f, WHITE);
+    h = un(h, box(sub(q, v(0, .46f, .024f)), v(.008f, .27f, .006f), .004f), GLOW); h = un(h, sph(sub(q, v(0, .775f, 0)), .026f), GLOW);
+    break; }
+  case 34: {                                          /* the hub: a keyhole */
+    V q = sub(p, v(0, 0, .30f)); h = un(h, cylZ(q, .098f, .055f, .022f), DARK); h = un(h, torZ(sub(q, v(0, 0, .050f)), .080f, .007f), GOLD);
+    h = un(h, cylZ(sub(q, v(0, .018f, .052f)), .026f, .008f, .003f), GLOW); { V k = sub(q, v(0, -.026f, .052f)); float w = .010f + .010f * cl(-(k.y - .03f) / .06f, 0, 1); h = un(h, mx(mx(fabsf(k.x) - w, fabsf(k.y) - .032f), fabsf(k.z) - .008f), GLOW); }
+    break; }
+  case 36: h = un(h, box(sub(p, v(0, 1.31f, .02f)), v(.092f, .074f, .095f), .028f), GLOW); break;   /* the month that is lit */
+  case 35: {                                          /* the desk plate for the time and the date */
+    float f = box(p, v(1.36f, .92f, .20f), .12f); f = mx(f, -box(sub(p, v(0, 0, .26f)), v(1.20f, .76f, .16f), .06f)); h = un(h, f, WHITE);
+    h = un(h, box(sub(p, v(0, 0, .04f)), v(1.24f, .80f, .08f), .03f), DARK); h = un(h, box(sub(p, v(0, -.66f, .124f)), v(1.02f, .010f, .010f), .004f), GLOW);
+    { V q = v(fabsf(p.x) - 1.28f, fabsf(p.y) - .84f, p.z - .195f); h = un(h, cylZ(q, .030f, .016f, .008f), DARK); }
+    break; }
   }
   return h;
 }
@@ -169,9 +203,10 @@ static void mat(int m, V p, V *al, float *spec, float *rough, V *em) {
 int main(int c, char **a) {
   ID = atoi(a[1]); int S = atoi(a[2]), N = atoi(a[3]);
   static const float A[24][3] = {{.12f, .42f, 1.f}, {.04f, .62f, .40f}, {1.f, .40f, .02f}, {.06f, .66f, .86f}, {.42f, .26f, .95f}, {.4f, .5f, 1.f}, {.86f, .16f, .30f}, {.95f, .36f, .10f}, {.10f, .52f, .30f}, {.36f, .30f, .95f}, {.10f, .55f, .80f}, {.05f, .62f, .84f}, {.42f, .26f, .95f}, {1.f, .40f, .02f}, {.12f, .42f, 1.f}, {.86f, .16f, .30f}, {.05f, .62f, .84f}, {.42f, .26f, .95f}, {.95f, .36f, .10f}, {.12f, .42f, 1.f}, {.04f, .62f, .40f}, {.92f, .10f, .20f}, {.42f, .26f, .95f}, {.05f, .62f, .84f}};
-  ACC = v(A[ID][0], A[ID][1], A[ID][2]); ACD = v(.06f + ACC.x * .16f, .07f + ACC.y * .16f, .14f + ACC.z * .20f);
+  static const float A2[7][3] = {{1.f, .40f, .02f}, {.42f, .26f, .95f}, {1.f, .40f, .02f}, {.06f, .66f, .86f}, {1.f, .52f, .10f}, {.42f, .26f, .95f}, {.55f, .32f, 1.f}};
+  if (ID >= 30) ACC = v(A2[ID - 30][0], A2[ID - 30][1], A2[ID - 30][2]); else ACC = v(A[ID][0], A[ID][1], A[ID][2]); ACD = v(.06f + ACC.x * .16f, .07f + ACC.y * .16f, .14f + ACC.z * .20f);
   float *I = calloc(S * S * 4, sizeof(float));
-  V ta = v(0, ID == 5 ? 0 : ID == 11 ? -.02f : -.16f, 0), ro = ID == 5 ? v(-1.9f, 1.35f, 6.6f) : ID == 11 ? v(1.5f, 1.2f, 6.8f) : v(2.35f, 2.05f, 6.1f); float fov = ID == 5 ? 4.9f : ID == 11 ? 5.2f : 4.5f;
+  V ta = v(0, ID == 5 ? 0 : ID == 11 ? -.02f : -.16f, 0), ro = ID == 5 ? v(-1.9f, 1.35f, 6.6f) : ID == 11 ? v(1.5f, 1.2f, 6.8f) : v(2.35f, 2.05f, 6.1f); if (ID >= 30) { ta = v(0, 0, 0); ro = v(0, 0, 7.5f); } float fov = ID >= 30 ? 7.5f / 1.46f : ID == 5 ? 4.9f : ID == 11 ? 5.2f : 4.5f;
   V w = norm(sub(ta, ro)), u = norm(cross(w, v(0, 1, 0))), q = cross(u, w);
 #pragma omp parallel for schedule(dynamic, 4)
   for (int y = 0; y < S; y++) for (int x = 0; x < S; x++) {

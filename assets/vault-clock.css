@@ -1,0 +1,35 @@
+/* The vault clock on the home page (assets/vault-clock.js). Every part is a picture with the same centre, stacked at
+   its own depth, so the clock has real depth when it leans. The dial and the plate are dark by day and by night. */
+.vc { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 14px; align-items: center; margin: -8px 0 16px; }
+.vc-dial { position: relative; aspect-ratio: 1; perspective: 700px; touch-action: pan-y; container-type: inline-size; user-select: none; -webkit-user-select: none; }
+.vc-tilt { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(var(--rx, 6deg)) rotateY(var(--ry, -12deg)); transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
+.vc-tilt.vc-live { transition-duration: .12s; }
+.vc-tilt > :not(.vc-num), .vc-tilt img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; }
+.vc-ring { transform: translateZ(-16px); } .vc-month { transform: translateZ(-15px); filter: drop-shadow(0 0 5px var(--pal-violet)); }
+.vc-door { filter: drop-shadow(0 9px 12px rgba(2, 3, 20, .5)); } html[data-theme="light"] .vc-door { filter: drop-shadow(0 9px 12px rgba(30, 41, 90, .34)); }
+.vc-slice { transform: translateZ(3px); opacity: 0; transition: opacity .5s; } .vc-slice path { fill: var(--pal-amber); fill-opacity: .5; stroke: var(--pal-amber); stroke-width: 1.6; } .vc-open .vc-slice { opacity: 1; }
+.vc-num { position: absolute; left: 72.45%; top: 50%; transform: translate(-50%, -50%) translateZ(4px); font: 700 10px/1 var(--hg-font-display); font-size: 4.75cqw; color: var(--pal-ink-dark); }
+.vc-hour { transform: translateZ(8px); filter: drop-shadow(1px 3px 2px rgba(0, 0, 0, .5)); } .vc-minute { transform: translateZ(14px); filter: drop-shadow(1px 4px 3px rgba(0, 0, 0, .45)); } .vc-hub { transform: translateZ(18px); }
+.vc-hour img, .vc-minute img, .vc-month img { transition: transform .9s cubic-bezier(.3, 1.25, .5, 1); }
+.stop .vc-plate { box-sizing: border-box; aspect-ratio: 480 / 325; margin: 0; display: grid; align-content: center; justify-items: center; gap: 1px; text-align: center; font-family: var(--hg-font-display); line-height: 1.2; color: var(--pal-snow); background: url(/assets/clock/plate.webp) center / 100% 100% no-repeat; container-type: inline-size; }
+.vc-t { font-weight: 700; font-size: 25px; font-size: 17.5cqw; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.1; }
+.vc-d { font-size: 13px; font-size: max(12px, 8.4cqw); } .vc-d b { display: block; color: var(--pal-amber); }
+.stop .vc-ask { margin: 0 0 8px; font-weight: 700; }
+.vc-keys { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; min-height: 58px; }
+.vc-key { min-height: 54px; padding: 7px 6px; border-radius: 12px; cursor: pointer; font: inherit; font-size: 15px; line-height: 1.25; color: var(--w-ink); border: 1px solid var(--m-line); background: linear-gradient(var(--m-key-top), var(--m-key)); box-shadow: 0 5px 0 var(--m-side); transition: transform .12s, box-shadow .12s; }
+.vc-key b, .vc-key span { display: block; } .vc-key span { font-size: 14px; opacity: .84; }
+.vc-key:hover { transform: translateY(1px); box-shadow: 0 4px 0 var(--m-side); } .vc-key:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--m-side); }
+.vc-key:focus-visible { outline: 3px solid var(--lab-mcp); outline-offset: 2px; }
+/* the tasks keep their space while the door is open, so the card does not change height */
+.vc-done { visibility: hidden; position: absolute; inset: 0; width: 100%; font-weight: 700; } .vc-open .vc-key { visibility: hidden; } .vc-open .vc-done { visibility: visible; }
+.stop .vc-say { margin: 16px 0 0; min-height: 3.1em; font-size: 16px; } .vc-say b { color: var(--sc); } .vc-no .vc-say b { color: var(--hg-refuse); } .vc-open .vc-say b { color: var(--sc); }
+.vc-no .vc-dial { animation: vc-no .34s 2; } @keyframes vc-no { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.pic-door { background-image: url(/assets/world/door-night.webp); } html[data-theme="light"] .pic-door { background-image: url(/assets/world/door-day.webp); }
+.vault-open .pic-door { background-image: url(/assets/world/door-open-night.webp); } html.vault-open[data-theme="light"] .pic-door { background-image: url(/assets/world/door-open-day.webp); }
+@media (max-width: 560px) { .stop .vc-say { min-height: 4.65em; } }
+@media (max-width: 900px) { .vc { max-width: 400px; margin-bottom: 12px; gap: 10px; } .stop-door .stop-q { display: none; } .stop .vc-ask { font-size: 16px; } }
+@media (max-width: 380px) { .vc-key { font-size: 14px; padding-inline: 3px; } }
+@media (max-width: 330px) { .vc { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 6px; } .vc-d { font-size: 12px; } }
+@media (prefers-reduced-motion: reduce) { .vc-tilt, .vc img, .vc-slice, .vc-key { transition: none !important; } .vc-no .vc-dial { animation: none; } }
+html.eink .vc { grid-template-columns: minmax(0, 1fr); } html.eink .stop .vc-plate { aspect-ratio: auto; background: none !important; justify-items: start; text-align: left; } html.eink .vc-t { font-size: 28px; } html.eink .vc-d { font-size: 18px; } html.eink .vc-key { background: white !important; border: 1px solid black !important; }
+@media print { .stop-door { display: none !important; } }

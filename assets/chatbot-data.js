@@ -6,6 +6,14 @@
  */
 window.SITE_QA = [
   {
+    id: "vault-clock",
+    title: "The vault clock",
+    url: "/#st-door",
+    keywords: ["vault clock", "the clock", "clock", "watch", "3d clock", "vault door", "open the vault", "ask the vault", "why was i refused", "just looking", "key hand", "date on the clock", "is the vault demo real", "1440 minutes"],
+    answer:
+      "The clock on the home page is a vault door. The hour hand is a key, the small window shows the date, and the 12 blocks on the violet ring are the months. Pick a task and the vault opens for the minutes that task needs, in the 3D city too, then it shuts by itself. That is just-in-time access: an admin account that is always on is open 1,440 minutes a day. It is a demo. It uses your own clock, and nothing you press leaves your browser.",
+  },
+  {
     id: "one-city",
     title: "The 3D city",
     url: "/#tour",

@@ -13,6 +13,10 @@
  * move. With reduced motion, or after "Pause animations", it draws one still picture. If there is no fast
  * WebGL 2 the page keeps the still pictures in assets/world/ (see themes.css), drawn from this same scene.
  *
+ * The vault door has its own mesh and a hinge. assets/vault-clock.js opens it for a few minutes from the home page.
+ * The end time is kept in this browser tab, so the door is still open on the next page, and shuts there when the
+ * time is up.
+ *
  * Which place a page shows comes from the CSS variable --w, set per page by scripts/set-page-themes.py. */
 (function () {
   "use strict";
@@ -20,11 +24,12 @@
   if (window.rtWorld) return;
 
   /* ---- places: where the camera stands (e), where it looks (t), lens (f), and how far the view is
-          pushed sideways and down on a wide screen (s) and on a phone (p) ------------------------------ */
+          pushed sideways and down on a wide screen (s) and on a phone (p). q and h: stand here, and this high, at a stop on a phone */
   var PLACES = {
     home:    { e: [27, 15, 33],  t: [0, 4.2, 0],    f: 34, s: [.30, -.04], p: [0, -.34] },
     gate:    { e: [6.5, 2.7, 35], t: [-.4, 3.1, 22], f: 40, s: [.24, -.06], p: [0, -.30] },
     vault:   { e: [2.6, 3.9, 17.5], t: [-.2, 4.7, 0], f: 40, s: [.26, -.04], p: [0, -.30] },
+    door:    { e: [1.75, 3.5, 13.2], t: [-.75, 3.45, 3.3], f: 40, s: [.27, -.02], p: [0, -.30], q: [1.2, 3.7, 19.8], h: .58 },
     ring:    { e: [-21, 8.5, 24], t: [0, 9.2, 0],   f: 42, s: [.20, -.06], p: [0, -.26] },
     machine: { e: [-22, 6.2, 11], t: [-13, 1.9, -1.5], f: 40, s: [.20, -.08], p: [0, -.30] },
     human:   { e: [21.0, 3.7, 8.2], t: [16.4, 2.9, 0], f: 45, s: [.26, -.10], p: [0, -.30] },
@@ -211,19 +216,34 @@
     M.prism(0, 6.35, 0, 2.62, 2.44, 2.3, 8, .3927, WHITE, 5, 0, 9); M.prism(0, 8.65, 0, 2.52, 2.52, .09, 8, .3927, AMBER, 3, 1, 0);
     M.prism(0, 8.74, 0, 1.75, 1.62, 1.5, 8, .3927, WHITE, 5, 0, 9); M.prism(0, 10.24, 0, 1.70, 1.70, .08, 8, .3927, AMBER, 3, 1, 0); M.prism(0, 10.32, 0, .20, .05, 3.4, 8, 0, STONE, 0);
     for (i = 0; i < 8; i++) { a = i / 8 * 6.28318 + .3927; M.box(Math.sin(a) * 3.36, .65, Math.cos(a) * 3.36, .16, 6.5, .9, a, STONE, 0); M.box(Math.sin(a) * 3.80, 1.0, Math.cos(a) * 3.80, .05, 5.6, .05, a, AMBER, 3, .8, 0); }
-    // the round vault door on the front, and a smaller copy on the right side
+    // the frame of the round vault door on the front, and the lit store room behind it
     var dz = 3.30;
-    M.ring(0, 3.3, dz, 2.05, .42, .55, 48, true, STONE, 0, 0); M.ring(0, 3.3, dz + .3, 1.72, .10, .08, 48, true, AMBER, 3, 1);
-    M.ring(0, 3.3, dz + .02, .86, 1.72, .34, 48, true, WHITE, 0, 0);
-    M.ring(0, 3.3, dz + .34, .80, .16, .16, 36, true, DARK, 0, 0); M.ring(0, 3.3, dz + .28, .13, .26, .34, 24, true, AMBER, 3, 1);
-    for (i = 0; i < 5; i++) { a = i / 5 * 6.28318 + .3; for (k = 1; k < 6; k++) { var q = .17 * k; M.ring(Math.cos(a) * q, 3.3 + Math.sin(a) * q, dz + .34, .04, .09, .12, 6, true, DARK, 0, 0); } }
-    for (i = 0; i < 12; i++) { a = i / 12 * 6.28318; M.ring(Math.cos(a) * 1.42, 3.3 + Math.sin(a) * 1.42, dz + .2, .05, .1, .14, 8, true, DARK, 0, 0); }
+    M.ring(0, 3.3, dz, 2.05, .42, .55, 48, true, STONE, 0, 0); M.ring(0, 3.3, dz + .3, 1.77, .10, .08, 48, true, AMBER, 3, 1);
+    M.ring(0, 3.3, dz - .10, .94, 1.88, .02, 48, true, AMBER, 3, .55);
+    for (i = -1; i < 2; i++) {
+      M.box(0, 3.22 + i * .82, dz - .02, i ? 2.7 : 3.4, .09, .14, 0, STONE, 0);
+      for (k = -2; k < 3; k++) if (!i || Math.abs(k) < 2) M.box(k * .58, 3.31 + i * .82, dz - .01, .30, .36, .10, 0, (k + i) % 2 ? WHITE : STONE, 0);
+    }
 
     // a person in the loop: the crossing on the east road where someone has to say yes
     M.box(16.6, 0, 2.05, 1.1, 3.0, .8, 0, WHITE, 5, 0, 4); M.box(16.6, 0, -2.05, 1.1, 3.0, .8, 0, WHITE, 5, 0, 4);
     M.box(16.6, 3.0, 0, 1.3, .5, 5.3, 0, WHITE, 0); M.box(16.6, 2.92, 0, 1.36, .09, 5.34, 0, CYAN, 3, 1, 0);
     M.prism(16.6, 3.5, 0, 1.0, .9, .18, 24, 0, STONE, 0);
     [[.56, .56, 0, .34], [.56, .50, .34, .16], [.50, .36, .50, .14], [.36, .14, .64, .09]].forEach(function (q) { M.prism(16.6, 3.68 + q[2], 0, q[0], q[1], q[3], 28, 0, AMBER, 3, .75, 0); }); M.ball(16.6, 4.84, 0, .34, 14, AMBER, 3, .75);
+    return M.done();
+  }
+  // the vault door hangs on a hinge on its left. The handle turns before the door swings.
+  var DZ = 3.30, HINGE = -1.80;
+  function leaf() {
+    var M = new Model(), i, a;
+    M.ring(0, 3.3, DZ + .02, .86, 1.72, .34, 48, true, WHITE, 0, 0); M.ring(0, 3.3, DZ - .17, 1.30, .10, .04, 48, true, AMBER, 3, .8);
+    for (i = 0; i < 12; i++) { a = i / 12 * 6.28318; M.ring(Math.cos(a) * 1.42, 3.3 + Math.sin(a) * 1.42, DZ + .2, .05, .1, .14, 8, true, DARK, 0, 0); }
+    return M.done();
+  }
+  function handle() {      // drawn round its own centre
+    var M = new Model(), i, k, a;
+    M.ring(0, 0, .34, .80, .16, .16, 36, true, DARK, 0, 0); M.ring(0, 0, .28, .13, .26, .34, 24, true, AMBER, 3, 1);
+    for (i = 0; i < 5; i++) { a = i / 5 * 6.28318 + .3; for (k = 1; k < 6; k++) { var q = .17 * k; M.ring(Math.cos(a) * q, Math.sin(a) * q, .34, .04, .09, .12, 6, true, DARK, 0, 0); } }
     return M.done();
   }
   // governance: the ring of record above the city. It turns slowly, so it is its own mesh.
@@ -326,7 +346,7 @@
       sizes.forEach(function (s, i) { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, s, gl.FLOAT, false, st * 4, off * 4); off += s; });
       return { a: a, b: b, n: data.length / st };
     }
-    var town = mesh(city(light), [3, 3, 3, 3]), ring = mesh(halo(), [3, 3, 3, 3]), empty = gl.createVertexArray();
+    var town = mesh(city(light), [3, 3, 3, 3]), ring = mesh(halo(), [3, 3, 3, 3]), door = mesh(leaf(), [3, 3, 3, 3]), wheel = mesh(handle(), [3, 3, 3, 3]), open = 0, no = 0, empty = gl.createVertexArray();
 
     // sheets
     var B = [];
@@ -346,6 +366,7 @@
     // travellers: each picks a gate, comes in, circles, visits a district or the vault, and leaves
     var NT = light ? 90 : 190, R = rng(5), W = [], TAIL = light ? 5 : 8, LAMPS = [], buf, dyn;
     for (i = 0; i < 4; i++) { a = i * 1.5708; LAMPS.push([Math.sin(a) * (WALL + .8), 4.4, Math.cos(a) * (WALL + .8), 5.5, BLUE, .34], [Math.sin(a) * (WALL + .8), .4, Math.cos(a) * (WALL + .8), 5, BLUE, .22]); }
+    var DOORLAMP = LAMPS.length + 1;
     LAMPS.push([0, 6.3, 3.4, 7, AMBER, .22], [0, 3.3, 3.8, 6, AMBER, .30], [0, 13.6, 0, 2.2, AMBER, .9], [0, .8, 4.8, 6, AMBER, .16], [16.6, 4.4, 0, 3.4, AMBER, .5], [16.6, 2.6, 0, 4.4, CYAN, .3]);
     buf = new Float32Array((NT * TAIL + LAMPS.length) * 8); dyn = mesh(buf, [4, 4], gl.DYNAMIC_DRAW);
     for (i = 0; i < NT; i++) W.push({ g: Math.floor(R() * 4), g2: Math.floor(R() * 4), o: R(), v: .016 + R() * .018, k: R() < .4 ? 0 : R() < .55 ? 1 : 2, bad: i % 9 === 4, vault: i % 11 === 2, lane: (R() < .5 ? -1 : 1) * (.32 + R() * .42), dir: R() < .5 ? 1 : -1 });
@@ -379,7 +400,7 @@
           buf[j++] = p[0]; buf[j++] = .26; buf[j++] = p[2]; buf[j++] = (dark ? 1.05 : .62) * (1 - t / TAIL * .6); buf[j++] = cc[0]; buf[j++] = cc[1]; buf[j++] = cc[2]; buf[j++] = fade;
         }
       }
-      LAMPS.forEach(function (l) { buf[j++] = l[0]; buf[j++] = l[1]; buf[j++] = l[2]; buf[j++] = l[3]; buf[j++] = l[4][0]; buf[j++] = l[4][1]; buf[j++] = l[4][2]; buf[j++] = dark ? -l[5] : 0; });
+      LAMPS.forEach(function (l, n) { var d = n === DOORLAMP, c = d && no ? mix3(l[4], RED, no) : l[4]; buf[j++] = l[0]; buf[j++] = l[1]; buf[j++] = l[2]; buf[j++] = l[3] * (d ? 1 + open * .55 + no * .4 : 1); buf[j++] = c[0]; buf[j++] = c[1]; buf[j++] = c[2]; buf[j++] = dark ? -l[5] * (d ? 1 + open * 1.5 + no * 2 : 1) : d ? -.5 * no - .25 * open : 0; });
       gl.bindBuffer(gl.ARRAY_BUFFER, dyn.b); gl.bufferSubData(gl.ARRAY_BUFFER, 0, buf);
     }
 
@@ -392,6 +413,10 @@
 
     var ID = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]), FLIP = new Float32Array([1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]), md, LP;
     function haloAt(T) { var a = T * .035, c = Math.cos(a), s = Math.sin(a), tl = .085, ct = Math.cos(tl), sn = Math.sin(tl); return new Float32Array([c, s * sn, -s * ct, 0, 0, ct, sn, 0, s, -c * sn, c * ct, 0, 0, 12.0, 0, 1]); }
+    function ease01(k) { k = Math.max(0, Math.min(1, k)); return k * k * (3 - 2 * k); }
+    function doorAt() { var a = -1.85 * ease01((open - .28) / .72), c = Math.cos(a), s = Math.sin(a); return new Float32Array([c, 0, -s, 0, 0, 1, 0, 0, s, 0, c, 0, HINGE - c * HINGE - s * DZ, 0, DZ + s * HINGE - c * DZ, 1]); }
+    function wheelAt(D) { var a = -4.2 * ease01(open / .4), c = Math.cos(a), s = Math.sin(a); return mul(D, new Float32Array([c, s, 0, 0, -s, c, 0, 0, 0, 0, 1, 0, 0, 3.3, DZ, 1])); }
+    function part(u, X, m) { gl.uniformMatrix4fv(u.MM, false, X); gl.bindVertexArray(m.a); gl.drawArrays(gl.TRIANGLES, 0, m.n); }
     function setMood(m) {
       md = m; var c = [m.L[0] * 60, m.L[1] * 60, m.L[2] * 60]; LP = mul(ortho(33, 10, 120), look(c, [0, 2, 0]));
       gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.viewport(0, 0, SH, SH); gl.clear(gl.DEPTH_BUFFER_BIT); gl.enable(gl.DEPTH_TEST); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1.6, 3);
@@ -412,22 +437,22 @@
       gl.useProgram(main.p); var u = main.u;
       gl.uniformMatrix4fv(u.VP, false, VP); gl.uniformMatrix4fv(u.LP, false, LP); gl.uniformMatrix4fv(u.MM, false, ID); gl.uniform3fv(u.E, cam.e); gl.uniform3fv(u.L, md.L); gl.uniform3fv(u.sunC, md.sun); gl.uniform3fv(u.skyC, md.sky); gl.uniform3fv(u.gndC, md.gnd); gl.uniform3fv(u.fogC, md.fog);
       gl.uniform1f(u.night, md.night); gl.uniform1f(u.T, T); gl.uniform1f(u.fogD, md.fd * (cam.fog || 1)); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, st); gl.uniform1i(u.SM, 0);
-      var HM = haloAt(T);
+      var HM = haloAt(T), DM = doorAt(), WM = wheelAt(DM);
       gl.uniform1f(u.gloss, light ? 0 : 1); gl.uniform4f(u.B, cam.b ? cam.b[0] : 0, cam.b ? cam.b[1] : 0, cam.b ? cam.b[2] : 0, W0);
       if (!light) {                                                              // the city again, upside down, under a glossy ground
         gl.uniformMatrix4fv(u.MM, false, FLIP); gl.bindVertexArray(town.a); gl.drawArrays(gl.TRIANGLES, 6, town.n - 6);
-        gl.uniformMatrix4fv(u.MM, false, mul(FLIP, HM)); gl.bindVertexArray(ring.a); gl.drawArrays(gl.TRIANGLES, 0, ring.n);
+        part(u, mul(FLIP, HM), ring); part(u, mul(FLIP, DM), door); part(u, mul(FLIP, WM), wheel);
         gl.uniformMatrix4fv(u.MM, false, ID); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       }
       gl.bindVertexArray(town.a); gl.drawArrays(gl.TRIANGLES, 0, 6); gl.disable(gl.BLEND); gl.drawArrays(gl.TRIANGLES, 6, town.n - 6);
-      gl.uniformMatrix4fv(u.MM, false, HM); gl.bindVertexArray(ring.a); gl.drawArrays(gl.TRIANGLES, 0, ring.n);
+      part(u, HM, ring); part(u, DM, door); part(u, WM, wheel);
       gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, dark ? gl.ONE : gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
       gl.useProgram(sheet.p); gl.uniformMatrix4fv(sheet.u.VP, false, VP); gl.uniform1f(sheet.u.night, md.night); gl.uniform1f(sheet.u.T, T); gl.bindVertexArray(sheets.a); gl.drawArrays(gl.TRIANGLES, 0, sheets.n);
       travel(T, dark);
       gl.useProgram(pts.p); gl.uniformMatrix4fv(pts.u.VP, false, VP); gl.uniform1f(pts.u.night, md.night); gl.uniform4f(pts.u.B, cam.b ? cam.b[0] : 0, cam.b ? cam.b[1] : 0, cam.b ? cam.b[2] : 0, W0); gl.uniform1f(pts.u.sz, H0 / Math.tan(cam.f * Math.PI / 360) * .62); gl.bindVertexArray(dyn.a); gl.drawArrays(gl.POINTS, 0, NT * TAIL + LAMPS.length);
       gl.depthMask(true); gl.disable(gl.BLEND);
     }
-    return { gl: gl, draw: draw, mood: setMood };
+    return { gl: gl, draw: draw, mood: setMood, door: function (k, r) { open = k; no = r || 0; } };
   }
   window.rtWorld = { World: World, PLACES: PLACES, mood: mood };
   if (!root.hasAttribute("data-w")) return;
@@ -449,6 +474,21 @@
   function isNight() { return root.getAttribute("data-theme") !== "light"; }
   function hour() { var d = new Date(); return d.getHours() + d.getMinutes() / 60; }
 
+  // the vault: open until the end time this tab remembers
+  function vaultEnd() { return parseFloat(root.getAttribute("data-vault") || store("rt-vault")) || 0; }
+  var doorK = Date.now() < vaultEnd() ? 1 : 0, noAt = 0, shut = 0;
+  function door(dt) {                                                                    // true while the door or the red light is moving
+    var goalK = Date.now() < vaultEnd() ? 1 : 0, was = doorK, r = Math.max(0, 1 - (performance.now() - noAt) / 1500);
+    if (calm()) { doorK = goalK; r = 0; } else doorK = goalK > doorK ? Math.min(1, doorK + dt / 2.1) : Math.max(0, doorK - dt / 1.5);
+    world.door(doorK, noAt ? r : 0);
+    return doorK !== goalK || doorK !== was || noAt && r > 0;
+  }
+  function vaultChanged() {
+    clearTimeout(shut); var left = vaultEnd() - Date.now(); if (left > 0) shut = setTimeout(vaultChanged, left + 60);
+    var n = parseFloat(root.getAttribute("data-vault-no")) || 0; if (n && Date.now() - n < 400) noAt = performance.now();
+    wake();
+  }
+
   var scale = 1, soft = 1, W = 0, H = 0, tall = false, T = parseFloat(store("rt-t")) || 40, stops = [];
   // The picture takes the size of the canvas on the page, not of the window. On a phone the canvas also covers the
   // part behind the browser's toolbar, so the city keeps its shape and does not jump when the toolbar slides away.
@@ -457,7 +497,7 @@
     var d = Math.min(window.devicePixelRatio || 1, weak ? 1.25 : 1.5), cap = weak ? 9e5 : 1.9e6; d = Math.min(d, Math.sqrt(cap / (W * H))) * scale * soft;
     var w = Math.max(2, Math.round(W * d)), h = Math.max(2, Math.round(H * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
   }
-  function pose(name, stop) { var p = PLACES[name] || PLACES.home, s = tall ? (stop ? [0, name === "home" ? -.50 : .34] : p.p) : p.s; return { e: p.e, t: p.t, f: tall ? Math.min(62, p.f * 1.42) : p.f, x: s[0] * (W > 1100 || tall ? 1 : .7), y: s[1] }; }
+  function pose(name, stop) { var p = PLACES[name] || PLACES.home, s = tall ? (stop ? [0, name === "home" ? -.50 : p.h || .34] : p.p) : p.s; return { e: tall && p.q || p.e, t: p.t, f: tall ? Math.min(62, p.f * 1.42) : p.f, x: s[0] * (W > 1100 || tall ? 1 : .7), y: s[1] }; }
   function blend(a, b, k) { return { e: mix3(a.e, b.e, k), t: mix3(a.t, b.t, k), f: mix(a.f, b.f, k), x: mix(a.x, b.x, k), y: mix(a.y, b.y, k) }; }
   // between two stops the camera climbs over the roofs, it does not cut through the houses
   function over(a, b, k) { var c = blend(a, b, k), up = 2 + Math.hypot(a.e[0] - b.e[0], a.e[2] - b.e[2]) * .17; c.e[1] += Math.sin(k * Math.PI) * up; return c; }
@@ -509,9 +549,10 @@
     if (turn) { turn.k = Math.min(1, turn.k + dt / 1.1); var m = lerpMood(turn.a, turn.b, ease(turn.k)); if (!turn.s && turn.k > .5) turn.s = 1; world.mood(light = m); if (turn.k === 1) { turn = null; setLight(); } }
     var cl = parseFloat(root.style.getPropertyValue("--cl")), cr = parseFloat(root.style.getPropertyValue("--cr"));
     view.b = cr > cl ? [cl / W, cr / W, stops.length ? Math.max(0, 1 - window.pageYOffset / (window.innerHeight * .6)) * (tall ? .3 : 1) : 1] : null;
+    var moving = door(dt);
     world.draw(view, T);
     if (!shown) { shown = true; root.classList.add("w3-on"); root.classList.remove("w3-fly"); }
-    if (calm() ? !near(cam, wanted()) || turn : now - awake < 20000 || flight || turn) raf = requestAnimationFrame(frame);
+    if (calm() ? !near(cam, wanted()) || turn : now - awake < 20000 || flight || turn || moving) raf = requestAnimationFrame(frame);
   }
   function judge() {                                                                     // too slow: draw fewer pixels, then stop moving
     var s = times.slice().sort(function (a, b) { return a - b; }), mid = s[22]; times = [];
@@ -520,7 +561,8 @@
   }
   function wake() { awake = performance.now(); if (!raf && !document.hidden) { last = awake - 16; raf = requestAnimationFrame(frame); } }
 
-  setLight(); wake();
+  setLight(); wake(); if (vaultEnd()) vaultChanged();
+  document.addEventListener("rt-vault", vaultChanged);
   window.addEventListener("scroll", wake, { passive: true });
   window.addEventListener("resize", function () { size(); measure(); wake(); });
   window.addEventListener("load", function () { measure(); wake(); });
