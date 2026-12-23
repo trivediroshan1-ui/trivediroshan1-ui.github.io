@@ -28,8 +28,8 @@ html[data-theme="light"] .lc{--lc-hr:#8a5208;--lc-bu:#a04a0c;--lc-iga:#0b7a5b;--
 .lc-cases a:hover{text-decoration:underline}
 /* with script, only the current step is open; the rest show their title and who. "Show all" opens everything. */
 .lc[data-js="1"]:not([data-all="1"]) .lc-step:not(.cur){padding-top:9px;padding-bottom:9px;cursor:pointer}
-.lc[data-js="1"]:not([data-all="1"]) .lc-step:not(.cur)>:not(h4){display:none}
-.lc[data-js="1"]:not([data-all="1"]) .lc-step:not(.cur) h4{font-size:14px;font-weight:600}
+.lc[data-js="1"]:not([data-all="1"]) .lc-step:not(.cur)>:not(h3):not(h4){display:none}
+.lc[data-js="1"]:not([data-all="1"]) .lc-step:not(.cur) :is(h3,h4){font-size:14px;font-weight:600}
 /* while it plays, the current step stands out and the rest fade back */
 .lc[data-play="1"] .lc-step{opacity:.42}
 .lc[data-play="1"] .lc-step.done{opacity:.7}

@@ -283,7 +283,7 @@ window.SITE_QA = [
     url: "/",
     keywords: ["case studies", "case study", "portfolio", "projects", "work examples", "list of case studies", "what's on this site", "whats on this site", "what is on the website", "sections"],
     answer:
-      "The site has 22 privacy-safe case studies (employer names, client details and internal metrics are left out of all of them): Credential Management Platform Strategy, PAM Modernization & Zero Standing Privilege, How I Run a Privileged Access Program, Privileged Access Migration Planning, PAM/NHI & Cloud Platform Evaluation, IAM Audit & Control-Mapping Framework, AI as a Security Product Co-worker, Non-Human Identity at Scale, Just-in-Time & Just-Enough-Access Elevation, Break-Glass Emergency Access, Secrets Sprawl & Consolidation, Third-Party & Vendor Privileged Access Governance, Access Recertification & IGA Automation, Passwordless Authentication Rollout, Cloud Entitlement Management (CIEM) at Scale, Agentic AI Identity Governance, the AI Processing Tax research piece, One Key, Every Agent (AI agent credential sharing), the Shadow AI Discovery Gap research piece, and Credential Tiering & the PAM Market (the Tier 0-3 model and where PAM tools fit). There's also the independent Secure India Exams project and a security blog.",
+      "The site has 22 case studies (employer names, client details and internal metrics are left out of all of them): Credential Management Platform Strategy, PAM Modernization & Zero Standing Privilege, How I Run a Privileged Access Program, Privileged Access Migration Planning, PAM/NHI & Cloud Platform Evaluation, IAM Audit & Control-Mapping Framework, AI as a Security Product Co-worker, Non-Human Identity at Scale, Just-in-Time & Just-Enough-Access Elevation, Break-Glass Emergency Access, Secrets Sprawl & Consolidation, Third-Party & Vendor Privileged Access Governance, Access Recertification & IGA Automation, Passwordless Authentication Rollout, Cloud Entitlement Management (CIEM) at Scale, Agentic AI Identity Governance, the AI Processing Tax research piece, One Key, Every Agent (AI agent credential sharing), the Shadow AI Discovery Gap research piece, and Credential Tiering & the PAM Market (the Tier 0-3 model and where PAM tools fit). There's also the independent Secure India Exams project and a security blog.",
   },
   {
     id: "credential-platform",
@@ -595,7 +595,7 @@ window.SITE_QA = [
     url: "/talk/",
     keywords: ["cover letter", "looking for", "job", "open to work", "hiring", "hire", "recruiter", "job change", "open to new roles", "looking for a role", "available for hire"],
     answer:
-      "Roshan is not looking for a new job and is not hiring. He is open to talks and advisory work on privileged access, credentials and AI agent identity. The best way to reach him is a message on LinkedIn (/talk/ has the details).",
+      "For work, talks or advisory questions on privileged access, credentials and AI agent identity, message Roshan on LinkedIn (/talk/ has the details). His background and experience are on /background/.",
   },
   {
     id: "speaking",
@@ -635,7 +635,7 @@ window.SITE_QA = [
     url: "/",
     keywords: ["what is this site", "what is this website", "purpose of site", "site about"],
     answer:
-      "This is the personal site of Roshan Trivedi, on identity and security. It covers his bio, expertise, career experience, a portfolio of privacy-safe PAM/IAM/NHI case studies and independent AI-security research, an interactive MCP Human Approval Gateway lab, his independent Secure India Exams zero-trust proposal, a security-writing blog, and his resume/contact details. Most pages are plain HTML/CSS with no framework, hosted on GitHub Pages at roshantrivedi.co.in.",
+      "This is the personal site of Roshan Trivedi, on identity and security. It covers his bio, expertise, career experience, a portfolio of PAM, IAM and NHI case studies and independent AI-security research, an interactive MCP Human Approval Gateway lab, his independent Secure India Exams zero-trust proposal, a security-writing blog, and his resume/contact details. Most pages are plain HTML/CSS with no framework, hosted on GitHub Pages at roshantrivedi.co.in.",
   },
   {
     id: "platforms-disclaimer",

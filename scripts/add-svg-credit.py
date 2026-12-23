@@ -24,7 +24,7 @@ def fmt(x):
 
 def credit(svg_open, body):
     m = re.search(r'viewBox="([\d.\s-]+)"', svg_open)
-    if not m or 'aria-hidden="true"' in svg_open or "svg-credit" in body:
+    if not m or 'aria-hidden="true"' in svg_open or 'data-credit="no"' in svg_open or "svg-credit" in body:
         return None
     x, y, w, h = (float(v) for v in m.group(1).split())
     if w < 300 or h < 200:

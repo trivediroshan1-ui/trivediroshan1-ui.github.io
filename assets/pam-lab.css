@@ -180,3 +180,25 @@ main#main.pamx{max-width:none;width:100%;margin:0;padding:0;border:0;border-radi
 .pamx .cell small,.pamx .ctrls li.n::after{font-size:12px}
 .pamx #srcs li{margin:2px 0}.pamx #srcs a{display:inline-block;padding:5px 0;min-height:24px}
 .pamx .cell s{color:var(--ink);font-weight:700}
+/* The map has depth: every station is a slab, Tier 0 is a raised platform, and the station a request is at lifts */
+.pamx #arch .nd3{--e:var(--mute);transition:transform .3s}
+.pamx #arch .nd3.up{transform:translate(-3px,-7px)}
+.pamx #arch .sl{stroke:none;transition:fill .25s}
+.pamx #arch .sl.s{fill:color-mix(in srgb,var(--e) 52%,var(--bg))}
+.pamx #arch .sl.u{fill:color-mix(in srgb,var(--e) 30%,var(--bg))}
+.pamx #arch .plat{--e:var(--red)}
+.pamx #arch .plat .pf{fill:color-mix(in srgb,var(--red) 13%,var(--soft))}
+.pamx #arch .rail{--e:var(--mute)}
+.pamx #arch .rail .rf{fill:color-mix(in srgb,var(--mute) 16%,var(--soft))}
+/* Workflow player: one slab per step, read left to right, joined by a rail */
+.pamx .steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:30px 26px;padding:16px 8px 14px 6px;overflow-x:clip}
+.pamx .steps li{display:block;padding:0}
+.pamx .steps li::before,.pamx .steps li:first-child::before,.pamx .steps li:last-child::before{left:calc(100% + 5px);top:44px;bottom:auto;width:21px;height:4px;background:var(--line);transition:background .3s}
+.pamx .steps li:last-child::before{display:none}
+.pamx .steps li.done::before{background:var(--c)}
+.pamx .steps li>div{--e:var(--mute);height:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:12px;padding:26px 14px 14px;background:var(--bg);transition:transform .3s,border-color .3s}
+.pamx .steps li.on>div,.pamx .steps li.done>div{--e:var(--c);border-color:var(--c)}
+.pamx .steps li.on>div{transform:translate(-3px,-7px)}
+.pamx .steps .dot{position:absolute;left:-6px;top:-14px;width:34px;height:34px;border-width:3px;font-size:14px;z-index:1;transition:transform .3s}
+.pamx .steps li.on .dot{transform:translate(-3px,-7px)}
+@media(max-width:480px){.pamx .steps li::before,.pamx .steps li:first-child::before{left:30px;top:auto;bottom:-22px;width:4px;height:14px}}

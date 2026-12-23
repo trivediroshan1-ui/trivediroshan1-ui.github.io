@@ -1,4 +1,4 @@
-/* Privacy-safe event counts for roshantrivedi.co.in.
+/* Event counts with no personal data for roshantrivedi.co.in.
  *
  * Counts a few named actions so I can see which labs, books and downloads
  * people actually use. No cookies, no IDs, nothing stored in the browser,

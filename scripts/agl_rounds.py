@@ -108,14 +108,14 @@ def render_page(n, block):
     head = re.sub(r'<meta property="og:description" content="[^"]*" />', lambda m: f'<meta property="og:description" content="{E(line, quote=True)}" />', head)
     head = re.sub(r'<meta property="og:url" content="[^"]*" />', f'<meta property="og:url" content="{url}" />', head)
     if "agl-lifecycle.css" not in head:
-        head = head.replace("</head>", '    <link rel="stylesheet" href="/assets/agl-lifecycle.css?v=20261111a">\n  </head>', 1)
+        head = head.replace("</head>", '    <link rel="stylesheet" href="/assets/agl-lifecycle.css?v=20261223a">\n  </head>', 1)
     after = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">' + (
         '{"@context":"https://schema.org","@type":"TechArticle","headline":%s,"dateModified":"2026-11-14",'
         '"author":{"@type":"Person","name":"Roshan Trivedi","url":"https://roshantrivedi.co.in/"},"url":"%s",'
         '"isPartOf":{"@type":"WebPage","url":"%s/ai-governance-lab/"},"license":"https://creativecommons.org/licenses/by/4.0/"}'
         % (__import__("json").dumps(ttl), url, BASE)) + "</script>", after, count=1, flags=re.S)
     if "agl-lifecycle.js" not in after:
-        after = after.replace('<script defer src="/assets/chatbot-widget.js', '<script defer src="/assets/agl-lifecycle.js?v=20261025a"></script>\n  <script defer src="/assets/chatbot-widget.js', 1)
+        after = after.replace('<script defer src="/assets/chatbot-widget.js', '<script defer src="/assets/agl-lifecycle.js?v=20261223a"></script>\n  <script defer src="/assets/chatbot-widget.js', 1)
     hero = (f'<header class="hero mcp-hero">\n        <p class="eyebrow">AI governance lab</p>\n        <h1>Round {n} of the AI governance lab</h1>\n'
             f'        <p class="dek">{E(line)}</p><p class="lastrev">Last reviewed {REVIEWED}</p>\n'
             f'        <div class="mcp-ribbon" aria-hidden="true"></div>\n      </header>\n'

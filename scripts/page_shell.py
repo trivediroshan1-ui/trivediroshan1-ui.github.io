@@ -8,14 +8,14 @@ import html, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://roshantrivedi.co.in"
 REVIEWED = "16 Nov 2026"  # bump when the generated pages are re-checked
-FOOT_MARK = "Privacy-safe portfolio</span>"
+FOOT_MARK = "No employer or client data</span>"
 
 
 def add_reviewed(page, date=REVIEWED):
     """Put "Last reviewed <date>" in the footer line, once. Pages that already show a date are left alone."""
     if re.search(r"Last (reviewed|updated)|and not updated since", page) or FOOT_MARK not in page:
         return page
-    return page.replace(FOOT_MARK, f'Privacy-safe portfolio &middot; <span class="reviewed">Last reviewed {date}</span></span>', 1)
+    return page.replace(FOOT_MARK, f'No employer or client data &middot; <span class="reviewed">Last reviewed {date}</span></span>', 1)
 
 
 def shell(url, title, desc, body, crumbs, nav_current=None, head_extra="", foot_extra="", og_image=None, brand=True):

@@ -20,8 +20,8 @@
 <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-agentic-ai-identity-governance.png" />
 <title>Agentic AI Identity Governance · Roshan Trivedi</title>
 
-    <!-- css-bundle: these stylesheets are served joined as b-91b0f4efbc.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
+    <!-- css-bundle: these stylesheets are served joined as b-d25c8e96f4.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
@@ -31,13 +31,14 @@
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
 <link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261114e">
+<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/vid-text.css?v=20261115a">
+<link rel="stylesheet" href="/assets/depth.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-91b0f4efbc.css">
+    <link rel="stylesheet" href="/assets/b-d25c8e96f4.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -72,7 +73,7 @@
     </script>
     <script src="/assets/theme.js?v=20261116a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261129c" defer></script>
+    <script src="/assets/nav.js?v=20261223a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "Agentic AI Identity Governance", "item": "https://roshantrivedi.co.in/case-studies/agentic-ai-identity-governance/"}]}]}</script>
     <script type="application/ld+json" id="ld-video">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "The MCP human approval gateway explained in 55 seconds, with captions", "description": "The MCP human approval gateway explained in 55 seconds, with captions", "thumbnailUrl": "https://roshantrivedi.co.in/assets/mcp-workflow-poster.webp", "uploadDate": "2026-10-02", "duration": "PT55S", "contentUrl": "https://roshantrivedi.co.in/assets/mcp-workflow.mp4", "embedUrl": "https://roshantrivedi.co.in/case-studies/agentic-ai-identity-governance/", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Roshan Trivedi", "url": "https://roshantrivedi.co.in/about/"}}]}</script>
   </head>
@@ -137,12 +138,12 @@
         <figure class="diagram-card" style="--c:#4de2ff;margin-top:14px">
           <button type="button" class="anim-toggle" aria-pressed="false">Pause animation</button>
           <svg class="d-wide" viewBox="0 0 960 526" role="img" aria-labelledby="g1t g1d"><title id="g1t">Agent identity governance architecture</title><desc id="g1d">An AI agent with its own identity and a named owner asks to act. A policy decision point checks the agent, task, tool and risk. High-risk actions go to a human for approval and come back approved or denied. If allowed, the credential broker issues a short-lived token to the agent. The agent calls the MCP server with the token. The MCP server checks audience and scope and acts on target systems with its own credential. Every step writes to an audit log kept outside the agent's reach.</desc><defs><marker id="agm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c)"/></marker></defs>
-            <g class="node" style="--i:0"><rect x="20" y="150" width="160" height="80" rx="12"/><text class="ttl" x="100" y="183" text-anchor="middle">AI agent</text><text class="sub" x="100" y="201" text-anchor="middle">own identity,</text><text class="sub" x="100" y="217" text-anchor="middle">named owner</text></g>
-            <g class="node" style="--i:0.4"><rect x="270" y="150" width="210" height="80" rx="12"/><text class="ttl" x="375" y="183" text-anchor="middle">Policy decision</text><text class="sub" x="375" y="203" text-anchor="middle">agent, task, tool, risk</text></g>
-            <g class="node" style="--i:0.9"><rect x="270" y="20" width="210" height="70" rx="12"/><text class="ttl" x="375" y="50" text-anchor="middle">Human approval</text><text class="sub" x="375" y="68" text-anchor="middle">owner or approver</text></g>
-            <g class="node" style="--i:1.7"><rect x="270" y="290" width="210" height="80" rx="12"/><text class="ttl" x="375" y="323" text-anchor="middle">Credential broker</text><text class="sub" x="375" y="341" text-anchor="middle">short-lived tokens,</text><text class="sub" x="375" y="357" text-anchor="middle">can revoke them</text></g>
-            <g class="node" style="--i:3"><rect x="560" y="290" width="160" height="80" rx="12"/><text class="ttl" x="640" y="323" text-anchor="middle">MCP server</text><text class="sub" x="640" y="341" text-anchor="middle">checks audience</text><text class="sub" x="640" y="357" text-anchor="middle">and scope</text></g>
-            <g class="node" style="--i:3.8"><rect x="800" y="120" width="140" height="250" rx="12"/><text class="sub" x="870" y="146" text-anchor="middle" style="letter-spacing:.1em">TARGET SYSTEMS</text><text class="ttl" x="814" y="188">Ticketing</text><text class="sub" x="814" y="205">own checks</text><text class="ttl" x="814" y="248">Databases</text><text class="sub" x="814" y="265">own grants</text><text class="ttl" x="814" y="308">Cloud APIs</text><text class="sub" x="814" y="325">own policies</text></g>
+            <g class="node" style="--i:0"><path class="dp u" d="M176.5 226.5L181.5 235.5A12 12 0 0 1 173 239H37A12 12 0 0 1 26.5 232.8L21.5 223.8L32 218L168 218Z"/><path class="dp s" d="M178.5 156.2L183.5 165.2A12 12 0 0 1 185 171V227A12 12 0 0 1 181.5 235.5L176.5 226.5L168 218Z"/><rect x="20" y="150" width="160" height="80" rx="12"/><text class="ttl" x="100" y="183" text-anchor="middle">AI agent</text><text class="sub" x="100" y="201" text-anchor="middle">own identity,</text><text class="sub" x="100" y="217" text-anchor="middle">named owner</text></g>
+            <g class="node" style="--i:0.4"><path class="dp u" d="M476.5 226.5L481.5 235.5A12 12 0 0 1 473 239H287A12 12 0 0 1 276.5 232.8L271.5 223.8L282 218L468 218Z"/><path class="dp s" d="M478.5 156.2L483.5 165.2A12 12 0 0 1 485 171V227A12 12 0 0 1 481.5 235.5L476.5 226.5L468 218Z"/><rect x="270" y="150" width="210" height="80" rx="12"/><text class="ttl" x="375" y="183" text-anchor="middle">Policy decision</text><text class="sub" x="375" y="203" text-anchor="middle">agent, task, tool, risk</text></g>
+            <g class="node" style="--i:0.9"><path class="dp u" d="M476.5 86.5L481.5 95.5A12 12 0 0 1 473 99H287A12 12 0 0 1 276.5 92.8L271.5 83.8L282 78L468 78Z"/><path class="dp s" d="M478.5 26.2L483.5 35.2A12 12 0 0 1 485 41V87A12 12 0 0 1 481.5 95.5L476.5 86.5L468 78Z"/><rect x="270" y="20" width="210" height="70" rx="12"/><text class="ttl" x="375" y="50" text-anchor="middle">Human approval</text><text class="sub" x="375" y="68" text-anchor="middle">owner or approver</text></g>
+            <g class="node" style="--i:1.7"><path class="dp u" d="M476.5 366.5L481.5 375.5A12 12 0 0 1 473 379H287A12 12 0 0 1 276.5 372.8L271.5 363.8L282 358L468 358Z"/><path class="dp s" d="M478.5 296.2L483.5 305.2A12 12 0 0 1 485 311V367A12 12 0 0 1 481.5 375.5L476.5 366.5L468 358Z"/><rect x="270" y="290" width="210" height="80" rx="12"/><text class="ttl" x="375" y="323" text-anchor="middle">Credential broker</text><text class="sub" x="375" y="341" text-anchor="middle">short-lived tokens,</text><text class="sub" x="375" y="357" text-anchor="middle">can revoke them</text></g>
+            <g class="node" style="--i:3"><path class="dp u" d="M716.5 366.5L721.5 375.5A12 12 0 0 1 713 379H577A12 12 0 0 1 566.5 372.8L561.5 363.8L572 358L708 358Z"/><path class="dp s" d="M718.5 296.2L723.5 305.2A12 12 0 0 1 725 311V367A12 12 0 0 1 721.5 375.5L716.5 366.5L708 358Z"/><rect x="560" y="290" width="160" height="80" rx="12"/><text class="ttl" x="640" y="323" text-anchor="middle">MCP server</text><text class="sub" x="640" y="341" text-anchor="middle">checks audience</text><text class="sub" x="640" y="357" text-anchor="middle">and scope</text></g>
+            <g class="node" style="--i:3.8"><path class="dp u" d="M936.5 366.5L941.5 375.5A12 12 0 0 1 933 379H817A12 12 0 0 1 806.5 372.8L801.5 363.8L812 358L928 358Z"/><path class="dp s" d="M938.5 126.2L943.5 135.2A12 12 0 0 1 945 141V367A12 12 0 0 1 941.5 375.5L936.5 366.5L928 358Z"/><rect x="800" y="120" width="140" height="250" rx="12"/><text class="sub" x="870" y="146" text-anchor="middle" style="letter-spacing:.1em">TARGET SYSTEMS</text><text class="ttl" x="814" y="188">Ticketing</text><text class="sub" x="814" y="205">own checks</text><text class="ttl" x="814" y="248">Databases</text><text class="sub" x="814" y="265">own grants</text><text class="ttl" x="814" y="308">Cloud APIs</text><text class="sub" x="814" y="325">own policies</text></g>
             <path class="flow" d="M 180 190 L 266 190" marker-end="url(#agm)"/>
             <path class="flow" d="M 330 150 L 330 94" marker-end="url(#agm)"/>
             <path class="flow" d="M 420 92 L 420 146" marker-end="url(#agm)"/>
@@ -150,7 +151,7 @@
             <path class="flow" d="M 270 330 C 200 330 140 300 140 234" marker-end="url(#agm)"/>
             <path class="flow" d="M 70 230 L 70 405 L 600 405 L 600 374" marker-end="url(#agm)"/>
             <path class="flow" d="M 720 330 L 796 330" marker-end="url(#agm)"/>
-            <rect class="logbar" x="20" y="430" width="920" height="50" rx="10"/><text class="ttl" x="480" y="451" text-anchor="middle">Audit log, kept outside the agent&rsquo;s reach</text><text class="sub" x="480" y="469" text-anchor="middle">agent, owner, on whose behalf, tool, decision, approver, result</text>
+            <path class="dp u warn" d="M937.1 477.1L942.1 486.1A10 10 0 0 1 935 489H35A10 10 0 0 1 26.3 483.9L21.3 474.9L30 470L930 470Z"/><path class="dp s warn" d="M938.7 435.1L943.7 444.1A10 10 0 0 1 945 449V479A10 10 0 0 1 942.1 486.1L937.1 477.1L930 470Z"/><rect class="logbar" x="20" y="430" width="920" height="50" rx="10"/><text class="ttl" x="480" y="451" text-anchor="middle">Audit log, kept outside the agent&rsquo;s reach</text><text class="sub" x="480" y="469" text-anchor="middle">agent, owner, on whose behalf, tool, decision, approver, result</text>
             <path class="log" d="M 375 370 L 375 430"/><path class="log" d="M 690 370 L 690 430"/><path class="log" d="M 870 370 L 870 430"/>
             <text class="sub" x="225" y="172" text-anchor="middle">request</text>
             <text class="sub" x="322" y="124" text-anchor="end">risky? ask</text>
@@ -169,18 +170,18 @@
             <circle class="dot" r="5" opacity="0"><set attributeName="opacity" to="1" begin="0s"/><animateMotion dur="12s" begin="0s" repeatCount="indefinite" path="M 180 190 L 330 190 L 330 90 L 420 90 L 420 190 L 375 190 L 375 330 L 270 330 C 200 330 140 300 140 234 L 140 215 L 70 215 L 70 405 L 600 405 L 600 330 L 720 330 L 800 330"/></circle>
           <text class="svg-credit" x="951" y="513.8" text-anchor="end" font-size="15" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
           <svg class="d-tall" viewBox="0 0 360 869" role="img" aria-labelledby="g2t g2d"><title id="g2t">Agent identity governance architecture</title><desc id="g2d">An AI agent asks to act. A policy decision checks the agent, task, tool and risk. High-risk actions go to a human for approval. The credential broker issues a short-lived token to the agent. The agent calls the MCP server, which checks audience and scope and acts on target systems with its own credential. Every step writes to an audit log kept outside the agent's reach.</desc><defs><marker id="agt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c)"/></marker></defs>
-            <g class="node" style="--i:0"><rect x="30" y="10" width="300" height="64" rx="12"/><text class="ttl" x="180" y="38" text-anchor="middle">AI agent</text><text class="sub" x="180" y="56" text-anchor="middle">own identity and a named owner</text></g>
-            <g class="node" style="--i:0.4"><rect x="30" y="128" width="300" height="64" rx="12"/><text class="ttl" x="180" y="156" text-anchor="middle">Policy decision</text><text class="sub" x="180" y="174" text-anchor="middle">agent, task, tool, risk</text></g>
-            <g class="node" style="--i:0.9"><rect x="30" y="246" width="300" height="64" rx="12"/><text class="ttl" x="180" y="274" text-anchor="middle">Human approval</text><text class="sub" x="180" y="292" text-anchor="middle">sees the exact action</text></g>
-            <g class="node" style="--i:1.7"><rect x="30" y="364" width="300" height="64" rx="12"/><text class="ttl" x="180" y="392" text-anchor="middle">Credential broker</text><text class="sub" x="180" y="410" text-anchor="middle">short-lived, revocable tokens</text></g>
-            <g class="node" style="--i:3"><rect x="30" y="508" width="300" height="64" rx="12"/><text class="ttl" x="180" y="536" text-anchor="middle">MCP server</text><text class="sub" x="180" y="554" text-anchor="middle">checks audience and scope</text></g>
-            <g class="node" style="--i:3.8"><rect x="30" y="626" width="300" height="94" rx="12"/><text class="sub" x="180" y="648" text-anchor="middle" style="letter-spacing:.1em">TARGET SYSTEMS</text><text class="ttl" x="180" y="676" text-anchor="middle">Ticketing, databases, cloud</text><text class="sub" x="180" y="698" text-anchor="middle">each enforces its own rules</text></g>
+            <g class="node" style="--i:0"><path class="dp u" d="M326.5 70.5L330.5 76.5A12 12 0 0 1 322 80H46A12 12 0 0 1 36 74.7L32 68.7L42 62L318 62Z"/><path class="dp s" d="M328 15.3L332 21.3A12 12 0 0 1 334 28V68A12 12 0 0 1 330.5 76.5L326.5 70.5L318 62Z"/><rect x="30" y="10" width="300" height="64" rx="12"/><text class="ttl" x="180" y="38" text-anchor="middle">AI agent</text><text class="sub" x="180" y="56" text-anchor="middle">own identity and a named owner</text></g>
+            <g class="node" style="--i:0.4"><path class="dp u" d="M326.5 188.5L330.5 194.5A12 12 0 0 1 322 198H46A12 12 0 0 1 36 192.7L32 186.7L42 180L318 180Z"/><path class="dp s" d="M328 133.3L332 139.3A12 12 0 0 1 334 146V186A12 12 0 0 1 330.5 194.5L326.5 188.5L318 180Z"/><rect x="30" y="128" width="300" height="64" rx="12"/><text class="ttl" x="180" y="156" text-anchor="middle">Policy decision</text><text class="sub" x="180" y="174" text-anchor="middle">agent, task, tool, risk</text></g>
+            <g class="node" style="--i:0.9"><path class="dp u" d="M326.5 306.5L330.5 312.5A12 12 0 0 1 322 316H46A12 12 0 0 1 36 310.7L32 304.7L42 298L318 298Z"/><path class="dp s" d="M328 251.3L332 257.3A12 12 0 0 1 334 264V304A12 12 0 0 1 330.5 312.5L326.5 306.5L318 298Z"/><rect x="30" y="246" width="300" height="64" rx="12"/><text class="ttl" x="180" y="274" text-anchor="middle">Human approval</text><text class="sub" x="180" y="292" text-anchor="middle">sees the exact action</text></g>
+            <g class="node" style="--i:1.7"><path class="dp u" d="M326.5 424.5L330.5 430.5A12 12 0 0 1 322 434H46A12 12 0 0 1 36 428.7L32 422.7L42 416L318 416Z"/><path class="dp s" d="M328 369.3L332 375.3A12 12 0 0 1 334 382V422A12 12 0 0 1 330.5 430.5L326.5 424.5L318 416Z"/><rect x="30" y="364" width="300" height="64" rx="12"/><text class="ttl" x="180" y="392" text-anchor="middle">Credential broker</text><text class="sub" x="180" y="410" text-anchor="middle">short-lived, revocable tokens</text></g>
+            <g class="node" style="--i:3"><path class="dp u" d="M326.5 568.5L330.5 574.5A12 12 0 0 1 322 578H46A12 12 0 0 1 36 572.7L32 566.7L42 560L318 560Z"/><path class="dp s" d="M328 513.3L332 519.3A12 12 0 0 1 334 526V566A12 12 0 0 1 330.5 574.5L326.5 568.5L318 560Z"/><rect x="30" y="508" width="300" height="64" rx="12"/><text class="ttl" x="180" y="536" text-anchor="middle">MCP server</text><text class="sub" x="180" y="554" text-anchor="middle">checks audience and scope</text></g>
+            <g class="node" style="--i:3.8"><path class="dp u" d="M326.5 716.5L330.5 722.5A12 12 0 0 1 322 726H46A12 12 0 0 1 36 720.7L32 714.7L42 708L318 708Z"/><path class="dp s" d="M328 631.3L332 637.3A12 12 0 0 1 334 644V714A12 12 0 0 1 330.5 722.5L326.5 716.5L318 708Z"/><rect x="30" y="626" width="300" height="94" rx="12"/><text class="sub" x="180" y="648" text-anchor="middle" style="letter-spacing:.1em">TARGET SYSTEMS</text><text class="ttl" x="180" y="676" text-anchor="middle">Ticketing, databases, cloud</text><text class="sub" x="180" y="698" text-anchor="middle">each enforces its own rules</text></g>
             <path class="flow" d="M 180 74 L 180 124" marker-end="url(#agt)"/>
             <path class="flow" d="M 180 192 L 180 242" marker-end="url(#agt)"/>
             <path class="flow" d="M 180 310 L 180 360" marker-end="url(#agt)"/>
             <path class="flow" d="M 180 428 L 180 504" marker-end="url(#agt)"/>
             <path class="flow" d="M 180 572 L 180 622" marker-end="url(#agt)"/>
-            <rect class="logbar" x="30" y="770" width="300" height="62" rx="10"/><text class="ttl" x="180" y="796" text-anchor="middle">Audit log</text><text class="sub" x="180" y="815" text-anchor="middle">agent, owner, on whose behalf, result</text>
+            <path class="dp u warn" d="M327.1 829.1L331.1 835.1A10 10 0 0 1 324 838H44A10 10 0 0 1 35.7 833.5L31.7 827.5L40 822L320 822Z"/><path class="dp s warn" d="M328.3 774.5L332.3 780.5A10 10 0 0 1 334 786V828A10 10 0 0 1 331.1 835.1L327.1 829.1L320 822Z"/><rect class="logbar" x="30" y="770" width="300" height="62" rx="10"/><text class="ttl" x="180" y="796" text-anchor="middle">Audit log</text><text class="sub" x="180" y="815" text-anchor="middle">agent, owner, on whose behalf, result</text>
             <path class="log" d="M 180 720 L 180 770"/>
             <text class="sub" x="198" y="104">asks to act, with task</text>
             <text class="sub" x="198" y="222">high risk only: ask a person</text>
@@ -419,11 +420,11 @@
         </div>
       </aside>
     </main>
-    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; Privacy-safe portfolio</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
+    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
 
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223b"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>

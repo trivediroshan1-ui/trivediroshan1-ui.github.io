@@ -1,0 +1,83 @@
+/* Depth for workflow and architecture drawings. The faces in the SVGs are drawn by scripts/depth-diagrams.py;
+   workflows made of page elements get the same slab from box-shadow. Text always sits on a flat front.
+   --e is the edge colour, --dk what it is mixed with to make the sides darker. */
+:root { --rose: var(--pal-rose); --dk: var(--pal-deep); --side: 52%; --under: 30%; }
+html[data-theme="light"] { --dk: var(--pal-slate-dark); --side: 46%; --under: 74%; }
+
+.dp { --e: var(--c, var(--k, var(--pal-cyan))); }
+.dp.s { fill: color-mix(in srgb, var(--e) var(--side), var(--dk)); }
+.dp.u { fill: color-mix(in srgb, var(--e) var(--under), var(--dk)); }
+html[data-theme="light"] .dp.s { fill: color-mix(in srgb, var(--e) 38%, var(--pal-mist)); }
+html[data-theme="light"] .dp.u { fill: color-mix(in srgb, var(--e) 62%, var(--pal-slate)); }
+.dp.warn, .dp.t1 { --e: var(--pal-amber); }
+.dp.ok { --e: var(--pal-green); }
+.dp.bad, .dp.t0 { --e: var(--bad, var(--a-bad, var(--pal-violet))); }
+.dp.mut { --e: var(--pal-slate); }
+.agl .dp { --e: var(--pal-slate); }
+.agl .dp.acc { --e: var(--a-accent); }
+.agl .dp.ok { --e: var(--a-ok); }
+.agl .dp.bad { --e: var(--a-bad); }
+.agl .dp.warn { --e: var(--a-warn); }
+.nflow .dp.bad { --e: var(--rose); }
+
+/* The front face: solid, so the sides never show through, with light falling from the top left. */
+.diagram-card .logbar { fill: color-mix(in srgb, var(--warn) 14%, var(--pal-card)); }
+html[data-theme="light"] .diagram-card .logbar { fill: color-mix(in srgb, var(--warn) 18%, white); }
+.diagram-card .standing { fill: color-mix(in srgb, var(--warn) 34%, var(--pal-card)); }
+html[data-theme="light"] .diagram-card .standing { fill: color-mix(in srgb, var(--warn) 45%, white); }
+.nflow .shield { fill: color-mix(in srgb, var(--pal-green) 18%, var(--pal-card)); }
+html[data-theme="light"] .nflow .shield { fill: color-mix(in srgb, var(--pal-green) 18%, white); }
+.agl .dg rect.dg-acc { fill: color-mix(in srgb, var(--d-acc) 18%, var(--d-panel)); }
+.agl .dg rect.dg-okb { fill: color-mix(in srgb, var(--d-ok) 18%, var(--d-panel)); }
+.agl .dg rect.dg-badb { fill: color-mix(in srgb, var(--d-bad) 18%, var(--d-panel)); }
+.agl .dg rect.dg-warnb { fill: color-mix(in srgb, var(--d-warn) 16%, var(--d-panel)); }
+.dp.f { fill: var(--pal-night-2); }
+html[data-theme="light"] .dp.f { fill: white; }
+.arch-s .dp { --e: var(--pal-slate); stroke: none; }
+
+/* The active step rises off the page, sides and all. */
+.node, .node6 { transform-box: view-box; }
+@keyframes node-hl { 0%, 20% { transform: translate(-2px, -6px); } 25%, 100% { transform: none; } }
+.node6 { animation: node-hl6 12s linear infinite; animation-delay: calc(var(--i) * 2s); }
+@keyframes node-hl6 { 0%, 16.6% { transform: translate(-2px, -6px); } 21%, 100% { transform: none; } }
+.node rect { stroke-width: 1.6; }
+@media (prefers-reduced-motion: reduce) { .node6 { animation: none; } }
+
+/* A marker that follows the arrows in drawings that used to stand still. It passes behind the boxes. */
+.tok { fill: var(--k, var(--c, var(--pal-cyan))); offset-rotate: 0deg; animation: tok-run var(--t, 8s) cubic-bezier(.45, .05, .55, .95) infinite; }
+.lanes-svg .tok, .arch-s .tok { fill: var(--pal-cyan); }
+@keyframes tok-run { 0% { offset-distance: 0%; opacity: 0; } 5% { opacity: 1; } 92% { opacity: 1; offset-distance: 100%; } 100% { opacity: 0; offset-distance: 100%; } }
+
+/* The same slab for steps made of page elements */
+.fl-stage, .agl .agl-stage, .agl ol.agl-flow li, .agl ol.ev-flow li, .fw .link, .lc-step, .flow-step, .pamx .steps li > div {
+  --f1: color-mix(in srgb, var(--e) 50%, var(--dk)); --f2: color-mix(in srgb, var(--e) 28%, var(--dk));
+  box-shadow: 1px 1px 0 var(--f1), 2px 2px 0 var(--f1), 2px 3px 0 var(--f2), 3px 4px 0 var(--f2), 3px 5px 0 var(--f2), 4px 6px 0 var(--f2), 4px 7px 0 var(--f2), 5px 8px 0 var(--f2), 14px 20px 24px -8px rgba(0, 0, 0, .45);
+}
+html[data-theme="light"] :is(.fl-stage, .agl-stage, .agl-flow li, .ev-flow li, .link, .lc-step, .flow-step, .steps li > div) {
+  --f1: color-mix(in srgb, var(--e) 38%, var(--pal-mist)); --f2: color-mix(in srgb, var(--e) 58%, var(--pal-slate));
+}
+.fl-stage { --e: var(--c); transition: transform .3s; }
+.fl-track { gap: .6rem 1rem; padding: 0 6px 10px 0; }
+.agl .agl-stage { --e: var(--pal-slate); }
+.agl .agl-stage.pass { --e: var(--a-ok); } .agl .agl-stage.cur { --e: var(--a-accent); transform: translate(-2px, -6px); }
+.agl .agl-stage.stop, .agl .agl-stage.bad { --e: var(--a-bad); }
+.agl .agl-stages { gap: 22px 18px; padding: 0 6px 10px 0; }
+.agl ol.agl-flow li { --e: var(--pal-slate); overflow: visible; transition: transform .3s; }
+.agl ol.agl-flow li.on { --e: var(--a-accent); transform: translate(-2px, -6px); }
+.agl ol.agl-flow { gap: 14px; padding: 6px 6px 10px 0; }
+.agl ol.ev-flow li { --e: var(--pal-slate); } .agl ol.ev-flow { gap: 16px; padding: 0 6px 10px 0; }
+.fw .link { --e: var(--c, var(--pal-cyan)); transition: transform .2s; }
+.fw .link:hover, .fw .link:focus-visible { transform: translate(-2px, -4px); }
+.fw .chain { gap: 20px 18px; padding: 0 6px 10px 0; }
+@media (min-width: 900px) { .fw .chain { grid-template-columns: repeat(12, minmax(0, 1fr)); } .fw .chain .link { grid-column: span 4; } .fw .chain .link:nth-child(-n+4) { grid-column: span 3; } }
+.lc-step { --e: var(--lane); margin-bottom: 20px; }
+.flow:has(> .flow-step) { gap: 14px 26px !important; padding: 0 6px 12px 0; }
+.flow-step { --e: var(--navy); border-radius: 10px; }
+.flow-step:not(:last-child)::after { right: -21px !important; }
+
+@media (prefers-reduced-motion: reduce) { .tok { display: none; } .fl-stage, .agl .agl-stage, .agl ol.agl-flow li, .fw .link { transition: none; } }
+html.motion-off .tok { display: none; }
+@media print { .tok { display: none; } }
+
+/* room for the slab edge beside each lifecycle step */
+.lc-steps { padding-right: 8px; }
