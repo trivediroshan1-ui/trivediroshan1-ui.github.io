@@ -78,7 +78,9 @@
             var e = at(Math.min(x + 28, COLS * PITCH / 2), 0, z + 8);
             sh += "M" + foot + "L" + p(e[0]) + " " + p(e[1]);
           }
-          spots.push([i, b[0], b[1], a[1], set.red]);
+          // Aim at where the pin rests, not where it is lifted to, or the pointer would lose the pin it just chose.
+          var rest = i === now && !set.red ? at(x, PIN, z) : b;
+          spots.push([i, rest[0], rest[1], a[1], set.red]);
           if (i === now) { ring.setAttribute("cx", p(b[0])); ring.setAttribute("cy", p(b[1])); ring.setAttribute("r", p(10.5 * b[2])); }
         });
         set.body.setAttribute("d", body);
