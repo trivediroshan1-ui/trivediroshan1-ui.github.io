@@ -29,7 +29,8 @@
           ["/case-studies/credential-tiering-model/", "Credential tiering", "pyramid"],
           ["/case-studies/jit-jea-elevation/", "Just-in-time elevation", "clock"],
           ["/case-studies/break-glass-access/", "Break-glass access", "bell"],
-          ["/case-studies/vendor-privileged-access/", "Vendor privileged access", "building"]] },
+          ["/case-studies/vendor-privileged-access/", "Vendor privileged access", "building"],
+          ["/case-studies/conditional-access-mfa-sso/", "Conditional access and MFA", "shield"]] },
         { title: "Governance", k: "gov", items: [
           ["/case-studies/audit-mapping/", "Control-to-audit mapping", "scale"],
           ["/case-studies/access-recertification/", "Access recertification", "rotate"]] },
@@ -46,56 +47,42 @@
       id: "labs", title: "Labs",
       feature: { kicker: "Try it", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
       groups: [
-        { title: "Privileged access lab", k: "pam", items: [
-          ["/pam-lab/", "Overview: 60 guesses, 47 held", "shield"],
-          ["/pam-lab/#map", "The map: six lines, one route", "layers"],
+        { title: "Privileged access lab", k: "gov", items: [
+          ["/pam-lab/", "60 guesses, 47 held", "shield"],
+          ["/pam-lab/#map", "The map, animated", "layers"],
           ["/pam-lab/#flows", "20 animated workflows", "spark"],
           ["/pam-lab/#results", "Results, round by round", "check"],
-          ["/pam-lab/#round2", "AI approvers: test your own model", "flask"],
-          ["/pam-lab/#estate", "The estate, from Windows to OT", "server"],
-          ["/pam-lab/book/", "The book: Privilege Is Power, 110 pages", "book"]] },
-        { title: "Conditional access, MFA and AI agent lab", k: "pam", items: [
-          ["/ca-mfa-lab/", "Overview: 130 cases, 6 wrong guesses", "shield"],
+          ["/pam-lab/book/", "The book: Privilege Is Power", "book"]] },
+        { title: "Conditional access lab", k: "ai", items: [
+          ["/ca-mfa-lab/", "130 cases, 6 wrong guesses", "shield"],
           ["/ca-mfa-lab/framework/", "The access chain, animated", "layers"],
           ["/ca-mfa-lab/virtual-lab/run/", "Run it in your browser", "flask"],
-          ["/ca-mfa-lab/virtual-lab/", "Virtual lab: replay any case", "list"],
-          ["/ca-mfa-lab/register/", "Register of every case", "check"],
-          ["/ca-mfa-lab/sources/", "Sources and events", "doc"],
-          ["/ca-mfa-lab/ca-mfa-lab-book.pdf", "The book. 72 pages", "book"]] },
+          ["/ca-mfa-lab/register/", "Register of every case", "list"],
+          ["/ca-mfa-lab/book/", "The book: Who Signs In?", "book"]] },
         { title: "HumanGate MCP lab", k: "ai", logo: "humangate", items: [
-          ["/mcp-lab/", "Overview: what held, what did not", "flask"],
+          ["/mcp-lab/", "What held, what did not", "flask"],
           ["/mcp-lab/results/", "Results", "check"],
-          ["/mcp-lab/use-cases/", "Use cases", "list"],
-          ["/mcp-lab/in-depth/", "In depth", "doc"],
-          ["/mcp-lab/portal/", "Portal: 161 case cards", "search"]] },
-        { title: "AI governance lab", k: "ai", items: [
-          ["/ai-governance-lab/", "Overview: what held, what broke", "shield"],
-          ["/ai-governance-lab/story/", "Why I built this lab", "doc"],
+          ["/mcp-lab/portal/", "Portal: 161 case cards", "search"],
+          ["/mcp-lab/in-depth/", "In depth", "doc"]] },
+        { title: "AI governance lab", k: "pam", items: [
+          ["/ai-governance-lab/", "What held, what broke", "shield"],
+          ["/ai-governance-lab/diagrams/", "Architecture diagrams", "layers"],
           ["/ai-governance-lab/try/", "Try it yourself", "flask"],
-          ["/ai-governance-lab/cases/", "Every use case, one by one", "list"],
-          ["/ai-governance-lab/diagrams/", "Architecture diagrams", "shield"],
-          ["/ai-governance-lab/evidence/", "The assistant test", "check"],
-          ["/ai-governance-lab/run/", "Every command and output", "list"],
-          ["/ai-governance-lab/transcripts/", "Full chat and terminal output", "doc"],
-          ["/ai-governance-lab/appendix/", "Appendix and glossary", "doc"],
-          ["/ai-governance-lab/implement/", "Using it, and what it costs", "coin"]] },
-        { title: "Non-human identity lab", k: "pam", items: [
-          ["/nhi-lab/", "Overview: 67 cases, 10 wrong guesses", "shield"],
+          ["/ai-governance-lab/cases/", "Every use case", "list"],
+          ["/ai-governance-lab/run/", "Every command and output", "check"],
+          ["/ai-governance-lab/implement/", "Using it, and the cost", "coin"]] },
+        { title: "Machine identity lab", k: "plat", items: [
+          ["/nhi-lab/", "67 cases, 10 wrong guesses", "shield"],
           ["/nhi-lab/framework/", "The 7 step framework", "layers"],
-          ["/nhi-lab/market/", "Market in 2026", "scale"],
           ["/nhi-lab/method/", "What I did, step by step", "list"],
           ["/nhi-lab/audit/", "Audit data, CSV and JSON", "check"],
-          ["/nhi-lab/roadmap/", "Roadmap", "calendar"],
-          ["/nhi-lab/explainer/", "One minute explainer", "spark"],
-          ["/nhi-lab/nhi-lab-book.pdf", "The book. 83 pages", "book"]] },
-        { title: "Read and try", k: "plat", items: [
-          ["/start/", "Start here: four reading paths", "arrow"],
-          ["/topics/", "Topics: everything by subject", "layers"],
-          ["/glossary/", "Glossary: terms in plain words", "list"],
-          ["/book/", "All the free books", "book"],
-          ["/tools/tier-check/", "Credential tier self-check", "pyramid"],
-          ["/secure-india-exams/", "Securing India's national exams", "india"],
-          ["/design-system/", "The design system", "palette"]] }
+          ["/nhi-lab/explainer/", "One minute explainer", "spark"]] },
+        { title: "Read and try", k: "ai", items: [
+          ["/start/", "Start here: reading paths", "arrow"],
+          ["/topics/", "Topics by subject", "layers"],
+          ["/glossary/", "Glossary in plain words", "list"],
+          ["/tools/tier-check/", "Credential tier check", "pyramid"],
+          ["/secure-india-exams/", "National exams study", "india"]] }
       ],
       all: ["/labs/", "See all labs and projects"]
     },
@@ -203,7 +190,7 @@
     var cols = el("div", "nv-cols"); var n = 0;
     // governance + platform share a column on the Work menu so the columns stay even
     var groups = menu.groups, merged = [];
-    if (menu.id === "work" || menu.id === "labs") merged = [[groups[0]], [groups[1]], [groups[2], groups[3]]]; else groups.forEach(function (g) { merged.push([g]); });
+    if (menu.id === "work") merged = [[groups[0]], [groups[1]], [groups[2], groups[3]]]; else if (menu.id === "labs") merged = [[groups[0], groups[1]], [groups[2], groups[3]], [groups[4], groups[5]]]; else groups.forEach(function (g) { merged.push([g]); });
     merged.forEach(function (stack) {
       var col = el("div", "nv-col");
       stack.forEach(function (g) {
@@ -330,6 +317,10 @@
       ul.addEventListener("pointerleave", function () { pill.style.opacity = "0"; });
       ul.addEventListener("focusout", function () { pill.style.opacity = "0"; });
     }
+  }
+  // The pause button, and the visitor's saved choice, work on every page.
+  if (!document.querySelector('script[src*="motion-toggle.js"]')) {
+    var mt = document.createElement("script"); mt.src = "/assets/motion-toggle.js?v=20261223c"; document.head.appendChild(mt);
   }
   // Pause animations that are off screen (see motion-gate.js).
   if (!document.querySelector('script[src*="motion-gate.js"]')) {

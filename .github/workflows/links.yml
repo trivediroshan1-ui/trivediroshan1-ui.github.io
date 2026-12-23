@@ -43,6 +43,8 @@ jobs:
         run: python3 scripts/fix-video-tags.py --check
       - name: Every page shows a date
         run: python3 scripts/add-reviewed.py --check
+      - name: Diagrams carry their depth and a moving marker
+        run: python3 scripts/depth-diagrams.py --check
 
   pages:
     # Opens the changed pages in Chromium at 320, 390 and 1280 px and fails on new layout,

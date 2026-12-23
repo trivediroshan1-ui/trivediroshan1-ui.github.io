@@ -86,7 +86,7 @@ def graph_for(rel, h):
         g.append({"@type": "SoftwareSourceCode", "name": "HumanGate: MCP human approval gateway", "author": AUTHOR,
                   "codeRepository": "https://github.com/trivediroshan1-ui/mcp-human-approval-gateway",
                   "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT",
-                  "description": "Privacy-safe research prototype for deterministic policy and human approval of AI-agent tool actions."})
+                  "description": "Research prototype for deterministic policy and human approval of AI-agent tool actions."})
     elif rel == "background/index.html":
         g.append({"@type": "ProfilePage", "name": name, "url": SITE + url, "mainEntity": PERSON})
     elif rel == "tools/tier-check/index.html":

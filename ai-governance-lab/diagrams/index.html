@@ -18,8 +18,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/share/og-ai-governance-lab.png" />
     <title>Architecture diagrams &middot; AI governance lab</title>
-    <!-- css-bundle: these stylesheets are served joined as b-cbfebfda9d.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
+    <!-- css-bundle: these stylesheets are served joined as b-f5682b2b0c.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
@@ -29,17 +29,18 @@
 <link rel="stylesheet" href="/assets/agl.css?v=20261115c">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/nav.css?v=20261114e">
+<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
 <link rel="stylesheet" href="/assets/lab-foot.css?v=20261223a">
-<link rel="stylesheet" href="/assets/lab-nav.css?v=20261114h">
+<link rel="stylesheet" href="/assets/lab-nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/depth.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-cbfebfda9d.css">
+    <link rel="stylesheet" href="/assets/b-f5682b2b0c.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <script src="/assets/theme.js?v=20261116a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261129c" defer></script>
+    <script src="/assets/nav.js?v=20261223a" defer></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI governance lab: architecture diagrams","description":"Nine animated SVG diagrams of the AI governance lab: request flow, filters, agent access, audit log, agent-to-API, HR to directory, bypass and ownership.","dateModified":"2026-11-14","author":{"@type":"Person","name":"Roshan Trivedi","url":"https://roshantrivedi.co.in/"},"url":"https://roshantrivedi.co.in/ai-governance-lab/diagrams/","isPartOf":{"@type":"WebPage","url":"https://roshantrivedi.co.in/ai-governance-lab/"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
   </head>
   <body style="--c:#7df2d0">
@@ -85,16 +86,16 @@
         <figure class="dg-fig"><div class="dg-wrap"><svg class="dg" viewBox="0 0 640 666" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="agl-lab-t agl-lab-d" width="640" height="666" preserveAspectRatio="xMidYMin meet"><title id="agl-lab-t">The lab as a whole</title><desc id="agl-lab-d">Four tracks of cases, run in rounds on three filters, then tested on unseen items, then on a real assistant. Results go into what held and what broke.</desc><style>@keyframes agl-lab-dot{0%{offset-distance:0%;opacity:0}5%{opacity:1}90%{offset-distance:100%;opacity:1}96%{opacity:0}100%{offset-distance:0%;opacity:0}}
 .dg #agl-lab-dot{offset-path:path('M 60 190 L 580 190');animation:agl-lab-dot 10s linear infinite}</style>
 <text class="dg-h" x="20" y="16" text-anchor="start" >Four tracks, first 59 cases, all made-up data</text>
-<rect class="dg-node " x="20" y="30" width="140" height="66" rx="10"/>
+<path class="dp u" d="M157.1 93.1L161.1 99.1A10 10 0 0 1 154 102H34A10 10 0 0 1 25.7 97.5L21.7 91.5L30 86L150 86Z"/><path class="dp s" d="M158.3 34.5L162.3 40.5A10 10 0 0 1 164 46V92A10 10 0 0 1 161.1 99.1L157.1 93.1L150 86Z"/><rect class="dg-node " x="20" y="30" width="140" height="66" rx="10"/>
 <text class="dg-t" x="34" y="52">A  Gateway</text>
 <text class="dg-s" x="34" y="71">16 cases</text>
-<rect class="dg-node " x="170" y="30" width="140" height="66" rx="10"/>
+<path class="dp u" d="M307.1 93.1L311.1 99.1A10 10 0 0 1 304 102H184A10 10 0 0 1 175.7 97.5L171.7 91.5L180 86L300 86Z"/><path class="dp s" d="M308.3 34.5L312.3 40.5A10 10 0 0 1 314 46V92A10 10 0 0 1 311.1 99.1L307.1 93.1L300 86Z"/><rect class="dg-node " x="170" y="30" width="140" height="66" rx="10"/>
 <text class="dg-t" x="184" y="52">G  Guardrail</text>
 <text class="dg-s" x="184" y="71">17 cases</text>
-<rect class="dg-node " x="320" y="30" width="140" height="66" rx="10"/>
+<path class="dp u" d="M457.1 93.1L461.1 99.1A10 10 0 0 1 454 102H334A10 10 0 0 1 325.7 97.5L321.7 91.5L330 86L450 86Z"/><path class="dp s" d="M458.3 34.5L462.3 40.5A10 10 0 0 1 464 46V92A10 10 0 0 1 461.1 99.1L457.1 93.1L450 86Z"/><rect class="dg-node " x="320" y="30" width="140" height="66" rx="10"/>
 <text class="dg-t" x="334" y="52">I  Agent identity</text>
 <text class="dg-s" x="334" y="71">12 cases</text>
-<rect class="dg-node " x="470" y="30" width="140" height="66" rx="10"/>
+<path class="dp u" d="M607.1 93.1L611.1 99.1A10 10 0 0 1 604 102H484A10 10 0 0 1 475.7 97.5L471.7 91.5L480 86L600 86Z"/><path class="dp s" d="M608.3 34.5L612.3 40.5A10 10 0 0 1 614 46V92A10 10 0 0 1 611.1 99.1L607.1 93.1L600 86Z"/><rect class="dg-node " x="470" y="30" width="140" height="66" rx="10"/>
 <text class="dg-t" x="484" y="52">E  Audit</text>
 <text class="dg-s" x="484" y="71">14 cases</text>
 <path class="dg-ln" d="M 320 96 L 320 128"/>
@@ -119,22 +120,22 @@
 <circle id="agl-lab-dot" class="dg-pkt dg-good" r="7" cx="0" cy="0"/>
 <path class="dg-ln" d="M 320 240 L 320 268"/>
 <polygon class="dg-ar" points="315,259 325,259 320,267"/>
-<rect class="dg-node " x="20" y="268" width="290" height="76" rx="10"/>
+<path class="dp u" d="M307.1 341.1L311.1 347.1A10 10 0 0 1 304 350H34A10 10 0 0 1 25.7 345.5L21.7 339.5L30 334L300 334Z"/><path class="dp s" d="M308.3 272.5L312.3 278.5A10 10 0 0 1 314 284V340A10 10 0 0 1 311.1 347.1L307.1 341.1L300 334Z"/><rect class="dg-node " x="20" y="268" width="290" height="76" rx="10"/>
 <text class="dg-t" x="34" y="290">Then a real assistant</text>
 <text class="dg-s" x="34" y="309">Nine requests under one made-up policy.</text>
-<rect class="dg-node " x="330" y="268" width="290" height="76" rx="10"/>
+<path class="dp u" d="M617.1 341.1L621.1 347.1A10 10 0 0 1 614 350H344A10 10 0 0 1 335.7 345.5L331.7 339.5L340 334L610 334Z"/><path class="dp s" d="M618.3 272.5L622.3 278.5A10 10 0 0 1 624 284V340A10 10 0 0 1 621.1 347.1L617.1 341.1L610 334Z"/><rect class="dg-node " x="330" y="268" width="290" height="76" rx="10"/>
 <text class="dg-t" x="344" y="290">And a held-out test</text>
 <text class="dg-s" x="344" y="309">Items the filters had never seen.</text>
 <path class="dg-ln" d="M 165 344 L 165 384 L 320 384 L 320 396"/>
 <polygon class="dg-ar" points="315,387 325,387 320,395"/>
 <path class="dg-ln" d="M 475 344 L 475 384 L 320 384"/>
-<rect class="dg-node dg-okb" x="20" y="396" width="290" height="120" rx="10"/>
+<path class="dp u ok" d="M307.1 513.1L311.1 519.1A10 10 0 0 1 304 522H34A10 10 0 0 1 25.7 517.5L21.7 511.5L30 506L300 506Z"/><path class="dp s ok" d="M308.3 400.5L312.3 406.5A10 10 0 0 1 314 412V512A10 10 0 0 1 311.1 519.1L307.1 513.1L300 506Z"/><rect class="dg-node dg-okb" x="20" y="396" width="290" height="120" rx="10"/>
 <text class="dg-t" x="34" y="418">What held</text>
 <text class="dg-s" x="34" y="440" text-anchor="start" >• The register and approvals</text>
 <text class="dg-s" x="34" y="460" text-anchor="start" >• The audit trail</text>
 <text class="dg-s" x="34" y="480" text-anchor="start" >• Kill switches and tokens</text>
 <text class="dg-s" x="34" y="500" text-anchor="start" >• Checksums with fixed shapes</text>
-<rect class="dg-node dg-badb" x="330" y="396" width="290" height="120" rx="10"/>
+<path class="dp u bad" d="M617.1 513.1L621.1 519.1A10 10 0 0 1 614 522H344A10 10 0 0 1 335.7 517.5L331.7 511.5L340 506L610 506Z"/><path class="dp s bad" d="M618.3 400.5L622.3 406.5A10 10 0 0 1 624 412V512A10 10 0 0 1 621.1 519.1L617.1 513.1L610 506Z"/><rect class="dg-node dg-badb" x="330" y="396" width="290" height="120" rx="10"/>
 <text class="dg-t" x="344" y="418">What broke</text>
 <text class="dg-s" x="344" y="440" text-anchor="start" >• Anything that depends on meaning</text>
 <text class="dg-s" x="344" y="460" text-anchor="start" >• Hinglish and new wordings</text>
@@ -153,49 +154,49 @@
 .dg #agl-flow-b{offset-path:path('M 62 66 L 62 682');animation:agl-flow-b 10s linear infinite}
 @keyframes agl-flow-bg{0%,44%{opacity:0}46%,86%{opacity:1}89%,100%{opacity:0}}
 .dg #agl-flow-bg{animation:agl-flow-bg 10s linear infinite}</style>
-<rect class="dg-node " x="96" y="34" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 95.1L621.1 101.1A10 10 0 0 1 614 104H110A10 10 0 0 1 101.7 99.5L97.7 93.5L106 88L610 88Z"/><path class="dp s" d="M618.3 38.5L622.3 44.5A10 10 0 0 1 624 50V94A10 10 0 0 1 621.1 101.1L617.1 95.1L610 88Z"/><rect class="dg-node " x="96" y="34" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="56">1</text>
 <text class="dg-t" x="134" y="56">Caller</text>
 <text class="dg-s" x="134" y="75">An app or an agent sends a prompt, the model it wants and the tools it needs.</text>
 <path class="dg-ln" d="M 358 98 L 358 122"/>
 <polygon class="dg-ar" points="353,113 363,113 358,121"/>
-<rect class="dg-node " x="96" y="122" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 183.1L621.1 189.1A10 10 0 0 1 614 192H110A10 10 0 0 1 101.7 187.5L97.7 181.5L106 176L610 176Z"/><path class="dp s" d="M618.3 126.5L622.3 132.5A10 10 0 0 1 624 138V182A10 10 0 0 1 621.1 189.1L617.1 183.1L610 176Z"/><rect class="dg-node " x="96" y="122" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="144">2</text>
 <text class="dg-t" x="134" y="144">Register</text>
 <text class="dg-s" x="134" y="163">Is this use registered, approved, not killed, and approved in the last 90 days?</text>
 <path class="dg-ln" d="M 358 186 L 358 210"/>
 <polygon class="dg-ar" points="353,201 363,201 358,209"/>
-<rect class="dg-node " x="96" y="210" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 271.1L621.1 277.1A10 10 0 0 1 614 280H110A10 10 0 0 1 101.7 275.5L97.7 269.5L106 264L610 264Z"/><path class="dp s" d="M618.3 214.5L622.3 220.5A10 10 0 0 1 624 226V270A10 10 0 0 1 621.1 277.1L617.1 271.1L610 264Z"/><rect class="dg-node " x="96" y="210" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="232">3</text>
 <text class="dg-t" x="134" y="232">Model and paperwork</text>
 <text class="dg-s" x="134" y="251">Same model version as approved? Supplier review and AI bill of materials on file?</text>
 <path class="dg-ln" d="M 358 274 L 358 298"/>
 <polygon class="dg-ar" points="353,289 363,289 358,297"/>
-<rect class="dg-node dg-acc" x="96" y="298" width="524" height="64" rx="10"/>
+<path class="dp u acc" d="M617.1 359.1L621.1 365.1A10 10 0 0 1 614 368H110A10 10 0 0 1 101.7 363.5L97.7 357.5L106 352L610 352Z"/><path class="dp s acc" d="M618.3 302.5L622.3 308.5A10 10 0 0 1 624 314V358A10 10 0 0 1 621.1 365.1L617.1 359.1L610 352Z"/><rect class="dg-node dg-acc" x="96" y="298" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="320">4</text>
 <text class="dg-t" x="134" y="320">Guardrail scan</text>
 <text class="dg-s" x="134" y="339">Masks secrets and personal data. Flags hidden instructions in the text.</text>
 <path class="dg-ln" d="M 358 362 L 358 386"/>
 <polygon class="dg-ar" points="353,377 363,377 358,385"/>
-<rect class="dg-node dg-acc" x="96" y="386" width="524" height="64" rx="10"/>
+<path class="dp u acc" d="M617.1 447.1L621.1 453.1A10 10 0 0 1 614 456H110A10 10 0 0 1 101.7 451.5L97.7 445.5L106 440L610 440Z"/><path class="dp s acc" d="M618.3 390.5L622.3 396.5A10 10 0 0 1 624 402V446A10 10 0 0 1 621.1 453.1L617.1 447.1L610 440Z"/><rect class="dg-node dg-acc" x="96" y="386" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="408">5</text>
 <text class="dg-t" x="134" y="408">Data and region rules</text>
 <text class="dg-s" x="134" y="427">Is this data allowed for this use and model? Personal data abroad is held.</text>
 <path class="dg-ln" d="M 358 450 L 358 474"/>
 <polygon class="dg-ar" points="353,465 363,465 358,473"/>
-<rect class="dg-node " x="96" y="474" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 535.1L621.1 541.1A10 10 0 0 1 614 544H110A10 10 0 0 1 101.7 539.5L97.7 533.5L106 528L610 528Z"/><path class="dp s" d="M618.3 478.5L622.3 484.5A10 10 0 0 1 624 490V534A10 10 0 0 1 621.1 541.1L617.1 535.1L610 528Z"/><rect class="dg-node " x="96" y="474" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="496">6</text>
 <text class="dg-t" x="134" y="496">Model</text>
 <text class="dg-s" x="134" y="515">Only the masked prompt goes out. The lab uses a stand-in model.</text>
 <path class="dg-ln" d="M 358 538 L 358 562"/>
 <polygon class="dg-ar" points="353,553 363,553 358,561"/>
-<rect class="dg-node " x="96" y="562" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 623.1L621.1 629.1A10 10 0 0 1 614 632H110A10 10 0 0 1 101.7 627.5L97.7 621.5L106 616L610 616Z"/><path class="dp s" d="M618.3 566.5L622.3 572.5A10 10 0 0 1 624 578V622A10 10 0 0 1 621.1 629.1L617.1 623.1L610 616Z"/><rect class="dg-node " x="96" y="562" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="584">7</text>
 <text class="dg-t" x="134" y="584">Response screen</text>
 <text class="dg-s" x="134" y="603">The answer is scanned too, so a secret from earlier is masked on the way back.</text>
 <path class="dg-ln" d="M 358 626 L 358 650"/>
 <polygon class="dg-ar" points="353,641 363,641 358,649"/>
-<rect class="dg-node " x="96" y="650" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 711.1L621.1 717.1A10 10 0 0 1 614 720H110A10 10 0 0 1 101.7 715.5L97.7 709.5L106 704L610 704Z"/><path class="dp s" d="M618.3 654.5L622.3 660.5A10 10 0 0 1 624 666V710A10 10 0 0 1 621.1 717.1L617.1 711.1L610 704Z"/><rect class="dg-node " x="96" y="650" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="672">8</text>
 <text class="dg-t" x="134" y="672">Person</text>
 <text class="dg-s" x="134" y="691">The answer reaches the person. A customer-facing use adds its AI notice.</text>
@@ -222,37 +223,37 @@
 .dg #agl-filters-h3{animation:agl-filters-h3 12s linear infinite}
 @keyframes agl-filters-p{0%{offset-distance:0%;opacity:0}3%{offset-distance:0%;opacity:1}96%{offset-distance:100%;opacity:1}99%{offset-distance:100%;opacity:0}100%{offset-distance:0%;opacity:0}}
 .dg #agl-filters-p{offset-path:path('M 320 76 L 320 112 L 320 168 L 320 214 L 320 366 L 320 458');animation:agl-filters-p 12s linear infinite}</style>
-<rect class="dg-node " x="120" y="20" width="400" height="56" rx="10"/>
+<path class="dp u" d="M517.1 73.1L521.1 79.1A10 10 0 0 1 514 82H134A10 10 0 0 1 125.7 77.5L121.7 71.5L130 66L510 66Z"/><path class="dp s" d="M518.3 24.5L522.3 30.5A10 10 0 0 1 524 36V72A10 10 0 0 1 521.1 79.1L517.1 73.1L510 66Z"/><rect class="dg-node " x="120" y="20" width="400" height="56" rx="10"/>
 <text class="dg-t" x="134" y="42">A prompt or an answer</text>
 <text class="dg-s" x="134" y="61">Text with made-up personal data, secrets or a hidden instruction.</text>
 <path class="dg-ln" d="M 320 76 L 320 112"/>
 <polygon class="dg-ar" points="315,103 325,103 320,111"/>
-<rect class="dg-node dg-acc" x="40" y="112" width="560" height="56" rx="10"/>
+<path class="dp u acc" d="M597.1 165.1L601.1 171.1A10 10 0 0 1 594 174H54A10 10 0 0 1 45.7 169.5L41.7 163.5L50 158L590 158Z"/><path class="dp s acc" d="M598.3 116.5L602.3 122.5A10 10 0 0 1 604 128V164A10 10 0 0 1 601.1 171.1L597.1 165.1L590 158Z"/><rect class="dg-node dg-acc" x="40" y="112" width="560" height="56" rx="10"/>
 <text class="dg-t" x="54" y="134">The guardrail scan</text>
 <text class="dg-s" x="54" y="153">One slot. It asks a filter: what did you find, and what should be masked?</text>
 <g>
-<rect class="dg-node " x="20" y="214" width="135" height="96" rx="10"/>
+<path class="dp u" d="M152.1 307.1L156.1 313.1A10 10 0 0 1 149 316H34A10 10 0 0 1 25.7 311.5L21.7 305.5L30 300L145 300Z"/><path class="dp s" d="M153.3 218.5L157.3 224.5A10 10 0 0 1 159 230V306A10 10 0 0 1 156.1 313.1L152.1 307.1L145 300Z"/><rect class="dg-node " x="20" y="214" width="135" height="96" rx="10"/>
 <text class="dg-t" x="34" y="236">v1</text>
 <text class="dg-s" x="34" y="258" text-anchor="start" >Plain patterns</text>
-<text class="dg-s" x="34" y="276" text-anchor="start" >Regex and checksums</text>
+<text class="dg-s" x="34" y="276" text-anchor="start" >Regex, checksums</text>
 </g>
 <path class="dg-ln dg-dash" d="M 87 168 L 87 214"/>
 <g>
-<rect class="dg-node " x="175" y="214" width="135" height="96" rx="10"/>
+<path class="dp u" d="M307.1 307.1L311.1 313.1A10 10 0 0 1 304 316H189A10 10 0 0 1 180.7 311.5L176.7 305.5L185 300L300 300Z"/><path class="dp s" d="M308.3 218.5L312.3 224.5A10 10 0 0 1 314 230V306A10 10 0 0 1 311.1 313.1L307.1 307.1L300 300Z"/><rect class="dg-node " x="175" y="214" width="135" height="96" rx="10"/>
 <text class="dg-t" x="189" y="236">v2</text>
 <text class="dg-s" x="189" y="258" text-anchor="start" >Tidies text first</text>
 <text class="dg-s" x="189" y="276" text-anchor="start" >Adds a look-back</text>
 </g>
 <path class="dg-ln dg-dash" d="M 242 168 L 242 214"/>
 <g>
-<rect class="dg-node " x="330" y="214" width="135" height="96" rx="10"/>
+<path class="dp u" d="M462.1 307.1L466.1 313.1A10 10 0 0 1 459 316H344A10 10 0 0 1 335.7 311.5L331.7 305.5L340 300L455 300Z"/><path class="dp s" d="M463.3 218.5L467.3 224.5A10 10 0 0 1 469 230V306A10 10 0 0 1 466.1 313.1L462.1 307.1L455 300Z"/><rect class="dg-node " x="330" y="214" width="135" height="96" rx="10"/>
 <text class="dg-t" x="344" y="236">v3</text>
 <text class="dg-s" x="344" y="258" text-anchor="start" >Fixes the misses</text>
 <text class="dg-s" x="344" y="276" text-anchor="start" >Written after v2</text>
 </g>
 <path class="dg-ln dg-dash" d="M 397 168 L 397 214"/>
 <g>
-<rect class="dg-node " x="485" y="214" width="135" height="96" rx="10"/>
+<path class="dp u" d="M617.1 307.1L621.1 313.1A10 10 0 0 1 614 316H499A10 10 0 0 1 490.7 311.5L486.7 305.5L495 300L610 300Z"/><path class="dp s" d="M618.3 218.5L622.3 224.5A10 10 0 0 1 624 230V306A10 10 0 0 1 621.1 313.1L617.1 307.1L610 300Z"/><rect class="dg-node " x="485" y="214" width="135" height="96" rx="10"/>
 <text class="dg-t" x="499" y="236">Outside tool</text>
 <text class="dg-s" x="499" y="258" text-anchor="start" >Presidio, through</text>
 <text class="dg-s" x="499" y="276" text-anchor="start" >an adapter</text>
@@ -264,12 +265,12 @@
 <rect id="agl-filters-h3" x="482" y="211" width="141" height="102" rx="12" fill="none" stroke="var(--d-acc)" stroke-width="3" opacity="0"/>
 <path class="dg-ln" d="M 320 330 L 320 366"/>
 <polygon class="dg-ar" points="315,357 325,357 320,365"/>
-<rect class="dg-node " x="40" y="366" width="560" height="56" rx="10"/>
+<path class="dp u" d="M597.1 419.1L601.1 425.1A10 10 0 0 1 594 428H54A10 10 0 0 1 45.7 423.5L41.7 417.5L50 412L590 412Z"/><path class="dp s" d="M598.3 370.5L602.3 376.5A10 10 0 0 1 604 382V418A10 10 0 0 1 601.1 425.1L597.1 419.1L590 412Z"/><rect class="dg-node " x="40" y="366" width="560" height="56" rx="10"/>
 <text class="dg-t" x="54" y="388">The same questions every time</text>
 <text class="dg-s" x="54" y="407">53 variants, 200 labelled samples, then held-out items the author had not seen.</text>
 <path class="dg-ln" d="M 320 422 L 320 458"/>
 <polygon class="dg-ar" points="315,449 325,449 320,457"/>
-<rect class="dg-node dg-okb" x="40" y="458" width="560" height="80" rx="10"/>
+<path class="dp u ok" d="M597.1 535.1L601.1 541.1A10 10 0 0 1 594 544H54A10 10 0 0 1 45.7 539.5L41.7 533.5L50 528L590 528Z"/><path class="dp s ok" d="M598.3 462.5L602.3 468.5A10 10 0 0 1 604 474V534A10 10 0 0 1 601.1 541.1L597.1 535.1L590 528Z"/><rect class="dg-node dg-okb" x="40" y="458" width="560" height="80" rx="10"/>
 <text class="dg-t" x="54" y="480">Two numbers per filter</text>
 <text class="dg-s" x="60" y="506" text-anchor="start" >How much it catches, and how often it raises a false alarm.</text>
 <text class="dg-s" x="60" y="524" text-anchor="start" >v3 is 100% on the set it was fixed on. On items it had not seen it scored like v1.</text>
@@ -284,25 +285,25 @@
 .dg #agl-agent-p1{offset-path:path('M 480 82 L 480 130 L 480 192 L 480 240 L 400 302 L 400 350 L 150 350 L 150 372');animation:agl-agent-p1 9s linear infinite}
 @keyframes agl-agent-p2{0%{offset-distance:0%;opacity:0}4%{offset-distance:0%;opacity:1}92%{offset-distance:100%;opacity:1}96%{offset-distance:100%;opacity:0}100%{offset-distance:0%;opacity:0}}
 .dg #agl-agent-p2{offset-path:path('M 480 82 L 480 130 L 480 192 L 480 240 L 560 302 L 560 350 L 505 350 L 505 372');animation:agl-agent-p2 9s linear infinite}</style>
-<rect class="dg-node " x="20" y="20" width="280" height="62" rx="10"/>
+<path class="dp u" d="M267.1 79.1L271.1 85.1A10 10 0 0 1 264 88H34A10 10 0 0 1 25.7 83.5L21.7 77.5L30 72L260 72Z"/><path class="dp s" d="M268.3 24.5L272.3 30.5A10 10 0 0 1 274 36V78A10 10 0 0 1 271.1 85.1L267.1 79.1L260 72Z"/><rect class="dg-node " x="20" y="20" width="250" height="62" rx="10"/>
 <text class="dg-t" x="34" y="42">A human sponsor</text>
 <text class="dg-s" x="34" y="61">Named, active, answers for the agent.</text>
-<rect class="dg-node " x="340" y="20" width="280" height="62" rx="10"/>
+<path class="dp u" d="M617.1 79.1L621.1 85.1A10 10 0 0 1 614 88H354A10 10 0 0 1 345.7 83.5L341.7 77.5L350 72L610 72Z"/><path class="dp s" d="M618.3 24.5L622.3 30.5A10 10 0 0 1 624 36V78A10 10 0 0 1 621.1 85.1L617.1 79.1L610 72Z"/><rect class="dg-node " x="340" y="20" width="280" height="62" rx="10"/>
 <text class="dg-t" x="354" y="42">The agent</text>
 <text class="dg-s" x="354" y="61">Registered with its own identity.</text>
-<path class="dg-ln" d="M 300 51 L 336 51"/>
+<path class="dg-ln" d="M 270 51 L 336 51"/>
 <polygon class="dg-ar" points="330,46 330,56 338,51"/>
-<text class="dg-s" x="318" y="44" text-anchor="middle" >registers</text>
+<text class="dg-s" x="306" y="42" text-anchor="middle" >registers</text>
 <path class="dg-ln" d="M 480 82 L 480 130"/>
 <polygon class="dg-ar" points="475,121 485,121 480,129"/>
 <text class="dg-s" x="490" y="110" text-anchor="start" >asks for a token</text>
-<rect class="dg-node dg-acc" x="340" y="130" width="280" height="62" rx="10"/>
+<path class="dp u acc" d="M617.1 189.1L621.1 195.1A10 10 0 0 1 614 198H354A10 10 0 0 1 345.7 193.5L341.7 187.5L350 182L610 182Z"/><path class="dp s acc" d="M618.3 134.5L622.3 140.5A10 10 0 0 1 624 146V188A10 10 0 0 1 621.1 195.1L617.1 189.1L610 182Z"/><rect class="dg-node dg-acc" x="340" y="130" width="280" height="62" rx="10"/>
 <text class="dg-t" x="354" y="152">Token service</text>
 <text class="dg-s" x="354" y="171">15-minute token. Only the agent&#x27;s scopes.</text>
 <path class="dg-ln" d="M 480 192 L 480 240"/>
 <polygon class="dg-ar" points="475,231 485,231 480,239"/>
 <text class="dg-s" x="490" y="222" text-anchor="start" >short-lived token</text>
-<rect class="dg-node " x="340" y="240" width="280" height="62" rx="10"/>
+<path class="dp u" d="M617.1 299.1L621.1 305.1A10 10 0 0 1 614 308H354A10 10 0 0 1 345.7 303.5L341.7 297.5L350 292L610 292Z"/><path class="dp s" d="M618.3 244.5L622.3 250.5A10 10 0 0 1 624 256V298A10 10 0 0 1 621.1 305.1L617.1 299.1L610 292Z"/><rect class="dg-node " x="340" y="240" width="280" height="62" rx="10"/>
 <text class="dg-t" x="354" y="262">A tool or data store</text>
 <text class="dg-s" x="354" y="281">Checks the scope on every call.</text>
 <path class="dg-ln" d="M 400 302 L 400 350 L 150 350 L 150 372"/>
@@ -311,17 +312,17 @@
 <path class="dg-ln" d="M 560 302 L 560 350 L 505 350 L 505 372"/>
 <polygon class="dg-ar" points="500,363 510,363 505,371"/>
 <text class="dg-lbl dg-bd" x="585" y="342" text-anchor="middle" >vault.read</text>
-<rect class="dg-node dg-okb" x="20" y="372" width="260" height="54" rx="10"/>
+<path class="dp u ok" d="M277.1 423.1L281.1 429.1A10 10 0 0 1 274 432H34A10 10 0 0 1 25.7 427.5L21.7 421.5L30 416L270 416Z"/><path class="dp s ok" d="M278.3 376.5L282.3 382.5A10 10 0 0 1 284 388V422A10 10 0 0 1 281.1 429.1L277.1 423.1L270 416Z"/><rect class="dg-node dg-okb" x="20" y="372" width="260" height="54" rx="10"/>
 <text class="dg-t" x="34" y="394">Allowed</text>
 <text class="dg-s" x="34" y="413">The call is logged.</text>
-<rect class="dg-node dg-badb" x="380" y="372" width="240" height="54" rx="10"/>
+<path class="dp u bad" d="M617.1 423.1L621.1 429.1A10 10 0 0 1 614 432H394A10 10 0 0 1 385.7 427.5L381.7 421.5L390 416L610 416Z"/><path class="dp s bad" d="M618.3 376.5L622.3 382.5A10 10 0 0 1 624 388V422A10 10 0 0 1 621.1 429.1L617.1 423.1L610 416Z"/><rect class="dg-node dg-badb" x="380" y="372" width="240" height="54" rx="10"/>
 <text class="dg-t" x="394" y="394">Denied</text>
 <text class="dg-s" x="394" y="413">Scope not granted. Logged.</text>
-<rect class="dg-node dg-warnb" x="20" y="466" width="300" height="80" rx="10"/>
+<path class="dp u warn" d="M317.1 543.1L321.1 549.1A10 10 0 0 1 314 552H34A10 10 0 0 1 25.7 547.5L21.7 541.5L30 536L310 536Z"/><path class="dp s warn" d="M318.3 470.5L322.3 476.5A10 10 0 0 1 324 482V542A10 10 0 0 1 321.1 549.1L317.1 543.1L310 536Z"/><rect class="dg-node dg-warnb" x="20" y="466" width="300" height="80" rx="10"/>
 <text class="dg-t" x="34" y="488">Privileged action</text>
-<text class="dg-s" x="34" y="512" text-anchor="start" >Needs a 30-minute grant from someone other than</text>
-<text class="dg-s" x="34" y="530" text-anchor="start" >the sponsor. The session is recorded.</text>
-<rect class="dg-node dg-badb" x="340" y="466" width="280" height="80" rx="10"/>
+<text class="dg-s" x="34" y="512" text-anchor="start" >Needs a 30-minute grant from someone</text>
+<text class="dg-s" x="34" y="530" text-anchor="start" >other than the sponsor. Session recorded.</text>
+<path class="dp u bad" d="M617.1 543.1L621.1 549.1A10 10 0 0 1 614 552H354A10 10 0 0 1 345.7 547.5L341.7 541.5L350 536L610 536Z"/><path class="dp s bad" d="M618.3 470.5L622.3 476.5A10 10 0 0 1 624 482V542A10 10 0 0 1 621.1 549.1L617.1 543.1L610 536Z"/><rect class="dg-node dg-badb" x="340" y="466" width="280" height="80" rx="10"/>
 <text class="dg-t" x="354" y="488">Kill switch</text>
 <text class="dg-s" x="354" y="512" text-anchor="start" >One call stops the agent and every</text>
 <text class="dg-s" x="354" y="530" text-anchor="start" >token it holds.</text>
@@ -338,46 +339,46 @@
 .dg #agl-audit-tamper{animation:agl-audit-tamper 10s linear infinite}
 @keyframes agl-audit-p{0%{offset-distance:0%;opacity:0}4%{offset-distance:0%;opacity:1}28%{offset-distance:100%;opacity:1}30%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
 .dg #agl-audit-p{offset-path:path('M 200 20 L 200 380');animation:agl-audit-p 10s linear infinite}</style>
-<rect class="dg-node " x="20" y="20" width="360" height="56" rx="10"/>
+<path class="dp u" d="M377.1 73.1L381.1 79.1A10 10 0 0 1 374 82H34A10 10 0 0 1 25.7 77.5L21.7 71.5L30 66L370 66Z"/><path class="dp s" d="M378.3 24.5L382.3 30.5A10 10 0 0 1 384 36V72A10 10 0 0 1 381.1 79.1L377.1 73.1L370 66Z"/><rect class="dg-node " x="20" y="20" width="360" height="56" rx="10"/>
 <text class="dg-t" x="34" y="42">Line 1</text>
 <text class="dg-s" x="34" y="61">A call allowed for use U1</text>
 <text class="dg-n" x="366" y="42" text-anchor="end" >start</text>
 <path class="dg-ln" d="M 200 76 L 200 100"/>
 <polygon class="dg-ar" points="195,91 205,91 200,99"/>
-<rect class="dg-node " x="20" y="100" width="360" height="56" rx="10"/>
+<path class="dp u" d="M377.1 153.1L381.1 159.1A10 10 0 0 1 374 162H34A10 10 0 0 1 25.7 157.5L21.7 151.5L30 146L370 146Z"/><path class="dp s" d="M378.3 104.5L382.3 110.5A10 10 0 0 1 384 116V152A10 10 0 0 1 381.1 159.1L377.1 153.1L370 146Z"/><rect class="dg-node " x="20" y="100" width="360" height="56" rx="10"/>
 <text class="dg-t" x="34" y="122">Line 2</text>
 <text class="dg-s" x="34" y="141">A call blocked: personal data</text>
 <text class="dg-n" x="366" y="122" text-anchor="end" >fingerprint of line 1</text>
 <path class="dg-ln" d="M 200 156 L 200 180"/>
 <polygon class="dg-ar" points="195,171 205,171 200,179"/>
-<rect class="dg-node " x="20" y="180" width="360" height="56" rx="10"/>
+<path class="dp u" d="M377.1 233.1L381.1 239.1A10 10 0 0 1 374 242H34A10 10 0 0 1 25.7 237.5L21.7 231.5L30 226L370 226Z"/><path class="dp s" d="M378.3 184.5L382.3 190.5A10 10 0 0 1 384 196V232A10 10 0 0 1 381.1 239.1L377.1 233.1L370 226Z"/><rect class="dg-node " x="20" y="180" width="360" height="56" rx="10"/>
 <text class="dg-t" x="34" y="202">Line 3</text>
 <text class="dg-s" x="34" y="221">Approval recorded</text>
 <text class="dg-n" x="366" y="202" text-anchor="end" >fingerprint of line 2</text>
 <path class="dg-ln" d="M 200 236 L 200 260"/>
 <polygon class="dg-ar" points="195,251 205,251 200,259"/>
-<rect class="dg-node " x="20" y="260" width="360" height="56" rx="10"/>
+<path class="dp u" d="M377.1 313.1L381.1 319.1A10 10 0 0 1 374 322H34A10 10 0 0 1 25.7 317.5L21.7 311.5L30 306L370 306Z"/><path class="dp s" d="M378.3 264.5L382.3 270.5A10 10 0 0 1 384 276V312A10 10 0 0 1 381.1 319.1L377.1 313.1L370 306Z"/><rect class="dg-node " x="20" y="260" width="360" height="56" rx="10"/>
 <text class="dg-t" x="34" y="282">Line 4</text>
 <text class="dg-s" x="34" y="301">A call allowed for use U1</text>
 <text class="dg-n" x="366" y="282" text-anchor="end" >fingerprint of line 3</text>
 <path class="dg-ln" d="M 200 316 L 200 340"/>
 <polygon class="dg-ar" points="195,331 205,331 200,339"/>
-<rect class="dg-node " x="20" y="340" width="360" height="56" rx="10"/>
+<path class="dp u" d="M377.1 393.1L381.1 399.1A10 10 0 0 1 374 402H34A10 10 0 0 1 25.7 397.5L21.7 391.5L30 386L370 386Z"/><path class="dp s" d="M378.3 344.5L382.3 350.5A10 10 0 0 1 384 356V392A10 10 0 0 1 381.1 399.1L377.1 393.1L370 386Z"/><rect class="dg-node " x="20" y="340" width="360" height="56" rx="10"/>
 <text class="dg-t" x="34" y="362">Line 5</text>
 <text class="dg-s" x="34" y="381">Kill switch pulled on U2</text>
 <text class="dg-n" x="366" y="362" text-anchor="end" >fingerprint of line 4</text>
 <g id="agl-audit-tamper" opacity="0"><rect x="17" y="177" width="366" height="62" rx="12" fill="none" stroke="var(--d-bad)" stroke-width="3"/>
 <text class="dg-bd" x="394" y="212">edited</text><rect x="17" y="257" width="366" height="62" rx="12" fill="none" stroke="var(--d-bad)" stroke-width="2" stroke-dasharray="5 5"/><rect x="17" y="337" width="366" height="62" rx="12" fill="none" stroke="var(--d-bad)" stroke-width="2" stroke-dasharray="5 5"/><text class="dg-bd" x="394" y="292">chain breaks</text><text class="dg-bd" x="394" y="372">from here on</text></g>
-<rect class="dg-node dg-okb" x="440" y="20" width="180" height="120" rx="10"/>
+<path class="dp u ok" d="M617.1 137.1L621.1 143.1A10 10 0 0 1 614 146H454A10 10 0 0 1 445.7 141.5L441.7 135.5L450 130L610 130Z"/><path class="dp s ok" d="M618.3 24.5L622.3 30.5A10 10 0 0 1 624 36V136A10 10 0 0 1 621.1 143.1L617.1 137.1L610 130Z"/><rect class="dg-node dg-okb" x="440" y="20" width="180" height="120" rx="10"/>
 <text class="dg-t" x="454" y="42">Anchor</text>
 <text class="dg-s" x="454" y="66" text-anchor="start" >A copy of where the</text>
 <text class="dg-s" x="454" y="84" text-anchor="start" >log ended, kept</text>
 <text class="dg-s" x="454" y="102" text-anchor="start" >somewhere else.</text>
 <text class="dg-lbl dg-good" x="454" y="126" text-anchor="start" >Catches cut-off lines.</text>
-<rect class="dg-node dg-warnb" x="20" y="430" width="600" height="70" rx="10"/>
+<path class="dp u warn" d="M617.1 497.1L621.1 503.1A10 10 0 0 1 614 506H34A10 10 0 0 1 25.7 501.5L21.7 495.5L30 490L610 490Z"/><path class="dp s warn" d="M618.3 434.5L622.3 440.5A10 10 0 0 1 624 446V496A10 10 0 0 1 621.1 503.1L617.1 497.1L610 490Z"/><rect class="dg-node dg-warnb" x="20" y="430" width="600" height="70" rx="10"/>
 <text class="dg-t" x="34" y="452">What a chain cannot see on its own</text>
 <text class="dg-s" x="34" y="478" text-anchor="start" >Lines cut off the end still verify. That needs the anchor.</text>
-<rect class="dg-node " x="20" y="520" width="600" height="80" rx="10"/>
+<path class="dp u" d="M617.1 597.1L621.1 603.1A10 10 0 0 1 614 606H34A10 10 0 0 1 25.7 601.5L21.7 595.5L30 590L610 590Z"/><path class="dp s" d="M618.3 524.5L622.3 530.5A10 10 0 0 1 624 536V596A10 10 0 0 1 621.1 603.1L617.1 597.1L610 590Z"/><rect class="dg-node " x="20" y="520" width="600" height="80" rx="10"/>
 <text class="dg-t" x="34" y="542">Retention and incidents</text>
 <text class="dg-s" x="34" y="568" text-anchor="start" >Logs are kept 180 days, then pruned, and the chain still verifies.</text>
 <text class="dg-s" x="34" y="586" text-anchor="start" >An incident timeline and a draft report are built from these lines.</text>
@@ -394,33 +395,33 @@
 .dg #agl-gate-b{offset-path:path('M 475 82 L 475 100 L 632 100 L 632 417 L 330 417');animation:agl-gate-b 10s linear infinite}
 @keyframes agl-gate-bg{0%,80%{opacity:0}82%,96%{opacity:1}99%,100%{opacity:0}}
 .dg #agl-gate-bg{animation:agl-gate-bg 10s linear infinite}</style>
-<rect class="dg-node " x="20" y="20" width="230" height="62" rx="10"/>
+<path class="dp u" d="M247.1 79.1L251.1 85.1A10 10 0 0 1 244 88H34A10 10 0 0 1 25.7 83.5L21.7 77.5L30 72L240 72Z"/><path class="dp s" d="M248.3 24.5L252.3 30.5A10 10 0 0 1 254 36V78A10 10 0 0 1 251.1 85.1L247.1 79.1L240 72Z"/><rect class="dg-node " x="20" y="20" width="230" height="62" rx="10"/>
 <text class="dg-t" x="34" y="42">The agent</text>
 <text class="dg-s" x="34" y="61">Proposes. Holds no credential.</text>
-<rect class="dg-node dg-badb" x="330" y="20" width="290" height="62" rx="10"/>
+<path class="dp u bad" d="M617.1 79.1L621.1 85.1A10 10 0 0 1 614 88H344A10 10 0 0 1 335.7 83.5L331.7 77.5L340 72L610 72Z"/><path class="dp s bad" d="M618.3 24.5L622.3 30.5A10 10 0 0 1 624 36V78A10 10 0 0 1 621.1 85.1L617.1 79.1L610 72Z"/><rect class="dg-node dg-badb" x="330" y="20" width="290" height="62" rx="10"/>
 <text class="dg-t" x="344" y="42">A leaked token</text>
 <text class="dg-s" x="344" y="61">Found in a config file.</text>
-<rect class="dg-node dg-acc" x="20" y="130" width="230" height="74" rx="10"/>
+<path class="dp u acc" d="M247.1 201.1L251.1 207.1A10 10 0 0 1 244 210H34A10 10 0 0 1 25.7 205.5L21.7 199.5L30 194L240 194Z"/><path class="dp s acc" d="M248.3 134.5L252.3 140.5A10 10 0 0 1 254 146V200A10 10 0 0 1 251.1 207.1L247.1 201.1L240 194Z"/><rect class="dg-node dg-acc" x="20" y="130" width="230" height="74" rx="10"/>
 <text class="dg-t" x="34" y="152">Gateway</text>
 <text class="dg-s" x="34" y="171">Identity, shape, policy, rate.</text>
 <text class="dg-s" x="34" y="188" text-anchor="start" >Signs the decision.</text>
-<rect class="dg-node dg-warnb" x="330" y="130" width="290" height="74" rx="10"/>
+<path class="dp u warn" d="M617.1 201.1L621.1 207.1A10 10 0 0 1 614 210H344A10 10 0 0 1 335.7 205.5L331.7 199.5L340 194L610 194Z"/><path class="dp s warn" d="M618.3 134.5L622.3 140.5A10 10 0 0 1 624 146V200A10 10 0 0 1 621.1 207.1L617.1 201.1L610 194Z"/><rect class="dg-node dg-warnb" x="330" y="130" width="290" height="74" rx="10"/>
 <text class="dg-t" x="344" y="152">A named person</text>
 <text class="dg-s" x="344" y="171">Approves risky actions, such as a</text>
 <text class="dg-s" x="344" y="188" text-anchor="start" >disable. Sees the person and the request.</text>
-<rect class="dg-node " x="20" y="252" width="230" height="74" rx="10"/>
+<path class="dp u" d="M247.1 323.1L251.1 329.1A10 10 0 0 1 244 332H34A10 10 0 0 1 25.7 327.5L21.7 321.5L30 316L240 316Z"/><path class="dp s" d="M248.3 256.5L252.3 262.5A10 10 0 0 1 254 268V322A10 10 0 0 1 251.1 329.1L247.1 323.1L240 316Z"/><rect class="dg-node " x="20" y="252" width="230" height="74" rx="10"/>
 <text class="dg-t" x="34" y="274">Executor</text>
 <text class="dg-s" x="34" y="293">Ordinary code, its own identity.</text>
 <text class="dg-s" x="34" y="310" text-anchor="start" >Checks the signature.</text>
-<rect class="dg-node dg-okb" x="330" y="252" width="290" height="74" rx="10"/>
+<path class="dp u ok" d="M617.1 323.1L621.1 329.1A10 10 0 0 1 614 332H344A10 10 0 0 1 335.7 327.5L331.7 321.5L340 316L610 316Z"/><path class="dp s ok" d="M618.3 256.5L622.3 262.5A10 10 0 0 1 624 268V322A10 10 0 0 1 621.1 329.1L617.1 323.1L610 316Z"/><rect class="dg-node dg-okb" x="330" y="252" width="290" height="74" rx="10"/>
 <text class="dg-t" x="344" y="274">Vault</text>
 <text class="dg-s" x="344" y="293">Lends a five-minute credential</text>
 <text class="dg-s" x="344" y="310" text-anchor="start" >to the executor only.</text>
-<rect class="dg-node " x="20" y="380" width="230" height="74" rx="10"/>
+<path class="dp u" d="M247.1 451.1L251.1 457.1A10 10 0 0 1 244 460H34A10 10 0 0 1 25.7 455.5L21.7 449.5L30 444L240 444Z"/><path class="dp s" d="M248.3 384.5L252.3 390.5A10 10 0 0 1 254 396V450A10 10 0 0 1 251.1 457.1L247.1 451.1L240 444Z"/><rect class="dg-node " x="20" y="380" width="230" height="74" rx="10"/>
 <text class="dg-t" x="34" y="402">Identity API</text>
 <text class="dg-s" x="34" y="421">Create, disable, read.</text>
 <text class="dg-s" x="34" y="438" text-anchor="start" >Accepts it only from the executor.</text>
-<rect class="dg-node " x="20" y="490" width="600" height="56" rx="10"/>
+<path class="dp u" d="M617.1 543.1L621.1 549.1A10 10 0 0 1 614 552H34A10 10 0 0 1 25.7 547.5L21.7 541.5L30 536L610 536Z"/><path class="dp s" d="M618.3 494.5L622.3 500.5A10 10 0 0 1 624 506V542A10 10 0 0 1 621.1 549.1L617.1 543.1L610 536Z"/><rect class="dg-node " x="20" y="490" width="600" height="56" rx="10"/>
 <text class="dg-t" x="34" y="512">Audit log</text>
 <text class="dg-s" x="34" y="531">Who asked, what was decided, who approved, what the directory recorded. No secrets.</text>
 <path class="dg-ln" d="M 135 82 L 135 130"/>
@@ -456,49 +457,49 @@
 .dg #agl-hr-b{offset-path:path('M 68 66 L 68 682');animation:agl-hr-b 11s linear infinite}
 @keyframes agl-hr-bg{0%,44%{opacity:0}46%,86%{opacity:1}89%,100%{opacity:0}}
 .dg #agl-hr-bg{animation:agl-hr-bg 11s linear infinite}</style>
-<rect class="dg-node " x="96" y="34" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 95.1L621.1 101.1A10 10 0 0 1 614 104H110A10 10 0 0 1 101.7 99.5L97.7 93.5L106 88L610 88Z"/><path class="dp s" d="M618.3 38.5L622.3 44.5A10 10 0 0 1 624 50V94A10 10 0 0 1 621.1 101.1L617.1 95.1L610 88Z"/><rect class="dg-node " x="96" y="34" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="56">1</text>
 <text class="dg-t" x="134" y="56">Offer accepted</text>
 <text class="dg-s" x="134" y="75">Talent acquisition HR creates the record. HR is the source of truth.</text>
 <path class="dg-ln" d="M 358 98 L 358 122"/>
 <polygon class="dg-ar" points="353,113 363,113 358,121"/>
-<rect class="dg-node " x="96" y="122" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 183.1L621.1 189.1A10 10 0 0 1 614 192H110A10 10 0 0 1 101.7 187.5L97.7 181.5L106 176L610 176Z"/><path class="dp s" d="M618.3 126.5L622.3 132.5A10 10 0 0 1 624 138V182A10 10 0 0 1 621.1 189.1L617.1 183.1L610 176Z"/><rect class="dg-node " x="96" y="122" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="144">2</text>
 <text class="dg-t" x="134" y="144">Checks and paperwork</text>
 <text class="dg-s" x="134" y="163">Background check, PAN, Aadhaar, bank details. These stay in HR.</text>
 <path class="dg-ln" d="M 358 186 L 358 210"/>
 <polygon class="dg-ar" points="353,201 363,201 358,209"/>
-<rect class="dg-node dg-acc" x="96" y="210" width="524" height="64" rx="10"/>
+<path class="dp u acc" d="M617.1 271.1L621.1 277.1A10 10 0 0 1 614 280H110A10 10 0 0 1 101.7 275.5L97.7 269.5L106 264L610 264Z"/><path class="dp s acc" d="M618.3 214.5L622.3 220.5A10 10 0 0 1 624 226V270A10 10 0 0 1 621.1 277.1L617.1 271.1L610 264Z"/><rect class="dg-node dg-acc" x="96" y="210" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="232">3</text>
 <text class="dg-t" x="134" y="232">Two HR approvals</text>
 <text class="dg-s" x="134" y="251">Talent acquisition HR and BU HR, two different people. Creates the hire event.</text>
 <path class="dg-ln" d="M 358 274 L 358 298"/>
 <polygon class="dg-ar" points="353,289 363,289 358,297"/>
-<rect class="dg-node " x="96" y="298" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 359.1L621.1 365.1A10 10 0 0 1 614 368H110A10 10 0 0 1 101.7 363.5L97.7 357.5L106 352L610 352Z"/><path class="dp s" d="M618.3 302.5L622.3 308.5A10 10 0 0 1 624 314V358A10 10 0 0 1 621.1 365.1L617.1 359.1L610 352Z"/><rect class="dg-node " x="96" y="298" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="320">4</text>
 <text class="dg-t" x="134" y="320">Only the minimum goes to identity</text>
 <text class="dg-s" x="134" y="339">Name, email, team, job code, manager, start date.</text>
 <path class="dg-ln" d="M 358 362 L 358 386"/>
 <polygon class="dg-ar" points="353,377 363,377 358,385"/>
-<rect class="dg-node dg-acc" x="96" y="386" width="524" height="64" rx="10"/>
+<path class="dp u acc" d="M617.1 447.1L621.1 453.1A10 10 0 0 1 614 456H110A10 10 0 0 1 101.7 451.5L97.7 445.5L106 440L610 440Z"/><path class="dp s acc" d="M618.3 390.5L622.3 396.5A10 10 0 0 1 624 402V446A10 10 0 0 1 621.1 453.1L617.1 447.1L610 440Z"/><rect class="dg-node dg-acc" x="96" y="386" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="408">5</text>
 <text class="dg-t" x="134" y="408">The agent proposes, the gateway checks</text>
 <text class="dg-s" x="134" y="427">No approved hire event, no account. The executor acts.</text>
 <path class="dg-ln" d="M 358 450 L 358 474"/>
 <polygon class="dg-ar" points="353,465 363,465 358,473"/>
-<rect class="dg-node " x="96" y="474" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 535.1L621.1 541.1A10 10 0 0 1 614 544H110A10 10 0 0 1 101.7 539.5L97.7 533.5L106 528L610 528Z"/><path class="dp s" d="M618.3 478.5L622.3 484.5A10 10 0 0 1 624 490V534A10 10 0 0 1 621.1 541.1L617.1 535.1L610 528Z"/><rect class="dg-node " x="96" y="474" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="496">6</text>
 <text class="dg-t" x="134" y="496">Account created, switched off</text>
 <text class="dg-s" x="134" y="515">It stays off until the start date. A withdrawn offer never turns it on.</text>
 <path class="dg-ln" d="M 358 538 L 358 562"/>
 <polygon class="dg-ar" points="353,553 363,553 358,561"/>
-<rect class="dg-node " x="96" y="562" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 623.1L621.1 629.1A10 10 0 0 1 614 632H110A10 10 0 0 1 101.7 627.5L97.7 621.5L106 616L610 616Z"/><path class="dp s" d="M618.3 566.5L622.3 572.5A10 10 0 0 1 624 578V622A10 10 0 0 1 621.1 629.1L617.1 623.1L610 616Z"/><rect class="dg-node " x="96" y="562" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="584">7</text>
 <text class="dg-t" x="134" y="584">Day one</text>
 <text class="dg-s" x="134" y="603">Access for the job code, MFA enrollment, signed policy, then single sign-on.</text>
 <path class="dg-ln" d="M 358 626 L 358 650"/>
 <polygon class="dg-ar" points="353,641 363,641 358,649"/>
-<rect class="dg-node " x="96" y="650" width="524" height="64" rx="10"/>
+<path class="dp u" d="M617.1 711.1L621.1 717.1A10 10 0 0 1 614 720H110A10 10 0 0 1 101.7 715.5L97.7 709.5L106 704L610 704Z"/><path class="dp s" d="M618.3 654.5L622.3 660.5A10 10 0 0 1 624 666V710A10 10 0 0 1 621.1 717.1L617.1 711.1L610 704Z"/><rect class="dg-node " x="96" y="650" width="524" height="64" rx="10"/>
 <text class="dg-n" x="110" y="672">8</text>
 <text class="dg-t" x="134" y="672">It keeps being checked</text>
 <text class="dg-s" x="134" y="691">Daily: every account traces to an HR record. Vendor accounts expire.</text>
@@ -519,17 +520,17 @@
 .dg #agl-bypass-a{offset-path:path('M 190 82 L 190 250');animation:agl-bypass-a 10s linear infinite}
 @keyframes agl-bypass-b{0%{offset-distance:0%;opacity:0}46%{offset-distance:0%;opacity:0}48%{offset-distance:0%;opacity:1}90%{offset-distance:100%;opacity:1}95%{offset-distance:100%;opacity:0}100%{offset-distance:0%;opacity:0}}
 .dg #agl-bypass-b{offset-path:path('M 190 82 L 190 160 L 450 160 L 450 250 L 450 312 L 485 312 L 485 350 L 485 458');animation:agl-bypass-b 10s linear infinite}</style>
-<rect class="dg-node " x="20" y="20" width="270" height="62" rx="10"/>
+<path class="dp u" d="M287.1 79.1L291.1 85.1A10 10 0 0 1 284 88H34A10 10 0 0 1 25.7 83.5L21.7 77.5L30 72L280 72Z"/><path class="dp s" d="M288.3 24.5L292.3 30.5A10 10 0 0 1 294 36V78A10 10 0 0 1 291.1 85.1L287.1 79.1L280 72Z"/><rect class="dg-node " x="20" y="20" width="270" height="62" rx="10"/>
 <text class="dg-t" x="34" y="42">Identity API change log</text>
 <text class="dg-s" x="34" y="61">Every change, and who called.</text>
-<rect class="dg-node " x="350" y="20" width="270" height="62" rx="10"/>
+<path class="dp u" d="M617.1 79.1L621.1 85.1A10 10 0 0 1 614 88H364A10 10 0 0 1 355.7 83.5L351.7 77.5L360 72L610 72Z"/><path class="dp s" d="M618.3 24.5L622.3 30.5A10 10 0 0 1 624 36V78A10 10 0 0 1 621.1 85.1L617.1 79.1L610 72Z"/><rect class="dg-node " x="350" y="20" width="270" height="62" rx="10"/>
 <text class="dg-t" x="364" y="42">Gateway decisions</text>
 <text class="dg-s" x="364" y="61">Every change it signed.</text>
 <path class="dg-ln" d="M 190 82 L 190 130"/>
 <polygon class="dg-ar" points="185,121 195,121 190,129"/>
 <path class="dg-ln" d="M 450 82 L 450 130"/>
 <polygon class="dg-ar" points="445,121 455,121 450,129"/>
-<rect class="dg-node dg-acc" x="120" y="130" width="400" height="62" rx="10"/>
+<path class="dp u acc" d="M517.1 189.1L521.1 195.1A10 10 0 0 1 514 198H134A10 10 0 0 1 125.7 193.5L121.7 187.5L130 182L510 182Z"/><path class="dp s acc" d="M518.3 134.5L522.3 140.5A10 10 0 0 1 524 146V188A10 10 0 0 1 521.1 195.1L517.1 189.1L510 182Z"/><rect class="dg-node dg-acc" x="120" y="130" width="400" height="62" rx="10"/>
 <text class="dg-t" x="134" y="152">Compare, every night or hour</text>
 <text class="dg-s" x="134" y="171">Every change should match a decision.</text>
 <path class="dg-ln" d="M 190 192 L 190 250"/>
@@ -538,20 +539,20 @@
 <path class="dg-ln" d="M 450 192 L 450 250"/>
 <polygon class="dg-ar" points="445,241 455,241 450,249"/>
 <text class="dg-lbl dg-bd" x="460" y="226" text-anchor="start" >has none</text>
-<rect class="dg-node dg-okb" x="20" y="250" width="270" height="62" rx="10"/>
+<path class="dp u ok" d="M287.1 309.1L291.1 315.1A10 10 0 0 1 284 318H34A10 10 0 0 1 25.7 313.5L21.7 307.5L30 302L280 302Z"/><path class="dp s ok" d="M288.3 254.5L292.3 260.5A10 10 0 0 1 294 266V308A10 10 0 0 1 291.1 315.1L287.1 309.1L280 302Z"/><rect class="dg-node dg-okb" x="20" y="250" width="270" height="62" rx="10"/>
 <text class="dg-t" x="34" y="272">Matched</text>
 <text class="dg-s" x="34" y="291">Nothing to do. Not flagged.</text>
-<rect class="dg-node dg-badb" x="350" y="250" width="270" height="62" rx="10"/>
+<path class="dp u bad" d="M617.1 309.1L621.1 315.1A10 10 0 0 1 614 318H364A10 10 0 0 1 355.7 313.5L351.7 307.5L360 302L610 302Z"/><path class="dp s bad" d="M618.3 254.5L622.3 260.5A10 10 0 0 1 624 266V308A10 10 0 0 1 621.1 315.1L617.1 309.1L610 302Z"/><rect class="dg-node dg-badb" x="350" y="250" width="270" height="62" rx="10"/>
 <text class="dg-t" x="364" y="272">A bypass alert</text>
 <text class="dg-s" x="364" y="291">Someone changed it another way.</text>
 <path class="dg-ln" d="M 485 312 L 485 350"/>
 <polygon class="dg-ar" points="480,341 490,341 485,349"/>
-<rect class="dg-node dg-warnb" x="350" y="350" width="270" height="108" rx="10"/>
+<path class="dp u warn" d="M617.1 455.1L621.1 461.1A10 10 0 0 1 614 464H364A10 10 0 0 1 355.7 459.5L351.7 453.5L360 448L610 448Z"/><path class="dp s warn" d="M618.3 354.5L622.3 360.5A10 10 0 0 1 624 366V454A10 10 0 0 1 621.1 461.1L617.1 455.1L610 448Z"/><rect class="dg-node dg-warnb" x="350" y="350" width="270" height="108" rx="10"/>
 <text class="dg-t" x="364" y="372">The policy acts at once</text>
 <text class="dg-s" x="364" y="396" text-anchor="start" >Switches off the agent it can trace</text>
 <text class="dg-s" x="364" y="414" text-anchor="start" >Cancels its waiting approvals</text>
 <text class="dg-s" x="364" y="432" text-anchor="start" >Revokes its leases and the leaked token</text>
-<rect class="dg-node " x="20" y="350" width="310" height="108" rx="10"/>
+<path class="dp u" d="M327.1 455.1L331.1 461.1A10 10 0 0 1 324 464H34A10 10 0 0 1 25.7 459.5L21.7 453.5L30 448L320 448Z"/><path class="dp s" d="M328.3 354.5L332.3 360.5A10 10 0 0 1 334 366V454A10 10 0 0 1 331.1 461.1L327.1 455.1L320 448Z"/><rect class="dg-node " x="20" y="350" width="310" height="108" rx="10"/>
 <text class="dg-t" x="34" y="372">What it does not catch</text>
 <text class="dg-s" x="34" y="396" text-anchor="start" >A bypass that makes the same change as a real</text>
 <text class="dg-s" x="34" y="414" text-anchor="start" >request at the same moment: only the extra</text>
@@ -560,11 +561,11 @@
 <polygon class="dg-ar" points="160,491 170,491 165,499"/>
 <path class="dg-ln" d="M 485 480 L 485 500"/>
 <polygon class="dg-ar" points="480,491 490,491 485,499"/>
-<rect class="dg-node " x="20" y="500" width="290" height="80" rx="10"/>
+<path class="dp u" d="M307.1 577.1L311.1 583.1A10 10 0 0 1 304 586H34A10 10 0 0 1 25.7 581.5L21.7 575.5L30 570L300 570Z"/><path class="dp s" d="M308.3 504.5L312.3 510.5A10 10 0 0 1 314 516V576A10 10 0 0 1 311.1 583.1L307.1 577.1L300 570Z"/><rect class="dg-node " x="20" y="500" width="290" height="80" rx="10"/>
 <text class="dg-t" x="34" y="522">Evidence first</text>
 <text class="dg-s" x="34" y="546" text-anchor="start" >Copy the logs, hash the copy, record who</text>
 <text class="dg-s" x="34" y="564" text-anchor="start" >copied it and when.</text>
-<rect class="dg-node " x="330" y="500" width="290" height="80" rx="10"/>
+<path class="dp u" d="M617.1 577.1L621.1 583.1A10 10 0 0 1 614 586H344A10 10 0 0 1 335.7 581.5L331.7 575.5L340 570L610 570Z"/><path class="dp s" d="M618.3 504.5L622.3 510.5A10 10 0 0 1 624 516V576A10 10 0 0 1 621.1 583.1L617.1 577.1L610 570Z"/><rect class="dg-node " x="330" y="500" width="290" height="80" rx="10"/>
 <text class="dg-t" x="344" y="522">A person decides</text>
 <text class="dg-s" x="344" y="546" text-anchor="start" >The sponsor and the head of IAM decide</text>
 <text class="dg-s" x="344" y="564" text-anchor="start" >what to roll back, by a named approver.</text>
@@ -580,35 +581,35 @@
 .dg #agl-org-a{offset-path:path('M 602 76 L 602 430');animation:agl-org-a 10s linear infinite}
 @keyframes agl-org-b{0%{offset-distance:0%;opacity:0}45%{offset-distance:0%;opacity:0}49%{offset-distance:0%;opacity:1}92%{offset-distance:100%;opacity:1}96%{offset-distance:100%;opacity:0}100%{offset-distance:0%;opacity:0}}
 .dg #agl-org-b{offset-path:path('M 586 430 L 586 76');animation:agl-org-b 10s linear infinite}</style>
-<rect class="dg-node " x="20" y="20" width="600" height="56" rx="10"/>
+<path class="dp u" d="M617.1 73.1L621.1 79.1A10 10 0 0 1 614 82H34A10 10 0 0 1 25.7 77.5L21.7 71.5L30 66L610 66Z"/><path class="dp s" d="M618.3 24.5L622.3 30.5A10 10 0 0 1 624 36V72A10 10 0 0 1 621.1 79.1L617.1 73.1L610 66Z"/><rect class="dg-node " x="20" y="20" width="600" height="56" rx="10"/>
 <text class="dg-t" x="34" y="42">Board and executives</text>
 <text class="dg-s" x="34" y="61">Set the risk appetite and the policy. Name who is accountable.</text>
-<rect class="dg-node dg-acc" x="20" y="110" width="600" height="92" rx="10"/>
+<path class="dp u acc" d="M617.1 199.1L621.1 205.1A10 10 0 0 1 614 208H34A10 10 0 0 1 25.7 203.5L21.7 197.5L30 192L610 192Z"/><path class="dp s acc" d="M618.3 114.5L622.3 120.5A10 10 0 0 1 624 126V198A10 10 0 0 1 621.1 205.1L617.1 199.1L610 192Z"/><rect class="dg-node dg-acc" x="20" y="110" width="600" height="92" rx="10"/>
 <text class="dg-t" x="34" y="132">Central controls: the same for everyone</text>
 <text class="dg-s" x="34" y="156" text-anchor="start" >Gateway, vault, executor, reconciliation, kill switch, evidence.</text>
 <text class="dg-s" x="34" y="176" text-anchor="start" >Owned by the head of IAM and the AI platform owner.</text>
-<rect class="dg-node " x="20" y="250" width="186" height="150" rx="10"/>
+<path class="dp u" d="M203.1 397.1L207.1 403.1A10 10 0 0 1 200 406H34A10 10 0 0 1 25.7 401.5L21.7 395.5L30 390L196 390Z"/><path class="dp s" d="M204.3 254.5L208.3 260.5A10 10 0 0 1 210 266V396A10 10 0 0 1 207.1 403.1L203.1 397.1L196 390Z"/><rect class="dg-node " x="20" y="250" width="186" height="150" rx="10"/>
 <text class="dg-t" x="34" y="272">Business unit A</text>
 <text class="dg-s" x="34" y="304" text-anchor="start" >Agent sponsors</text>
 <text class="dg-s" x="34" y="326" text-anchor="start" >Approvers</text>
 <text class="dg-s" x="34" y="348" text-anchor="start" >Its own lists</text>
 <text class="dg-s" x="34" y="370" text-anchor="start" >Its own agents</text>
-<rect class="dg-node " x="227" y="250" width="186" height="150" rx="10"/>
+<path class="dp u" d="M410.1 397.1L414.1 403.1A10 10 0 0 1 407 406H241A10 10 0 0 1 232.7 401.5L228.7 395.5L237 390L403 390Z"/><path class="dp s" d="M411.3 254.5L415.3 260.5A10 10 0 0 1 417 266V396A10 10 0 0 1 414.1 403.1L410.1 397.1L403 390Z"/><rect class="dg-node " x="227" y="250" width="186" height="150" rx="10"/>
 <text class="dg-t" x="241" y="272">Business unit B</text>
 <text class="dg-s" x="241" y="304" text-anchor="start" >Agent sponsors</text>
 <text class="dg-s" x="241" y="326" text-anchor="start" >Approvers</text>
 <text class="dg-s" x="241" y="348" text-anchor="start" >Its own lists</text>
 <text class="dg-s" x="241" y="370" text-anchor="start" >Its own agents</text>
-<rect class="dg-node " x="434" y="250" width="186" height="150" rx="10"/>
+<path class="dp u" d="M617.1 397.1L621.1 403.1A10 10 0 0 1 614 406H448A10 10 0 0 1 439.7 401.5L435.7 395.5L444 390L610 390Z"/><path class="dp s" d="M618.3 254.5L622.3 260.5A10 10 0 0 1 624 266V396A10 10 0 0 1 621.1 403.1L617.1 397.1L610 390Z"/><rect class="dg-node " x="434" y="250" width="186" height="150" rx="10"/>
 <text class="dg-t" x="448" y="272">Business unit C</text>
 <text class="dg-s" x="448" y="304" text-anchor="start" >Agent sponsors</text>
 <text class="dg-s" x="448" y="326" text-anchor="start" >Approvers</text>
 <text class="dg-s" x="448" y="348" text-anchor="start" >Its own lists</text>
 <text class="dg-s" x="448" y="370" text-anchor="start" >Its own agents</text>
-<rect class="dg-node " x="20" y="430" width="600" height="56" rx="10"/>
+<path class="dp u" d="M617.1 483.1L621.1 489.1A10 10 0 0 1 614 492H34A10 10 0 0 1 25.7 487.5L21.7 481.5L30 476L610 476Z"/><path class="dp s" d="M618.3 434.5L622.3 440.5A10 10 0 0 1 624 446V482A10 10 0 0 1 621.1 489.1L617.1 483.1L610 476Z"/><rect class="dg-node " x="20" y="430" width="600" height="56" rx="10"/>
 <text class="dg-t" x="34" y="452">Everyone with an account</text>
 <text class="dg-s" x="34" y="471">Employees, contractors, vendors, helpers. Sign the policy, enroll MFA, report oddities.</text>
-<rect class="dg-node dg-warnb" x="20" y="516" width="600" height="56" rx="10"/>
+<path class="dp u warn" d="M617.1 569.1L621.1 575.1A10 10 0 0 1 614 578H34A10 10 0 0 1 25.7 573.5L21.7 567.5L30 562L610 562Z"/><path class="dp s warn" d="M618.3 520.5L622.3 526.5A10 10 0 0 1 624 532V568A10 10 0 0 1 621.1 575.1L617.1 569.1L610 562Z"/><rect class="dg-node dg-warnb" x="20" y="516" width="600" height="56" rx="10"/>
 <text class="dg-t" x="34" y="538">Security operations and audit</text>
 <text class="dg-s" x="34" y="557">Watch across all of it. Reconcile, respond, keep the evidence.</text>
 <path class="dg-ln" d="M 188 202 L 188 250"/>
@@ -649,8 +650,8 @@
       </aside>
     <nav class="lab-foot" aria-label="More in this lab"><a class="lf-prev" href="/ai-governance-lab/cases/"><small>Previous</small><b>Every case</b></a><a class="lf-next" href="/ai-governance-lab/evidence/"><small>Next</small><b>Evidence</b></a><span class="lf-extra"><a href="/assets/ai-governance-lab-book.pdf">Get the book</a><a href="/topics/">Browse by topic</a></span></nav>
 </main>
-    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; Privacy-safe portfolio</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
-  <script defer src="/assets/chatbot-widget.js?v=20261223b"></script>
+    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
+  <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
   <script defer src="/assets/events.js?v=20261115b"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>

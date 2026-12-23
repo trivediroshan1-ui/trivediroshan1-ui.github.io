@@ -88,7 +88,7 @@ header.top .nv-toggle { width: 26px; height: 32px; }
 }
 
 html .nv-panel .nv-inner .nv-feature {
-  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: .55rem; padding: 18px; border-radius: 16px;
+  align-self: start; min-height: 300px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; gap: .55rem; padding: 18px; border-radius: 16px;
   color: inherit; text-decoration: none; border: 1px solid var(--nv-edge);
   background:
     radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--nv-ai) 22%, transparent), transparent 62%),
@@ -144,6 +144,13 @@ html .nv-panel .nv-inner .nv-all:hover { background: var(--nv-tile-hover); }
 .nv-panel.is-open .nv-art-i:nth-of-type(1) { animation: nv-chip 2.6s ease-in-out .4s infinite; }
 .nv-panel.is-open .nv-art-i:nth-of-type(2) { animation: nv-chip 2.6s ease-in-out 1.1s infinite; }
 .nv-panel.is-open .nv-art-i:nth-of-type(3) { animation: nv-chip 2.6s ease-in-out 1.8s infinite; }
+
+/* on a short window the lists scroll inside the panel, so the last links stay reachable */
+@media (min-width: 900px) { html .nv-panel .nv-inner .nv-cols { max-height: calc(100vh - 200px); max-height: calc(100dvh - 200px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; margin: -3px; padding: 3px; } }
+/* the bar draws a line under the current page; inside a menu the coloured edge already says it */
+html .hg-sitenav.nv-ready li a.nv-tile[aria-current="page"]::after, html .hg-sitenav.nv-ready li.nv-has a.nv-tile[aria-current="page"]::after { content: none; }
+/* the "what is new" note steps aside while a menu is open */
+body:has(.nv-scrim.is-on) .sc-notice { visibility: hidden; }
 
 /* a dim wash behind an open menu, so the page recedes. It is a body-level element made by the script. */
 .nv-scrim { position: fixed; inset: 0; z-index: 40; background: rgba(3, 5, 12, .4); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
@@ -257,3 +264,10 @@ html[data-theme=light] a.skip,html[data-theme=light] .skip:focus{background:#0a6
 body:not(.sie-doc) :is(.card, .diagram-card, .st-card, .rs-card) { border-radius: 16px; }
 body:not(.sie-doc) :is(.st-card) { border-color: rgba(167, 139, 250, .2); }
 html[data-theme="light"] body:not(.sie-doc) :is(.st-card) { border-color: rgba(15, 23, 42, .14); }
+
+/* "Pause animations" in the footer: everything jumps to its finished state and stays there */
+html.motion-off::before, html.motion-off::after, html.motion-off *, html.motion-off *::before, html.motion-off *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+html.motion-off .dg-pkt, html.motion-off .tok { display: none; }
+.motion-foot { font: inherit; color: inherit; background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; padding: 2px 0; min-height: 24px; cursor: pointer; }
+.motion-foot:focus-visible { outline: 2px solid var(--nv-ai, currentColor); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .motion-foot { display: none; } }

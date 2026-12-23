@@ -18,8 +18,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/share/og-ai-governance-lab.png" />
     <title>Round 6: agents that instruct an API · AI governance lab</title>
-    <!-- css-bundle: these stylesheets are served joined as b-6a135ec955.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
+    <!-- css-bundle: these stylesheets are served joined as b-8dd4941df8.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
@@ -29,18 +29,19 @@
 <link rel="stylesheet" href="/assets/agl.css?v=20261115c">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/nav.css?v=20261114e">
+<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
 <link rel="stylesheet" href="/assets/lab-foot.css?v=20261223a">
-<link rel="stylesheet" href="/assets/agl-lifecycle.css?v=20261111a">
-<link rel="stylesheet" href="/assets/lab-nav.css?v=20261114h">
+<link rel="stylesheet" href="/assets/agl-lifecycle.css?v=20261223a">
+<link rel="stylesheet" href="/assets/lab-nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/depth.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-6a135ec955.css">
+    <link rel="stylesheet" href="/assets/b-8dd4941df8.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <script src="/assets/theme.js?v=20261116a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261129c" defer></script>
+    <script src="/assets/nav.js?v=20261223a" defer></script>
   </head>
   <body style="--c:#7df2d0">
     <a class="skip" href="#main">Skip to content</a>
@@ -61,23 +62,23 @@
         <p class="body-text">This zooms into steps 5 to 7 of the lifecycle above. An agent does not have to act on identities by itself. A safer pattern is that it only sends a request, and something else decides and acts. The request has a fixed shape, for example &ldquo;disable this account&rdquo;. A gateway outside the agent checks who the agent is, whether the action is on the list, whether a person must approve it and how many requests the agent has sent this hour. If everything passes, the gateway signs a decision. A separate program, the executor, checks the signature, borrows a short-lived credential from a vault, calls the identity API and gives the credential back.</p>
         <p class="body-text">The agent never holds the credential. That is the main design choice. Giving an agent &ldquo;read access to the vault&rdquo; so it can paste a password into an API call is the same mistake as giving an AI tool &ldquo;read access on your domain&rdquo;: it works, until something goes wrong.</p>
         <figure style="margin:1.4rem 0;overflow-x:auto">
-          <svg viewBox="0 0 460 488" role="img" aria-label="An agent sends a request to a gateway. A person approves risky requests. The gateway signs a decision for an executor. The executor borrows a short-lived credential from a vault and calls the identity API. The agent has no access to the vault. Every step is written to an audit log." style="min-width:460px;max-width:100%;height:auto;display:block;margin:0 auto;font-size:12px" font-family="inherit">
+          <svg class="arch-s" viewBox="0 0 460 488" role="img" aria-label="An agent sends a request to a gateway. A person approves risky requests. The gateway signs a decision for an executor. The executor borrows a short-lived credential from a vault and calls the identity API. The agent has no access to the vault. Every step is written to an audit log." style="min-width:460px;max-width:100%;height:auto;display:block;margin:0 auto;font-size:12px" font-family="inherit">
             <defs><marker id="r6a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
             <g fill="none" stroke="currentColor" stroke-width="1.5">
-              <rect x="140" y="10" width="180" height="54" rx="8"/>
-              <rect x="140" y="112" width="180" height="64" rx="8" stroke="#7df2d0"/>
-              <rect x="140" y="214" width="180" height="64" rx="8"/>
-              <rect x="140" y="316" width="180" height="64" rx="8"/>
-              <rect x="10" y="118" width="100" height="52" rx="8" stroke="#f7c873"/>
-              <rect x="350" y="214" width="100" height="64" rx="8" stroke="#c4b5fd"/>
-              <rect x="10" y="412" width="440" height="40" rx="8" stroke-dasharray="4 4"/>
+              <circle class="tok" r="7" style="offset-path:path('M230 64L230 110L230 176L230 212L230 278L230 314L110 144L138 144L320 246L348 246L320 37L400 37L400 212');--t:8s"/><path class="dp u" d="M317.7 61.7L321.7 67.7A8 8 0 0 1 316 70H152A8 8 0 0 1 145.3 66.4L141.3 60.4L148 56L312 56Z"/><path class="dp s" d="M318.7 13.6L322.7 19.6A8 8 0 0 1 324 24V62A8 8 0 0 1 321.7 67.7L317.7 61.7L312 56Z"/><rect class="dp f" x="140" y="10" width="180" height="54" rx="8"/><rect x="140" y="10" width="180" height="54" rx="8"/>
+              <path class="dp u" style="--e:var(--pal-mint)" d="M317.7 173.7L321.7 179.7A8 8 0 0 1 316 182H152A8 8 0 0 1 145.3 178.4L141.3 172.4L148 168L312 168Z"/><path class="dp s" style="--e:var(--pal-mint)" d="M318.7 115.6L322.7 121.6A8 8 0 0 1 324 126V174A8 8 0 0 1 321.7 179.7L317.7 173.7L312 168Z"/><rect class="dp f" x="140" y="112" width="180" height="64" rx="8"/><rect x="140" y="112" width="180" height="64" rx="8" stroke="#7df2d0"/>
+              <path class="dp u" d="M317.7 275.7L321.7 281.7A8 8 0 0 1 316 284H152A8 8 0 0 1 145.3 280.4L141.3 274.4L148 270L312 270Z"/><path class="dp s" d="M318.7 217.6L322.7 223.6A8 8 0 0 1 324 228V276A8 8 0 0 1 321.7 281.7L317.7 275.7L312 270Z"/><rect class="dp f" x="140" y="214" width="180" height="64" rx="8"/><rect x="140" y="214" width="180" height="64" rx="8"/>
+              <path class="dp u" d="M317.7 377.7L321.7 383.7A8 8 0 0 1 316 386H152A8 8 0 0 1 145.3 382.4L141.3 376.4L148 372L312 372Z"/><path class="dp s" d="M318.7 319.6L322.7 325.6A8 8 0 0 1 324 330V378A8 8 0 0 1 321.7 383.7L317.7 377.7L312 372Z"/><rect class="dp f" x="140" y="316" width="180" height="64" rx="8"/><rect x="140" y="316" width="180" height="64" rx="8"/>
+              <path class="dp u" style="--e:var(--pal-amber)" d="M107.7 167.7L111.7 173.7A8 8 0 0 1 106 176H22A8 8 0 0 1 15.3 172.4L11.3 166.4L18 162L102 162Z"/><path class="dp s" style="--e:var(--pal-amber)" d="M108.7 121.6L112.7 127.6A8 8 0 0 1 114 132V168A8 8 0 0 1 111.7 173.7L107.7 167.7L102 162Z"/><rect class="dp f" x="10" y="118" width="100" height="52" rx="8"/><rect x="10" y="118" width="100" height="52" rx="8" stroke="#f7c873"/>
+              <path class="dp u" style="--e:var(--pal-lilac)" d="M447.7 275.7L451.7 281.7A8 8 0 0 1 446 284H362A8 8 0 0 1 355.3 280.4L351.3 274.4L358 270L442 270Z"/><path class="dp s" style="--e:var(--pal-lilac)" d="M448.7 217.6L452.7 223.6A8 8 0 0 1 454 228V276A8 8 0 0 1 451.7 281.7L447.7 275.7L442 270Z"/><rect class="dp f" x="350" y="214" width="100" height="64" rx="8"/><rect x="350" y="214" width="100" height="64" rx="8" stroke="#c4b5fd"/>
+              <path class="dp u" d="M447.7 449.7L451.7 455.7A8 8 0 0 1 446 458H22A8 8 0 0 1 15.3 454.4L11.3 448.4L18 444L442 444Z"/><path class="dp s" d="M448.7 415.6L452.7 421.6A8 8 0 0 1 454 426V450A8 8 0 0 1 451.7 455.7L447.7 449.7L442 444Z"/><rect class="dp f" x="10" y="412" width="440" height="40" rx="8"/><rect x="10" y="412" width="440" height="40" rx="8" stroke-dasharray="4 4"/>
               <path d="M230 64V110" marker-end="url(#r6a)"/>
               <path d="M230 176V212" marker-end="url(#r6a)"/>
               <path d="M230 278V314" marker-end="url(#r6a)"/>
-              <path d="M110 144H138" marker-end="url(#r6a)" stroke="#f7c873"/>
+              <path d="M110 144H138" marker-end="url(#r6a)" style="stroke:var(--hg-audit)"/>
               <path d="M320 246H348" marker-start="url(#r6a)" marker-end="url(#r6a)" stroke="#c4b5fd"/>
-              <path d="M320 37H400V212" stroke="#ff8a80" stroke-dasharray="5 4" marker-end="url(#r6a)"/>
-              <path d="M392 112l16 16M408 112l-16 16" stroke="#ff8a80" stroke-width="2.5"/>
+              <path d="M320 37H400V212" style="stroke:var(--hg-refuse)" stroke-dasharray="5 4" marker-end="url(#r6a)"/>
+              <path d="M392 112l16 16M408 112l-16 16" style="stroke:var(--hg-refuse)" stroke-width="2.5"/>
             </g>
             <g fill="currentColor" text-anchor="middle">
               <text x="230" y="33" font-weight="600" font-size="13">Agent</text><text x="230" y="51" opacity=".8">proposes. Holds no secret</text>
@@ -92,8 +93,8 @@
               <text x="240" y="92">request, fixed shape</text>
               <text x="240" y="199">signed decision</text>
               <text x="240" y="301">call with the lease</text>
-              <text x="332" y="82" text-anchor="start" fill="#ff8a80">no vault access</text>
-              <text x="12" y="188" text-anchor="start" fill="#f7c873">risky actions wait</text>
+              <text x="407" y="66" text-anchor="start" style="fill:var(--hg-refuse)">no vault</text><text x="407" y="80" text-anchor="start" style="fill:var(--hg-refuse)">access</text>
+              <text x="12" y="188" text-anchor="start" style="fill:var(--hg-audit)">risky actions wait</text>
             </g>
           <text class="svg-credit" x="453.4" y="482.2" text-anchor="end" font-size="11" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
           <figcaption class="body-text" style="font-size:.9em;margin-top:.6rem">The agent only proposes. The checks sit outside it, and the only program that can read a credential is the executor.</figcaption>
@@ -137,9 +138,9 @@
     <nav class="lab-foot" aria-label="More in this lab"><a class="lf-prev" href="/ai-governance-lab/round-5/"><small>Previous</small><b>Round 5</b></a><a class="lf-next" href="/ai-governance-lab/round-7/"><small>Next</small><b>Round 7</b></a><span class="lf-extra"><a href="/assets/ai-governance-lab-book.pdf">Get the book</a><a href="/topics/">Browse by topic</a></span></nav>
 </main>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI governance lab, round 6: Zoom in: agents that send instructions to an API","dateModified":"2026-11-14","author":{"@type":"Person","name":"Roshan Trivedi","url":"https://roshantrivedi.co.in/"},"url":"https://roshantrivedi.co.in/ai-governance-lab/round-6/","isPartOf":{"@type":"WebPage","url":"https://roshantrivedi.co.in/ai-governance-lab/"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
-    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; Privacy-safe portfolio</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
-  <script defer src="/assets/agl-lifecycle.js?v=20261025a"></script>
-  <script defer src="/assets/chatbot-widget.js?v=20261223b"></script>
+    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
+  <script defer src="/assets/agl-lifecycle.js?v=20261223a"></script>
+  <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
   <script defer src="/assets/events.js?v=20261115b"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>

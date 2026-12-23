@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#05061a" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="description" content="A privacy-safe case study on replacing standing administrative access with time-boxed, scope-limited elevation that closes automatically." />
+    <meta name="description" content="A case study on replacing standing administrative access with time-boxed, scope-limited elevation that closes automatically." />
     <link rel="canonical" href="https://roshantrivedi.co.in/case-studies/jit-jea-elevation/" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Just-in-Time & Just-Enough-Access Elevation · Roshan Trivedi" />
@@ -20,8 +20,8 @@
     <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-jit-jea-elevation.png" />
     <title>Just-in-Time & Just-Enough-Access Elevation · Roshan Trivedi</title>
 
-    <!-- css-bundle: these stylesheets are served joined as b-f7ff9a4da4.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
+    <!-- css-bundle: these stylesheets are served joined as b-8769230afe.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
 <link rel="stylesheet" href="/assets/study.css?v=20261115a">
@@ -31,12 +31,13 @@
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
 <link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261114e">
+<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
+<link rel="stylesheet" href="/assets/depth.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-f7ff9a4da4.css">
+    <link rel="stylesheet" href="/assets/b-8769230afe.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -46,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Just-in-Time & Just-Enough-Access Elevation",
-  "description": "A privacy-safe case study on replacing standing administrative access with time-boxed, scope-limited elevation that closes automatically.",
+  "description": "A case study on replacing standing administrative access with time-boxed, scope-limited elevation that closes automatically.",
   "author": {
     "@type": "Person",
     "name": "Roshan Trivedi",
@@ -71,7 +72,7 @@
     </script>
     <script src="/assets/theme.js?v=20261116a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261129c" defer></script>
+    <script src="/assets/nav.js?v=20261223a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "Just-in-Time & Just-Enough-Access Elevation", "item": "https://roshantrivedi.co.in/case-studies/jit-jea-elevation/"}]}]}</script>
   </head>
   <body class="read" style="--c:#7df2d0">
@@ -119,7 +120,7 @@
           <button type="button" class="anim-toggle" aria-pressed="false">Pause animation</button>
           <svg class="d-wide" viewBox="0 0 960 410" role="img" aria-labelledby="m1t m1d"><title id="m1t">Standing access versus just-in-time elevation</title><desc id="m1d">Over one week, standing access keeps admin rights open the whole time. With elevation they are open only in three short windows, and each window goes through four steps: request, approve, elevated, closed. Every step is logged to the SIEM.</desc>
             <text class="lane" x="20" y="76">Standing access</text>
-            <rect class="standing" x="150" y="58" width="780" height="28" rx="6"/>
+            <path class="dp u warn" d="M928.2 84.2L932.2 90.2A6 6 0 0 1 928 92H160A6 6 0 0 1 155 89.3L151 83.3L156 80L924 80Z"/><path class="dp s warn" d="M929 60.7L933 66.7A6 6 0 0 1 934 70V86A6 6 0 0 1 932.2 90.2L928.2 84.2L924 80Z"/><rect class="standing" x="150" y="58" width="780" height="28" rx="6"/>
             <text class="sub" x="540" y="77" text-anchor="middle">Privileged all week, used for a few tasks</text>
             <text class="lane" x="20" y="156">Elevation</text>
             <rect x="150" y="138" width="780" height="28" rx="6" fill="none" stroke="#1f2a40" stroke-dasharray="4 5"/>
@@ -132,25 +133,25 @@
             <line class="sweep" x1="150" y1="40" x2="150" y2="176"/>
             <g class="sub" text-anchor="middle"><text x="205" y="196">Mon</text><text x="316" y="196">Tue</text><text x="427" y="196">Wed</text><text x="538" y="196">Thu</text><text x="649" y="196">Fri</text><text x="760" y="196">Sat</text><text x="871" y="196">Sun</text></g>
             <text class="sub" x="20" y="226" style="letter-spacing:.12em">ONE WINDOW, STEP BY STEP</text>
-            <g class="node" style="--i:0"><rect x="20" y="238" width="150" height="62" rx="12"/><text class="ttl" x="95" y="264" text-anchor="middle">Request</text><text class="sub" x="95" y="284" text-anchor="middle">Task, target, ticket</text></g>
+            <g class="node" style="--i:0"><path class="dp u" d="M166.5 296.5L171.5 305.5A12 12 0 0 1 163 309H37A12 12 0 0 1 26.5 302.8L21.5 293.8L32 288L158 288Z"/><path class="dp s" d="M168.5 244.2L173.5 253.2A12 12 0 0 1 175 259V297A12 12 0 0 1 171.5 305.5L166.5 296.5L158 288Z"/><rect x="20" y="238" width="150" height="62" rx="12"/><text class="ttl" x="95" y="264" text-anchor="middle">Request</text><text class="sub" x="95" y="284" text-anchor="middle">Task, target, ticket</text></g>
             <g class="badge"><circle cx="20" cy="238" r="11"/><text x="20" y="242">1</text></g>
             <path class="flow" d="M 170 269 L 277 269"/><path class="ic" d="M 270 264 L 277 269 L 270 274"/><text class="sub" x="223" y="259" text-anchor="middle">submitted</text>
-            <g class="node" style="--i:1"><rect x="277" y="238" width="150" height="62" rx="12"/><text class="ttl" x="352" y="264" text-anchor="middle">Approve</text><text class="sub" x="352" y="284" text-anchor="middle">By policy or a person</text></g>
+            <g class="node" style="--i:1"><path class="dp u" d="M423.5 296.5L428.5 305.5A12 12 0 0 1 420 309H294A12 12 0 0 1 283.5 302.8L278.5 293.8L289 288L415 288Z"/><path class="dp s" d="M425.5 244.2L430.5 253.2A12 12 0 0 1 432 259V297A12 12 0 0 1 428.5 305.5L423.5 296.5L415 288Z"/><rect x="277" y="238" width="150" height="62" rx="12"/><text class="ttl" x="352" y="264" text-anchor="middle">Approve</text><text class="sub" x="352" y="284" text-anchor="middle">By policy or a person</text></g>
             <g class="badge"><circle cx="277" cy="238" r="11"/><text x="277" y="242">2</text></g>
             <path class="flow" d="M 427 269 L 533 269"/><path class="ic" d="M 526 264 L 533 269 L 526 274"/><text class="sub" x="480" y="259" text-anchor="middle">approved + MFA</text>
-            <g class="node" style="--i:2"><rect x="533" y="238" width="150" height="62" rx="12"/><text class="ttl" x="608" y="264" text-anchor="middle">Elevated</text><text class="sub" x="608" y="284" text-anchor="middle">Scoped role, timer on</text></g>
+            <g class="node" style="--i:2"><path class="dp u" d="M679.5 296.5L684.5 305.5A12 12 0 0 1 676 309H550A12 12 0 0 1 539.5 302.8L534.5 293.8L545 288L671 288Z"/><path class="dp s" d="M681.5 244.2L686.5 253.2A12 12 0 0 1 688 259V297A12 12 0 0 1 684.5 305.5L679.5 296.5L671 288Z"/><rect x="533" y="238" width="150" height="62" rx="12"/><text class="ttl" x="608" y="264" text-anchor="middle">Elevated</text><text class="sub" x="608" y="284" text-anchor="middle">Scoped role, timer on</text></g>
             <g class="badge"><circle cx="533" cy="238" r="11"/><text x="533" y="242">3</text></g>
             <path class="flow" d="M 683 269 L 790 269"/><path class="ic" d="M 783 264 L 790 269 L 783 274"/><text class="sub" x="736" y="259" text-anchor="middle">timer ends</text>
-            <g class="node" style="--i:3"><rect x="790" y="238" width="150" height="62" rx="12"/><text class="ttl" x="865" y="264" text-anchor="middle">Closed</text><text class="sub" x="865" y="284" text-anchor="middle">Access drops to zero</text></g>
+            <g class="node" style="--i:3"><path class="dp u" d="M936.5 296.5L941.5 305.5A12 12 0 0 1 933 309H807A12 12 0 0 1 796.5 302.8L791.5 293.8L802 288L928 288Z"/><path class="dp s" d="M938.5 244.2L943.5 253.2A12 12 0 0 1 945 259V297A12 12 0 0 1 941.5 305.5L936.5 296.5L928 288Z"/><rect x="790" y="238" width="150" height="62" rx="12"/><text class="ttl" x="865" y="264" text-anchor="middle">Closed</text><text class="sub" x="865" y="284" text-anchor="middle">Access drops to zero</text></g>
             <g class="badge"><circle cx="790" cy="238" r="11"/><text x="790" y="242">4</text></g>
             <path class="log" d="M 95 300 L 95 322"/><path class="log" d="M 352 300 L 352 322"/><path class="log" d="M 608 300 L 608 322"/><path class="log" d="M 865 300 L 865 322"/>
-            <rect class="logbar" x="20" y="322" width="920" height="34" rx="8"/>
+            <path class="dp u warn" d="M937.7 353.7L941.7 359.7A8 8 0 0 1 936 362H32A8 8 0 0 1 25.3 358.4L21.3 352.4L28 348L932 348Z"/><path class="dp s warn" d="M938.7 325.6L942.7 331.6A8 8 0 0 1 944 336V354A8 8 0 0 1 941.7 359.7L937.7 353.7L932 348Z"/><rect class="logbar" x="20" y="322" width="920" height="34" rx="8"/>
             <text class="sub" x="480" y="343" text-anchor="middle">Every step is written to the SIEM, outside the tool that grants the access</text>
             <circle class="dot" r="5" opacity="0"><set attributeName="opacity" to="1" begin="0s"/><animateMotion dur="8s" begin="0s" repeatCount="indefinite" path="M 95 269 L 865 269"/></circle>
           <text class="svg-credit" x="951" y="397.8" text-anchor="end" font-size="15" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
           <svg class="d-tall" viewBox="0 0 360 709" role="img" aria-labelledby="m1tt m1td"><title id="m1tt">Standing access versus just-in-time elevation</title><desc id="m1td">Over one week, standing access keeps admin rights open the whole time. With elevation they are open only in three short windows. Each window goes through four steps: request, approve, elevated, closed. Every step is logged to the SIEM.</desc>
             <text class="lane" x="20" y="34">Standing access</text>
-            <rect class="standing" x="20" y="44" width="320" height="26" rx="6"/>
+            <path class="dp u warn" d="M338.2 68.2L342.2 74.2A6 6 0 0 1 338 76H30A6 6 0 0 1 25 73.3L21 67.3L26 64L334 64Z"/><path class="dp s warn" d="M339 46.7L343 52.7A6 6 0 0 1 344 56V70A6 6 0 0 1 342.2 74.2L338.2 68.2L334 64Z"/><rect class="standing" x="20" y="44" width="320" height="26" rx="6"/>
             <text class="sub" x="180" y="62" text-anchor="middle">Open all week, needed or not</text>
             <text class="lane" x="20" y="104">Elevation</text>
             <rect x="20" y="114" width="320" height="26" rx="6" fill="none" stroke="#1f2a40" stroke-dasharray="4 5"/>
@@ -162,19 +163,19 @@
             <line class="sweep-m" x1="20" y1="30" x2="20" y2="148"/>
             <g class="sub" text-anchor="middle"><text x="42" y="192">Mon</text><text x="88" y="192">Tue</text><text x="134" y="192">Wed</text><text x="180" y="192">Thu</text><text x="226" y="192">Fri</text><text x="272" y="192">Sat</text><text x="318" y="192">Sun</text></g>
             <text class="sub" x="20" y="228" style="letter-spacing:.12em">ONE WINDOW, STEP BY STEP</text>
-            <g class="node" style="--i:0"><rect x="20" y="242" width="320" height="62" rx="12"/><text class="ttl" x="64" y="268">Request</text><text class="sub" x="64" y="288">Task, target, ticket, length</text></g>
+            <g class="node" style="--i:0"><path class="dp u" d="M336.5 300.5L340.5 306.5A12 12 0 0 1 332 310H36A12 12 0 0 1 26 304.7L22 298.7L32 292L328 292Z"/><path class="dp s" d="M338 247.3L342 253.3A12 12 0 0 1 344 260V298A12 12 0 0 1 340.5 306.5L336.5 300.5L328 292Z"/><rect x="20" y="242" width="320" height="62" rx="12"/><text class="ttl" x="64" y="268">Request</text><text class="sub" x="64" y="288">Task, target, ticket, length</text></g>
             <g class="badge"><circle cx="40" cy="273" r="11"/><text x="40" y="277">1</text></g>
             <path class="flow" d="M 40 304 L 40 346"/><path class="ic" d="M 35 339 L 40 346 L 45 339"/><text class="sub" x="54" y="330">submitted</text>
-            <g class="node" style="--i:1"><rect x="20" y="346" width="320" height="62" rx="12"/><text class="ttl" x="64" y="372">Approve</text><text class="sub" x="64" y="392">By policy or a person</text></g>
+            <g class="node" style="--i:1"><path class="dp u" d="M336.5 404.5L340.5 410.5A12 12 0 0 1 332 414H36A12 12 0 0 1 26 408.7L22 402.7L32 396L328 396Z"/><path class="dp s" d="M338 351.3L342 357.3A12 12 0 0 1 344 364V402A12 12 0 0 1 340.5 410.5L336.5 404.5L328 396Z"/><rect x="20" y="346" width="320" height="62" rx="12"/><text class="ttl" x="64" y="372">Approve</text><text class="sub" x="64" y="392">By policy or a person</text></g>
             <g class="badge"><circle cx="40" cy="377" r="11"/><text x="40" y="381">2</text></g>
             <path class="flow" d="M 40 408 L 40 450"/><path class="ic" d="M 35 443 L 40 450 L 45 443"/><text class="sub" x="54" y="434">approved + MFA</text>
-            <g class="node" style="--i:2"><rect x="20" y="450" width="320" height="62" rx="12"/><text class="ttl" x="64" y="476">Elevated</text><text class="sub" x="64" y="496">Scoped role, timer running</text></g>
+            <g class="node" style="--i:2"><path class="dp u" d="M336.5 508.5L340.5 514.5A12 12 0 0 1 332 518H36A12 12 0 0 1 26 512.7L22 506.7L32 500L328 500Z"/><path class="dp s" d="M338 455.3L342 461.3A12 12 0 0 1 344 468V506A12 12 0 0 1 340.5 514.5L336.5 508.5L328 500Z"/><rect x="20" y="450" width="320" height="62" rx="12"/><text class="ttl" x="64" y="476">Elevated</text><text class="sub" x="64" y="496">Scoped role, timer running</text></g>
             <g class="badge"><circle cx="40" cy="481" r="11"/><text x="40" y="485">3</text></g>
             <path class="flow" d="M 40 512 L 40 554"/><path class="ic" d="M 35 547 L 40 554 L 45 547"/><text class="sub" x="54" y="538">timer ends</text>
-            <g class="node" style="--i:3"><rect x="20" y="554" width="320" height="62" rx="12"/><text class="ttl" x="64" y="580">Closed</text><text class="sub" x="64" y="600">Access drops to zero</text></g>
+            <g class="node" style="--i:3"><path class="dp u" d="M336.5 612.5L340.5 618.5A12 12 0 0 1 332 622H36A12 12 0 0 1 26 616.7L22 610.7L32 604L328 604Z"/><path class="dp s" d="M338 559.3L342 565.3A12 12 0 0 1 344 572V610A12 12 0 0 1 340.5 618.5L336.5 612.5L328 604Z"/><rect x="20" y="554" width="320" height="62" rx="12"/><text class="ttl" x="64" y="580">Closed</text><text class="sub" x="64" y="600">Access drops to zero</text></g>
             <g class="badge"><circle cx="40" cy="585" r="11"/><text x="40" y="589">4</text></g>
             <path class="log" d="M 180 616 L 180 634"/>
-            <rect class="logbar" x="20" y="634" width="320" height="38" rx="8"/>
+            <path class="dp u warn" d="M337.7 669.7L341.7 675.7A8 8 0 0 1 336 678H32A8 8 0 0 1 25.3 674.4L21.3 668.4L28 664L332 664Z"/><path class="dp s warn" d="M338.7 637.6L342.7 643.6A8 8 0 0 1 344 648V670A8 8 0 0 1 341.7 675.7L337.7 669.7L332 664Z"/><rect class="logbar" x="20" y="634" width="320" height="38" rx="8"/>
             <text class="sub" x="180" y="658" text-anchor="middle">Every step is logged to the SIEM</text>
             <circle class="dot" r="5"><animateMotion dur="8s" repeatCount="indefinite" path="M 40 250 L 40 600"/></circle>
           <text class="svg-credit" x="353.4" y="702.9" text-anchor="end" font-size="11" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
@@ -392,10 +393,10 @@
         </div>
       </aside>
     </main>
-    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; Privacy-safe portfolio</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
+    <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223b"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>

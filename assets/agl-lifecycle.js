@@ -1,7 +1,7 @@
 /* AI governance lab: plays the identity lifecycle step by step. Without script, or with reduced motion, all steps stay visible. */
 (function () {
   "use strict";
-  function reduced() { try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } }
+  function reduced() { try { return localStorage.getItem("rt-motion") === "off" || window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } }
   function btn(label, fn) { var b = document.createElement("button"); b.type = "button"; b.className = "agl-btn ghost"; b.textContent = label; b.addEventListener("click", fn); return b; }
 
   function init(root) {

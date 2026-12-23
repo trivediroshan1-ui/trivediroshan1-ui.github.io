@@ -110,7 +110,7 @@ def d_filters():
     d.line("M 320 76 L 320 112", arrow=(320, 111, "d"))
     d.node(40, 112, 560, 56, "The guardrail scan", "One slot. It asks a filter: what did you find, and what should be masked?", "dg-acc")
     xs = [20, 175, 330, 485]
-    names = [("v1", "Plain patterns", "Regex and checksums"), ("v2", "Tidies text first", "Adds a look-back"), ("v3", "Fixes the misses", "Written after v2"), ("Outside tool", "Presidio, through", "an adapter")]
+    names = [("v1", "Plain patterns", "Regex, checksums"), ("v2", "Tidies text first", "Adds a look-back"), ("v3", "Fixes the misses", "Written after v2"), ("Outside tool", "Presidio, through", "an adapter")]
     for i, (x, (a, b, c)) in enumerate(zip(xs, names)):
         d.add("<g>")
         d.node(x, 214, 135, 96, a, None, "")
@@ -135,9 +135,9 @@ def d_filters():
 # ---------------------------------------------------------------- 3. agent identity
 def d_agent():
     d = D("agl-agent", "How an agent gets and uses access", "A person sponsors an agent. The agent gets a token that lasts 15 minutes and only the scopes it was registered with. A privileged action needs a short grant from someone else. One kill switch revokes everything.", 640)
-    d.node(20, 20, 280, 62, "A human sponsor", "Named, active, answers for the agent.", "")
+    d.node(20, 20, 250, 62, "A human sponsor", "Named, active, answers for the agent.", "")
     d.node(340, 20, 280, 62, "The agent", "Registered with its own identity.", "")
-    d.line("M 300 51 L 336 51", arrow=(338, 51, "r")); d.text(318, 44, "registers", "dg-s", "middle")
+    d.line("M 270 51 L 336 51", arrow=(338, 51, "r")); d.text(306, 42, "registers", "dg-s", "middle")
     d.line("M 480 82 L 480 130", arrow=(480, 129, "d")); d.text(490, 110, "asks for a token", "dg-s")
     d.node(340, 130, 280, 62, "Token service", "15-minute token. Only the agent's scopes.", "dg-acc")
     d.line("M 480 192 L 480 240", arrow=(480, 239, "d")); d.text(490, 222, "short-lived token", "dg-s")
@@ -147,7 +147,7 @@ def d_agent():
     d.node(20, 372, 260, 54, "Allowed", "The call is logged.", "dg-okb")
     d.node(380, 372, 240, 54, "Denied", "Scope not granted. Logged.", "dg-badb")
     d.node(20, 466, 300, 80, "Privileged action", None, "dg-warnb")
-    d.text(34, 512, "Needs a 30-minute grant from someone other than", "dg-s"); d.text(34, 530, "the sponsor. The session is recorded.", "dg-s")
+    d.text(34, 512, "Needs a 30-minute grant from someone", "dg-s"); d.text(34, 530, "other than the sponsor. Session recorded.", "dg-s")
     d.node(340, 466, 280, 80, "Kill switch", None, "dg-badb")
     d.text(354, 512, "One call stops the agent and every", "dg-s"); d.text(354, 530, "token it holds.", "dg-s")
     d.text(320, 580, "A sponsor who leaves disables the agent. Idle agents are flagged.", "dg-s", "middle")

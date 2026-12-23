@@ -30,8 +30,13 @@ function seg(a,b){const A=box(a),B=box(b);
  const m=(A.x+B.x+B.w)/2;return `M${A.x},${A.cy} C${m},${A.cy} ${m},${B.cy} ${B.x+B.w},${B.cy}`}
 const route=f=>f.nodes.slice(1).map((n,i)=>seg(f.nodes[i],n)).join(' ');
 
-el('rect',{x:616,y:52,width:206,height:530,rx:14,style:'fill:var(--t0)'});
-el('rect',{x:200,y:636,width:986,height:68,rx:12,style:'fill:var(--line)',opacity:.5});
+// A box with thickness: the lit side and the shaded underside, drawn behind the front. Same sweep as scripts/depth-diagrams.py.
+function slab(x,y,w,h,r,dx,dy,p){const k=r/Math.hypot(dx,dy),q=Math.SQRT1_2*r,T=[x+w-r+k*dy,y+r-k*dx],B=[x+w-r+q,y+h-r+q],L=[x+r-k*dy,y+h-r+k*dx],I=`${x+w-r},${y+h-r}`,a=`A${r},${r} 0 0 1 `;
+ const u=el('path',{class:'sl u',d:`M${B}L${B[0]+dx},${B[1]+dy}${a}${x+w-r+dx},${y+h+dy}H${x+r+dx}${a}${L[0]+dx},${L[1]+dy}L${L}L${x+r},${y+h-r}L${I}Z`},p);
+ const s=el('path',{class:'sl s',d:`M${T}L${T[0]+dx},${T[1]+dy}${a}${x+w+dx},${y+r+dy}V${y+h-r+dy}${a}${B[0]+dx},${B[1]+dy}L${B}L${I}Z`},p);return[u,s]}
+// Tier 0 is a raised platform, because everything else stands or falls with it
+const plat=el('g',{class:'plat'});slab(612,50,214,532,14,12,22,plat);el('rect',{x:612,y:50,width:214,height:532,rx:14,class:'pf'},plat);
+const rail=el('g',{class:'rail'});slab(200,636,980,66,12,6,14,rail);el('rect',{x:200,y:636,width:980,height:66,rx:12,class:'rf'},rail);
 [['Who asks',24],['Prove who',214],['Decide',414],['Tier 0: privilege services',630],['The estate',852]].forEach(([t,x])=>{const e=el('text',{x,y:40,style:'fill:var(--ink);font-weight:800;font-size:15px'});e.textContent=t});
 const er=el('text',{x:24,y:676,style:'fill:var(--ink);font-weight:800;font-size:15px'});er.textContent='Evidence rail';
 const er2=el('text',{x:24,y:694,style:'fill:var(--mute);font-size:12px'});er2.textContent='every line ends here';
@@ -40,13 +45,14 @@ const paths={};
 F.forEach(f=>{paths[f.id]=el('path',{d:route(f),fill:'none',class:'ln idle',style:`stroke:${f.c}`,'stroke-width':4,'stroke-linecap':'round',opacity:.18},gLines);
  let acc=0;f.cum=[0];f.nodes.slice(1).forEach((n,i)=>{const t=el('path',{d:seg(f.nodes[i],n),fill:'none'});acc+=t.getTotalLength();t.remove();f.cum.push(acc)})});
 const nodeEls={};
-for(const id in N){const n=N[id],b=box(id);const g=el('g',{},gNodes);
+for(const id in N){const n=N[id],b=box(id);const g=el('g',{class:'nd3'},gNodes);slab(b.x,b.y,b.w,b.h,10,5,9,g);
  const r=el('rect',{x:b.x,y:b.y,width:b.w,height:b.h,rx:10,style:'fill:var(--node);stroke:var(--line)','stroke-width':2},g);
  const t=el('text',{x:b.x+12,y:n[4]?b.y+20:b.cy+5,style:'fill:var(--ink);font-weight:700;font-size:13.5px'},g);t.textContent=n[3];
  if(n[4]){const s=el('text',{x:b.x+12,y:b.y+36,style:'fill:var(--mute);font-size:12px'},g);s.textContent=n[4]}
- nodeEls[id]=r}
+ nodeEls[id]=r;r.g=g}
 const tok=el('circle',{r:9,style:'fill:var(--ink);stroke:var(--bg)','stroke-width':3,opacity:0});
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let off=false;try{off=localStorage.getItem('rt-motion')==='off'}catch(e){}
+const reduce=off||matchMedia('(prefers-reduced-motion: reduce)').matches;
 let cur=null,raf=0,t0=0,auto=!reduce,cycle=0;
 const btns=document.getElementById('lineBtns'),story=document.getElementById('story');
 btns.innerHTML=F.map(f=>`<button type="button" data-f="${f.id}" aria-pressed="false"><span class="sw" style="background:${f.c}${f.dash?';opacity:.6':''}"></span>${f.name}</button>`).join('');
@@ -54,7 +60,7 @@ function show(id,user){if(user)auto=false;const f=F.find(x=>x.id===id);cur=f;
  F.forEach(x=>{const P=paths[x.id],sel=x.id===id;P.setAttribute('opacity',sel?1:.2);P.setAttribute('stroke-width',sel?6:4);P.classList.toggle('idle',!sel&&!reduce);P.style.transition='none';P.style.strokeDasharray='';P.style.strokeDashoffset=''});
  const P=paths[id];
  if(f.dash){P.style.strokeDasharray='10 8'}else if(!reduce){const L=P.getTotalLength();P.style.strokeDasharray=L;P.style.strokeDashoffset=L;P.getBoundingClientRect();P.style.transition='stroke-dashoffset 1s ease-out';P.style.strokeDashoffset=0}
- for(const k in nodeEls){const on=f.nodes.includes(k);nodeEls[k].style.stroke=on?f.c:'var(--line)';nodeEls[k].style.fill='var(--node)';nodeEls[k].setAttribute('stroke-width',on?3:2)}
+ for(const k in nodeEls){const on=f.nodes.includes(k);nodeEls[k].style.stroke=on?f.c:'var(--line)';nodeEls[k].style.fill='var(--node)';nodeEls[k].setAttribute('stroke-width',on?3:2);nodeEls[k].g.style.setProperty('--e',on?f.c:'var(--mute)');nodeEls[k].g.classList.remove('up')}
  if(reduce)f.nodes.forEach(k=>nodeEls[k].style.fill=`color-mix(in srgb, ${f.c} 20%, var(--node))`);
  btns.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===id));
  story.style.borderColor=f.c;
@@ -63,7 +69,7 @@ function show(id,user){if(user)auto=false;const f=F.find(x=>x.id===id);cur=f;
  if(reduce){tok.setAttribute('opacity',0);return}
  t0=performance.now()+900;tok.setAttribute('opacity',1);raf=requestAnimationFrame(step)}
 function step(now){const p=paths[cur.id],L=p.getTotalLength(),dur=Math.max(4500,L*5.5);const k=Math.max(0,(now-t0)/dur);
- const d=Math.min(k,1)*L;cur.nodes.forEach((n,i)=>{nodeEls[n].style.fill=d>=cur.cum[i]-2?`color-mix(in srgb, ${cur.c} 22%, var(--node))`:'var(--node)'});
+ const d=Math.min(k,1)*L;cur.nodes.forEach((n,i)=>{const past=d>=cur.cum[i]-2;nodeEls[n].style.fill=past?`color-mix(in srgb, ${cur.c} 22%, var(--node))`:'var(--node)';nodeEls[n].g.classList.toggle('up',past&&k<1&&(i+1>=cur.cum.length||d<cur.cum[i+1]-2))});
  if(k>=1.3){if(auto){cycle=(cycle+1)%F.length;show(F[cycle].id);return}t0=now+300}
  const pt=p.getPointAtLength(Math.min(k,1)*L);tok.setAttribute('cx',pt.x);tok.setAttribute('cy',pt.y);raf=requestAnimationFrame(step)}
 btns.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cycle=F.findIndex(x=>x.id===b.dataset.f);show(b.dataset.f,true)}});
