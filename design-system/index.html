@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bg="designsys" data-m="grid">
+<html lang="en" data-bg="designsys" data-m="grid" data-w="plan">
 <head>
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; upgrade-insecure-requests">
@@ -8,23 +8,24 @@
     <meta name="theme-color" content="#05061a" />
     <meta name="description" content="The design system behind roshantrivedi.co.in: tokens, components and rules, with measured contrast. Colour says who acts." />
     <link rel="canonical" href="https://roshantrivedi.co.in/design-system/" />
-    <meta property="og:title" content="Design system · Roshan Trivedi" /><meta property="og:description" content="The design system behind roshantrivedi.co.in: tokens, components and rules, with measured contrast. Colour says who acts." /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Design system · Roshan Trivedi" /><meta name="twitter:description" content="Tokens, components and rules, with measured contrast." /><meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-roshan-trivedi-2026.png" /><meta property="og:image" content="https://roshantrivedi.co.in/assets/og-roshan-trivedi-2026.png" />
+    <meta property="og:title" content="Design system · Roshan Trivedi" /><meta property="og:description" content="The design system behind roshantrivedi.co.in: tokens, components and rules, with measured contrast. Colour says who acts." /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Design system · Roshan Trivedi" /><meta name="twitter:description" content="Tokens, components and rules, with measured contrast." /><meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-city-2026.jpg" /><meta property="og:image" content="https://roshantrivedi.co.in/assets/og-city-2026.jpg" />
     <title>Design system &middot; Roshan Trivedi</title>
-    <!-- css-bundle: these stylesheets are served joined as b-bb4e582770.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-fc484d4fd4.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
-<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/dsys.css?v=20261114c">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/nav.css?v=20261223a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
+<link rel="stylesheet" href="/assets/world.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-bb4e582770.css">
+    <link rel="stylesheet" href="/assets/b-fc484d4fd4.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <script src="/assets/theme.js?v=20261116a"></script>
+    <script src="/assets/theme.js?v=20261223a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223a" defer></script>
+    <script src="/assets/nav.js?v=20261223d" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Design system", "item": "https://roshantrivedi.co.in/design-system/"}]}, {"@type": "WebPage", "name": "Design system", "url": "https://roshantrivedi.co.in/design-system/", "description": "The design system behind roshantrivedi.co.in: tokens, components and rules, with measured contrast. Colour says who acts.", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "inLanguage": "en"}]}</script>
   </head>
 <body class="hg">
@@ -36,7 +37,7 @@
     <p class="hg-label"><b>Design system</b> &middot; v1</p>
     <h1>Colour says who acts.</h1>
     <p class="lead">One rule runs through this site and the MCP lab: every colour that carries meaning names an actor. Cyan is the policy gate. Violet is a person. Green is verified execution. Amber is audit and the unknown. Rose is refusal. Nothing else gets a glow.</p>
-    <nav class="hg-jump" aria-label="On this page"><a href="#colour">Colour</a><a href="#type">Type</a><a href="#space">Space and shape</a><a href="#motion">Motion</a><a href="#components">Components</a><a href="#a11y">Contrast</a><a href="#rules">Rules</a></nav>
+    <nav class="hg-jump" aria-label="On this page"><a href="#colour">Colour</a><a href="#type">Type</a><a href="#space">Space and shape</a><a href="#motion">Motion</a><a href="#components">Components</a><a href="#a11y">Contrast</a><a href="#rules">Rules</a><a href="#city">The city</a></nav>
   </header>
 
   <section id="colour"><p class="hg-label"><b>01</b> Colour</p><h2>Five actors, four surfaces</h2>
@@ -97,6 +98,17 @@
       <li><strong>Motion is optional.</strong> Everything works with it off.</li>
     </ul>
     <p class="note">Older pages still use their own variable names (<code>--cyan</code>, <code>--accent</code>, <code>--safe</code>). They share this palette and are being moved onto the tokens page by page. The tokens live in <code>assets/tokens.css</code>.</p>
+  </section>
+
+  <section id="city"><p class="hg-label"><b>08</b> The city</p><h2>One 3D world, and each part means something</h2>
+    <p>Every page stands somewhere in the same 3D city. The place tells you what the page is about, and moving between pages moves you across the map.</p>
+    <div class="tw"><table><thead><tr><th>Place</th><th>What it means</th><th>Pages that stand there</th></tr></thead><tbody><tr><td><strong>The gates</strong></td><td>Identity: who are you?</td><td>Sign-in lab, conditional access, passwordless</td></tr><tr><td><strong>The machine quarter</strong></td><td>Service accounts, keys and tokens</td><td>Machine identity lab, cloud entitlements</td></tr><tr><td><strong>The vault</strong></td><td>Privilege: what may you do, and for how long?</td><td>Privileged access lab, PAM case studies</td></tr><tr><td><strong>The crossing</strong></td><td>A person decides for an AI agent</td><td>Approval gate lab, agent governance</td></tr><tr><td><strong>The ring</strong></td><td>Governance: can you prove it?</td><td>AI governance lab, audit and reviews</td></tr><tr><td><strong>The whole plan</strong></td><td>Overviews and lists</td><td>Labs, topics, glossary, library</td></tr></tbody></table></div>
+    <p class="note">Lights are people, machines and AI agents. One in nine is refused at the gate, turns red and goes back. It is an illustration, not a live feed.</p>
+    <h3>Emblems</h3>
+    <div class="em-row" style="display:flex;flex-wrap:wrap;gap:10px 14px"><img src="/assets/emblems/signin.webp" width="96" height="96" alt="Sign-in: a gate with a person in it" loading="lazy" decoding="async"><img src="/assets/emblems/machine.webp" width="96" height="96" alt="Machine identity: a stack of servers" loading="lazy" decoding="async"><img src="/assets/emblems/pam.webp" width="96" height="96" alt="Privileged access: a vault door" loading="lazy" decoding="async"><img src="/assets/emblems/mcp.webp" width="96" height="96" alt="Approval gate: a person above a crossing" loading="lazy" decoding="async"><img src="/assets/emblems/governance.webp" width="96" height="96" alt="AI governance: a core inside a ring of record" loading="lazy" decoding="async"><img src="/assets/emblems/rt.webp" width="96" height="96" alt="The RT mark" loading="lazy" decoding="async"><img src="/assets/emblems/book.webp" width="96" height="96" alt="Books" loading="lazy" decoding="async"><img src="/assets/emblems/writing.webp" width="96" height="96" alt="Writing" loading="lazy" decoding="async"><img src="/assets/emblems/work.webp" width="96" height="96" alt="Case studies" loading="lazy" decoding="async"><img src="/assets/emblems/about.webp" width="96" height="96" alt="About" loading="lazy" decoding="async"><img src="/assets/emblems/chat.webp" width="96" height="96" alt="Chat" loading="lazy" decoding="async"></div>
+    <p class="note">All drawn for this site from code (<code>scripts/build-emblems.py</code>). No stock art, no vendor logos.</p>
+    <h3>Day, night and quiet</h3>
+    <p>Auto follows the device setting, then the visitor's own clock: day from 06:30 to 18:30. By day the shadows move with the hour. The city stops 20 seconds after the last scroll or pointer move, stops in a hidden tab, and stays still for anyone who asks for reduced motion or presses Pause. Browsers without fast 3D get still pictures. Kindle and other e-ink screens get black text on white.</p>
   </section>
   <footer><span>&copy; 2026 &middot; Bengaluru, India &middot; No employer or client data &middot; <span class="reviewed">Last reviewed 16 Nov 2026</span></span><a href="/">roshantrivedi.co.in</a></footer>
 </main>

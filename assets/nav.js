@@ -12,9 +12,9 @@
   var MENUS = {
     "/case-studies/": {
       id: "work", title: "Work",
-      feature: { kicker: "Start here", title: "Agentic AI identity governance", text: "Who an agent is, what it may do, and who answers for what it did.", href: "/case-studies/agentic-ai-identity-governance/", cta: "Read the case study", icons: ["robot", "shield", "key"] },
+      feature: { kicker: "Start here", em: "work", title: "Agentic AI identity governance", text: "Who an agent is, what it may do, and who answers for what it did.", href: "/case-studies/agentic-ai-identity-governance/", cta: "Read the case study", icons: ["robot", "shield", "key"] },
       groups: [
-        { title: "AI and agents", k: "ai", items: [
+        { title: "AI and agents", k: "ai", em: "mcp", items: [
           ["/case-studies/agentic-ai-identity-governance/", "Agentic AI identity governance", "robot"],
           ["/case-studies/ai-agent-credential-sharing/", "AI agent credential sharing", "chain"],
           ["/case-studies/ai-coworker/", "AI as a coworker", "people"],
@@ -22,7 +22,7 @@
           ["/case-studies/non-human-identity-at-scale/", "Non-human identity at scale", "server"],
           ["/case-studies/ai-processing-tax/", "The AI decision tax", "coin"],
           ["/mcp-lab/", "Can a person stay in control?", "shield"]] },
-        { title: "Privileged access", k: "pam", items: [
+        { title: "Privileged access", k: "pam", em: "pam", items: [
           ["/case-studies/credential-platform/", "Credential platform strategy", "vault"],
           ["/case-studies/pam-modernization/", "PAM modernization and ZSP", "key"],
           ["/case-studies/privileged-access-program/", "Running a PAM program", "list"],
@@ -31,10 +31,10 @@
           ["/case-studies/break-glass-access/", "Break-glass access", "bell"],
           ["/case-studies/vendor-privileged-access/", "Vendor privileged access", "building"],
           ["/case-studies/conditional-access-mfa-sso/", "Conditional access and MFA", "shield"]] },
-        { title: "Governance", k: "gov", items: [
+        { title: "Governance", k: "gov", em: "governance", items: [
           ["/case-studies/audit-mapping/", "Control-to-audit mapping", "scale"],
           ["/case-studies/access-recertification/", "Access recertification", "rotate"]] },
-        { title: "Platform and architecture", k: "plat", items: [
+        { title: "Platform and architecture", k: "plat", em: "machine", items: [
           ["/case-studies/migration-planning/", "Migration planning", "truck"],
           ["/case-studies/platform-evaluation/", "Platform evaluation", "gauge"],
           ["/case-studies/secrets-consolidation/", "Secrets consolidation", "locks"],
@@ -45,39 +45,39 @@
     },
     "/labs/": {
       id: "labs", title: "Labs",
-      feature: { kicker: "Try it", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
+      feature: { kicker: "Try it", em: "mcp", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
       groups: [
-        { title: "Privileged access lab", k: "gov", items: [
+        { title: "Privileged access lab", k: "gov", em: "pam", items: [
           ["/pam-lab/", "60 guesses, 47 held", "shield"],
           ["/pam-lab/#map", "The map, animated", "layers"],
           ["/pam-lab/#flows", "20 animated workflows", "spark"],
           ["/pam-lab/#results", "Results, round by round", "check"],
           ["/pam-lab/book/", "The book: Privilege Is Power", "book"]] },
-        { title: "Conditional access lab", k: "ai", items: [
+        { title: "Conditional access lab", k: "ai", em: "signin", items: [
           ["/ca-mfa-lab/", "130 cases, 6 wrong guesses", "shield"],
           ["/ca-mfa-lab/framework/", "The access chain, animated", "layers"],
           ["/ca-mfa-lab/virtual-lab/run/", "Run it in your browser", "flask"],
           ["/ca-mfa-lab/register/", "Register of every case", "list"],
           ["/ca-mfa-lab/book/", "The book: Who Signs In?", "book"]] },
-        { title: "HumanGate MCP lab", k: "ai", logo: "humangate", items: [
+        { title: "HumanGate MCP lab", k: "ai", logo: "humangate", em: "mcp", items: [
           ["/mcp-lab/", "What held, what did not", "flask"],
           ["/mcp-lab/results/", "Results", "check"],
           ["/mcp-lab/portal/", "Portal: 161 case cards", "search"],
           ["/mcp-lab/in-depth/", "In depth", "doc"]] },
-        { title: "AI governance lab", k: "pam", items: [
+        { title: "AI governance lab", k: "pam", em: "governance", items: [
           ["/ai-governance-lab/", "What held, what broke", "shield"],
           ["/ai-governance-lab/diagrams/", "Architecture diagrams", "layers"],
           ["/ai-governance-lab/try/", "Try it yourself", "flask"],
           ["/ai-governance-lab/cases/", "Every use case", "list"],
           ["/ai-governance-lab/run/", "Every command and output", "check"],
           ["/ai-governance-lab/implement/", "Using it, and the cost", "coin"]] },
-        { title: "Machine identity lab", k: "plat", items: [
+        { title: "Machine identity lab", k: "plat", em: "machine", items: [
           ["/nhi-lab/", "67 cases, 10 wrong guesses", "shield"],
           ["/nhi-lab/framework/", "The 7 step framework", "layers"],
           ["/nhi-lab/method/", "What I did, step by step", "list"],
           ["/nhi-lab/audit/", "Audit data, CSV and JSON", "check"],
           ["/nhi-lab/explainer/", "One minute explainer", "spark"]] },
-        { title: "Read and try", k: "ai", items: [
+        { title: "Read and try", k: "ai", em: "start", items: [
           ["/start/", "Start here: reading paths", "arrow"],
           ["/topics/", "Topics by subject", "layers"],
           ["/glossary/", "Glossary in plain words", "list"],
@@ -88,19 +88,19 @@
     },
     "/book/": {
       id: "book", title: "Book",
-      feature: { kicker: "Free to read", title: "Five free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
+      feature: { kicker: "Free to read", em: "book", title: "Five free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
       groups: [
-        { title: "The books", k: "ai", items: [
+        { title: "The books", k: "ai", em: "book", items: [
           ["/pam-lab/book/", "Privilege Is Power. Privileged access lab, 110 pages", "book"],
           ["/ca-mfa-lab/ca-mfa-lab-book.pdf", "Who signs in? Conditional access, MFA and AI agent lab, 72 pages", "book"],
           ["/book/#approve", "Who Approved That? MCP lab, 138 pages", "book"],
           ["/book/#agl", "Does AI Governance Hold? 71 pages", "book"],
           ["/book/#nhi", "Machine identities, tested in public. 83 pages", "book"]] },
-        { title: "Reports and papers", k: "gov", items: [
+        { title: "Reports and papers", k: "gov", em: "paper", items: [
           ["/assets/ai-governance-lab-addendum.pdf", "AI governance addendum, rounds 5 to 13. 76 pages", "doc"],
           ["/assets/humangate-mcp-lab-final-report.pdf", "HumanGate MCP lab final report. 122 pages", "doc"],
           ["/secure-india-exams/", "Securing India's national exams. 30 pages", "india"]] },
-        { title: "Read it on the web", k: "plat", items: [
+        { title: "Read it on the web", k: "plat", em: "start", items: [
           ["/mcp-lab/portal/", "MCP lab portal, 161 case cards", "flask"],
           ["/ai-governance-lab/", "AI governance lab", "shield"],
           ["/nhi-lab/", "Non-human identity lab", "shield"],
@@ -111,13 +111,13 @@
     },
     "/writing/": {
       id: "writing", title: "Writing",
-      feature: { kicker: "Series", title: "The PAM series", text: "Three connected articles on privileged access, from the framework to the project plan.", href: "/writing/pam-series/", cta: "About the series", icons: ["vault", "list", "people"] },
+      feature: { kicker: "Series", em: "writing", title: "The PAM series", text: "Three connected articles on privileged access, from the framework to the project plan.", href: "/writing/pam-series/", cta: "About the series", icons: ["vault", "list", "people"] },
       groups: [
-        { title: "The PAM series", k: "pam", logo: "pam", items: [
+        { title: "The PAM series", k: "pam", logo: "pam", em: "writing", items: [
           ["/writing/pam-framework-and-design/", "Part 1: Framework and design", "layers"],
           ["/writing/pam-project-plan-by-organization-tier/", "Part 2: Project plan by tier", "calendar"],
           ["/writing/pam-as-an-identity/", "Part 3: PAM as an identity", "idcard"]] },
-        { title: "Analysis", k: "gov", items: [
+        { title: "Analysis", k: "gov", em: "paper", items: [
           ["/writing/openai-huggingface-breach-cybersecurity-analysis/", "The Hugging Face intrusion, as an identity incident", "warn"],
           ["/feed.xml", "Subscribe by RSS", "arrow"]] }
       ],
@@ -127,13 +127,13 @@
       id: "about", title: "About",
       feature: { kicker: "Hello", title: "Fourteen years in identity and security", text: "Privileged access, credentials, and now a person in the loop when an AI agent acts.", href: "/about/", cta: "Read my story", portrait: true },
       groups: [
-        { title: "Know more", k: "plat", items: [
+        { title: "Know more", k: "plat", em: "about", items: [
           ["/about/", "About me", "user"],
           ["/now/", "What I am doing now", "clock"],
           ["/method/", "How I test: the method behind every lab", "check"],
           ["/ai/", "How I use AI, and where I stop", "spark"],
           ["/background/", "Background", "doc"]] },
-        { title: "Get in touch", k: "gov", items: [
+        { title: "Get in touch", k: "gov", em: "chat", items: [
           ["/#contact", "LinkedIn, GitHub and email", "mail"]
           ] }
       ],
@@ -147,6 +147,8 @@
     if (cls) s.setAttribute("class", cls);
     var u = document.createElementNS(NS, "use"); u.setAttribute("href", "/assets/icons.svg#i-" + name); s.appendChild(u); return s;
   }
+  // 3D emblems, drawn by scripts/build-emblems.py
+  function emblem(name, size, cls) { var i = new Image(); i.src = "/assets/emblems/" + name + ".webp"; i.alt = ""; i.width = size; i.height = size; i.className = cls || "nv-em"; i.decoding = "async"; return i; }
   function logoChip(name) { var i = el("i", "nv-logo"); i.style.setProperty("--logo", "url(/assets/logos/" + name + ".svg)"); i.setAttribute("aria-hidden", "true"); return i; }
 
   /* A small line-drawn mark in front of each page's first label (the "eyebrow" above a title). Decorative, so hidden from screen readers. */
@@ -178,6 +180,7 @@
     var f = menu.feature, card = el("a", "nv-feature"); card.href = f.href;
     var art = el("div", "nv-art"); art.setAttribute("aria-hidden", "true");
     if (f.portrait) { var img = new Image(); img.src = "/assets/roshan-trivedi-520.webp"; img.alt = ""; img.width = 64; img.height = 64; img.className = "nv-portrait"; art.appendChild(img); }
+    else if (f.em) { art.classList.add("nv-art-em"); art.appendChild(emblem(f.em, 132, "nv-em-big")); }
     else {
       (f.icons || []).forEach(function (n, i) { art.appendChild(icon(n, "nv-art-i")); if (i < 2) art.appendChild(el("span", "nv-art-line")); });
       art.appendChild(el("span", "nv-art-dot"));
@@ -185,7 +188,7 @@
     card.appendChild(art); card.appendChild(el("span", "nv-kicker", f.kicker)); card.appendChild(el("strong", "nv-ftitle", f.title));
     card.appendChild(el("span", "nv-ftext", f.text));
     var cta = el("span", "nv-cta", f.cta + " "); cta.appendChild(icon("arrow", "nv-cta-i")); card.appendChild(cta);
-    inner.appendChild(card);
+    var left = el("div", "nv-left"); left.appendChild(card); inner.appendChild(left);
     // groups
     var cols = el("div", "nv-cols"); var n = 0;
     // governance + platform share a column on the Work menu so the columns stay even
@@ -195,7 +198,7 @@
       var col = el("div", "nv-col");
       stack.forEach(function (g) {
         var sec = el("section", "nv-group k-" + g.k); var hid = "nvh-" + menu.id + "-" + (n++);
-        var h = el("p", "nv-gtitle"); /* a label, not a page heading: keeps each page's outline starting at its own h1 */ h.id = hid; if (g.logo) h.appendChild(logoChip(g.logo)); h.appendChild(document.createTextNode(g.title)); sec.appendChild(h);
+        var h = el("p", "nv-gtitle"); /* a label, not a page heading: keeps each page's outline starting at its own h1 */ h.id = hid; if (g.em) h.appendChild(emblem(g.em, 34)); else if (g.logo) h.appendChild(logoChip(g.logo)); h.appendChild(document.createTextNode(g.title)); sec.appendChild(h);
         sec.setAttribute("aria-labelledby", hid);
         var ul = el("ul", "nv-list");
         g.items.forEach(function (it) {
@@ -211,7 +214,7 @@
     });
     inner.appendChild(cols);
     var foot = el("div", "nv-foot"); var all = el("a", "nv-all", menu.all[1] + " "); all.href = menu.all[0]; all.appendChild(icon("arrow", "nv-cta-i")); foot.appendChild(all);
-    inner.appendChild(foot); p.appendChild(inner);
+    left.appendChild(foot); p.appendChild(inner);
     return p;
   }
 
@@ -318,6 +321,14 @@
       ul.addEventListener("focusout", function () { pill.style.opacity = "0"; });
     }
   }
+  // The 3D city (world.js). Skipped on e-ink, when the visitor asks to save data, and without WebGL 2:
+  // those pages keep the still picture.
+  (function () {
+    var r = document.documentElement, c = navigator.connection || {};
+    if (!r.hasAttribute("data-w") || r.classList.contains("eink") || c.saveData || !window.WebGL2RenderingContext) { r.classList.remove("w3-fly", "w3-maybe"); return; }
+    function go() { var s = document.createElement("script"); s.src = "/assets/world.js?v=20261223a"; s.onerror = function () { r.classList.remove("w3-fly"); }; document.head.appendChild(s); }
+    if (r.classList.contains("w3-fly")) go(); else if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 900 }); else setTimeout(go, 200);
+  })();
   // The pause button, and the visitor's saved choice, work on every page.
   if (!document.querySelector('script[src*="motion-toggle.js"]')) {
     var mt = document.createElement("script"); mt.src = "/assets/motion-toggle.js?v=20261223c"; document.head.appendChild(mt);
@@ -333,6 +344,12 @@
    Without this script the links stay in the bar as a row, so nothing is lost. */
 (function () {
   "use strict";
+  function withEmblem(a) {
+    var em = { "/case-studies/": "work", "/labs/": "machine", "/book/": "book", "/writing/": "writing", "/about/": "about", "/background/": "paper" }[a.getAttribute("href")] || "chat";
+    var im = new Image(); im.src = "/assets/emblems/" + em + ".webp"; im.alt = ""; im.width = im.height = 36; im.loading = "lazy"; a.insertBefore(im, a.firstChild);
+  }
+  var home = document.querySelector("header.top details.menu > nav");   // the home page has its own phone menu
+  if (home) { home.classList.add("nv-mpanel"); Array.prototype.forEach.call(home.querySelectorAll("a"), withEmblem); }
   var bar = document.querySelector("nav.hg-sitenav"); if (!bar || bar.querySelector(".nv-burger")) return;
   var ul = bar.querySelector("ul"); if (!ul) return;
   var links = Array.prototype.filter.call(ul.querySelectorAll(":scope > li > a[href]"), function (a) { return !a.closest(".srch,.th"); });
@@ -341,6 +358,7 @@
   links.forEach(function (a) {
     var c = a.cloneNode(true); c.removeAttribute("class");
     if (a.parentNode.classList.contains("res")) c.className = "nv-mres";
+    withEmblem(c);
     panel.appendChild(c);
   });
   var btn = document.createElement("button"); btn.type = "button"; btn.className = "nv-burger";

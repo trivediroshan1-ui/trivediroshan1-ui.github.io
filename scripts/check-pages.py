@@ -121,10 +121,11 @@ def check(pages):
     found = {}
     try:
         with sync_playwright() as pw:
-            b = pw.chromium.launch()
+            b = pw.chromium.launch(args=["--disable-3d-apis"])  # test machines have no graphics card: check the still-picture view
             for w in WIDTHS:
                 ctx = b.new_context(viewport={"width": w, "height": 900}, reduced_motion="reduce")
                 ctx.route(re.compile(r"^https?://(?!localhost)"), lambda r: r.abort())  # no outside requests
+                ctx.add_init_script("try{localStorage.setItem('theme','dark')}catch(e){}")  # the site follows the clock; the test must not
                 pg = ctx.new_page()
                 errs = []
                 pg.on("pageerror", lambda e: errs.append(str(e).splitlines()[0][:80]))

@@ -29,7 +29,7 @@ html{scroll-padding-top:72px}
 .pamx .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:0;border-top:2px solid var(--ink)}
 .pamx .figs div{padding:14px 16px 4px 0;border-right:1px solid var(--line)}
 .pamx .figs div:last-child{border-right:0}
-.pamx .big{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1;white-space:nowrap}
+.pamx .big:not(details){font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1;white-space:nowrap}
 .pamx .figs small{display:block;color:var(--mute);font-size:13px;margin-top:6px}
 .pamx .mapgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .pamx .story ol{columns:2;column-gap:32px}

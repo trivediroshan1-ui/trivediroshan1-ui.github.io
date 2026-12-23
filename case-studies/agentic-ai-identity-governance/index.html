@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bg="cs-agentic-ai-identity-governance" data-m="nodes">
+<html lang="en" data-bg="cs-agentic-ai-identity-governance" data-m="nodes" data-w="human">
 <head>
 <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; upgrade-insecure-requests">
@@ -20,8 +20,8 @@
 <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-agentic-ai-identity-governance.png" />
 <title>Agentic AI Identity Governance · Roshan Trivedi</title>
 
-    <!-- css-bundle: these stylesheets are served joined as b-d25c8e96f4.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
+    <!-- css-bundle: these stylesheets are served joined as b-c516d76cb5.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
@@ -37,8 +37,9 @@
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/vid-text.css?v=20261115a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
+<link rel="stylesheet" href="/assets/world.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-d25c8e96f4.css">
+    <link rel="stylesheet" href="/assets/b-c516d76cb5.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -71,9 +72,9 @@
   "keywords": "agentic ai, non human identity, zero standing privilege, mcp, continuous authorization"
 }
     </script>
-    <script src="/assets/theme.js?v=20261116a"></script>
+    <script src="/assets/theme.js?v=20261223a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223a" defer></script>
+    <script src="/assets/nav.js?v=20261223d" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "Agentic AI Identity Governance", "item": "https://roshantrivedi.co.in/case-studies/agentic-ai-identity-governance/"}]}]}</script>
     <script type="application/ld+json" id="ld-video">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "The MCP human approval gateway explained in 55 seconds, with captions", "description": "The MCP human approval gateway explained in 55 seconds, with captions", "thumbnailUrl": "https://roshantrivedi.co.in/assets/mcp-workflow-poster.webp", "uploadDate": "2026-10-02", "duration": "PT55S", "contentUrl": "https://roshantrivedi.co.in/assets/mcp-workflow.mp4", "embedUrl": "https://roshantrivedi.co.in/case-studies/agentic-ai-identity-governance/", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Roshan Trivedi", "url": "https://roshantrivedi.co.in/about/"}}]}</script>
   </head>
@@ -315,7 +316,7 @@
             <tr><td data-label="Standard">NIST SP 800-207</td><td data-label="Reference">Tenets 3, 4 and 6</td><td data-label="What it asks for, and how I use it">Access to individual resources is granted per session, determined by dynamic policy, and authentication and authorization are dynamic and strictly enforced before access. This is the origin of the per-action decision.</td></tr>
             <tr><td data-label="Standard">NIST AI RMF 1.0</td><td data-label="Reference">Govern, Map, Measure, Manage</td><td data-label="What it asks for, and how I use it">A risk-management structure for AI systems. I use Govern for ownership and accountability, and Measure and Manage for the drift reporting and review loop. It is a framework, so the mapping to specific controls is my own.</td></tr>
             <tr><td data-label="Standard">OWASP Top 10 for Agentic Applications (2026)</td><td data-label="Reference"><code class="ref">ASI02</code>, <code class="ref">ASI03</code>, <code class="ref">ASI09</code>, <code class="ref">ASI10</code></td><td data-label="What it asks for, and how I use it">Tool Misuse, Identity &amp; Privilege Abuse, Human-Agent Trust Exploitation and Rogue Agents are the risk names these controls answer. I used the published list of names and did not read the full guidance for each item.</td></tr>
-            <tr><td data-label="Standard">OWASP Top 10 for LLM Applications 2025</td><td data-label="Reference"><code class="ref">LLM06</code> Excessive Agency</td><td data-label="What it asks for, and how I use it">Limit extensions, functions and permissions to the minimum, use human approval for high-impact actions, and enforce authorization in downstream systems instead of relying on the model.</td></tr>
+            <tr><td data-label="Standard">OWASP Top 10 for LLM Applications 2025</td><td data-label="Reference"><code class="ref">LLM06</code> Excessive Agency</td><td data-label="What it asks for, and how I use it">Limit extensions, functions and permissions to the minimum, use human approval for high-impact actions, and enforce authorization in downstream systems instead of relying on the model. In the 2026 edition this risk moves up to LLM03.</td></tr>
             <tr><td data-label="Standard">RFC 8693</td><td data-label="Reference">Token Exchange</td><td data-label="What it asks for, and how I use it">The delegation model and the <code class="ref">act</code> claim. A design input for the broker, and not an MCP requirement.</td></tr>
           </tbody></table></div>
       </section>
@@ -397,6 +398,7 @@
           <li><a href="https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13">OAuth 2.1 Internet-Draft (draft-ietf-oauth-v2-1-13), as cited by the MCP specification. I took its status from the MCP page and did not read the draft.</a></li>
           <li><a href="https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/">OWASP GenAI Security Project, Top 10 for Agentic Applications (announcement, 9 Dec 2025)</a></li>
           <li><a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/2_0_vulns/LLM06_ExcessiveAgency.html">OWASP Top 10 for LLM Applications 2025, LLM06 Excessive Agency</a></li>
+          <li><a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/">OWASP GenAI LLM Top 10 2026</a> (published 4 August 2026; used here for the new numbering only, checked 23 December 2026)</li>
           <li><a href="https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html">OWASP AI Agent Security Cheat Sheet</a></li>
           <li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST AI Risk Management Framework, AI RMF Core (Govern, Map, Measure, Manage)</a></li>
           <li><a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=930420">NIST SP 800-207, Zero Trust Architecture (August 2020)</a></li>
@@ -424,7 +426,7 @@
 
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261223d"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>

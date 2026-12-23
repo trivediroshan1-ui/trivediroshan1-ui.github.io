@@ -165,6 +165,7 @@ section.s { padding: clamp(48px, 7vw, 92px) 0 0; }
 .crow { display: grid; grid-template-columns: minmax(150px, 230px) minmax(0, 1fr); align-items: center; gap: .8rem; min-height: 32px; cursor: pointer; border-radius: 8px; padding: 2px 6px; margin: 0 -6px; }
 .crow:hover, .crow:focus-visible { background: var(--cy-s); }
 .crow .nm { font: 500 .8rem "JetBrains Mono", monospace; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 760px) { .crow .nm { white-space: normal; overflow: visible; } }
 .crow .nm small { color: var(--dim); }
 .crow .tr { position: relative; height: 16px; background: var(--panel2); border-radius: 5px; overflow: hidden; }
 .crow .tr i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 5px; background: var(--c); transform-origin: left; animation: grow .9s cubic-bezier(.3, .8, .3, 1) both; }
@@ -289,7 +290,8 @@ html[data-theme="light"] .theme-toggle .sun { display: none; } html[data-theme="
 @media (max-width: 640px) {
   body.pt { font-size: 16px; }
   .rail { grid-template-columns: repeat(7, minmax(54px, 1fr)); overflow-x: auto; padding-bottom: 6px; }
-  .pipe li b { font-size: .6rem; letter-spacing: .02em; }
+  .pipe li b { font-size: 12px; letter-spacing: 0; text-transform: none; white-space: nowrap; margin-inline: -20px; }
+  .pipe li:nth-child(even) b { padding-top: 1.35em; }   /* two rows of names, so they can be read */
   .pipe li i { width: 30px; height: 30px; font-size: .75rem; } .pipe ol::before { top: 14px; } .pipe ol::after { top: 8px; }
   .gauge { grid-template-columns: minmax(0, 1fr); justify-items: start; }
   .ticks { grid-template-columns: minmax(0, 1fr); }

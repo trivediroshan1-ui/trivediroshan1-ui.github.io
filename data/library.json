@@ -61,7 +61,7 @@
    "summary": "Appendix and glossary for the AI governance lab: scope, numbers, held-out cases, file locations and definitions.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -70,7 +70,7 @@
    "summary": "All 103 AI governance lab cases and 9 assistant cases, one by one: the setup, the steps, what happened in each round, and the control tested.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -79,7 +79,7 @@
    "summary": "Nine animated SVG diagrams of the AI governance lab: request flow, filters, agent access, audit log, agent-to-API, HR to directory, bypass and ownersh",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -88,7 +88,7 @@
    "summary": "Which numbers to read instead in the AI governance book and addendum: rounds 6, 7 and 9 were re-counted on 25 Oct 2026. Page by page.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-15",
    "reviewed": "15 November 2026"
   },
   {
@@ -97,7 +97,7 @@
    "summary": "The Track P evidence: nine tests of a real AI assistant against one made-up company AI policy, with the replies, the terminal record and the limits.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -124,7 +124,7 @@
    "summary": "Where the AI governance lab controls would sit in an organisation, the benefits, the lab cost, and a cost calculator with editable values.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -133,7 +133,7 @@
    "summary": "Every command I ran on my Mac for the AI governance lab, what it printed, and every Mac result file with its SHA-256.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -142,7 +142,7 @@
    "summary": "A copied token, a leaver with a live session, a rehire, a contractor, an emergency account and an erasure request.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -151,7 +151,7 @@
    "summary": "One agent handing work to another, what a compromised executor can sign, rotated keys and merged companies.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -160,7 +160,7 @@
    "summary": "Who approved, what exactly, and whether it was still true when it ran.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -169,7 +169,7 @@
    "summary": "Whether round nine's permission controls still hold when a document is found by meaning instead of words.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -178,7 +178,7 @@
    "summary": "Gaps I found in my own audit, starting with the claim that an AI only needs read access on your domain.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -187,7 +187,7 @@
    "summary": "An agent that only sends a request, while a gateway outside it decides and acts.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -196,7 +196,7 @@
    "summary": "How an identity should start, from HR to the directory, one step at a time.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -205,7 +205,7 @@
    "summary": "What happens when an agent finds a way round the gateway, and how the response plays out.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -214,7 +214,7 @@
    "summary": "Where the permission is checked in an assistant that answers from documents, and what still leaks.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -223,7 +223,7 @@
    "summary": "All eight rounds of the AI governance lab: the run loop, the commands, what they printed, and what each use case did.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "16 November 2026"
   },
   {
@@ -241,7 +241,7 @@
    "summary": "The full chat replies and terminal output from the AI governance lab assistant test and held-out run, unedited except where marked.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -250,7 +250,7 @@
    "summary": "Run the AI governance lab in your browser: three plain filters on your own made-up text, all 53 variants, a 200-sample score, and a test for your own ",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -259,7 +259,7 @@
    "summary": "Every mistake I found in my own AI governance lab, the date I found it and what changed. Includes the 25 Oct 2026 re-count of rounds 6, 7 and 9.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-10-25",
    "reviewed": "15 November 2026"
   },
   {
@@ -295,7 +295,7 @@
    "summary": "130 conditional access, MFA and SSO cases on made-up data. Guesses locked before code. 124 run, 6 guesses wrong.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "15 November 2026"
   },
   {
@@ -502,7 +502,7 @@
    "summary": "15 animated attack patterns and all 130 conditional access and MFA cases with the output my scripts produced. Made-up data only.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -520,7 +520,7 @@
    "summary": "Write the guess, lock it in a commit, then write the code and run it. How the conditional access and MFA lab keeps its guesses honest, and how to chec",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -529,7 +529,7 @@
    "summary": "All 130 conditional access, MFA and SSO cases with source and outcome.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -538,7 +538,7 @@
    "summary": "Three tests I could not run with code: sign-in logs, a hardware key and a help desk call. Predictions locked before any test.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "15 November 2026"
   },
   {
@@ -547,7 +547,7 @@
    "summary": "Dated real-world events behind the conditional access, MFA and AI agent lab, each linked to a lab case and labelled for how far the source can be trus",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -556,7 +556,7 @@
    "summary": "Replay any of 124 conditional access and MFA cases, switch controls on and off, then run the same Python script yourself.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -565,7 +565,7 @@
    "summary": "Run the conditional access, MFA and AI agent lab's own Python scripts in your browser, change an assumption and see which cases change.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -574,7 +574,7 @@
    "summary": "The 6 guesses I got wrong in my conditional access and MFA lab, what the script showed, and 3 mistakes in my own test code. Made-up data only.",
    "type": "Lab",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "14 November 2026"
   },
   {
@@ -592,7 +592,7 @@
    "summary": "A case study on turning a manual quarterly access review into a governed process backed by usage evidence.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -637,7 +637,7 @@
    "summary": "An IAM audit case study connecting control intent, platform responsibility, evidence and sustainable ownership.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -655,7 +655,7 @@
    "summary": "A case study on finding the toxic entitlement combinations that individual cloud IAM rules miss.",
    "type": "Case study",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -664,7 +664,7 @@
    "summary": "A practitioner guide to rolling out SSO, phishing-resistant MFA and conditional access in risk order, with report-only testing and the recovery proble",
    "type": "Case study",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-11-04",
    "reviewed": "23 Dec 2026"
   },
   {
@@ -673,7 +673,7 @@
    "summary": "A case study on turning fragmented credential use cases into a coherent, governable enterprise service.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -682,7 +682,7 @@
    "summary": "Why Tier 0–3 works as a containment mechanism, the guardrails that make it hold, and how the PAM market maps to audit, compliance and cost needs.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -691,7 +691,7 @@
    "summary": "A case study on replacing standing administrative access with time-boxed, scope-limited elevation that closes automatically.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -700,7 +700,7 @@
    "summary": "A case study on planning privileged-access platform migrations through risk, dependency and control assurance.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-22",
    "reviewed": "22 Oct 2026"
   },
   {
@@ -709,7 +709,7 @@
    "summary": "A case study on finding, owning, scoring and reducing risk across service accounts, keys, tokens, workload identities and AI agents.",
    "type": "Case study",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -718,7 +718,7 @@
    "summary": "How to move privileged access from permanent admin rights to short, approved, recorded sessions, and how to prove it works to an auditor.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-09-30",
    "reviewed": "30 Sep 2026"
   },
   {
@@ -727,7 +727,7 @@
    "summary": "A case study on sequencing a passwordless migration by risk instead of rolling it out to everyone at once.",
    "type": "Case study",
    "collection": "signin",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -736,7 +736,7 @@
    "summary": "A case study on evaluating PAM, non-human identity and cloud-security platforms through durable product criteria.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-22",
    "reviewed": "22 Oct 2026"
   },
   {
@@ -745,7 +745,7 @@
    "summary": "How I run a privileged access or credential program: start with the organization's pain, prove the tools, then design, plan, test and train.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -754,7 +754,7 @@
    "summary": "A case study on turning credentials scattered across code, CI/CD and config files into a single governed vault.",
    "type": "Case study",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -772,7 +772,7 @@
    "summary": "A case study on governing external vendor access with the same scrutiny as internal privileged accounts.",
    "type": "Case study",
    "collection": "pam",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -808,7 +808,7 @@
    "summary": "42 identity and access terms in plain words, from PAM and MFA to MCP and zero standing privilege, each linked to where this site uses it.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "29 November 2026"
   },
   {
@@ -1131,7 +1131,7 @@
    "summary": "A one-minute animated explainer of the non-human identity lab: owners, a front door for new identities, ordered secret changes, and each control off o",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-02",
    "reviewed": "14 November 2026"
   },
   {
@@ -1140,7 +1140,7 @@
    "summary": "A seven-step lifecycle for non-human identities and secrets: inventory, owners, tiers, decisions, retirement, leak response and metrics, tied to lab c",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-02",
    "reviewed": "2 November 2026"
   },
   {
@@ -1158,7 +1158,7 @@
    "summary": "Four identity and NHI acquisitions closed in 2026, Microsoft documented agent identity objects, and NIST opened a project. Each fact is dated and sour",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-02",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1167,7 +1167,7 @@
    "summary": "The full procedure for the 67-case non-human identity lab: guesses hashed before code, each control switched off alone, dates, steps and every mistake",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-02",
    "reviewed": "2 November 2026"
   },
   {
@@ -1176,7 +1176,7 @@
    "summary": "The non-human identity lab catalogue, row by row: 193 rows, each with a final status. Run, tested in an earlier lab, partly tested, or not run with a ",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-10",
    "reviewed": "14 November 2026"
   },
   {
@@ -1185,7 +1185,7 @@
    "summary": "The non-human identity lab roadmap: what is done with dates, what is being checked now, and the next and later items, without invented deadlines.",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-02",
    "reviewed": "10 November 2026"
   },
   {
@@ -1194,7 +1194,7 @@
    "summary": "Round 18 of the non-human identity lab: a key copied from another network and a test credential that opens production. Guesses first, one wrong, recor",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-10",
    "reviewed": "14 November 2026"
   },
   {
@@ -1203,7 +1203,7 @@
    "summary": "Round 19 of the non-human identity lab: 19 cases on secrets, privileged access and shadow AI. Guesses first, five wrong, 14 controls that changed noth",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-10",
    "reviewed": "14 November 2026"
   },
   {
@@ -1212,7 +1212,7 @@
    "summary": "Stage 2 of the non-human identity lab: tool fit, capability matrix, risk scores, requirements, a SIT and UAT plan, and control mapping to the OWASP NH",
    "type": "Lab",
    "collection": "nhi",
-   "updated": "2026-12-23",
+   "updated": "2026-11-10",
    "reviewed": "10 November 2026"
   },
   {
@@ -1282,7 +1282,7 @@
    "summary": "New to this site? Four short reading paths: for security leaders, identity architects, engineers and auditors. Five links each.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "29 November 2026"
   },
   {
@@ -1309,7 +1309,7 @@
    "summary": "Every lab, case study, article and book on this site, sorted by subject: privileged access, non-human identity, MFA and SSO, AI agents, governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-23",
+   "updated": "2026-11-14",
    "reviewed": "29 November 2026"
   },
   {

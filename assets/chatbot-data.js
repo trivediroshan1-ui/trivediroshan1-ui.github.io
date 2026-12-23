@@ -6,6 +6,62 @@
  */
 window.SITE_QA = [
   {
+    id: "one-city",
+    title: "The 3D city",
+    url: "/#tour",
+    keywords: ["3d city", "the city", "background", "3d background", "what is the city", "what is behind the page", "moving lights", "red lights", "lights red", "light red", "coloured lights", "tour", "3d model", "why a city"],
+    answer:
+      "The whole site stands in one 3D city, and each part has a meaning. The gates are identity: who are you. The vault in the middle is privileged access: what may you do, and for how long. The ring above is governance: can you prove it. The lights are people, machines and AI agents. A light that fails at a gate turns red and goes back. Take the tour on the home page at /#tour."
+  },
+  {
+    id: "three-together",
+    title: "How identity, privilege and governance fit together",
+    url: "/#tour",
+    keywords: ["fit together", "iam pam governance", "iam and pam", "iam vs pam", "identity and privilege", "work together", "secure enough", "how do iam pam and governance", "why governance"],
+    answer:
+      "Identity proves who is asking. Privileged access limits what they may do, for one task and a set time. Governance keeps the record that shows who approved it. Take one away and the other two fail: a stolen login walks to the vault, or a door opens and nobody can say who approved it. AI agents and machines follow the same three rules as people. The home page tour at /#tour shows it, and the labs at /labs/ test each part."
+  },
+  {
+    id: "eu-ai-act",
+    title: "EU AI Act dates",
+    url: "/case-studies/ai-processing-tax/",
+    keywords: ["eu ai act", "ai act dates", "ai act deadline", "high-risk ai systems", "digital omnibus"],
+    answer:
+      "The EU moved the dates for high-risk AI systems in July 2026. Stand-alone high-risk systems now have until 2 December 2027, and those built into regulated products until 2 August 2028. Checked on 23 December 2026 against the European Parliament's own page, which is linked in the sources of the case study on the AI decision tax (/case-studies/ai-processing-tax/). This is not legal advice."
+  },
+  {
+    id: "owasp-llm",
+    title: "OWASP Top 10 for LLM applications",
+    url: "/case-studies/agentic-ai-identity-governance/",
+    keywords: ["owasp llm", "llm top 10", "owasp top 10 for llm", "excessive agency", "llm03", "llm06"],
+    answer:
+      "The current edition is the OWASP GenAI LLM Top 10 2026, published on 4 August 2026. My case studies were mapped to the 2025 edition. For the risks I use, prompt injection and sensitive information disclosure keep their places, and excessive agency moved up from LLM06 to LLM03. The agentic AI governance case study (/case-studies/agentic-ai-identity-governance/) shows what I do about it."
+  },
+  {
+    id: "day-night",
+    title: "Day view, night view and motion",
+    url: "/design-system/",
+    keywords: ["day view", "night view", "day and night", "dark mode", "light mode", "dark theme", "light theme", "change theme", "stop the animation", "pause animations", "stop moving", "turn off motion", "too much motion", "work on kindle", "on a kindle", "on my kindle", "e-ink", "turn on dark mode", "night mode", "day mode", "switch to night", "switch to day", "stop animation"],
+    answer:
+      "Use the small ball in the top bar. Auto follows your device setting and then your own clock: day from 06:30 to 18:30, night after that. You can also pick Day or Night, or pause every animation. If your device asks for reduced motion, the site stays still by itself. Kindle and other e-ink screens get a plain black-on-white page."
+  },
+  {
+    id: "how-many-labs",
+    title: "The five labs",
+    url: "/labs/",
+    keywords: ["how many labs", "five labs", "list the labs", "list of labs", "which labs", "what labs", "all the labs"],
+    answer:
+      "There are five public labs: conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. All data is made up."
+  },
+  {
+    id: "private-details",
+    title: "Private details",
+    url: "/background/",
+    keywords: ["salary", "how much does he earn", "how much does roshan earn", "his income", "how old is he", "how old is roshan", "is he married", "is roshan married", "phone number", "home address", "where does he live"],
+    answer:
+      "That is private, so it is not on this site. What is public is his career, certifications and education at /background/, and the ways to reach him at /contact/."
+  },
+  {
     id: "career",
     title: "Career and current role",
     url: "/background/",
@@ -51,7 +107,7 @@ window.SITE_QA = [
     url: "/pam-lab/",
     keywords: ["what's new", "whats new", "what is new", "anything new", "latest", "newest", "recent work", "latest lab", "new lab", "news", "update", "updates"],
     answer:
-      "The newest work (28 and 29 November 2026) is the privileged access map and lab at /pam-lab/: one vendor-neutral route for every privileged action, four PAM vendors mapped onto it, 20 animated workflows, and an open lab on made-up data. 41 exact predictions were locked before any code and 37 were right; 19 range guesses about AI approvers were also locked and 10 were right. Roshan wrote it up on 29 November as a LinkedIn article and a newsletter issue, both linked from the lab page. Before that, on 14 November 2026, came the conditional access, MFA and AI agent lab (/ca-mfa-lab/): 130 sign-in cases, 124 run, 6 wrong guesses, with a free 72-page book.",
+      "On 23 December 2026 the whole site moved into one 3D city, with day and night views (take the tour at /#tour). The newest lab (28 and 29 November 2026) is the privileged access map at /pam-lab/: one vendor-neutral route for every privileged action, four PAM vendors mapped onto it, 20 animated workflows, and an open lab on made-up data. 41 exact predictions were locked before any code and 37 were right; 19 range guesses about AI approvers were also locked and 10 were right. Roshan wrote it up on 29 November as a LinkedIn article and a newsletter issue, both linked from the lab page. Before that, on 14 November 2026, came the conditional access, MFA and AI agent lab (/ca-mfa-lab/): 130 sign-in cases, 124 run, 6 wrong guesses, with a free 72-page book.",
   },
   {
     id: "next-lab",
@@ -393,7 +449,7 @@ window.SITE_QA = [
     id: "passwordless-authentication",
     title: "Case study: Passwordless Authentication Rollout",
     url: "/case-studies/passwordless-authentication/",
-    keywords: ["passwordless", "phishing-resistant", "authentication rollout"],
+    keywords: ["passwordless", "phishing-resistant", "authentication rollout", "passkey", "passkeys", "security key", "security keys", "fido2"],
     answer:
       "\"Passwordless Authentication Rollout\" moves a workforce to phishing-resistant sign-in in risk order: privileged users first, then people who reach high-risk apps, then everyone else. A single company-wide date puts the heaviest support load on the worst day. Recovery decides whether the program works, since a lost key fixed by text message or password reset gives attackers an easier route. A fallback stays during each wave and retires only when adoption and help-desk data say it is stable. An advisory per-user risk score proposes the order and a named person approves it. Legacy apps and break-glass accounts get named plans.",
   },
