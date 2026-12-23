@@ -10,6 +10,12 @@
 
 The source of [roshantrivedi.co.in](https://roshantrivedi.co.in), Roshan Trivedi's site on privileged access, machine identity, sign-in and AI agents. It holds five public labs, five free books, 22 case studies and the writing. Every lab follows the same rule: the guess is written down and committed before the test runs, and the wrong guesses stay on the page.
 
+## Ask the vault for access
+
+<a href="https://roshantrivedi.co.in/#st-door"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset=".github/vault-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/vault-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset=".github/vault-night.webp"><img src=".github/vault-day.webp" width="100%" alt="A vault door in a 3D city, with a clock beside it. Just looking is refused and the door flashes red. Patch a server opens the door for 15 minutes, then it shuts."></picture></a>
+
+The home page has a clock shaped like a vault door. Pick a task and the vault in the city opens for the minutes that task needs, then shuts by itself, even if you have moved to another page. "Just looking" is refused. It is a small, working picture of just-in-time access. [Try it](https://roshantrivedi.co.in/#st-door).
+
 ## What is in it
 
 | | Where | What it is |
@@ -35,6 +41,7 @@ Every case in every lab is in one filterable list at [/labs/cases/](https://rosh
 - **Generated parts are marked.** Anything a script writes sits between comment markers, for example `<!-- cs-glance:start -->`. Edit the script or its data, not the marked block.
 - **Stylesheets are bundled.** Each page's stylesheets are joined into one `assets/b-HASH.css` file. Edit the source CSS or the commented link list at the top of the page, then run `python3 scripts/bundle-css.py`.
 - **One 3D city sits behind every page.** The model, the light and the camera are in `assets/world.js` (WebGL 2, no library). `scripts/set-places.py` decides where on the map a page stands: gate for sign-in, vault for privileged access, machine for machine identity, ring for governance, human for agent approval. After changing the city, run `scripts/build-world-stills.py` to redraw the pictures used where the live view cannot run. The 3D emblems come from `scripts/build-emblems.py`.
+- **The vault clock** is `assets/vault-clock.js` and `assets/vault-clock.css`. It uses the visitor's own time. When someone gets access, the end time is kept in that browser tab only, and `world.js` opens the door until then. `scripts/build-clock.py` draws the clock's parts from scenes 30 to 36 in `scripts/emblems/render.c`.
 - **The home page CSS is inline** for a fast first paint on phones. Edit `assets/home2.css`, `fonts.css` or `chatbot-widget.css`, then run `python3 scripts/inline-home-css.py`.
 - **Cloudflare sits in front.** It serves the security headers (the source copy is `_headers`) and a managed robots.txt that blocks AI training crawlers and AI assistants. Search engines are allowed.
 - **Light on readers.** Page counts come from Cloudflare Web Analytics, which sets no cookies; the [privacy page](https://roshantrivedi.co.in/privacy/) says what it records. There are no ad or social scripts. The chat helper answers from the site's own pages in the browser, with no API behind it.
@@ -55,13 +62,15 @@ Every case in every lab is in one filterable list at [/labs/cases/](https://rosh
 | No key-shaped secrets in tracked files | `scripts/check-secrets.py` |
 | No new raw colours outside `assets/tokens.css` | `scripts/check-colours.py` |
 | Stylesheet bundles and the home page's inline CSS are current | `scripts/bundle-css.py --check`, `scripts/inline-home-css.py --check` |
+| The Python that runs in the browser matches its recorded hashes | `assets/pyodide/SHA256SUMS` |
 | Every page has its place in the 3D city | `scripts/set-places.py --check` |
 | Diagrams carry their depth and a moving marker | `scripts/depth-diagrams.py --check` |
-| Lab results strips match the catalogue | `scripts/build-results-strip.py --check` |
+| The results board and the lab strips match the case list | `scripts/build-result-field.py --check`, `scripts/build-results-strip.py --check` |
+| Page emblems are current, and no page skips a heading level | `scripts/add-page-emblems.py --check`, `scripts/fix-heading-levels.py` |
 | Case study flows and callouts are current, and quote the study word for word | `scripts/case-glance.py --check` |
 | Videos have a size, a name and structured data; every page shows a date | `scripts/fix-video-tags.py --check`, `scripts/add-reviewed.py --check` |
 | Pages lay out at 320, 390 and 1280 px with no new problems | `scripts/check-pages.py` (Playwright) |
-| The Jekyll build works | `jekyll build` |
+| The Jekyll build works, and every article reads well by day and by night | `jekyll build`, then `scripts/check-pages.py --site _site` |
 
 </details>
 

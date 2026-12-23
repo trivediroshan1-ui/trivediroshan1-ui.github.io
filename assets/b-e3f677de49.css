@@ -251,6 +251,8 @@ html.motion-off .bk3 > span { transition: none; }
 /* vault-clock.css */
 /* The vault clock on the home page (assets/vault-clock.js). Every part is a picture with the same centre, stacked at
    its own depth, so the clock has real depth when it leans. The dial and the plate are dark by day and by night. */
+/* a link to #st-door shows the clock and the door, not only the heading below them */
+#st-door { scroll-margin-top: max(270px, calc(50vh - 96px)); } @media (max-width: 900px) { #st-door { scroll-margin-top: max(250px, calc(91vh - 330px)); scroll-margin-top: max(250px, calc(91svh - 330px)); } }
 .vc { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 14px; align-items: center; margin: -8px 0 16px; }
 .vc-dial { position: relative; aspect-ratio: 1; perspective: 700px; touch-action: pan-y; container-type: inline-size; user-select: none; -webkit-user-select: none; }
 .vc-tilt { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(var(--rx, 6deg)) rotateY(var(--ry, -12deg)); transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
