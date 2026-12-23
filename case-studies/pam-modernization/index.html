@@ -146,7 +146,7 @@
 <rect class="logbar" x="30" y="544" width="300" height="72" rx="10"/><text class="ttl" x="180" y="574" text-anchor="middle">Audit log and recordings</text><text class="sub" x="180" y="594" text-anchor="middle">Every step writes here, to a store</text><text class="sub" x="180" y="609" text-anchor="middle">the admin cannot edit</text><text class="svg-credit" x="353.4" y="652.9" text-anchor="end" font-size="11" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
           <figcaption>A request passes five checkpoints in order, and a sixth step closes it: the access expires and the secret is rotated. The audit store sits outside the systems being administered, so the people being recorded cannot change the record. Step 6 removes the access again.</figcaption>
         </figure>
-        <p class="body-text">Products split this work differently, but the functions are the same. In CyberArk&rsquo;s self-hosted architecture, for example, the Vault stores the secrets, the Central Policy Manager (CPM) generates new passwords and replaces them on the target machines, and the Privileged Session Manager (PSM) records sessions and can restrict commands. Other platforms combine or separate these roles. What matters is that all of the functions exist and that none can be skipped. <a href="https://docs.cyberark.com/pam-self-hosted/latest/en/content/pas%20cloud/cloud-architecture.htm">CyberArk architecture reference</a>.</p>
+        <p class="body-text">Products split this work differently, but the functions are the same. In CyberArk&rsquo;s self-hosted architecture, for example, the Vault stores the secrets, the Central Policy Manager (CPM) generates new passwords and replaces them on the target machines, and the Privileged Session Manager (PSM) records sessions and can restrict commands. Other platforms combine or separate these roles. What matters is that all of the functions exist and that none can be skipped. <a href="https://docs.cyberark.com/pam-self-hosted/latest/en/content/pasimp/privileged-account-security-solution-architecture.htm">CyberArk architecture reference</a>.</p>
       </section>
       <!-- cs-remember:start --><aside class="cs-remember" aria-label="If you remember one thing"><p class="k">If you remember one thing</p><p>The broker uses the credential on their behalf, so the person never sees or types the password.</p></aside><!-- cs-remember:end -->
 
@@ -295,7 +295,7 @@
           <li><a href="https://www.cisecurity.org/controls">CIS Critical Security Controls v8</a></li>
           <li><a href="https://www.pcisecuritystandards.org/document_library/">PCI DSS v4.0.1, PCI Security Standards Council</a></li>
           <li><a href="https://attack.mitre.org/techniques/T1078/">MITRE ATT&amp;CK: Valid Accounts (T1078)</a> and <a href="https://attack.mitre.org/techniques/T1003/">OS Credential Dumping (T1003)</a></li>
-          <li><a href="https://docs.cyberark.com/pam-self-hosted/latest/en/content/pas%20cloud/cloud-architecture.htm">CyberArk PAM Self-Hosted: reference architecture for AWS and Azure</a></li>
+          <li><a href="https://docs.cyberark.com/pam-self-hosted/latest/en/content/pasimp/privileged-account-security-solution-architecture.htm">CyberArk Privileged Access Manager (Self-Hosted) architecture</a></li>
         </ol>
         <p class="note-box">This is a reference approach, not a description of any employer&rsquo;s system. It contains no client or internal data. Control numbers are as published in the standards listed above.</p>
       </section>

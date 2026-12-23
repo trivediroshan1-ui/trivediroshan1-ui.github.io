@@ -300,7 +300,7 @@ Read on 20 November 2026 unless noted.
 - [BeyondTrust: Secrets Cache (Password Safe 25.2 documentation)](https://docs.beyondtrust.com/bips/v25.2/docs/ps-cache) (page last modified 18 December 2025)
 - [BeyondTrust community: Secrets Cache with Password Safe for DR and break-glass scenarios](https://beekeepers.beyondtrust.com/general-40/are-you-taking-advantage-of-secrets-cache-with-password-safe-for-dr-break-glass-scenarios-5477) (thread posted 12 September 2024; search excerpt)
 - [Delinea: completes StrongDM acquisition](https://delinea.com/news/delinea-acquires-strongdm-to-secure-ai-with-continuous-authorization) (5 March 2026)
-- [CyberArk (Idira) docs: Break-glass access best practices](https://docs.cyberark.com/manage/latest/en/content/sca/dpaforcloud/breakglass.htm) (no date shown)
+- [CyberArk (Idira) docs: Break-glass access best practices](https://docs.cyberark.com/manage/latest/en/sca/dpaforcloud/breakglass/) (no date shown)
 - [Palo Alto Networks community: Disaster Recovery (DR) Planning For Idira Privilege Cloud](https://live.paloaltonetworks.com/t5/idira-success-blogs/disaster-recovery-dr-planning-for-idira-privilege-cloud/ba-p/1430445) (page date 11-05-2026)
 - [AWS: Set up emergency access to the AWS Management Console (IAM Identity Center)](https://docs.aws.amazon.com/singlesignon/latest/userguide/emergency-access.html) and [AWS DevOps guidance AG.SAD.5: Implement break-glass procedures](https://docs.aws.amazon.com/wellarchitected/latest/devops-guidance/ag.sad.5-implement-break-glass-procedures.html)
 - [Okta Security: Protecting Administrative Sessions in Okta](https://sec.okta.com/articles/protectingadminsessions/) (21 March 2024)
