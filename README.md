@@ -34,6 +34,7 @@ Every case in every lab is in one filterable list at [/labs/cases/](https://rosh
 - **Plain HTML first.** Most pages are hand-editable HTML. Only the posts go through Jekyll, which GitHub Pages runs on every push to `main`.
 - **Generated parts are marked.** Anything a script writes sits between comment markers, for example `<!-- cs-glance:start -->`. Edit the script or its data, not the marked block.
 - **Stylesheets are bundled.** Each page's stylesheets are joined into one `assets/b-HASH.css` file. Edit the source CSS or the commented link list at the top of the page, then run `python3 scripts/bundle-css.py`.
+- **One 3D city sits behind every page.** The model, the light and the camera are in `assets/world.js` (WebGL 2, no library). `scripts/set-places.py` decides where on the map a page stands: gate for sign-in, vault for privileged access, machine for machine identity, ring for governance, human for agent approval. After changing the city, run `scripts/build-world-stills.py` to redraw the pictures used where the live view cannot run. The 3D emblems come from `scripts/build-emblems.py`.
 - **The home page CSS is inline** for a fast first paint on phones. Edit `assets/home2.css`, `fonts.css` or `chatbot-widget.css`, then run `python3 scripts/inline-home-css.py`.
 - **Cloudflare sits in front.** It serves the security headers (the source copy is `_headers`) and a managed robots.txt that blocks AI training crawlers and AI assistants. Search engines are allowed.
 - **Light on readers.** Page counts come from Cloudflare Web Analytics, which sets no cookies; the [privacy page](https://roshantrivedi.co.in/privacy/) says what it records. There are no ad or social scripts. The chat helper answers from the site's own pages in the browser, with no API behind it.
@@ -54,6 +55,8 @@ Every case in every lab is in one filterable list at [/labs/cases/](https://rosh
 | No key-shaped secrets in tracked files | `scripts/check-secrets.py` |
 | No new raw colours outside `assets/tokens.css` | `scripts/check-colours.py` |
 | Stylesheet bundles and the home page's inline CSS are current | `scripts/bundle-css.py --check`, `scripts/inline-home-css.py --check` |
+| Every page has its place in the 3D city | `scripts/set-places.py --check` |
+| Diagrams carry their depth and a moving marker | `scripts/depth-diagrams.py --check` |
 | Lab results strips match the catalogue | `scripts/build-results-strip.py --check` |
 | Case study flows and callouts are current, and quote the study word for word | `scripts/case-glance.py --check` |
 | Videos have a size, a name and structured data; every page shows a date | `scripts/fix-video-tags.py --check`, `scripts/add-reviewed.py --check` |

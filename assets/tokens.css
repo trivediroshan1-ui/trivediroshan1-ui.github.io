@@ -152,3 +152,22 @@ a.hg-card:hover, .hg-card.is-interactive:hover { border-color: var(--cl, var(--h
 /* ---- code / policy snippet ---- */
 .hg-code { font: 500 .85rem/1.6 var(--hg-font-mono); padding: var(--hg-sp-4); background: var(--hg-surface-2); border: 1px solid var(--hg-line); border-radius: var(--hg-r-sm); overflow-x: auto; color: var(--hg-ink); }
 .hg-code .k { color: var(--hg-person); } .hg-code .v { color: var(--hg-exec); } .hg-code .c { color: var(--hg-ink-3); }
+
+/* ---- 3D surfaces (assets/world.css): panels, keys, raised letters, the sky behind the page, the five labs ---- */
+:root {
+  --w-base: #070818; --w-ink: #f4f6ff; --w-sky-top: #020309; --w-sky: #14153a;
+  --m-panel-top: #141a38; --m-panel: #0b1024; --m-slab: #04061a;
+  --m-key-top: #232b54; --m-key: #1a2145; --m-side: #050820; --m-press: #2b3575;
+  --m-line: rgba(150, 165, 230, .26); --m-drop: rgba(0, 0, 0, .45); --m-shine: rgba(255, 255, 255, .14);
+  --m-x1: #8d97e0; --m-x2: #5a63ae; --m-x3: #343a78; --m-glyph: #06101f;
+  --m-sun-1: #fffbe6; --m-sun-2: #ffcf4a; --m-sun-3: #ef8a10; --m-moon-1: #c7cffb; --m-moon-2: #6d78c9;
+  --lab-signin: #6db3ff; --lab-machine: #4fe0ad; --lab-pam: #ffb648; --lab-mcp: #4de2ff; --lab-governance: #b9a2ff;
+}
+html[data-theme="light"] {
+  --w-base: #f3f6fd; --w-ink: #0f172a; --w-sky-top: #b4cdf6; --w-sky: #eef3fb;
+  --m-panel-top: #ffffff; --m-panel: #f0f4fc; --m-slab: #b4c0dd;
+  --m-key-top: #ffffff; --m-key: #f1f4fb; --m-side: #b9c4e0; --m-press: #dff3f7;
+  --m-line: rgba(90, 110, 170, .32); --m-drop: rgba(30, 50, 110, .2); --m-shine: #ffffff;
+  --m-x1: #8b9ac6; --m-x2: #aebbdd; --m-x3: #cbd5ec; --m-glyph: #ffffff;
+  --lab-signin: #1652c9; --lab-machine: #086a4a; --lab-pam: #9a4a00; --lab-mcp: #0a6178; --lab-governance: #5b3cc4;
+}

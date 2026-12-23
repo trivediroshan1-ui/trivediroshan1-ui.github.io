@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bg="cs-ai-processing-tax" data-m="diag">
+<html lang="en" data-bg="cs-ai-processing-tax" data-m="diag" data-w="ring">
 <head>
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; upgrade-insecure-requests">
@@ -20,8 +20,8 @@
     <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-ai-processing-tax.png" />
     <title>The Processing Tax · Roshan Trivedi</title>
 
-    <!-- css-bundle: these stylesheets are served joined as b-1e511f6f7c.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
+    <!-- css-bundle: these stylesheets are served joined as b-8d55536b01.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
@@ -36,8 +36,9 @@
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
+<link rel="stylesheet" href="/assets/world.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-1e511f6f7c.css">
+    <link rel="stylesheet" href="/assets/b-8d55536b01.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -69,9 +70,9 @@
   "keywords": "AI governance, Human-AI collaboration, Decision architecture, HumanGate, Productivity"
 }
     </script>
-    <script src="/assets/theme.js?v=20261116a"></script>
+    <script src="/assets/theme.js?v=20261223a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223a" defer></script>
+    <script src="/assets/nav.js?v=20261223d" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "The Processing Tax", "item": "https://roshantrivedi.co.in/case-studies/ai-processing-tax/"}]}]}</script>
   </head>
   <body class="read" style="--c:#4de2ff">
@@ -123,7 +124,6 @@
         <p class="body-text" style="margin-top:6px">Putting a person at the end of the line does not fix the problem, because people who check automated recommendations can drift into agreeing with them. Researchers call this automation bias. In a well-known 1999 study of a simulated flight task, Skitka and colleagues found that people using a slightly unreliable automated aid made two kinds of error: they missed events the system did not flag, and they followed its recommendations even when other valid indicators contradicted them. A 2012 systematic review by Goddard, Roudsari and Wyatt looked at how often this happens, what influences it and what reduces it.</p>
         <p class="body-text">Regulators have noticed too. Article 14 of the EU AI Act, on human oversight of high-risk AI systems, says the people assigned to oversight should remain aware of the possible tendency of automatically relying or over-relying on the output of the system. I read this as support for a design point. If a human is the safeguard, the way the work reaches them decides how well they can do it. A bare yes-or-no ask invites a quick yes. A package that sets out options, a recommendation and a confidence level gives the person something to disagree with.</p>
       </section>
-      <!-- cs-remember:start --><aside class="cs-remember" aria-label="If you remember one thing"><p class="k">If you remember one thing</p><p>It does not judge whether the recommendation is good.</p></aside><!-- cs-remember:end -->
 
       <section id="architecture">
         <h2>How it fits together</h2>
@@ -217,6 +217,7 @@
         <p class="body-text">The gate checks completeness, not correctness. It cannot tell whether the agent&rsquo;s recommendation is right. It can tell whether the agent did its own thinking, and that is the part a rule can check reliably. The right-or-wrong call stays with the human.</p>
         <p class="body-text">Status: this gate is live in HumanGate. The scenario where an AI hands off without doing its own analysis now gets rejected before a human ever sees it.</p>
       </section>
+      <!-- cs-remember:start --><aside class="cs-remember" aria-label="If you remember one thing"><p class="k">If you remember one thing</p><p>It does not judge whether the recommendation is good.</p></aside><!-- cs-remember:end -->
 
       <section id="workflow">
         <h2>One handoff, start to finish</h2>
@@ -292,7 +293,7 @@
             <tr><td data-label="Standard">EU AI Act, Regulation (EU) 2024/1689</td><td data-label="Reference"><code class="ref">Art. 14(1)</code></td><td data-label="What it asks for">High-risk AI systems are designed so that people can effectively oversee them while in use, with appropriate human-machine interface tools.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">Art. 14(4)(b)</code></td><td data-label="What it asks for">The people given oversight remain aware of the possible tendency to automatically rely, or over-rely, on the output of the system (automation bias).</td></tr>
           </tbody></table></div>
-        <p class="body-text" style="margin-top:14px">Article 14 applies to high-risk AI systems as the Act defines them. Whether a given internal agent is in that category is a legal question, and I do not answer it here. The reference is useful either way because it names the risk the gate is designed around.</p>
+        <p class="body-text" style="margin-top:14px">Article 14 applies to high-risk AI systems as the Act defines them. For stand-alone high-risk systems the duties start on 2 December 2027, after the EU moved the date in July 2026. Whether a given internal agent is in that category is a legal question, and I do not answer it here. The reference is useful either way because it names the risk the gate is designed around.</p>
       </section>
 
       <section id="governance">
@@ -354,6 +355,7 @@
           <li><a href="https://pubmed.ncbi.nlm.nih.gov/21685142/">Goddard, Roudsari and Wyatt, &ldquo;Automation bias: a systematic review of frequency, effect mediators, and mitigators,&rdquo; JAMIA, 2012</a> (citation confirmed by search listing; I did not open the abstract)</li>
           <li><a href="https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf">NIST AI Risk Management Framework (AI RMF 1.0), NIST AI 100-1, January 2023</a></li>
           <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202401689">Regulation (EU) 2024/1689 (Artificial Intelligence Act), Official Journal of the EU</a></li>
+          <li><a href="https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai">European Parliament, Legislative Train: Digital Omnibus on AI</a> (the new dates; checked 23 December 2026)</li>
           <li><a href="https://artificial-intelligence-act.com/Artificial_Intelligence_Act_Article_14.html">Article 14, Human oversight (text as reproduced on artificial-intelligence-act.com)</a> (secondary reproduction of the official text)</li>
         </ol>
         <p class="note-box">This is a reference approach, not a description of any employer&rsquo;s system. It contains no client or internal data. The worked example is illustrative. Quotations and control numbers are as published in the sources listed above.</p>
@@ -377,7 +379,7 @@
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261223d"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>

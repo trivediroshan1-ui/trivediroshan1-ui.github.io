@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bg="cs-ai-coworker" data-m="nodes">
+<html lang="en" data-bg="cs-ai-coworker" data-m="nodes" data-w="human">
 <head>
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; upgrade-insecure-requests">
@@ -20,8 +20,8 @@
     <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-ai-coworker.png" />
     <title>AI as a Security Product Co-worker · Roshan Trivedi</title>
 
-    <!-- css-bundle: these stylesheets are served joined as b-1e511f6f7c.css. Edit the tags here, then run scripts/bundle-css.py
-<link rel="stylesheet" href="/assets/tokens.css?v=20261223b">
+    <!-- css-bundle: these stylesheets are served joined as b-8d55536b01.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
 <link rel="stylesheet" href="/assets/site.css?v=20261115a">
@@ -36,8 +36,9 @@
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
+<link rel="stylesheet" href="/assets/world.css?v=20261223a">
 -->
-    <link rel="stylesheet" href="/assets/b-1e511f6f7c.css">
+    <link rel="stylesheet" href="/assets/b-8d55536b01.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -70,9 +71,9 @@
   "keywords": "openai, chatgpt, claude, mcp, agents"
 }
     </script>
-    <script src="/assets/theme.js?v=20261116a"></script>
+    <script src="/assets/theme.js?v=20261223a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223a" defer></script>
+    <script src="/assets/nav.js?v=20261223d" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "AI as a Security Product Co-worker", "item": "https://roshantrivedi.co.in/case-studies/ai-coworker/"}]}]}</script>
   </head>
   <body class="read" style="--c:#4de2ff">
@@ -242,7 +243,7 @@
           <tbody>
             <tr><td data-label="Standard">NIST AI RMF 1.0 (NIST AI 100-1)</td><td data-label="Reference"><code class="ref">GOVERN</code>, <code class="ref">MAP</code>, <code class="ref">MEASURE</code>, <code class="ref">MANAGE</code></td><td data-label="What it gives this model">Govern builds the risk-management culture and the accountability structures. Map sets the context for the system. Measure analyzes, assesses and monitors risk. Manage allocates resources to the risks mapped and measured. NIST calls Govern cross-cutting.</td></tr>
             <tr><td data-label="Standard">ISO/IEC 42001:2023</td><td data-label="Reference">AI management system standard</td><td data-label="What it gives this model">A management-system standard for organizations developing, providing or using AI, using a plan, do, check, act approach. I cite it as the organizational wrapper for the working agreement and its reviews, and I do not map individual clauses here.</td></tr>
-            <tr><td data-label="Standard">OWASP Top 10 for LLM Applications 2025</td><td data-label="Reference"><code class="ref">LLM01</code>, <code class="ref">LLM02</code>, <code class="ref">LLM06</code></td><td data-label="What it gives this model">Prompt injection, sensitive information disclosure, and excessive agency. These three drive the guardrails table.</td></tr>
+            <tr><td data-label="Standard">OWASP Top 10 for LLM Applications 2025</td><td data-label="Reference"><code class="ref">LLM01</code>, <code class="ref">LLM02</code>, <code class="ref">LLM06</code></td><td data-label="What it gives this model">Prompt injection, sensitive information disclosure, and excessive agency. These three drive the guardrails table. In the 2026 edition the first two keep their places and excessive agency moves up to LLM03.</td></tr>
             <tr><td data-label="Standard">MCP specification, authorization</td><td data-label="Reference">Authorization and security considerations</td><td data-label="What it gives this model">Optional OAuth-based authorization for HTTP transports, tokens bound to a specific server, no token passthrough, scope guidance, and a note that local standard-input servers take credentials from the environment.</td></tr>
             <tr><td data-label="Standard">NIST SP 800-53 Rev. 5</td><td data-label="Reference"><code class="ref">AC-6</code></td><td data-label="What it gives this model">Least privilege, applied to users and to processes acting on their behalf, which covers an assistant.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-2</code>, <code class="ref">AU-12</code></td><td data-label="What it gives this model">Choosing which events to log, with a reason, and generating the audit records for them.</td></tr>
@@ -306,6 +307,7 @@
           <li><a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">OWASP Gen AI Security Project: LLM01 Prompt Injection</a></li>
           <li><a href="https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/">OWASP Gen AI Security Project: LLM02:2025 Sensitive Information Disclosure</a></li>
           <li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">OWASP Gen AI Security Project: LLM06:2025 Excessive Agency</a></li>
+          <li><a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/">OWASP GenAI LLM Top 10 2026</a> (published 4 August 2026; used here for the new numbering only, checked 23 December 2026)</li>
           <li><a href="https://modelcontextprotocol.io/specification/draft/basic/authorization">Model Context Protocol specification: Authorization (draft, read 1 Oct 2026)</a></li>
           <li><a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations">Model Context Protocol specification 2026-07-28: Authorization Security Considerations</a></li>
           <li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST SP 800-53 Rev. 5, Security and Privacy Controls (controls AC-6, AU-2, AU-12)</a></li>
@@ -333,7 +335,7 @@
 
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223c"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261223d"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>

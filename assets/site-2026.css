@@ -109,14 +109,9 @@ html[data-theme="light"] .post-cta .signup input { background: #fff; }
 .post-cta .signup small { color: var(--muted); font-size: 12.5px; }
 
 /* -- After the hero, the moving pattern steps back so reading sections sit on a calmer surface (home-fx.js sets the class) -- */
-html[data-bg="home"]:root::after { transition: opacity 0.8s ease; }
-html[data-bg="home"].past-hero::after { opacity: calc(var(--tb-mo) * 0.35); }
-html[data-bg="home"]:root body::after { transition: opacity 0.8s ease; opacity: 0; background: color-mix(in srgb, var(--tb-base) 62%, transparent); }
-html[data-bg="home"].past-hero body::after { opacity: 1; }
 
 @media (prefers-reduced-motion: reduce) {
   .theme-toggle.in-bar { transition: none; }
-  html[data-bg="home"]:root::after, html[data-bg="home"]:root body::after { transition: none; }
 }
 
 /* ---------- 5. Review fixes (22 Oct) ---------- */

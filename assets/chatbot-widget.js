@@ -106,6 +106,11 @@
   ];
   function smallTalk(query) {
     var q = query.toLowerCase().replace(/[^a-z\s]/g, " ").replace(/\s+/g, " ").trim();
+    // "what is this page about": the page's own summary
+    if (/^(what is|what s|whats|explain|summari[sz]e|tell me about) this page( about)?$|^where am i$/.test(q)) {
+      var d = document.querySelector('meta[name="description"]');
+      if (d) return [null, d.getAttribute("content")];
+    }
     for (var i = 0; i < SMALLTALK.length; i++) if (SMALLTALK[i][0].test(q)) return SMALLTALK[i];
     return null;
   }
@@ -192,7 +197,7 @@
     INDEX_WAITERS.push(cb);
     if (INDEX_STATE === "loading") return;
     INDEX_STATE = "loading";
-    fetch("/assets/chatbot-index.json?v=20261223c")
+    fetch("/assets/chatbot-index.json?v=20261223d")
       .then(function (res) { if (!res.ok) throw new Error("status " + res.status); return res.json(); })
       .then(function (raw) { buildIndex(raw); INDEX_STATE = "ready"; })
       .catch(function () { INDEX_STATE = "failed"; })
@@ -247,6 +252,7 @@
 
   var DEFAULT_SUGGESTIONS = [
     "What's new on the site?",
+    "How do identity, privilege and governance fit together?",
     "What did the privileged access lab find?",
     "Which free books are there?",
     "Who is Roshan?",
@@ -396,7 +402,7 @@
     if (DATA_STATE === "loading") return;
     DATA_STATE = "loading";
     var s = document.createElement("script");
-    s.src = "/assets/chatbot-data.js?v=20261223c";
+    s.src = "/assets/chatbot-data.js?v=20261223d";
     s.onload = s.onerror = function () { DATA_STATE = "ready"; var w = DATA_WAITERS; DATA_WAITERS = []; w.forEach(function (f) { f(); }); };
     document.head.appendChild(s);
   }
