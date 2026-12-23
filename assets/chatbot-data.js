@@ -6,6 +6,38 @@
  */
 window.SITE_QA = [
   {
+    id: "career",
+    title: "Career and current role",
+    url: "/background/",
+    keywords: ["employer", "who does he work for", "where does he work", "current role", "current job", "what jobs", "previous jobs", "past jobs", "jobs has he", "career history", "work history", "companies has he worked"],
+    answer:
+      "His current role and full career history, from 2011 to today, are on the Background page at /background/, with certifications and education."
+  },
+  {
+    id: "mfa-enough",
+    title: "Is MFA enough?",
+    url: "/ca-mfa-lab/",
+    keywords: ["is mfa enough", "mfa enough", "does mfa stop", "is mfa secure", "mfa alone"],
+    answer:
+      "Not on its own. In the sign-in lab (/ca-mfa-lab/), 130 cases on made-up data, one weak link before or after sign-in let the attacker through however strong the MFA was. The lab covers enrolment, recovery, stolen sessions and tokens as well as the prompt itself."
+  },
+  {
+    id: "real-data",
+    title: "Is the data real?",
+    url: "/method/",
+    keywords: ["real company data", "real data", "company data", "client data", "made up data", "made-up data", "is the data real", "fake data", "synthetic data"],
+    answer:
+      "No real company data is used. Every lab runs on made-up companies, people and records, and the case studies are anonymised. The Method page at /method/ explains what kind of evidence each result is, and what the labs cannot show."
+  },
+  {
+    id: "agents-tested",
+    title: "How AI agents are tested here",
+    url: "/labs/",
+    keywords: ["how are ai agents tested", "ai agents tested", "test ai agents", "testing ai agents", "agent testing", "agent tests"],
+    answer:
+      "Every lab has some agent cases. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
+  },
+  {
     id: "hub",
     title: "Start here, Topics and Glossary",
     url: "/start/",
@@ -65,7 +97,7 @@ window.SITE_QA = [
     id: "privacy",
     title: "Privacy on this site",
     url: "/privacy/",
-    keywords: ["privacy", "tracked", "tracking", "cookies", "cookie", "my data", "do you store", "analytics", "is this chat private"],
+    keywords: ["privacy", "tracked", "tracking", "cookies", "cookie", "my data", "data do you collect", "what do you collect", "do you store", "analytics", "is this chat private"],
     answer:
       "Page counts come from Cloudflare Web Analytics, which sets no cookies, and there are no ad or social scripts. What you type in this chat stays in your browser. The Privacy page says what is recorded and what happens to your email address if you subscribe."
   },
@@ -113,7 +145,7 @@ window.SITE_QA = [
     id: "pam-lab-findings",
     title: "What broke and what held in the PAM lab",
     url: "/pam-lab/#results",
-    keywords: ["what broke", "broke", "pam lab results", "pam lab findings", "what held", "fail open", "fail-open", "broker unreachable", "alert is not a control", "sudo session", "keycloak", "openbao", "token introspection", "online token check", "revoke at end", "round 4", "real software", "cluster-admin", "kubernetes admin", "sub-agent token", "pam lab find", "privileged access lab find", "what did the pam lab find"],
+    keywords: ["what broke", "broke", "where does pam break", "where does privileged access break", "wrong in the pam lab", "pam lab wrong", "pam lab results", "pam lab findings", "what held", "fail open", "fail-open", "broker unreachable", "alert is not a control", "sudo session", "keycloak", "openbao", "token introspection", "online token check", "revoke at end", "round 4", "real software", "cluster-admin", "kubernetes admin", "sub-agent token", "pam lab find", "privileged access lab find", "what did the pam lab find"],
     answer:
       "The breaks were in the extras and the defaults. A just-in-time broker set to allow the last approved access when it couldn't be reached gave 6 people admin with no check during a 90-minute outage. Alerts fired but blocked nothing: on a real SSH server, a user removed from the admin group still ran all 5 sudo commands in a session that was already open. What held was plain. In Keycloak, an API that checked each token online refused it the moment the admin role was removed, while checking only the signature trusted it for 5 minutes. A per-task database credential from OpenBao, revoked at the end of the task, failed at once, while a stored password still worked 30 minutes later. In Kubernetes, all three routes to cluster-admin came from standing admin bindings or privileged pods, not from missing alerts.",
   },
@@ -561,7 +593,7 @@ window.SITE_QA = [
     id: "not-looking",
     title: "Jobs and hiring",
     url: "/talk/",
-    keywords: ["cover letter", "looking for", "job", "open to work", "hiring", "hire", "recruiter", "job change", "new role", "available for hire"],
+    keywords: ["cover letter", "looking for", "job", "open to work", "hiring", "hire", "recruiter", "job change", "open to new roles", "looking for a role", "available for hire"],
     answer:
       "Roshan is not looking for a new job and is not hiring. He is open to talks and advisory work on privileged access, credentials and AI agent identity. The best way to reach him is a message on LinkedIn (/talk/ has the details).",
   },
@@ -571,7 +603,7 @@ window.SITE_QA = [
     url: "/speaking/",
     keywords: ["speaking", "speaker", "talk", "talks", "workshop", "meetup", "podcast", "conference", "invite", "invitation", "guest"],
     answer:
-      "Roshan gives talks and workshops on AI agents and the MCP approval lab, AI governance controls, machine identities, credential tiering, and moving a PAM programme to Zero Standing Privilege. Each talk is built on a public lab or case study you can read first. Meetups, internal team sessions, podcasts and university talks are all welcome. The page at /speaking/ has a short builder to write an invitation, or you can message him on LinkedIn with the event, the audience and how long you have.",
+      "Roshan gives talks and workshops on where privileged access breaks, AI agents and the MCP approval lab, sign-in and MFA, AI governance controls, machine identities, credential tiering, and moving a PAM programme to Zero Standing Privilege. Each talk is built on a public lab or case study you can read first. Meetups, internal team sessions, podcasts and university talks are all welcome. The page at /speaking/ has a short builder to write an invitation, or you can message him on LinkedIn with the event, the audience and how long you have.",
   },
   {
     id: "conditional-access-mfa-sso",
