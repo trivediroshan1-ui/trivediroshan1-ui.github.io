@@ -262,7 +262,8 @@ html[data-theme="light"] body.post [style*="--c:var(--pal-cyan)"] { --c: var(--l
   .cred, .rs-card, .chips > p { break-inside: avoid; }
   /* paper is white in the evening too */
   html main :is(h1, h2, h3, h4, p, li, dt, dd, td, th, b, strong, small, span, figcaption, blockquote), html article :is(h1, h2, h3, h4, p, li, td, th, b, strong, small, figcaption, blockquote) { color: black !important; -webkit-text-fill-color: currentColor; }
-  .job-h, .job .loc { break-after: avoid; } .job li { break-inside: avoid; }
+  main > section, main > .rs-top { margin-block: 0 14px !important; padding-block: 0 !important; } main .job { margin-bottom: 8px !important; padding-bottom: 8px !important; } main .job li { margin-block: 0 !important; padding-block: 1px !important; } main section > h2 { margin-top: 0 !important; padding-top: 0 !important; } main section { margin-block: 0 18px !important; padding-block: 0 !important; }
+  .job-h, .job .loc, main section > h2 + p:has(+ ul) { break-after: avoid; } .job li { break-inside: avoid; }
   ul:has(> .cred) { display: block !important; columns: 2; column-gap: 28px; }
   .cred { display: block !important; margin: 0 0 10px !important; padding: 0 0 8px !important; border: 0 !important; border-bottom: 1px solid silver !important; border-radius: 0 !important; box-shadow: none !important; background: none !important; }
   .cred small { display: block; } .cred .st { font-size: 11px; }
