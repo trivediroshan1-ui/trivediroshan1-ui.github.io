@@ -11,6 +11,7 @@ share_title: "I tested 130 conditional access, MFA and AI agent cases"
 share_label: "Article · Conditional access lab"
 share_accent: green
 description: "I wrote every guess down before any code ran. 118 of 124 matched, 6 did not. MFA often was not the deciding control, and for AI agents one assumption decided."
+place: gate
 ---
 
 # I Tested 130 Conditional Access, MFA and AI Agent Cases. Six of My Guesses Were Wrong.

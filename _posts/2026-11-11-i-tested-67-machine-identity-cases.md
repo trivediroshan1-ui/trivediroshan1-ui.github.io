@@ -11,6 +11,7 @@ share_title: "I tested 67 machine identity cases"
 share_label: "Article · NHI lab"
 share_accent: green
 description: "I wrote every guess down before any code ran. 57 matched, 10 did not, and in 20 cases a control could be switched off with no change."
+place: machine
 ---
 
 # I Tested 67 Machine Identity Cases. Here Is Where the Controls Stopped.

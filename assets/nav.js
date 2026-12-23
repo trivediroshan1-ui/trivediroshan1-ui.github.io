@@ -325,8 +325,8 @@
   // those pages keep the still picture.
   (function () {
     var r = document.documentElement, c = navigator.connection || {};
-    if (!r.hasAttribute("data-w") || r.classList.contains("eink") || c.saveData || !window.WebGL2RenderingContext) { r.classList.remove("w3-fly", "w3-maybe"); return; }
-    function go() { var s = document.createElement("script"); s.src = "/assets/world.js?v=20261223a"; s.onerror = function () { r.classList.remove("w3-fly"); }; document.head.appendChild(s); }
+    if (!r.hasAttribute("data-w") || r.classList.contains("eink") || c.saveData || !window.WebGL2RenderingContext || !(window.CSS && CSS.supports && CSS.supports("color", "color-mix(in srgb, red, blue)"))) { r.classList.remove("w3-fly", "w3-maybe"); return; }
+    function go() { var s = document.createElement("script"); s.src = "/assets/world.js?v=20261223b"; s.onerror = function () { r.classList.remove("w3-fly"); }; document.head.appendChild(s); }
     if (r.classList.contains("w3-fly")) go(); else if (window.requestIdleCallback) requestIdleCallback(go, { timeout: 900 }); else setTimeout(go, 200);
   })();
   // The pause button, and the visitor's saved choice, work on every page.

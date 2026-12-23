@@ -13,6 +13,7 @@ share_title: "Break glass: eight ways to build it, and when the tool is down"
 share_label: "Guide · Privileged access"
 share_accent: green
 description: "Eight ways to build break-glass access, what to do when the PAM tool is down, what four vendors document, what auditors need, and where AI agents fit."
+place: vault
 ---
 
 # Break Glass: Eight Ways to Build It, and What to Do When the Tool Is the Thing That Is Down

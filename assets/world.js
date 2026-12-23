@@ -450,10 +450,12 @@
   function hour() { var d = new Date(); return d.getHours() + d.getMinutes() / 60; }
 
   var scale = 1, soft = 1, W = 0, H = 0, tall = false, T = parseFloat(store("rt-t")) || 40, stops = [];
+  // The picture takes the size of the canvas on the page, not of the window. On a phone the canvas also covers the
+  // part behind the browser's toolbar, so the city keeps its shape and does not jump when the toolbar slides away.
   function size() {
-    W = window.innerWidth; H = window.innerHeight; tall = W / H < .95;
+    W = cv.clientWidth || window.innerWidth; H = cv.clientHeight || window.innerHeight; tall = W / H < .95;
     var d = Math.min(window.devicePixelRatio || 1, weak ? 1.25 : 1.5), cap = weak ? 9e5 : 1.9e6; d = Math.min(d, Math.sqrt(cap / (W * H))) * scale * soft;
-    cv.width = Math.max(2, Math.round(W * d)); cv.height = Math.max(2, Math.round(H * d));
+    var w = Math.max(2, Math.round(W * d)), h = Math.max(2, Math.round(H * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
   }
   function pose(name, stop) { var p = PLACES[name] || PLACES.home, s = tall ? (stop ? [0, name === "home" ? -.50 : .34] : p.p) : p.s; return { e: p.e, t: p.t, f: tall ? Math.min(62, p.f * 1.42) : p.f, x: s[0] * (W > 1100 || tall ? 1 : .7), y: s[1] }; }
   function blend(a, b, k) { return { e: mix3(a.e, b.e, k), t: mix3(a.t, b.t, k), f: mix(a.f, b.f, k), x: mix(a.x, b.x, k), y: mix(a.y, b.y, k) }; }
@@ -464,7 +466,7 @@
   // A page can have stops: elements with data-place. The camera is at a stop when it is in the middle of the window.
   function measure() { stops = Array.prototype.map.call(document.querySelectorAll("[data-place]"), function (el) { var r = el.getBoundingClientRect(); return { y: r.top + window.pageYOffset + r.height / 2, h: r.height, p: el.getAttribute("data-place") }; }); }
   function wanted() {
-    var y = window.pageYOffset, mid = y + H / 2, base = root.getAttribute("data-w"), i, a, b;
+    var y = window.pageYOffset, half = window.innerHeight / 2, mid = y + half, base = root.getAttribute("data-w"), i, a, b;
     if (stops.length > 1) {
       if (mid <= stops[0].y) return pose(stops[0].p, 1);
       for (i = 0; i < stops.length - 1; i++) {
@@ -474,7 +476,7 @@
       base = stops[stops.length - 1].p;
     }
     var c = pose(base, stops.length > 1); if (calm()) return c;
-    var from = stops.length > 1 ? stops[stops.length - 1].y - H / 2 : 0, s = Math.max(0, y - from) / 2600, an = .62 * (1 - Math.exp(-s)), d = sub(c.e, c.t), co = Math.cos(an), si = Math.sin(an);
+    var from = stops.length > 1 ? stops[stops.length - 1].y - half : 0, s = Math.max(0, y - from) / 2600, an = .62 * (1 - Math.exp(-s)), d = sub(c.e, c.t), co = Math.cos(an), si = Math.sin(an);
     return { e: [c.t[0] + d[0] * co + d[2] * si, c.e[1] + Math.abs(d[1]) * .35 * an, c.t[2] - d[0] * si + d[2] * co], t: c.t, f: c.f, x: c.x, y: c.y };
   }
 
@@ -506,7 +508,7 @@
     if (!calm() && (cx || cy)) { var d = sub(cam.e, cam.t), r = Math.hypot(d[0], d[2]), n = [d[2] / r, 0, -d[0] / r]; view = { e: [cam.e[0] + n[0] * cx * r * .045, cam.e[1] - cy * r * .022, cam.e[2] + n[2] * cx * r * .045], t: cam.t, f: cam.f, x: cam.x, y: cam.y }; }
     if (turn) { turn.k = Math.min(1, turn.k + dt / 1.1); var m = lerpMood(turn.a, turn.b, ease(turn.k)); if (!turn.s && turn.k > .5) turn.s = 1; world.mood(light = m); if (turn.k === 1) { turn = null; setLight(); } }
     var cl = parseFloat(root.style.getPropertyValue("--cl")), cr = parseFloat(root.style.getPropertyValue("--cr"));
-    view.b = cr > cl ? [cl / W, cr / W, stops.length ? Math.max(0, 1 - window.pageYOffset / (H * .6)) * (tall ? .3 : 1) : 1] : null;
+    view.b = cr > cl ? [cl / W, cr / W, stops.length ? Math.max(0, 1 - window.pageYOffset / (window.innerHeight * .6)) * (tall ? .3 : 1) : 1] : null;
     world.draw(view, T);
     if (!shown) { shown = true; root.classList.add("w3-on"); root.classList.remove("w3-fly"); }
     if (calm() ? !near(cam, wanted()) || turn : now - awake < 20000 || flight || turn) raf = requestAnimationFrame(frame);

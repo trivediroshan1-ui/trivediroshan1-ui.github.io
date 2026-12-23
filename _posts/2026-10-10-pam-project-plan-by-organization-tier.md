@@ -14,6 +14,7 @@ share_title: "A PAM Project Plan for Tier 1, 2 and 3 Organizations"
 share_label: "Article · Privileged access"
 share_accent: green
 description: "How I size a privileged access management project from readiness gates and capacity, and turn it into a 90, 180 or 365 day plan."
+place: vault
 ---
 
 # A PAM Project Plan for Tier 1, 2 and 3 Organizations

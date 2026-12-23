@@ -106,7 +106,7 @@
    "summary": "The AI governance lab controls mapped to ISO/IEC 27001:2022, NIST SP 800-53, PCI DSS 4.0.1 and HIPAA, with my own reading and its limits.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-11-15",
    "reviewed": "15 November 2026"
   },
   {
@@ -601,7 +601,7 @@
    "summary": "AI agents gain permissions, spawn sub-agents and chain actions at runtime. A target-state model for governing an identity that changes shape as it run",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -610,7 +610,7 @@
    "summary": "What goes wrong when AI agents share a person's or a team's credentials, and how to give each agent its own short-lived, scoped credentials instead.",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -619,7 +619,7 @@
    "summary": "A case study on bringing an AI assistant into a team as a coworker: what it may read, do and decide, and how people stay accountable.",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -628,7 +628,7 @@
    "summary": "AI made producing work nearly free, but not deciding on it. Who pays that cost, and a decision-package gate that keeps it off the people with least ca",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -763,7 +763,7 @@
    "summary": "How to find the AI tools people use that nobody approved, classify the data exposure, respond without driving use underground, and measure the gap clo",
    "type": "Case study",
    "collection": "ai",
-   "updated": "2026-12-23",
+   "updated": "2026-10-01",
    "reviewed": "1 Oct 2026"
   },
   {
@@ -1235,7 +1235,7 @@
   {
    "url": "/pam-lab/book/",
    "title": "Privilege Is Power: a decade of PAM, tested where it breaks",
-   "summary": "Privilege Is Power, a free 110-page book on privileged access management: one map, 31 use cases, 20 workflows, a roadmap by quarter and sprint, cost b",
+   "summary": "Privilege Is Power, a free 110-page book on privileged access: one map, 31 use cases, 20 workflows, a roadmap, cost by tier and 60 predictions tested ",
    "type": "Page",
    "collection": "pam",
    "updated": "2026-12-23",

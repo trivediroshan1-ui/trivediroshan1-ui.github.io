@@ -11,6 +11,7 @@ share_title: "Do AI Governance Controls Hold? 13 rounds, 164 cases"
 share_label: "Article · AI governance"
 share_accent: cyan
 description: "I tested the standard AI governance controls on made-up Indian data and published every guess, result and mistake. Here is what held and what did not."
+place: ring
 ---
 
 # Do AI Governance Controls Hold? What I Found in 13 Rounds and 164 Cases
