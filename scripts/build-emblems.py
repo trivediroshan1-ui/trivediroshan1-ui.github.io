@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw the 3D emblems (scripts/emblems/render.c) into assets/emblems/*.webp, transparent, 384 px.
+"""Draw the 3D emblems (scripts/emblems/render.c) into assets/emblems/*.webp, transparent, 384 px, with a 144 px copy in s/.
 
     python3 scripts/build-emblems.py            # all of them, about 25 minutes
     python3 scripts/build-emblems.py pam rt     # only these
@@ -31,4 +31,6 @@ with tempfile.TemporaryDirectory() as tmp:
         rgb = (cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR) * 255).astype(np.uint8)
         px = 256 if draft else 384
         im = Image.fromarray(np.dstack([cv2.cvtColor(rgb, cv2.COLOR_BGR2RGB), al])).resize((px, px), Image.LANCZOS)
-        im.save(out / f"{n}.webp", quality=86, method=6); print(n, (out / f"{n}.webp").stat().st_size, flush=True)
+        im.save(out / f"{n}.webp", quality=86, method=6); (out / "s").mkdir(exist_ok=True)
+        im.resize((144, 144), Image.LANCZOS).save(out / "s" / f"{n}.webp", quality=84, method=6)   # for menus and labels
+        print(n, (out / f"{n}.webp").stat().st_size, flush=True)

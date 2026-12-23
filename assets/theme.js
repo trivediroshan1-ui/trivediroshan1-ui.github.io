@@ -11,6 +11,10 @@
   function set(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   var ink = /Kindle/.test(navigator.userAgent) && !/Silk/.test(navigator.userAgent) || !!(window.matchMedia && (window.matchMedia("(update: slow)").matches || window.matchMedia("(monochrome)").matches));
   if (ink) root.className += " eink";
+  // "js" lets the stylesheet leave out, from the first paint, what nav.js and showcase.js are about to replace (the row of
+  // links on phones, the lines under a case study's title), so nothing moves when they run. Taken off again if they did not.
+  root.classList.add("js");
+  window.addEventListener("load", function () { setTimeout(function () { if (document.querySelector("nav.hg-sitenav:not(.nv-m), .read .hero:not(:has(.facts)) > .meta")) root.classList.remove("js"); }, 400); });
 
   function mode() { var t = get("theme"); return t === "light" || t === "dark" ? t : "auto"; }
   function decide() {

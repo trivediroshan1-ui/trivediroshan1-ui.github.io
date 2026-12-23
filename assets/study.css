@@ -123,3 +123,4 @@ table.tbl { border-collapse: collapse; width: 100%; min-width: 560px; font-size:
 @media print { .node6 rect { animation: none !important; } }
 
 .diagram-card .ic { fill: none; stroke: var(--c); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+section > .tbl-wrap + :is(p, h3) { margin-top: 14px; } /* words after a table keep their distance */

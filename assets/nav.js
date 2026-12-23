@@ -24,8 +24,8 @@
           ["/mcp-lab/", "Can a person stay in control?", "shield"]] },
         { title: "Privileged access", k: "pam", em: "pam", items: [
           ["/case-studies/credential-platform/", "Credential platform strategy", "vault"],
-          ["/case-studies/pam-modernization/", "PAM modernization and ZSP", "key"],
-          ["/case-studies/privileged-access-program/", "Running a PAM program", "list"],
+          ["/case-studies/pam-modernization/", "PAM modernisation and ZSP", "key"],
+          ["/case-studies/privileged-access-program/", "Running a PAM programme", "list"],
           ["/case-studies/credential-tiering-model/", "Credential tiering", "pyramid"],
           ["/case-studies/jit-jea-elevation/", "Just-in-time elevation", "clock"],
           ["/case-studies/break-glass-access/", "Break-glass access", "bell"],
@@ -134,10 +134,10 @@
           ["/ai/", "How I use AI, and where I stop", "spark"],
           ["/background/", "Background", "doc"]] },
         { title: "Get in touch", k: "gov", em: "chat", items: [
-          ["/#contact", "LinkedIn, GitHub and email", "mail"]
-          ] }
+          ["/contact/", "Contact card, LinkedIn and email", "mail"],
+          ["/speaking/", "Talks and workshops", "people"]] }
       ],
-      all: ["/#contact", "Say hello"]
+      all: ["/contact/", "Say hello"]
     }
   };
 
@@ -148,7 +148,8 @@
     var u = document.createElementNS(NS, "use"); u.setAttribute("href", "/assets/icons.svg#i-" + name); s.appendChild(u); return s;
   }
   // 3D emblems, drawn by scripts/build-emblems.py
-  function emblem(name, size, cls) { var i = new Image(); i.src = "/assets/emblems/" + name + ".webp"; i.alt = ""; i.width = size; i.height = size; i.className = cls || "nv-em"; i.decoding = "async"; return i; }
+  // The menus are closed on arrival, so their pictures wait (data-src) until the reader reaches for the bar: see fill().
+  function emblem(name, size, cls) { var i = new Image(); i.setAttribute("data-src", "/assets/emblems/" + (size > 72 ? "" : "s/") + name + ".webp"); i.alt = ""; i.width = size; i.height = size; i.className = cls || "nv-em"; i.decoding = "async"; return i; }
   function logoChip(name) { var i = el("i", "nv-logo"); i.style.setProperty("--logo", "url(/assets/logos/" + name + ".svg)"); i.setAttribute("aria-hidden", "true"); return i; }
 
   /* A small line-drawn mark in front of each page's first label (the "eyebrow" above a title). Decorative, so hidden from screen readers. */
@@ -159,7 +160,7 @@
     if (by[bg]) name = by[bg];
     else if (/^mcp/.test(bg)) name = "humangate";
     else if (/^cs-/.test(bg)) name = /(ai-|agentic|shadow|non-human)/.test(bg) ? "ailab" : /(pam|credential|privileged|break-glass|jit|secrets|vendor|passwordless)/.test(bg) ? "pam" : "rt";
-    function put(target, n) { if (!target || target.querySelector(".lg")) return; var i = document.createElement("i"); i.className = "lg lg-" + n; i.setAttribute("aria-hidden", "true"); target.insertBefore(i, target.firstChild); }
+    function put(target, n) { if (!target || target.querySelector(".lg")) return; var i = document.createElement("i"); i.className = "lg lg-" + n; i.setAttribute("aria-hidden", "true"); target.insertBefore(i, target.firstChild); target.classList.add("has-lg"); }
     if (name) put(document.querySelector("main .eyebrow, main .ey, .eyebrow"), name);
     if (bg === "home") {
       var home = { "work-title": "rt", "feat-title": "humangate", "cs-title": "pam", "wr-title": "writing", "contact-title": "rt" };
@@ -179,7 +180,7 @@
     // feature card on the left
     var f = menu.feature, card = el("a", "nv-feature"); card.href = f.href;
     var art = el("div", "nv-art"); art.setAttribute("aria-hidden", "true");
-    if (f.portrait) { var img = new Image(); img.src = "/assets/roshan-trivedi-520.webp"; img.alt = ""; img.width = 64; img.height = 64; img.className = "nv-portrait"; art.appendChild(img); }
+    if (f.portrait) { var img = new Image(); img.setAttribute("data-src", "/assets/roshan-trivedi-272.webp"); img.alt = ""; img.width = 64; img.height = 64; img.className = "nv-portrait"; art.appendChild(img); }
     else if (f.em) { art.classList.add("nv-art-em"); art.appendChild(emblem(f.em, 132, "nv-em-big")); }
     else {
       (f.icons || []).forEach(function (n, i) { art.appendChild(icon(n, "nv-art-i")); if (i < 2) art.appendChild(el("span", "nv-art-line")); });
@@ -261,6 +262,8 @@
   });
   if (!items.length) return;
   root.classList.add("nv-ready");
+  function fill() { Array.prototype.forEach.call(root.querySelectorAll(".nv-panel img[data-src]"), function (i) { i.src = i.getAttribute("data-src"); i.removeAttribute("data-src"); }); }
+  ["pointerenter", "focusin", "touchstart"].forEach(function (t) { root.addEventListener(t, function () { if (wide.matches) fill(); }, { once: true, passive: true }); });
 
   var scrim = el("div", "nv-scrim"); scrim.setAttribute("aria-hidden", "true"); document.body.appendChild(scrim);
   function place(item) {
@@ -273,7 +276,7 @@
     if (!wide.matches) return;
     if (current && current !== item) { hide(current); }
     clearTimeout(closeTimer);
-    place(item);
+    fill(); place(item);
     item.panel.hidden = false;
     item.btn.setAttribute("aria-expanded", "true");
     item.wrap.classList.add("is-open");
@@ -346,7 +349,7 @@
   "use strict";
   function withEmblem(a) {
     var em = { "/case-studies/": "work", "/labs/": "machine", "/book/": "book", "/writing/": "writing", "/about/": "about", "/background/": "paper" }[a.getAttribute("href")] || "chat";
-    var im = new Image(); im.src = "/assets/emblems/" + em + ".webp"; im.alt = ""; im.width = im.height = 36; im.loading = "lazy"; a.insertBefore(im, a.firstChild);
+    var im = new Image(); im.src = "/assets/emblems/s/" + em + ".webp"; im.alt = ""; im.width = im.height = 36; im.loading = "lazy"; a.insertBefore(im, a.firstChild);
   }
   var home = document.querySelector("header.top details.menu > nav");   // the home page has its own phone menu
   if (home) { home.classList.add("nv-mpanel"); Array.prototype.forEach.call(home.querySelectorAll("a"), withEmblem); }

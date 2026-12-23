@@ -13,32 +13,33 @@
     <meta property="og:title" content="Credential Tiering & the PAM Market · Roshan Trivedi" />
     <meta property="og:description" content="Why Tier 0–3 works as a containment mechanism, the guardrails that make it hold, and how the PAM market maps to audit, compliance and cost needs." />
     <meta property="og:url" content="https://roshantrivedi.co.in/case-studies/credential-tiering-model/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og-case-credential-tiering-model.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/case-credential-tiering-model.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-credential-tiering-model.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og/case-credential-tiering-model.jpg" />
     <title>Credential Tiering & the PAM Market · Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
 
-    <!-- css-bundle: these stylesheets are served joined as b-b222bf4cb5.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-5fe7aacdc6.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
-<link rel="stylesheet" href="/assets/site.css?v=20261115a">
-<link rel="stylesheet" href="/assets/study.css?v=20261115a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224a">
+<link rel="stylesheet" href="/assets/study.css?v=20261224a">
 <link rel="stylesheet" href="/assets/casestudy.css?v=20261104h">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/reading.css?v=20261224a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-b222bf4cb5.css">
+    <link rel="stylesheet" href="/assets/b-5fe7aacdc6.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -62,7 +63,7 @@
   "datePublished": "2026-09-28",
   "dateModified": "2026-10-01",
   "mainEntityOfPage": "https://roshantrivedi.co.in/case-studies/credential-tiering-model/",
-  "image": "https://roshantrivedi.co.in/assets/og-case-credential-tiering-model.png",
+  "image": "https://roshantrivedi.co.in/assets/og/case-credential-tiering-model.jpg",
   "articleSection": "Independent research",
   "isPartOf": {
     "@type": "CollectionPage",
@@ -71,9 +72,9 @@
   "keywords": "pam, credential management, zero trust, nhi"
 }
     </script>
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "Credential Tiering & the PAM Market", "item": "https://roshantrivedi.co.in/case-studies/credential-tiering-model/"}]}]}</script>
   </head>
   <body class="read" style="--c:#7df2d0">
@@ -87,7 +88,7 @@
         <h1>Credential Tiering &amp; the PAM Market: Closing the Tier 0 Gap</h1>
         <p class="dek">A tier is a claim about which credentials can mint access to which other credentials. This page shows how I place each credential by blast radius and use, what controls each tier gets, and where the PAM tool market fits.</p>
         <p class="meta">Independent research &middot; <span class="reviewed">Last reviewed 1 Oct 2026</span></p>
-        <p class="tc-link" style="margin:0"><a href="/tools/tier-check/" style="color:var(--accent);font-weight:700">Try the 3-minute self-check &rarr;</a></p>
+        <p class="tc-link" style="margin:14px 0 0"><a href="/tools/tier-check/" style="color:var(--accent);font-weight:700">Try the 3-minute self-check &rarr;</a></p>
         <!-- cs-glance:start --><figure class="cs-glance"><figcaption>At a glance</figcaption><ol><li><span>Classify by blast radius</span></li><li><span>Place in a tier</span></li><li><span>Apply the tier&rsquo;s controls</span></li><li><span>Review</span></li></ol></figure><!-- cs-glance:end -->
       </header>
 
@@ -103,16 +104,16 @@
 
       <section id="problem">
         <h2>The problem</h2>
-        <p class="body-text">Most organizations have a vault. Far fewer can say which of their credentials are worth the most to an attacker, and which controls those credentials get. So the same standard ends up applied to a helpdesk password and to the account that administers the identity provider. Either the strong controls are too expensive to use everywhere, or the weak ones sit in front of things that matter.</p>
+        <p class="body-text">Most organisations have a vault. Far fewer can say which of their credentials are worth the most to an attacker, and which controls those credentials get. So the same standard ends up applied to a helpdesk password and to the account that administers the identity provider. Either the strong controls are too expensive to use everywhere, or the weak ones sit in front of things that matter.</p>
         <p class="body-text">The usual attack path is short. Someone phishes a laptop, finds a credential that also works somewhere more valuable, and keeps moving. Nothing in that story needs a clever exploit. It needs one credential that is valid in more places than it should be. Tiering is the habit of asking, for every credential, how far it could go if it were stolen, and then drawing a hard line at each step so that it cannot go further.</p>
         <p class="body-text">Friction has a cost too. If every credential needs two approvers and a hardware key, people route around the process. If none do, the account that can rewrite your identity system is protected like a shared mailbox. Tiers are how you spend the friction where it buys the most.</p>
       </section>
 
       <section id="origin">
         <h2>Where the tier idea comes from</h2>
-        <p class="body-text">The Tier 0, 1, 2 language comes from Microsoft's Active Directory tier model, which was designed to contain unauthorized escalation of privilege in an on-premises Windows Server Active Directory environment. Microsoft's current guidance, the enterprise access model, builds on that model and widens it to cover on-premises, multiple clouds, internal and external users, and more. It did not throw the idea away. It renamed and split the tiers so they still make sense outside a single directory.</p>
-        <p class="body-text">In Microsoft's mapping, Tier 0 becomes the control plane: identity systems, centralized access enforcement and, where it is the only option, network controls. Tier 1 is split into a management plane for enterprise-wide IT management and a data and workload plane for per-workload management. Tier 2 becomes access pathways for users and for applications and APIs. Microsoft's wording differs a little between pages, so I read the mapping as a direction. One sentence from the architecture page is the reason Tier 0 gets the most attention: compromise of the control plane often enables indirect control of all other planes.</p>
-        <p class="body-text">Microsoft's privileged access strategy also defines three security levels: enterprise, specialized and privileged. At the privileged level, a person does not do sensitive work and everyday productivity tasks on the same account or device. I use that as the access-path rule for Tier 0.</p>
+        <p class="body-text">The Tier 0, 1, 2 language comes from Microsoft's Active Directory tier model, which was designed to contain unauthorised escalation of privilege in an on-premises Windows Server Active Directory environment. Microsoft's current guidance, the enterprise access model, builds on that model and widens it to cover on-premises, multiple clouds, internal and external users, and more. It did not throw the idea away. It renamed and split the tiers so they still make sense outside a single directory.</p>
+        <p class="body-text">In Microsoft's mapping, Tier 0 becomes the control plane: identity systems, centralised access enforcement and, where it is the only option, network controls. Tier 1 is split into a management plane for enterprise-wide IT management and a data and workload plane for per-workload management. Tier 2 becomes access pathways for users and for applications and APIs. Microsoft's wording differs a little between pages, so I read the mapping as a direction. One sentence from the architecture page is the reason Tier 0 gets the most attention: compromise of the control plane often enables indirect control of all other planes.</p>
+        <p class="body-text">Microsoft's privileged access strategy also defines three security levels: enterprise, specialised and privileged. At the privileged level, a person does not do sensitive work and everyday productivity tasks on the same account or device. I use that as the access-path rule for Tier 0.</p>
         <p class="body-text">Two things here are my own. I use four tiers, with Tier 3 as a home for low-impact credentials. And I place individual credentials into tiers, where Microsoft's pages talk about planes and access pathways. The credential-level placement and the control set are my working method.</p>
       </section>
 
@@ -158,7 +159,7 @@
 <tr><td data-label="Control">Approval</td><td data-label="Tier 0">Two people and a ticket. Break glass notifies instead of blocking.</td><td data-label="Tier 1">The owner or a ticket, with an end time.</td><td data-label="Tier 2">Policy or ticket. A manager for exceptions.</td><td data-label="Tier 3">Approved once with the role, not per use.</td></tr>
 <tr><td data-label="Control">Session recording</td><td data-label="Tier 0">Always.</td><td data-label="Tier 1">Human sessions to servers, databases and consoles. Machine use is logged.</td><td data-label="Tier 2">Elevated actions logged. Full recording only where risk calls for it.</td><td data-label="Tier 3">None.</td></tr>
 </tbody></table></div>
-        <p class="body-text" style="margin-top:14px">Two rules sit above the table. A credential is valid in one tier only: if the same secret opens a Tier 2 workstation and a Tier 0 server, the table is decoration. And a time limit is one control inside a wider model. It stops access living forever, but a hijacked session can still be misused inside the window. Continuous checks such as device posture and behavior signals are worth their engineering cost at Tier 0 and on the break-glass path. A plain time limit is usually enough lower down. The <a href="/case-studies/jit-jea-elevation/">just-in-time elevation</a> study has more.</p>
+        <p class="body-text" style="margin-top:14px">Two rules sit above the table. A credential is valid in one tier only: if the same secret opens a Tier 2 workstation and a Tier 0 server, the table is decoration. And a time limit is one control inside a wider model. It stops access living forever, but a hijacked session can still be misused inside the window. Continuous checks such as device posture and behaviour signals are worth their engineering cost at Tier 0 and on the break-glass path. A plain time limit is usually enough lower down. The <a href="/case-studies/jit-jea-elevation/">just-in-time elevation</a> study has more.</p>
       </section>
 
       <section id="workflow">
@@ -192,18 +193,18 @@
 <tr><td data-label="Tier">Across tiers</td><td data-label="What its controls need">An inventory of non-human identities and usage-backed access reviews</td><td data-label="Tool category that supplies it">NHI governance, identity governance and administration</td><td data-label="Examples named elsewhere on this site">SailPoint, Saviynt</td></tr>
 </tbody></table></div>
         <p class="body-text" style="margin-top:14px">These are examples of each category, not a ranking. No product here is the answer for every tier, and one suite may cover Tier 0 and Tier 2 well and still need another tool for pipelines.</p>
-        <h3 style="font:800 17px var(--display);margin:24px 0 0">Organization shape changes the shortlist</h3>
-        <p class="body-text" style="margin-top:6px">The shape of the organization changes which categories to look at first. This is a profile view, not a league table.</p>
+        <h3 style="font:800 17px var(--display);margin:24px 0 0">Organisation shape changes the shortlist</h3>
+        <p class="body-text" style="margin-top:6px">The shape of the organisation changes which categories to look at first. This is a profile view, not a league table.</p>
         <ul class="plain-list">
           <li><strong>Large regulated enterprise.</strong> Audit depth matters most. Enterprise PAM suites such as CyberArk and BeyondTrust are the usual starting point.</li>
           <li><strong>Mid-market.</strong> Standard compliance needs without heavy overhead. Mid-tier PAM such as Delinea Secret Server is the usual fit.</li>
           <li><strong>Cloud-native and DevOps-first.</strong> Removing standing credentials and fast onboarding matter most. Cloud-native access platforms such as StrongDM and Teleport, plus cloud entitlement tooling such as Wiz, sit here. Compliance reporting is described as less mature, so pair them with identity governance if you need audit depth.</li>
-          <li><strong>Small organization, first PAM deployment.</strong> The risk is having no tiering at all. Accessible platforms such as ManageEngine PAM360 get something in place quickly.</li>
+          <li><strong>Small organisation, first PAM deployment.</strong> The risk is having no tiering at all. Accessible platforms such as ManageEngine PAM360 get something in place quickly.</li>
         </ul>
         <p class="body-text">Comparison sites describe enterprise suites as heavier on cost and deployment effort. I have not checked that against vendor pricing, so read it as direction only.</p>
         <h3 style="font:800 17px var(--display);margin:24px 0 0">Two market signals worth knowing</h3>
         <p class="body-text" style="margin-top:6px">GitGuardian's 2026 report counts 28.65 million new hardcoded secrets in public GitHub commits in 2025. That figure covers public repositories only. I use it to show why a scanner that blocks a merge belongs in the Tier 1 controls. The second signal is consolidation. A 2026 tracker of non-human identity deals lists eight acquisitions or agreements between May and September 2026, with buyers from identity, network security, data security and credential management. It reads this as NHI turning from a standalone purchase into a capability inside larger platforms. That tracker is a secondary source built from press releases and trade reporting, so treat the count as indicative. Check whether a platform you already own offers the NHI inventory before buying another tool.</p>
-        <p class="body-text">The <a href="/case-studies/credential-platform/">credential platform strategy</a> study is the next step if you want to see how these capabilities become one service with owners and a catalog.</p>
+        <p class="body-text">The <a href="/case-studies/credential-platform/">credential platform strategy</a> study is the next step if you want to see how these capabilities become one service with owners and a catalogue.</p>
       </section>
 
       <section id="roadmap">
@@ -310,12 +311,12 @@
 <li><strong>I give every temporary credential an expiry the day it is created.</strong> Cleanup backlogs do not get done.</li>
 <li><strong>I test break-glass before go-live.</strong> It is part of the Tier 0 design, so it gets built and tried before the gate goes live.</li>
 </ul>
-        <p class="body-text">The longer method, from the first stakeholder conversation to the last training session, is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Program</a>. For how the zero-standing-privilege side works in practice, see <a href="/case-studies/pam-modernization/">PAM Modernization</a>.</p>
+        <p class="body-text">The longer method, from the first stakeholder conversation to the last training session, is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Programme</a>. For how the zero-standing-privilege side works in practice, see <a href="/case-studies/pam-modernization/">PAM Modernisation</a>.</p>
       </section>
 
       <section id="sources">
         <h2>Sources</h2>
-        <p class="body-text">Each of these was fetched while writing. Secondary and vendor sources are labeled.</p>
+        <p class="body-text">Each of these was fetched while writing. Secondary and vendor sources are labelled.</p>
         <ol class="sources">
           <li><a href="https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-access-model">Microsoft Learn, Securing privileged access: Enterprise access model</a></li>
           <li><a href="https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-identity-access-enterprise-model">Microsoft Learn, Build an enterprise access architecture</a></li>
@@ -354,11 +355,11 @@
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>
-      <script defer src="/assets/showcase.js?v=20261021b"></script>
+      <script defer src="/assets/showcase.js?v=20261224a"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

@@ -72,15 +72,16 @@ body.read::after { display: none; }
   display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0;
   margin: 1.8rem 0 0; padding: 0; border-block: 1px solid var(--r-rule);
 }
-.facts:has(> div:nth-child(5)) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr) repeat(3, minmax(0, 1fr)); }
+.facts:has(dt + dd):has(> div:nth-child(4)) { grid-template-columns: minmax(0, 1.9fr) repeat(3, minmax(0, 1fr)); }
 .facts > div { padding: 1rem 1.1rem 1rem 0; min-width: 0; }
 .facts > div + div { padding-left: 1.1rem; border-left: 1px solid var(--r-rule); }
 .facts dt { font: 600 12px/1.2 var(--r-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--r-mute); margin: 0 0 .4rem; }
 .facts dd { margin: 0; font: 600 .95rem/1.4 var(--r-sans); color: var(--r-ink); overflow-wrap: anywhere; }
 .facts dd small { display: block; font: 500 12.5px/1.4 var(--r-sans); color: var(--r-mute); margin-top: 2px; }
-.hero:has(.facts) .meta { display: none; }
+.hero:has(.facts) .meta, html.js .read main .hero > .meta { display: none; } /* the facts strip says the same: showcase.js */
 @media (max-width: 760px) {
-  .facts, .facts:has(> div:nth-child(5)) { grid-template-columns: 1fr 1fr; }
+  .facts, .facts:has(dt + dd):has(> div:nth-child(4)) { grid-template-columns: 1fr 1fr; }
+  .facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .facts > div:nth-child(odd) { padding-left: 0; border-left: 0; }
   .facts > div:nth-child(n+3) { border-top: 1px solid var(--r-rule); }
 }

@@ -1,128 +1,113 @@
 #!/usr/bin/env python3
-"""Share images (1200 x 630) for every page in the October 2026 look. Reads each page's og:image file name,
-title and description, and draws the page's story illustration on the right. Run from anywhere:
-    python3 scripts/build-og.py
-To draw only some images, pass part of the file name: python3 scripts/build-og.py og-post-130 og-ca-mfa
+"""The share pictures (1200 x 630) people see when a page is posted on LinkedIn or in a chat: the part of the city
+that page stands in, its 3D emblem, its title and one line about it. Title and line are read from the page itself, so
+run this again after changing them. The home page's own card is made by build-share-card.py.
+
+    python3 scripts/build-og.py               # all of them, a few minutes
+    python3 scripts/build-og.py pam-lab now   # only those whose file name contains one of these
+    python3 scripts/build-og.py --check       # fail if a page asks for a picture that is not there
+Needs Playwright (Chromium) and Pillow. Writes assets/og/*.jpg.
 """
-import re, html, pathlib, base64, sys
-from playwright.sync_api import sync_playwright
+import functools, html, http.server, io, json, pathlib, re, sys, threading
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ns = {"__file__": str(ROOT / "scripts" / "case-art.py")}
-exec((ROOT / "scripts" / "case-art.py").read_text().split("p = ROOT /")[0], ns)
-SCENES, scene = ns["SCENES"], ns["scene"]
-
-PAGE_SCENES = {  # pages that are not case studies
-    "about": ("person", "list", "shieldok"), "ai": ("person", "robot", "check"), "now": ("clock", "list", "check"),
-    "background": ("idcard", "list", "docok"), "writing": ("doc", "list", "check"), "pam-series": ("vault", "doc", "doc"),
-    "case-studies": ("grid", "search", "doc"), "tier-check": ("key", "pyramid", "shield"), "labs": ("robot", "person", "tool"),
-    "mcp-lab-case-study": ("robot", "person", "tool"), "mcp-lab-results": ("list", "check", "doc"),
-    "mcp-lab-use-cases": ("robot", "list", "check"), "mcp-lab-in-depth": ("robot", "search", "doc"),
-    "mcp-lab-portal": ("grid", "gauge", "doc"),
+OUT = ROOT / "assets" / "og"
+AI = r"ai-|agentic|shadow"; PAM = r"pam|credential|privileged|break-glass|jit|vendor|platform|migration"
+# cards shared by a whole lab: file -> (place, emblem, label, title, line)
+LABS = {
+    "lab-governance": ("ring", "governance", "AI governance lab", "Do AI governance controls hold?", "164 cases in 13 rounds, on made-up Indian data. Three guesses were wrong, and one of my own checks lied."),
+    "lab-machine": ("machine", "machine", "Machine identity lab", "I tested 67 machine identity cases", "My guess came before the code each time. 57 matched, 10 were wrong, and in 20 cases no check noticed when a control was switched off."),
+    "lab-signin": ("gate", "signin", "Sign-in lab", "Do conditional access, MFA and SSO controls hold up?", "130 cases on made-up data. Guesses locked before any code ran. Six of them were wrong."),
+    "lab-pam": ("vault", "pam", "Privileged access lab", "The privileged access map", "One route for every privileged action. 60 guesses locked before any code: 47 held, 13 missed."),
+    "labs": ("home", "machine", "Labs and projects", "Ideas I build and test in the open", "Five public labs on privileged access, machine identity, sign-in, AI agents and AI governance."),
 }
-LABELS = {"about": "About", "ai": "How I use AI", "now": "Now", "background": "Background", "writing": "Writing",
-          "pam-series": "The PAM series", "case-studies": "Work · 22 case studies", "tier-check": "Tool · self-check",
-          "labs": "Labs and projects", "mcp-lab-case-study": "HumanGate MCP lab", "mcp-lab-results": "HumanGate MCP lab · results",
-          "mcp-lab-use-cases": "HumanGate MCP lab · use cases", "mcp-lab-in-depth": "HumanGate MCP lab · in depth",
-          "mcp-lab-portal": "HumanGate MCP lab · portal"}
-FONTS = "".join(f"@font-face{{font-family:'{f}';font-weight:{w};src:url(file://{ROOT}/assets/{n})}}" for f, w, n in [
-    ("DM Sans", 700, "dm-sans-latin-700-normal-DvUfVpUG.woff2"), ("DM Sans", 500, "dm-sans-latin-500-normal-B9HHJjqV.woff2"),
-    ("Manrope", 500, "manrope-latin-500-normal-BYYD-dBL.woff2")])
-PATH = (ROOT / "assets" / "bg-path.svg").read_text()
-PATH_URI = "data:image/svg+xml;base64," + base64.b64encode(PATH.encode()).decode()
+LABEL = {"about": "About", "ai": "How I use AI", "now": "Now", "background": "Background", "writing": "Writing", "pam-series": "Series, privileged access", "case-studies": "Work",
+         "tier-check": "Self-check, three minutes", "secure-india-exams": "Public research", "book": "Free book"}
+TITLE = {"now": "What I’m focused on right now", "about": "I make secure access something people can actually use", "case-studies": "22 case studies on privileged access and AI agents"}
+EMBLEM = {"about": "about", "ai": "method", "now": "now", "background": "paper", "writing": "writing", "pam-series": "pam", "case-studies": "work", "tier-check": "pam", "secure-india-exams": "paper", "book": "book"}
 
-def card(label, title, desc, art_svg, accent, photo=None):
-    t = html.escape(title); d = html.escape(desc)
-    size = 64 if len(title) < 34 else 54 if len(title) < 56 else 46
-    right = (f'<img class="ph" src="{photo}">' if photo else f'<div class="art" style="color:{accent}">{art_svg}</div>')
-    return f"""<!doctype html><meta charset=utf-8><style>{FONTS}
-*{{margin:0;box-sizing:border-box}}
-body{{width:1200px;height:630px;overflow:hidden;position:relative;background:#05061a;color:#f5f3ff;font-family:'DM Sans',sans-serif}}
-.bg{{position:absolute;inset:0;background:radial-gradient(620px 460px at 92% 20%,rgba(124,58,237,.42),transparent 70%),radial-gradient(520px 400px at 0% 100%,rgba(76,29,149,.35),transparent 70%)}}
-.path{{position:absolute;inset:0;background:url({PATH_URI}) center/cover;opacity:1.6}}
-.l{{position:absolute;left:80px;top:78px;width:570px}}
-.k{{display:inline-block;font:700 19px 'DM Sans';letter-spacing:.16em;text-transform:uppercase;color:{accent};margin-bottom:26px}}
-h1{{font-weight:700;font-size:{size}px;line-height:1.04;letter-spacing:-.035em}}
-p{{font:500 23px/1.45 'Manrope';color:#c4bfe0;margin-top:22px;max-width:600px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
-.by{{position:absolute;left:80px;bottom:62px;display:flex;align-items:center;gap:16px;font-size:22px}}
-.by i{{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#58e6f6,#a78bfa);color:#070a1f;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:18px}}
-.by span{{color:#9590b8}}
-.art{{position:absolute;right:20px;top:170px;width:540px}}
-.art svg{{width:540px;height:auto}}
-.ph{{position:absolute;right:90px;top:110px;width:340px;height:340px;border-radius:40px;object-fit:cover;border:2px solid rgba(88,230,246,.5);box-shadow:0 30px 80px rgba(0,0,0,.5)}}
-</style><div class="bg"></div><div class="path"></div>
-<div class="l"><span class="k">{html.escape(label)}</span><h1>{t}</h1><p>{d}</p></div>
-{right}<div class="by"><i>RT</i><b>Roshan Trivedi</b><span>roshantrivedi.co.in</span></div>"""
 
-def meta(h, prop):
-    m = re.search(r'<meta[^>]+(?:property|name)="' + re.escape(prop) + r'"[^>]+content="([^"]*)"', h) or \
-        re.search(r'<meta[^>]+content="([^"]*)"[^>]+(?:property|name)="' + re.escape(prop) + r'"', h)
+def meta(h, k):
+    m = re.search(r'<meta (?:property|name)="' + re.escape(k) + r'" content="([^"]*)"', h)
     return html.unescape(m.group(1)).strip() if m else ""
 
-# badges from the Work page
-idx = (ROOT / "case-studies" / "index.html").read_text()
-BADGE = {m.group(1): (html.unescape(m.group(3)), m.group(2)) for m in re.finditer(
-    r'<a class="card"[^>]*href="([^"]+)"[^>]*style="--c:([^"]+)">.*?<span class="badge"[^>]*>([^<]*)</span>', idx, re.S)}
 
-jobs = []
-for p in sorted(ROOT.rglob("index.html")):
-    rel = p.relative_to(ROOT).as_posix()
-    if rel.startswith(("worker/", "archive/", ".git/")):
-        continue
-    h = p.read_text()
-    img = meta(h, "og:image")
-    m = re.search(r"/assets/(og-[a-z0-9-]+\.png)$", img)
-    if not m or m.group(1) in ("og-post-page-book.png",):
-        continue
-    out = m.group(1)
-    title = re.sub(r"\s*[·|]\s*Roshan Trivedi.*$", "", meta(h, "og:title")) or "Roshan Trivedi"
-    desc = meta(h, "og:description") or meta(h, "description")
-    url = "/" + rel[: -len("index.html")]
-    key = url.strip("/").split("/")[-1] or "home"
-    if url == "/":
-        jobs.append((out, card("Identity security · product leadership", "Security starts with identity.",
-                     "Credential management, PAM, non-human identity, and a person in the loop when an AI agent acts.",
-                     "", "#a78bfa", photo=f"file://{ROOT}/assets/roshan-trivedi.webp")))
-        continue
-    if url in BADGE:
-        label, accent = BADGE[url]
-        label = "Case study · " + label
-        parts = SCENES.get(url, ("idcard", "key", "shieldok"))  # newer case studies without a scene of their own
-    else:
-        label, accent = LABELS.get(key, "Roshan Trivedi"), "#a78bfa"
-        parts = PAGE_SCENES.get(key, ("person", "shield", "check"))
-    if url.startswith("/case-studies/") and url != "/case-studies/" and url not in BADGE:
-        continue
-    jobs.append((out, card(label, title, desc, scene(parts), accent)))
+def jobs():
+    out = {k: v for k, v in LABS.items()}
+    for p in sorted(ROOT.rglob("index.html")):
+        rel = p.relative_to(ROOT)
+        if set(rel.parts) & {"_site", "archive", "worker", "node_modules"}:
+            continue
+        h = p.read_text(encoding="utf-8"); m = re.search(r"/assets/og/([a-z0-9-]+)\.jpg", meta(h, "og:image"))
+        if not m or m.group(1) in out:
+            continue
+        name, key = m.group(1), rel.parent.name
+        title = re.sub(r"\s*·\s*Roshan Trivedi$", "", meta(h, "og:title")); place = (re.search(r'data-w="([a-z]+)"', h) or [0, "skyline"])[1]
+        if name.startswith("case-"):
+            em = "governance" if re.search(AI, key) else "machine" if re.search("non-human|secrets|ciem", key) else "signin" if re.search("passwordless|conditional", key) else "pam" if re.search(PAM, key) else "work"
+            label = "Work" if key == "case-studies" else "Case study"
+        elif name.startswith("mcp-"):
+            em, label = "mcp", "MCP lab"
+        else:
+            em, label = EMBLEM.get(key, "rt"), LABEL.get(key, "roshantrivedi.co.in")
+        out[name] = (place, em, label, TITLE.get(name, title), meta(h, "og:description"))
+    for f in sorted((ROOT / "_posts").glob("*.md")):
+        fm = re.match(r"---\n(.*?)\n---", f.read_text(encoding="utf-8"), re.S).group(1)
+        get = lambda k: (re.search(r"^" + k + r':\s*"?(.*?)"?\s*$', fm, re.M) or [0, ""])[1]
+        slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", f.stem); place = get("place") or "skyline"
+        em = {"vault": "pam", "gate": "signin", "machine": "machine", "human": "mcp", "ring": "governance"}.get(place, "writing")
+        out["post-" + slug] = (place, em, "Article", get("share_title") or get("title"), get("description"))
+    return out
 
-# blog posts: front matter share_title / share_label / description
-POST_SCENES = {"pam": ("vault", "doc", "shieldok")}
-for f in sorted((ROOT / "_posts").glob("*.md")):
-    fm = re.match(r"---\n(.*?)\n---", f.read_text(), re.S).group(1)
-    get = lambda k: (re.search(r"^" + k + r":\s*\"?(.*?)\"?\s*$", fm, re.M) or [None, ""])[1]
-    if not get("share_title"):
-        continue
-    slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", f.stem)
-    desc = get("description") or get("excerpt") or get("title")
-    parts = POST_SCENES.get(get("series"), ("robot", "warn", "shield"))
-    jobs.append((f"og-post-{slug}.png", card(get("share_label") or "Article", get("share_title") or get("title"), desc if desc != get("title") else "", scene(parts), "#7df2d0" if get("series") == "pam" else "#58e6f6")))
 
-# the research paper
-jobs.append(("og-post-page-secure-india-exams.png", card("Public research · Zero Trust", "Securing India's National Exams",
-    "A Zero Trust architecture for high-stakes exams, from AI-assisted paper creation to verified destruction.", scene(("doc", "shield", "check")), "#fbbf24")))
+J = jobs()
+if "--check" in sys.argv:
+    gone = [n for n in J if not (OUT / f"{n}.jpg").exists()]
+    sys.exit("Share pictures missing. Run: python3 scripts/build-og.py " + " ".join(gone) if gone else None)
 
-# the conditional access, MFA and AI agent lab (one image for all its pages)
-jobs.append(("share/og-ca-mfa-lab.png", card("Lab · sign-in and MFA", "Do conditional access, MFA and SSO controls hold up?",
-    "130 cases on made-up data. Guesses locked before any code ran. 6 of them were wrong.", scene(("idcard", "key", "shieldok")), "#60a5fa")))
+from PIL import Image
+from playwright.sync_api import sync_playwright
 
-ONLY = sys.argv[1:]
-if ONLY:
-    jobs = [j for j in jobs if any(o in j[0] for o in ONLY)]
+only = [a for a in sys.argv[1:] if not a.startswith("--")]
+CSS = """*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;overflow:hidden;background:var(--w-base);font-family:"DM Sans";color:var(--w-ink)}
+#bg{position:absolute;inset:0;width:1200px;height:630px}
+.veil{position:absolute;inset:0;background:linear-gradient(90deg,var(--w-base) 0 34%,color-mix(in srgb,var(--w-base) 86%,transparent) 50%,transparent 78%),linear-gradient(0deg,var(--w-base),transparent 24%)}
+.in{position:absolute;inset:0;padding:50px 64px 48px;display:flex;flex-direction:column}
+.k{display:flex;align-items:center;gap:16px;font-size:27px;font-weight:600;color:var(--lab-mcp)}.k img{width:84px;height:84px;margin:-6px 0 -6px -8px}
+h1{max-width:760px;margin-top:26px;font-weight:700;line-height:1.05;letter-spacing:-.032em;text-wrap:balance;text-shadow:0 1px 0 var(--m-x1),0 3px 0 var(--m-x2),0 4px 0 var(--m-x3),0 12px 24px var(--m-drop)}
+p{max-width:640px;margin-top:26px;font-size:27px;line-height:1.38;font-weight:500;opacity:.92;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.me{display:flex;align-items:center;gap:16px;margin-top:auto;font-size:26px;font-weight:700}.me img{width:62px;height:62px;border-radius:50%;object-fit:cover;border:3px solid var(--lab-governance)}.me span{font-weight:500;opacity:.8;margin-left:4px}"""
+PAGE = f"""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/assets/tokens.css"><link rel="stylesheet" href="/assets/fonts.css"><style>{CSS}</style></head><body>
+<img id="bg" alt=""><canvas id="c" width="2400" height="1260" style="position:absolute;left:0;top:0;width:1200px;height:630px;visibility:hidden"></canvas><div class="veil"></div>
+<div class="in"><div class="k"><img id="em" alt=""><span id="k"></span></div><h1 id="t"></h1><p id="d"></p><div class="me"><img src="/assets/roshan-trivedi-272.webp" alt="">Roshan Trivedi<span>roshantrivedi.co.in</span></div></div></body></html>"""
 
-with sync_playwright() as pw:
-    b = pw.chromium.launch(); pg = b.new_page(viewport={"width": 1200, "height": 630})
-    tmp = ROOT / "assets" / "_og_tmp.html"
-    for out, doc in jobs:
-        tmp.write_text(doc); pg.goto(tmp.as_uri(), wait_until="load"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(200)
-        pg.screenshot(path=str(ROOT / "assets" / out))
-    b.close(); tmp.unlink()
-print("share images:", len(jobs))
+
+class H(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+    def do_GET(self):
+        if self.path != "/card": return super().do_GET()
+        d = PAGE.encode(); self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8"); self.send_header("Content-Length", str(len(d))); self.end_headers(); self.wfile.write(d)
+
+
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(ROOT)))
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+OUT.mkdir(exist_ok=True)
+with sync_playwright() as p:
+    b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+    g = b.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=2)
+    g.goto(f"http://127.0.0.1:{srv.server_port}/card"); g.add_script_tag(url="/assets/world.js")
+    g.evaluate("() => { window.w = rtWorld.World(document.getElementById('c'), {force: true, keep: true}); w.mood(rtWorld.mood(true, 21)); window.shots = {}; }")
+    for n, (place, em, label, title, line) in J.items():
+        if only and not any(o in n for o in only):
+            continue
+        size = 78 if len(title) < 26 else 66 if len(title) < 44 else 56 if len(title) < 66 else 48
+        g.evaluate("""async ([place, em, label, title, line, size]) => {
+          const P = rtWorld.PLACES[place] || rtWorld.PLACES.skyline, $ = i => document.getElementById(i);
+          if (!shots[place]) { w.draw({e: P.e, t: P.t, f: P.f, x: .40, y: -.02}, 46); shots[place] = $('c').toDataURL('image/jpeg', .95); }
+          $('bg').src = shots[place]; $('bg').style.filter = place === 'skyline' ? 'brightness(1.45) saturate(1.1)' : ''; $('d').style.webkitLineClamp = title.length > 66 ? 2 : title.length > 43 ? 3 : 4; $('em').src = '/assets/emblems/' + em + '.webp'; $('k').textContent = label; $('t').textContent = title; $('t').style.fontSize = size + 'px'; $('d').textContent = line;
+          await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode())); }""", [place, em, label, title, line, size])
+        low = g.evaluate("document.querySelector('.me').getBoundingClientRect().top - document.getElementById('d').getBoundingClientRect().bottom")
+        im = Image.open(io.BytesIO(g.screenshot())).convert("RGB").resize((1200, 630), Image.LANCZOS)
+        im.save(OUT / f"{n}.jpg", quality=86, optimize=True, progressive=True)
+        print(n, (OUT / f"{n}.jpg").stat().st_size // 1024, "KB", "" if low >= 14 else f"TIGHT {low:.0f}", flush=True)
+    b.close()

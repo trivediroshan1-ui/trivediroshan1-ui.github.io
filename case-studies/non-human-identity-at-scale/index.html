@@ -7,38 +7,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#05061a" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="description" content="A case study on finding, owning, scoring and reducing risk across service accounts, keys, tokens, workload identities and AI agents." />
+    <meta name="description" content="How to find the service accounts, keys, tokens and agents nobody wrote down, give each an owner, and replace long-lived ones with credentials that expire." />
     <link rel="canonical" href="https://roshantrivedi.co.in/case-studies/non-human-identity-at-scale/" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Non-Human Identity at Scale · Roshan Trivedi" />
-    <meta property="og:description" content="A case study on finding, owning, scoring and reducing risk across service accounts, keys, tokens, workload identities and AI agents." />
+    <meta property="og:description" content="How to find the service accounts, keys, tokens and agents nobody wrote down, give each an owner, and replace long-lived ones with credentials that expire." />
     <meta property="og:url" content="https://roshantrivedi.co.in/case-studies/non-human-identity-at-scale/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og-case-non-human-identity-at-scale.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/case-non-human-identity-at-scale.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-non-human-identity-at-scale.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og/case-non-human-identity-at-scale.jpg" />
     <title>Non-Human Identity at Scale · Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
 
-    <!-- css-bundle: these stylesheets are served joined as b-b222bf4cb5.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-5fe7aacdc6.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
-<link rel="stylesheet" href="/assets/site.css?v=20261115a">
-<link rel="stylesheet" href="/assets/study.css?v=20261115a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224a">
+<link rel="stylesheet" href="/assets/study.css?v=20261224a">
 <link rel="stylesheet" href="/assets/casestudy.css?v=20261104h">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/reading.css?v=20261224a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-b222bf4cb5.css">
+    <link rel="stylesheet" href="/assets/b-5fe7aacdc6.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -48,7 +49,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Non-Human Identity at Scale",
-  "description": "A case study on finding, owning, scoring and reducing risk across non-human identities: service accounts, keys, tokens, workload identities and AI agents.",
+  "description": "How to find the service accounts, keys, tokens and agents nobody wrote down, give each an owner, and replace long-lived ones with credentials that expire.",
   "author": {
     "@type": "Person",
     "name": "Roshan Trivedi",
@@ -61,7 +62,7 @@
   "datePublished": "2026-08-05",
   "dateModified": "2026-10-01",
   "mainEntityOfPage": "https://roshantrivedi.co.in/case-studies/non-human-identity-at-scale/",
-  "image": "https://roshantrivedi.co.in/assets/og-case-non-human-identity-at-scale.png",
+  "image": "https://roshantrivedi.co.in/assets/og/case-non-human-identity-at-scale.jpg",
   "articleSection": "Emerging practice",
   "isPartOf": {
     "@type": "CollectionPage",
@@ -70,9 +71,9 @@
   "keywords": "Non-human identity, Zero Standing Privilege, Secrets governance, Risk scoring"
 }
     </script>
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "Non-Human Identity at Scale", "item": "https://roshantrivedi.co.in/case-studies/non-human-identity-at-scale/"}]}]}</script>
   </head>
   <body class="read" style="--c:#4de2ff">
@@ -105,7 +106,7 @@
         <p class="body-text">A non-human identity is anything that signs in without a person at the keyboard: a service account, an API key, a token, a certificate, a workload identity, an OAuth app, a bot, and more and more often an AI agent. Each one is a way into a system, and each one raises the same questions as a person&rsquo;s account. Who is it for? What can it reach? When was it last changed? Who would notice if it were misused?</p>
         <p class="body-text">The difference is how they come into being. A developer creates a service account to unblock a release. A pipeline needs a token, so someone makes one. A vendor integration asks for an OAuth grant, and an admin clicks yes. None of these goes through the process a new employee goes through, and none of them has a manager who changes jobs and hands the account over.</p>
         <p class="body-text">So ownership gets lost at handoff, credentials outlive the systems that issued them, and audits fall back on belief. &ldquo;We think the team rotates these&rdquo; is a sentence I have heard in more than one review, and it is not evidence. OWASP&rsquo;s Non-Human Identities Top 10 puts improper offboarding first, which it describes as inadequate deactivation or removal of non-human identities when they are no longer needed. That is the same failure in different words.</p>
-        <p class="body-text">I have left out any ratio of machines to people. Figures like that circulate widely, and I could not trace one to a primary source with a method I trust. The program does not depend on the number. It depends on knowing your own inventory.</p>
+        <p class="body-text">I have left out any ratio of machines to people. Figures like that circulate widely, and I could not trace one to a primary source with a method I trust. The programme does not depend on the number. It depends on knowing your own inventory.</p>
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Kind</th><th>Where it tends to live</th><th>What usually goes wrong</th></tr></thead>
           <tbody>
@@ -158,7 +159,7 @@
             <tr><td data-label="Factor">Privilege</td><td data-label="How it is calculated">Standard counts 1, Elevated 2 and Admin 3.2, then multiplied by 1.6</td><td data-label="Why it is there">It sets the blast radius. The same leak costs far more at Admin.</td></tr>
             <tr><td data-label="Factor">Ownership gap</td><td data-label="How it is calculated">Add 3.5 if no owner is recorded</td><td data-label="Why it is there">With no owner there is nobody to rotate, scope down or retire it.</td></tr>
           </tbody></table></div>
-        <p class="body-text" style="margin-top:14px">Add the three results, round to a whole number and keep it between 1 and 10. A score of 7 or more counts as high risk, 4 to 6 as medium and below that as low. These weights are starting values for the demonstration, and they are no standard. In a real program I would tune them with the data owner and the people who answer for incidents, then freeze the version.</p>
+        <p class="body-text" style="margin-top:14px">Add the three results, round to a whole number and keep it between 1 and 10. A score of 7 or more counts as high risk, 4 to 6 as medium and below that as low. These weights are starting values for the demonstration, and they are no standard. In a real programme I would tune them with the data owner and the people who answer for incidents, then freeze the version.</p>
         <p class="body-text">Two policies change the result and are easy to explain. Enforcing a 90-day rotation caps the staleness input at 90 days. Requiring an owner within 30 days of creation removes the ownership gap.</p>
 
         <h3 style="font:800 17px var(--display);margin:26px 0 0">Worked example: two identities</h3>
@@ -280,7 +281,7 @@
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Role</th><th>Owns</th></tr></thead>
           <tbody>
-            <tr><td data-label="Role">Program owner</td><td data-label="Owns">Scope, the formula, the roadmap and the exceptions register</td></tr>
+            <tr><td data-label="Role">Programme owner</td><td data-label="Owns">Scope, the formula, the roadmap and the exceptions register</td></tr>
             <tr><td data-label="Role">Identity owners</td><td data-label="Owns">Each identity: its purpose, its access and its retirement</td></tr>
             <tr><td data-label="Role">System owners</td><td data-label="Owns">Identities with no accepted owner, until one is found</td></tr>
             <tr><td data-label="Role">Platform engineering</td><td data-label="Owns">Discovery connectors, the inventory and the creation path</td></tr>
@@ -297,7 +298,7 @@
         <h2>What tends to go wrong</h2>
         <ul class="plain-list">
           <li><strong>Nobody wants the owner field.</strong> Being named owner feels like taking on risk. If the only consequence is a nagging email, people decline or click through. Make the route to ownership easy and the alternative clear, and expect the first sweep to be slow.</li>
-          <li><strong>Sources disagree.</strong> The same identity has a different name in the directory, the cloud and the vault. Merging them takes judgment, and a wrong merge hides a real finding.</li>
+          <li><strong>Sources disagree.</strong> The same identity has a different name in the directory, the cloud and the vault. Merging them takes judgement, and a wrong merge hides a real finding.</li>
           <li><strong>A big queue gets ignored.</strong> Thousands of tickets on day one teach everyone to stop looking. Release a working slice at a time.</li>
           <li><strong>Federation moves the risk.</strong> A loose trust condition can be worse than the key it replaced, since it is easy to miss. Review the rules as carefully as you reviewed the secrets.</li>
           <li><strong>The score gets treated as truth.</strong> It orders the work and nothing more. A low score on an identity that is plainly exposed still gets fixed.</li>
@@ -316,7 +317,7 @@
           <li><strong>I close items on evidence.</strong> A re-scan result goes in the ticket. I would rather close fewer items and defend each one.</li>
           <li><strong>I put expiry in at creation.</strong> Cleaning up later is always more expensive than asking for an end date on day one.</li>
         </ul>
-        <p class="body-text">The way I run the surrounding program is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Program</a>, and the platform side is in <a href="/case-studies/credential-platform/">Credential Management Platform Strategy</a>.</p>
+        <p class="body-text">The way I run the surrounding programme is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Programme</a>, and the platform side is in <a href="/case-studies/credential-platform/">Credential Management Platform Strategy</a>.</p>
       </section>
 
       <section id="sources">
@@ -356,11 +357,11 @@
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>
-      <script defer src="/assets/showcase.js?v=20261021b"></script>
+      <script defer src="/assets/showcase.js?v=20261224a"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

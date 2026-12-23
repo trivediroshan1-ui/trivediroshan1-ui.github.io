@@ -9,7 +9,7 @@
 .sp-item p { margin: 0 0 12px; line-height: 1.55; color: #c3cbe0; }
 .sp-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 !important; font-weight: 700; font-size: 14.5px; }
 .sp-links a { color: var(--pal-violet); min-height: 24px; }
-.sp-acts { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 40px; }
+.sp-acts { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 40px; }
 .sp-btn { font-weight: 700; font-size: 15px; min-height: 44px; padding: 10px 20px; border-radius: 999px; display: inline-flex; align-items: center; text-decoration: none; border: 1px solid transparent; }
 .sp-1 { background: var(--pal-aqua); color: var(--pal-night) !important; }
 .sp-1:hover { background: #8ef0fa; }

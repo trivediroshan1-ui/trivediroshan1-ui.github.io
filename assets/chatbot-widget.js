@@ -48,10 +48,10 @@
 
   // Visitors may type British spellings; the site uses US ones.
   function usSpelling(t) {
-    return t.replace(/(organ|author|minim|standard|recogn|summar|central|categor)is/g, "$1iz")
+    return t.replace(/(organ|author|minim|standard|recogn|summar|central|categor|anonym|priorit|normal|modern|synchron)is/g, "$1iz")
       .replace(/behaviour/g, "behavior").replace(/colour/g, "color").replace(/centre/g, "center")
       .replace(/licence/g, "license").replace(/programme/g, "program").replace(/enrol(?!l)/g, "enroll")
-      .replace(/analys(e|ed|ing)\b/g, "analyz$1");
+      .replace(/analys(e|ed|ing)\b/g, "analyz$1").replace(/catalogue/g, "catalog").replace(/judgement/g, "judgment");
   }
 
   function hasPhrase(text, phrase) {
@@ -62,6 +62,7 @@
   function scoreEntry(entry, queryTokens, rawQuery) {
     var score = 0;
     var haystack = (entry.title + " " + entry.keywords.join(" ") + " " + entry.answer).toLowerCase();
+    haystack = usSpelling(haystack); // the answers are in British spelling; a question may not be
 
     // phrase / keyword substring matches (strong signal)
     // A longer phrase says more about the question, so "pam book" beats "book".
@@ -78,7 +79,7 @@
   }
 
   function search(query) {
-    var qTokens = tokenize(query);
+    var qTokens = tokenize(usSpelling(query.toLowerCase()));
     var rawQuery = usSpelling(query.toLowerCase());
     if (qTokens.length === 0) return [];
 
@@ -172,7 +173,7 @@
     return w.length > 4 ? w.replace(/(ing|ed|es|s)$/, "") : w;
   }
   function terms(str) {
-    return (str.toLowerCase().match(/[a-z0-9][a-z0-9-]*/g) || []).filter(function (w) {
+    return (usSpelling(str.toLowerCase()).match(/[a-z0-9][a-z0-9-]*/g) || []).filter(function (w) {
       return w.length > 1 && !STOPWORDS.has(w);
     });
   }
@@ -197,7 +198,7 @@
     INDEX_WAITERS.push(cb);
     if (INDEX_STATE === "loading") return;
     INDEX_STATE = "loading";
-    fetch("/assets/chatbot-index.json?v=20261223d")
+    fetch("/assets/chatbot-index.json?v=20261224a")
       .then(function (res) { if (!res.ok) throw new Error("status " + res.status); return res.json(); })
       .then(function (raw) { buildIndex(raw); INDEX_STATE = "ready"; })
       .catch(function () { INDEX_STATE = "failed"; })
@@ -402,7 +403,7 @@
     if (DATA_STATE === "loading") return;
     DATA_STATE = "loading";
     var s = document.createElement("script");
-    s.src = "/assets/chatbot-data.js?v=20261223e";
+    s.src = "/assets/chatbot-data.js?v=20261224a";
     s.onload = s.onerror = function () { DATA_STATE = "ready"; var w = DATA_WAITERS; DATA_WAITERS = []; w.forEach(function (f) { f(); }); };
     document.head.appendChild(s);
   }
@@ -709,6 +710,13 @@
           '<button type="button" class="sc-nd-close" aria-label="Close this notice">&#215;</button>';
         root.insertBefore(notice, launcher);
         launcher.classList.add("sc-launcher-news");
+        // It sits over the text on a laptop, so it leaves once the reader starts scrolling, unless they are using it.
+        var from = window.scrollY;
+        window.addEventListener("scroll", function away() {
+          if (notice && Math.abs(window.scrollY - from) < 260) return;
+          if (notice && (notice.matches(":hover") || notice.contains(document.activeElement))) return;
+          window.removeEventListener("scroll", away); hideNotice(false);
+        }, { passive: true });
         rememberNoticeClosed(); // once per visitor: it does not come back on the next page or visit
         notice.querySelector(".sc-nd-close").addEventListener("click", function () { hideNotice(true); });
         notice.querySelector(".sc-nd-link").addEventListener("click", function () { rememberNoticeClosed(); });

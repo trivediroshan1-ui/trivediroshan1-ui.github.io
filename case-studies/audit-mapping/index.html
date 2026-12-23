@@ -7,38 +7,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#05061a" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="description" content="An IAM audit case study connecting control intent, platform responsibility, evidence and sustainable ownership." />
+    <meta name="description" content="How to connect what an IAM control is meant to do with the proof that it did, who holds that proof, and how often someone looks at it." />
     <link rel="canonical" href="https://roshantrivedi.co.in/case-studies/audit-mapping/" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="IAM Audit & Control-Mapping Framework · Roshan Trivedi" />
-    <meta property="og:description" content="A public-safe governance case study making the path from IAM control intent to evidence and review explicit." />
+    <meta property="og:description" content="How to connect what an IAM control is meant to do with the proof that it did, who holds that proof, and how often someone looks at it." />
     <meta property="og:url" content="https://roshantrivedi.co.in/case-studies/audit-mapping/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og-case-audit-mapping.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/case-audit-mapping.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-audit-mapping.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og/case-audit-mapping.jpg" />
     <title>IAM Audit & Control-Mapping Framework · Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
 
-    <!-- css-bundle: these stylesheets are served joined as b-b222bf4cb5.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-5fe7aacdc6.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
-<link rel="stylesheet" href="/assets/site.css?v=20261115a">
-<link rel="stylesheet" href="/assets/study.css?v=20261115a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224a">
+<link rel="stylesheet" href="/assets/study.css?v=20261224a">
 <link rel="stylesheet" href="/assets/casestudy.css?v=20261104h">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/reading.css?v=20261224a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-b222bf4cb5.css">
+    <link rel="stylesheet" href="/assets/b-5fe7aacdc6.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -62,7 +63,7 @@
   "datePublished": "2026-07-27",
   "dateModified": "2026-10-01",
   "mainEntityOfPage": "https://roshantrivedi.co.in/case-studies/audit-mapping/",
-  "image": "https://roshantrivedi.co.in/assets/og-case-audit-mapping.png",
+  "image": "https://roshantrivedi.co.in/assets/og/case-audit-mapping.jpg",
   "articleSection": "Governance",
   "isPartOf": {
     "@type": "CollectionPage",
@@ -71,9 +72,9 @@
   "keywords": "iam controls, audit readiness, evidence mapping"
 }
     </script>
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "IAM Audit & Control-Mapping Framework", "item": "https://roshantrivedi.co.in/case-studies/audit-mapping/"}]}]}</script>
   </head>
   <body class="read" style="--c:#f7c873">
@@ -110,7 +111,7 @@
 
       <section id="architecture">
         <h2>From objective to auditor&rsquo;s question</h2>
-        <p class="body-text">Every control gets the same chain. The objective says what the rule is for. The control says what the organization does about it. The system configuration is where that action is switched on. The configuration produces records, and a job gathers those records into a store. The auditor&rsquo;s question is answered from that store, and what the auditor finds feeds back into the control. The register sits across the top and holds the owners, the frequency and any exceptions.</p>
+        <p class="body-text">Every control gets the same chain. The objective says what the rule is for. The control says what the organisation does about it. The system configuration is where that action is switched on. The configuration produces records, and a job gathers those records into a store. The auditor&rsquo;s question is answered from that store, and what the auditor finds feeds back into the control. The register sits across the top and holds the owners, the frequency and any exceptions.</p>
         <figure class="diagram-card" style="--c:#f7c873;margin-top:14px">
           <button type="button" class="anim-toggle" aria-pressed="false">Pause animation</button>
           <svg class="d-wide" viewBox="0 0 960 518" role="img" aria-labelledby="am1t am1d"><title id="am1t">From control objective to auditor question</title><desc id="am1d">A control objective is met by a control, which is built into a system configuration. The configuration produces an evidence source. Evidence is gathered on a schedule into an evidence store that the people being audited cannot edit, and it answers the auditor's question. A finding feeds back into the control. A control register holds the owner, evidence owner, frequency and any exception with an expiry date for each control.</desc><defs><marker id="amw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c)"/></marker></defs><rect style="fill:color-mix(in srgb,var(--c) 8%,transparent);stroke:var(--c);stroke-width:1.4" x="30" y="10" width="900" height="46" rx="10"/><text class="ttl" x="480" y="30" text-anchor="middle">Control register</text><text class="sub" x="480" y="47" text-anchor="middle">one row per control: owner, evidence owner, frequency, exceptions with an expiry date</text><path class="log" d="M 130 56 L 130 90"/><path class="log" d="M 480 56 L 480 90"/><path class="log" d="M 830 56 L 830 90"/><g class="node" style="--i:0"><path class="dp u" d="M226.5 176.5L231.5 185.5A12 12 0 0 1 223 189H47A12 12 0 0 1 36.5 182.8L31.5 173.8L42 168L218 168Z"/><path class="dp s" d="M228.5 96.2L233.5 105.2A12 12 0 0 1 235 111V177A12 12 0 0 1 231.5 185.5L226.5 176.5L218 168Z"/><rect x="30" y="90" width="200" height="90" rx="12"/><text class="ttl" x="130.0" y="121" text-anchor="middle">Control objective</text><text class="sub" x="130.0" y="140" text-anchor="middle">what the risk or rule asks,</text><text class="sub" x="130.0" y="156" text-anchor="middle">in plain words</text><g class="badge"><circle cx="32" cy="92" r="11"/><text x="32" y="96">1</text></g></g><g class="node" style="--i:0.8"><path class="dp u" d="M576.5 176.5L581.5 185.5A12 12 0 0 1 573 189H397A12 12 0 0 1 386.5 182.8L381.5 173.8L392 168L568 168Z"/><path class="dp s" d="M578.5 96.2L583.5 105.2A12 12 0 0 1 585 111V177A12 12 0 0 1 581.5 185.5L576.5 176.5L568 168Z"/><rect x="380" y="90" width="200" height="90" rx="12"/><text class="ttl" x="480.0" y="121" text-anchor="middle">Control</text><text class="sub" x="480.0" y="140" text-anchor="middle">what we do about it,</text><text class="sub" x="480.0" y="156" text-anchor="middle">written once, one owner</text><g class="badge"><circle cx="382" cy="92" r="11"/><text x="382" y="96">2</text></g></g><g class="node" style="--i:1.6"><path class="dp u" d="M926.5 176.5L931.5 185.5A12 12 0 0 1 923 189H747A12 12 0 0 1 736.5 182.8L731.5 173.8L742 168L918 168Z"/><path class="dp s" d="M928.5 96.2L933.5 105.2A12 12 0 0 1 935 111V177A12 12 0 0 1 931.5 185.5L926.5 176.5L918 168Z"/><rect x="730" y="90" width="200" height="90" rx="12"/><text class="ttl" x="830.0" y="121" text-anchor="middle">System configuration</text><text class="sub" x="830.0" y="140" text-anchor="middle">where the control is</text><text class="sub" x="830.0" y="156" text-anchor="middle">switched on</text><g class="badge"><circle cx="732" cy="92" r="11"/><text x="732" y="96">3</text></g></g><g class="node" style="--i:2.4"><path class="dp u" d="M926.5 336.5L931.5 345.5A12 12 0 0 1 923 349H747A12 12 0 0 1 736.5 342.8L731.5 333.8L742 328L918 328Z"/><path class="dp s" d="M928.5 256.2L933.5 265.2A12 12 0 0 1 935 271V337A12 12 0 0 1 931.5 345.5L926.5 336.5L918 328Z"/><rect x="730" y="250" width="200" height="90" rx="12"/><text class="ttl" x="830.0" y="281" text-anchor="middle">Evidence source</text><text class="sub" x="830.0" y="300" text-anchor="middle">what the system records:</text><text class="sub" x="830.0" y="316" text-anchor="middle">export, log, ticket, review</text><g class="badge"><circle cx="732" cy="252" r="11"/><text x="732" y="256">4</text></g></g><g class="node" style="--i:3.2"><path class="dp u" d="M576.5 336.5L581.5 345.5A12 12 0 0 1 573 349H397A12 12 0 0 1 386.5 342.8L381.5 333.8L392 328L568 328Z"/><path class="dp s" d="M578.5 256.2L583.5 265.2A12 12 0 0 1 585 271V337A12 12 0 0 1 581.5 345.5L576.5 336.5L568 328Z"/><rect x="380" y="250" width="200" height="90" rx="12"/><text class="ttl" x="480.0" y="281" text-anchor="middle">Evidence collection</text><text class="sub" x="480.0" y="300" text-anchor="middle">pulled by a job, stamped</text><text class="sub" x="480.0" y="316" text-anchor="middle">with date and who ran it</text><g class="badge"><circle cx="382" cy="252" r="11"/><text x="382" y="256">5</text></g></g><g class="node" style="--i:4.0"><path class="dp u" d="M226.5 336.5L231.5 345.5A12 12 0 0 1 223 349H47A12 12 0 0 1 36.5 342.8L31.5 333.8L42 328L218 328Z"/><path class="dp s" d="M228.5 256.2L233.5 265.2A12 12 0 0 1 235 271V337A12 12 0 0 1 231.5 345.5L226.5 336.5L218 328Z"/><rect x="30" y="250" width="200" height="90" rx="12"/><text class="ttl" x="130.0" y="281" text-anchor="middle">Auditor's question</text><text class="sub" x="130.0" y="300" text-anchor="middle">can you show me?</text><text class="sub" x="130.0" y="316" text-anchor="middle">answered from the store</text><g class="badge"><circle cx="32" cy="252" r="11"/><text x="32" y="256">6</text></g></g><path class="flow" d="M 230 135 L 378 135" marker-end="url(#amw)"/><text class="sub" x="304" y="125" text-anchor="middle">is met by</text><path class="flow" d="M 580 135 L 728 135" marker-end="url(#amw)"/><text class="sub" x="654" y="125" text-anchor="middle">is built into</text><path class="flow" d="M 830 180 L 830 248" marker-end="url(#amw)"/><text class="sub" x="820" y="218" text-anchor="end">produces</text><path class="flow" d="M 730 295 L 582 295" marker-end="url(#amw)"/><text class="sub" x="656" y="285" text-anchor="middle">is gathered by</text><path class="flow" d="M 380 295 L 232 295" marker-end="url(#amw)"/><text class="sub" x="306" y="285" text-anchor="middle">answers</text><path class="flow" d="M 130 250 L 130 182" marker-end="url(#amw)"/><text class="sub" x="140" y="218" text-anchor="start">a finding changes the control</text><path class="dp u warn" d="M927.1 457.1L932.1 466.1A10 10 0 0 1 925 469H45A10 10 0 0 1 36.3 463.9L31.3 454.9L40 450L920 450Z"/><path class="dp s warn" d="M928.7 401.1L933.7 410.1A10 10 0 0 1 935 415V459A10 10 0 0 1 932.1 466.1L927.1 457.1L920 450Z"/><rect class="logbar" x="30" y="396" width="900" height="64" rx="10"/><text class="ttl" x="480" y="420" text-anchor="middle">Evidence store, outside the reach of the people being audited</text><text class="sub" x="480" y="440" text-anchor="middle">read-only for control owners and platform admins, so nobody edits their own evidence</text><path class="log" d="M 830 340 L 830 396"/><path class="log" d="M 480 340 L 480 396"/><text class="sub" x="840" y="372" text-anchor="start">copy goes in</text><text class="sub" x="490" y="372" text-anchor="start">saved with the query</text><circle class="dot" r="5" opacity="0"><set attributeName="opacity" to="1" begin="0s"/><animateMotion dur="14s" begin="0s" repeatCount="indefinite" path="M 130 135 L 830 135 L 830 295 L 130 295 L 130 135"/></circle><circle class="dot" r="5" opacity="0"><set attributeName="opacity" to="1" begin="7s"/><animateMotion dur="14s" begin="7s" repeatCount="indefinite" path="M 130 135 L 830 135 L 830 295 L 130 295 L 130 135"/></circle><text class="svg-credit" x="951" y="505.8" text-anchor="end" font-size="15" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
@@ -146,7 +147,7 @@
 
       <section id="freshness">
         <h2>Freshness and sampling</h2>
-        <p class="body-text">Evidence goes stale. A screenshot from last year proves what a setting looked like last year. Each register row carries a freshness rule, and the collection job is built around it. Frequency also has to follow the strictest framework the control answers to. CIS Controls v8, for example, asks that active accounts are validated as authorized at a minimum of quarterly, and PCI DSS v4.0.1 asks for user accounts and privileges to be reviewed at least once every six months. A quarterly review satisfies both.</p>
+        <p class="body-text">Evidence goes stale. A screenshot from last year proves what a setting looked like last year. Each register row carries a freshness rule, and the collection job is built around it. Frequency also has to follow the strictest framework the control answers to. CIS Controls v8, for example, asks that active accounts are validated as authorised at a minimum of quarterly, and PCI DSS v4.0.1 asks for user accounts and privileges to be reviewed at least once every six months. A quarterly review satisfies both.</p>
         <p class="body-text">Sampling is the auditor&rsquo;s call, and how many items they pick is theirs to decide. What I can control is the population they pick from and how the picks are recorded.</p>
         <ul class="plain-list">
           <li><strong>The population is complete.</strong> A full export of accounts, tickets or changes for the period, with the date and query that produced it. A sample from an incomplete list proves nothing about the rest.</li>
@@ -160,7 +161,7 @@
         <ol class="steps">
           <li><h3>Write the objective in plain words</h3><p>Take the requirement as the framework words it, then restate it as one sentence about the risk. If the owner cannot read the sentence and say whether it is true, rewrite it.</p><div class="why"><span><b>Guardrail</b>No jargon the owner cannot check</span><span><b>Evidence</b>Register row</span></div></li>
           <li><h3>Write the control and name one owner</h3><p>State what is done, by whom and how often. One role is accountable. A committee is not an owner, and neither is a team mailbox.</p><div class="why"><span><b>Guardrail</b>A row with no named owner does not go live</span><span><b>Evidence</b>Owner field and approval of the row</span></div></li>
-          <li><h3>Point to the configuration</h3><p>Name the system and the exact setting, policy or workflow that makes the control real. If the control depends on a person remembering, mark it as a manual control and plan its evidence accordingly.</p><div class="why"><span><b>Guardrail</b>Manual controls are labeled as manual</span><span><b>Evidence</b>Configuration export</span></div></li>
+          <li><h3>Point to the configuration</h3><p>Name the system and the exact setting, policy or workflow that makes the control real. If the control depends on a person remembering, mark it as a manual control and plan its evidence accordingly.</p><div class="why"><span><b>Guardrail</b>Manual controls are labelled as manual</span><span><b>Evidence</b>Configuration export</span></div></li>
           <li><h3>Choose the evidence and its freshness</h3><p>Pick the evidence type from the four above, name the system it comes from, and set how recent it must be. Name a second evidence type if one alone would leave a gap, as with a setting that is shown but not shown to have been followed.</p><div class="why"><span><b>Guardrail</b>Every row names its source and freshness</span><span><b>Evidence</b>Evidence plan in the register</span></div></li>
           <li><h3>Collect by job, into a store people cannot edit</h3><p>A scheduled job pulls the evidence and writes it to the store with the date, the source and the query. Control owners and platform admins can read it. They cannot change it.</p><div class="why"><span><b>Guardrail</b>Collection is automated and the store is read-only to the audited</span><span><b>Evidence</b>Collection log and store permissions</span></div></li>
           <li><h3>Review it, and sign the review</h3><p>A reviewer who is not the collector looks at what arrived. They check that it is complete, current and answers the objective. Their name and the date go on the record.</p><div class="why"><span><b>Guardrail</b>The reviewer is not the person who collected</span><span><b>Evidence</b>Signed review record</span></div></li>
@@ -195,7 +196,7 @@
         <ul class="plain-list">
           <li><strong>Map many to one, and read the words.</strong> The review control above carries six tags. They are not word-for-word equal. Some cover all user accounts, some only privileged ones, some only service accounts. Where scope differs, the control statement widens until it covers the largest scope, or a second row covers the remainder.</li>
           <li><strong>Treat the mapping as my reading.</strong> A framework does not say a particular control meets it. The auditor and the framework owner decide that. The tag records who mapped it, when, and on which version of the standard.</li>
-          <li><strong>Keep the register framework-neutral.</strong> Frameworks change versions. A register organized by control survives a new standard. One organized by a standard does not.</li>
+          <li><strong>Keep the register framework-neutral.</strong> Frameworks change versions. A register organised by control survives a new standard. One organised by a standard does not.</li>
         </ul>
         <p class="body-text">The full list of references I checked is in the standards map further down.</p>
       </section>
@@ -203,7 +204,7 @@
       <section id="integrity">
         <h2>Evidence the audited cannot edit</h2>
         <p class="body-text">If the people running a control also control its evidence, the evidence is only as good as their honesty on the worst day. The people involved can be entirely trustworthy and the arrangement is still weak, because the auditor cannot tell the difference.</p>
-        <p class="body-text">NIST SP 800-53 Rev. 5 covers this under AU-9, protection of audit information. The base control is to protect audit information and audit logging tools from unauthorized access, modification and deletion, and to alert when it happens. Its enhancements describe the means. They include storing audit records on a physically different system from the one audited (<code class="ref">AU-9(2)</code>), limiting who can manage audit logging (<code class="ref">AU-9(4)</code>), dual authorization for moving or deleting audit information (<code class="ref">AU-9(5)</code>) and read-only access (<code class="ref">AU-9(6)</code>). PCI DSS v4.0.1 has the same intent in requirement 10.3.2, which asks that audit log files are protected to prevent modifications by individuals.</p>
+        <p class="body-text">NIST SP 800-53 Rev. 5 covers this under AU-9, protection of audit information. The base control is to protect audit information and audit logging tools from unauthorised access, modification and deletion, and to alert when it happens. Its enhancements describe the means. They include storing audit records on a physically different system from the one audited (<code class="ref">AU-9(2)</code>), limiting who can manage audit logging (<code class="ref">AU-9(4)</code>), dual authorization for moving or deleting audit information (<code class="ref">AU-9(5)</code>) and read-only access (<code class="ref">AU-9(6)</code>). PCI DSS v4.0.1 has the same intent in requirement 10.3.2, which asks that audit log files are protected to prevent modifications by individuals.</p>
         <ul class="plain-list">
           <li><strong>Separate the store from the system.</strong> Evidence for a platform lives somewhere the platform&rsquo;s admins cannot write.</li>
           <li><strong>Write once, read many.</strong> Control owners and admins read. A small, named group holds the right to manage the store itself, and its changes are logged.</li>
@@ -273,7 +274,7 @@
             <tr><td data-label="Question">How was this sample picked?</td><td data-label="Where the answer comes from">Sampling record with the full population export and the method</td></tr>
             <tr><td data-label="Question">Who checks the people who collect?</td><td data-label="Where the answer comes from">Reviewer sign-off on each record, and the internal audit report</td></tr>
           </tbody></table></div>
-        <p class="body-text" style="margin-top:14px">Questions specific to privileged access and credentials are in the audit sections of <a href="/case-studies/pam-modernization/">PAM Modernization &amp; Zero Standing Privilege</a> and <a href="/case-studies/credential-platform/">Credential Management Platform Strategy</a>.</p>
+        <p class="body-text" style="margin-top:14px">Questions specific to privileged access and credentials are in the audit sections of <a href="/case-studies/pam-modernization/">PAM Modernisation &amp; Zero Standing Privilege</a> and <a href="/case-studies/credential-platform/">Credential Management Platform Strategy</a>.</p>
         <h3 style="font:800 17px var(--display);margin:24px 0 0">Standards this maps to</h3>
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Standard</th><th>Reference</th><th>What it asks for</th></tr></thead>
@@ -281,20 +282,20 @@
             <tr><td data-label="Standard">NIST SP 800-53 Rev. 5</td><td data-label="Reference"><code class="ref">AC-2</code>, <code class="ref">AC-6(7)</code></td><td data-label="What it asks for">Review accounts for compliance with account management requirements at a defined frequency, and review privilege assignments periodically.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">IA-2</code>, <code class="ref">IA-5</code></td><td data-label="What it asks for">Uniquely identify and authenticate users, and manage authenticators across their lifecycle.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-2</code>, <code class="ref">AU-12</code></td><td data-label="What it asks for">Decide which events are logged, and generate the audit records for them.</td></tr>
-            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-6</code></td><td data-label="What it asks for">Review and analyze audit records at a defined frequency, and report findings to defined roles.</td></tr>
-            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-9</code></td><td data-label="What it asks for">Protect audit information and logging tools from unauthorized access, modification and deletion.</td></tr>
+            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-6</code></td><td data-label="What it asks for">Review and analyse audit records at a defined frequency, and report findings to defined roles.</td></tr>
+            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-9</code></td><td data-label="What it asks for">Protect audit information and logging tools from unauthorised access, modification and deletion.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">CA-7</code></td><td data-label="What it asks for">A continuous monitoring strategy with metrics, frequencies for monitoring and for assessing control effectiveness, analysis, response and reporting.</td></tr>
             <tr><td data-label="Standard">NIST CSF 2.0</td><td data-label="Reference"><code class="ref">PR.AA-01</code>, <code class="ref">PR.AA-05</code></td><td data-label="What it asks for">Identities and credentials are managed. Permissions are defined in policy, managed, enforced and reviewed, with least privilege and separation of duties.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">GV.RR-02</code>, <code class="ref">GV.OV-03</code>, <code class="ref">ID.IM-01</code></td><td data-label="What it asks for">Roles and responsibilities are established and enforced. Risk management performance is evaluated. Improvements are identified from evaluations.</td></tr>
-            <tr><td data-label="Standard">ISO/IEC 27001:2022 (secondary summaries)</td><td data-label="Reference"><code class="ref">9.1</code></td><td data-label="What it asks for">Decide what to monitor and measure, the methods, who does it and when, when results are analyzed and by whom, and keep documented information as evidence of the results.</td></tr>
+            <tr><td data-label="Standard">ISO/IEC 27001:2022 (secondary summaries)</td><td data-label="Reference"><code class="ref">9.1</code></td><td data-label="What it asks for">Decide what to monitor and measure, the methods, who does it and when, when results are analysed and by whom, and keep documented information as evidence of the results.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">A.5.15</code>, <code class="ref">A.5.16</code>, <code class="ref">A.5.17</code>, <code class="ref">A.5.18</code>, <code class="ref">A.8.2</code></td><td data-label="What it asks for">Access control, identity management, authentication information, access rights and privileged access rights.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">A.8.15</code>, <code class="ref">A.5.35</code>, <code class="ref">A.5.36</code></td><td data-label="What it asks for">Logging, independent review of information security, and compliance with policies, rules and standards.</td></tr>
             <tr><td data-label="Standard">CIS Controls v8</td><td data-label="Reference"><code class="ref">5.1</code>, <code class="ref">5.3</code>, <code class="ref">5.5</code></td><td data-label="What it asks for">Inventory accounts and validate them at least quarterly, disable dormant accounts after 45 days where supported, and review service accounts at least quarterly.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">6.1</code>, <code class="ref">6.2</code></td><td data-label="What it asks for">A documented process for granting access and for revoking it.</td></tr>
-            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">8.2</code>, <code class="ref">8.9</code>, <code class="ref">8.11</code></td><td data-label="What it asks for">Collect audit logs, centralize them, and review them to detect anomalies.</td></tr>
+            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">8.2</code>, <code class="ref">8.9</code>, <code class="ref">8.11</code></td><td data-label="What it asks for">Collect audit logs, centralise them, and review them to detect anomalies.</td></tr>
             <tr><td data-label="Standard">PCI DSS v4.0.1 (read via secondary)</td><td data-label="Reference"><code class="ref">7.2.4</code>, <code class="ref">7.2.5.1</code></td><td data-label="What it asks for">Review user accounts and privileges at least every six months. Review application and system account access at a frequency set by targeted risk analysis.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">10.2.1.2</code>, <code class="ref">10.3.2</code>, <code class="ref">10.5.1</code></td><td data-label="What it asks for">Log all administrative actions, protect audit logs from modification by individuals, and retain history for at least 12 months with the latest three months immediately available.</td></tr>
-            <tr><td data-label="Standard">SOC 2 (AICPA TSC)</td><td data-label="Reference"><code class="ref">CC4.1</code>, <code class="ref">CC6.2</code>, <code class="ref">CC6.3</code>, <code class="ref">CC7.2</code></td><td data-label="What it asks for">Ongoing or separate evaluations of controls. Registering and authorizing users before access. Authorizing, modifying and removing access by role with least privilege and segregation of duties. Monitoring for anomalies.</td></tr>
+            <tr><td data-label="Standard">SOC 2 (AICPA TSC)</td><td data-label="Reference"><code class="ref">CC4.1</code>, <code class="ref">CC6.2</code>, <code class="ref">CC6.3</code>, <code class="ref">CC7.2</code></td><td data-label="What it asks for">Ongoing or separate evaluations of controls. Registering and authorising users before access. Authorising, modifying and removing access by role with least privilege and segregation of duties. Monitoring for anomalies.</td></tr>
           </tbody></table></div>
       </section>
 
@@ -336,7 +337,7 @@
           <li><strong>Say what the control does not cover.</strong> Writing the limits down in the register protects the owner and keeps the auditor&rsquo;s scope honest.</li>
           <li><strong>Treat a gap as normal news.</strong> If people are afraid to report one, they will hide it. I ask for gaps early and reward the people who raise them.</li>
         </ul>
-        <p class="body-text">The longer account of how I run a program from first conversation to handover, including the audit documents I expect at the end, is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Program</a>.</p>
+        <p class="body-text">The longer account of how I run a programme from first conversation to handover, including the audit documents I expect at the end, is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Programme</a>.</p>
       </section>
 
       <section id="sources">
@@ -371,11 +372,11 @@
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>
-      <script defer src="/assets/showcase.js?v=20261021b"></script>
+      <script defer src="/assets/showcase.js?v=20261224a"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

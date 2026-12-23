@@ -200,3 +200,4 @@ html[data-theme="light"] .nhero .lastrev{color:#51607a;opacity:1!important}
 .nhi .btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;margin:4px 8px 4px 0;border-radius:10px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
 .nhi .btn:hover{border-color:var(--k)}
 .nhi .btn-primary{background:var(--pal-violet-ink);border-color:var(--pal-violet-ink);color:#fff}
+@media (max-width:560px){.nhi .ntiles.long{grid-template-columns:minmax(0,1fr)}} /* tiles with a long note take the full width on a phone */

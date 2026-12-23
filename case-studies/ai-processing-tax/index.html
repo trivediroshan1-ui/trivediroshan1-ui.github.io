@@ -13,32 +13,33 @@
     <meta property="og:title" content="The Processing Tax · Roshan Trivedi" />
     <meta property="og:description" content="AI made producing work nearly free, but not deciding on it. Who pays that cost, and a decision-package gate that keeps it off the people with least capacity." />
     <meta property="og:url" content="https://roshantrivedi.co.in/case-studies/ai-processing-tax/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og-case-ai-processing-tax.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/case-ai-processing-tax.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-ai-processing-tax.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og/case-ai-processing-tax.jpg" />
     <title>The Processing Tax · Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
 
-    <!-- css-bundle: these stylesheets are served joined as b-b222bf4cb5.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-5fe7aacdc6.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
-<link rel="stylesheet" href="/assets/site.css?v=20261115a">
-<link rel="stylesheet" href="/assets/study.css?v=20261115a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224a">
+<link rel="stylesheet" href="/assets/study.css?v=20261224a">
 <link rel="stylesheet" href="/assets/casestudy.css?v=20261104h">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/reading.css?v=20261224a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-b222bf4cb5.css">
+    <link rel="stylesheet" href="/assets/b-5fe7aacdc6.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -61,7 +62,7 @@
   "datePublished": "2026-08-20",
   "dateModified": "2026-10-01",
   "mainEntityOfPage": "https://roshantrivedi.co.in/case-studies/ai-processing-tax/",
-  "image": "https://roshantrivedi.co.in/assets/og-case-ai-processing-tax.png",
+  "image": "https://roshantrivedi.co.in/assets/og/case-ai-processing-tax.jpg",
   "articleSection": "AI governance",
   "isPartOf": {
     "@type": "CollectionPage",
@@ -70,9 +71,9 @@
   "keywords": "AI governance, Human-AI collaboration, Decision architecture, HumanGate, Productivity"
 }
     </script>
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "The Processing Tax", "item": "https://roshantrivedi.co.in/case-studies/ai-processing-tax/"}]}]}</script>
   </head>
   <body class="read" style="--c:#4de2ff">
@@ -95,7 +96,7 @@
         <ul>
           <li>AI collapsed the cost of producing a document, a report or an access request to near zero. It did not collapse the cost of verifying, judging or deciding on that output, and that cost does not disappear. It moves to whoever opens the file next.</li>
           <li>That cost tends to land on the people with the least slack to absorb it. I call it the processing tax.</li>
-          <li>The fix I specified is structural. A decision-package gate sits where an AI agent hands a request to a human and sends back any handoff that has not done its own thinking first. It checks completeness, never correctness, so the human keeps the judgment.</li>
+          <li>The fix I specified is structural. A decision-package gate sits where an AI agent hands a request to a human and sends back any handoff that has not done its own thinking first. It checks completeness, never correctness, so the human keeps the judgement.</li>
         </ul>
       </div>
 
@@ -127,10 +128,10 @@
 
       <section id="architecture">
         <h2>How it fits together</h2>
-        <p class="body-text">The diagram shows the same handoff two ways. In the top lane, an AI agent sends a raw request straight to a human approver, who has to verify it, rebuild the context and decide. All the effort lands on one person. In the bottom lane, the agent first builds a decision package. A gate checks that the package is complete. A complete package reaches the human as a quick judgment call, and an incomplete one goes back to the agent with the gap named.</p>
+        <p class="body-text">The diagram shows the same handoff two ways. In the top lane, an AI agent sends a raw request straight to a human approver, who has to verify it, rebuild the context and decide. All the effort lands on one person. In the bottom lane, the agent first builds a decision package. A gate checks that the package is complete. A complete package reaches the human as a quick judgement call, and an incomplete one goes back to the agent with the gap named.</p>
         <figure class="diagram-card" style="--c:#4de2ff;margin-top:14px">
           <button type="button" class="anim-toggle" aria-pressed="false">Pause animation</button>
-          <svg class="d-wide" viewBox="0 0 960 478" role="img" aria-labelledby="p1t p1d"><title id="p1t">The same AI-to-human handoff, with and without a gate</title><desc id="p1d">Top lane: an AI agent sends a raw request with no analysis to a human approver, who has to verify, rebuild context and decide, so the processing tax lands on one person. Bottom lane: the AI agent builds a decision package with options, a recommendation, a confidence level and the one question needing human judgment. A completeness gate checks the package. A complete package reaches the human approver as a fast judgment call. An incomplete package is bounced back to the agent with the gap named. The decision, reason and evidence are logged.</desc>
+          <svg class="d-wide" viewBox="0 0 960 478" role="img" aria-labelledby="p1t p1d"><title id="p1t">The same AI-to-human handoff, with and without a gate</title><desc id="p1d">Top lane: an AI agent sends a raw request with no analysis to a human approver, who has to verify, rebuild context and decide, so the processing tax lands on one person. Bottom lane: the AI agent builds a decision package with options, a recommendation, a confidence level and the one question needing human judgement. A completeness gate checks the package. A complete package reaches the human approver as a fast judgement call. An incomplete package is bounced back to the agent with the gap named. The decision, reason and evidence are logged.</desc>
             <defs><marker id="pta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#4de2ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
             <rect x="10" y="10" width="940" height="200" rx="12" fill="none" stroke="#1f2a40" stroke-width="1.5"/>
             <text class="lane" x="28" y="36">TODAY: THE ASK ARRIVES RAW</text>
@@ -156,7 +157,7 @@
             <g class="node" style="--i:2"><path class="dp u" d="M698.5 342.5L703.5 351.5A12 12 0 0 1 695 355H529A12 12 0 0 1 518.5 348.8L513.5 339.8L524 334L690 334Z"/><path class="dp s" d="M700.5 276.2L705.5 285.2A12 12 0 0 1 707 291V343A12 12 0 0 1 703.5 351.5L698.5 342.5L690 334Z"/><rect x="512" y="270" width="190" height="76" rx="12"/><text class="ttl" x="528" y="298">Completeness gate</text><text class="sub" x="528" y="318">checks fields,</text><text class="sub" x="528" y="334">not the answer</text></g>
             <g class="badge"><circle cx="512" cy="270" r="11"/><text x="512" y="274">3</text></g>
             <path class="flow" d="M 702 308 L 752 308" marker-end="url(#pta)"/>
-            <g class="node" style="--i:3"><path class="dp u" d="M940.5 342.5L945.5 351.5A12 12 0 0 1 937 355H771A12 12 0 0 1 760.5 348.8L755.5 339.8L766 334L932 334Z"/><path class="dp s" d="M942.5 276.2L947.5 285.2A12 12 0 0 1 949 291V343A12 12 0 0 1 945.5 351.5L940.5 342.5L932 334Z"/><rect x="754" y="270" width="190" height="76" rx="12"/><text class="ttl" x="770" y="298">Human approver</text><text class="sub" x="770" y="318">fast judgment call</text></g>
+            <g class="node" style="--i:3"><path class="dp u" d="M940.5 342.5L945.5 351.5A12 12 0 0 1 937 355H771A12 12 0 0 1 760.5 348.8L755.5 339.8L766 334L932 334Z"/><path class="dp s" d="M942.5 276.2L947.5 285.2A12 12 0 0 1 949 291V343A12 12 0 0 1 945.5 351.5L940.5 342.5L932 334Z"/><rect x="754" y="270" width="190" height="76" rx="12"/><text class="ttl" x="770" y="298">Human approver</text><text class="sub" x="770" y="318">fast judgement call</text></g>
             <g class="badge"><circle cx="754" cy="270" r="11"/><text x="754" y="274">4</text></g>
             <text class="sub" x="243" y="364" text-anchor="middle">hands over</text>
             <text class="sub" x="486" y="364" text-anchor="middle">submits</text>
@@ -171,7 +172,7 @@
             <circle class="dot" r="5" opacity="0"><set attributeName="opacity" to="1" begin="1.5s"/><animateMotion dur="6s" begin="1.5s" repeatCount="indefinite" path="M 218 308 L 754 308"/></circle>
             <circle class="dot" r="5" opacity="0" style="fill:var(--hg-audit)"><set attributeName="opacity" to="1" begin="3s"/><animateMotion dur="6s" begin="3s" repeatCount="indefinite" path="M 607 346 L 607 392 L 123 392 L 123 348"/></circle>
           <text class="svg-credit" x="951" y="465.8" text-anchor="end" font-size="15" fill="currentColor" opacity=".8" aria-hidden="true">roshantrivedi.co.in</text></svg>
-          <svg class="d-tall" viewBox="0 0 360 1019" role="img" aria-labelledby="p1tt p1td"><title id="p1tt">The same AI-to-human handoff, with and without a gate</title><desc id="p1td">Top: an AI agent sends a raw request to a human approver, who has to verify, rebuild context and decide, so the processing tax lands on one person. Bottom: the agent builds a decision package, a completeness gate checks it, and a complete package reaches the human as a fast judgment call. An incomplete package is bounced back to the agent with the gap named. The decision, reason and evidence are logged.</desc>
+          <svg class="d-tall" viewBox="0 0 360 1019" role="img" aria-labelledby="p1tt p1td"><title id="p1tt">The same AI-to-human handoff, with and without a gate</title><desc id="p1td">Top: an AI agent sends a raw request to a human approver, who has to verify, rebuild context and decide, so the processing tax lands on one person. Bottom: the agent builds a decision package, a completeness gate checks it, and a complete package reaches the human as a fast judgement call. An incomplete package is bounced back to the agent with the gap named. The decision, reason and evidence are logged.</desc>
             <defs><marker id="ptb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#4de2ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
             <rect x="10" y="10" width="340" height="420" rx="12" fill="none" stroke="#1f2a40" stroke-width="1.5"/>
             <text class="lane" x="28" y="36">TODAY: THE ASK ARRIVES RAW</text>
@@ -201,7 +202,7 @@
             <g class="badge"><circle cx="30" cy="754" r="11"/><text x="30" y="758">3</text></g>
             <path class="flow" d="M 171 830 L 171 874" marker-end="url(#ptb)"/>
             <text class="sub" x="186" y="857">complete only</text>
-            <g class="node" style="--i:3"><path class="dp u" d="M308.5 948.5L312.5 954.5A12 12 0 0 1 304 958H46A12 12 0 0 1 36 952.7L32 946.7L42 940L300 940Z"/><path class="dp s" d="M310 881.3L314 887.3A12 12 0 0 1 316 894V946A12 12 0 0 1 312.5 954.5L308.5 948.5L300 940Z"/><rect x="30" y="876" width="282" height="76" rx="12"/><text class="ttl" x="62" y="904">Human approver</text><text class="sub" x="62" y="924">fast judgment call</text></g>
+            <g class="node" style="--i:3"><path class="dp u" d="M308.5 948.5L312.5 954.5A12 12 0 0 1 304 958H46A12 12 0 0 1 36 952.7L32 946.7L42 940L300 940Z"/><path class="dp s" d="M310 881.3L314 887.3A12 12 0 0 1 316 894V946A12 12 0 0 1 312.5 954.5L308.5 948.5L300 940Z"/><rect x="30" y="876" width="282" height="76" rx="12"/><text class="ttl" x="62" y="904">Human approver</text><text class="sub" x="62" y="924">fast judgement call</text></g>
             <g class="badge"><circle cx="30" cy="876" r="11"/><text x="30" y="880">4</text></g>
             <path class="flow" d="M 312 792 L 340 792 L 340 548 L 314 548" marker-end="url(#ptb)" style="stroke:#f7c873"/>
             <text class="sub" x="326" y="670" text-anchor="middle" transform="rotate(-90 326 670)">bounced back, gap named</text>
@@ -221,11 +222,11 @@
 
       <section id="workflow">
         <h2>One handoff, start to finish</h2>
-        <p class="body-text">Steps 3 and 4 are the control itself. Before a request reaches a human, the originating agent must supply the options it considered, its recommendation, a confidence level and the one question that needs human judgment. The other steps are how I would wire that control into a working process. Each step has a guardrail and the evidence it leaves behind.</p>
+        <p class="body-text">Steps 3 and 4 are the control itself. Before a request reaches a human, the originating agent must supply the options it considered, its recommendation, a confidence level and the one question that needs human judgement. The other steps are how I would wire that control into a working process. Each step has a guardrail and the evidence it leaves behind.</p>
         <ol class="steps">
-          <li><h3>Decide that a human is needed</h3><p>The agent only hands off the decisions that policy says need a person. Everything else it handles inside its own limits. A handoff is a cost, so the list of things that qualify should be short and written down.</p><div class="why"><span><b>Guardrail</b>A catalog of decisions that need a human</span><span><b>Evidence</b>Reason code on every handoff</span></div></li>
+          <li><h3>Decide that a human is needed</h3><p>The agent only hands off the decisions that policy says need a person. Everything else it handles inside its own limits. A handoff is a cost, so the list of things that qualify should be short and written down.</p><div class="why"><span><b>Guardrail</b>A catalogue of decisions that need a human</span><span><b>Evidence</b>Reason code on every handoff</span></div></li>
           <li><h3>Do the analysis first</h3><p>The agent works out what it is asking before it asks. It lists the options it considered, including the option of doing nothing, and picks one. This is the work the approver would otherwise do.</p><div class="why"><span><b>Guardrail</b>No handoff without a recommendation</span><span><b>Evidence</b>Options considered, as recorded</span></div></li>
-          <li><h3>Build the decision package</h3><p>Four required fields: the options considered, the recommendation, a confidence level, and the one question that actually needs human judgment. The last field forces the agent to narrow a broad ask down to the part only a person can answer.</p><div class="why"><span><b>Guardrail</b>Fixed package format with required fields</span><span><b>Evidence</b>The package as submitted</span></div></li>
+          <li><h3>Build the decision package</h3><p>Four required fields: the options considered, the recommendation, a confidence level, and the one question that actually needs human judgement. The last field forces the agent to narrow a broad ask down to the part only a person can answer.</p><div class="why"><span><b>Guardrail</b>Fixed package format with required fields</span><span><b>Evidence</b>The package as submitted</span></div></li>
           <li><h3>Check it for completeness</h3><p>The gate looks for the required fields. It does not judge whether the recommendation is good. A package missing a field goes back to the originating agent automatically, with the specific gap named, before a human sees it.</p><div class="why"><span><b>Guardrail</b>Incomplete package is rejected, not queued</span><span><b>Evidence</b>Rejection record with the missing field</span></div></li>
           <li><h3>Put it in front of a person with a clock</h3><p>The approver sees the package, the risk score and a live countdown to expiry. The approval is time-boxed, so a stale request lapses instead of waiting to be approved by habit. The gate sits next to these existing controls as a fourth check: has this request earned a human&rsquo;s attention.</p><div class="why"><span><b>Guardrail</b>Time-boxed approval with risk scoring</span><span><b>Evidence</b>Approval timestamps and the risk score shown</span></div></li>
           <li><h3>Let the human disagree, and say why</h3><p>The person can accept, change or refuse the recommendation. A refusal costs them nothing and needs only a short reason. If saying no is harder than saying yes, the package turns into a rubber stamp.</p><div class="why"><span><b>Guardrail</b>Reject and modify are first-class options</span><span><b>Evidence</b>Decision and reason, recorded</span></div></li>
@@ -268,7 +269,7 @@
             <tr><td data-label="Guardrail">Refusal is as easy as approval</td><td data-label="What it stops">Rubber-stamping</td><td data-label="How you check it">Check the interface; look at how often people refuse or change a recommendation</td></tr>
             <tr><td data-label="Guardrail">Sampled review of past packages</td><td data-label="What it stops">Trusting a recommendation source nobody checks</td><td data-label="How you check it">Review notes on a fixed rhythm, with an owner</td></tr>
           </tbody></table></div>
-        <p class="body-text" style="margin-top:14px">A caution on the gate itself. A package can be complete and still wrong, and a confident, well-formatted wrong answer is more persuasive than a messy one. The gate keeps the work off the approver. It does not replace the approver&rsquo;s judgment.</p>
+        <p class="body-text" style="margin-top:14px">A caution on the gate itself. A package can be complete and still wrong, and a confident, well-formatted wrong answer is more persuasive than a messy one. The gate keeps the work off the approver. It does not replace the approver&rsquo;s judgement.</p>
       </section>
       <!-- cs-remember:start --><aside class="cs-remember" aria-label="If you remember one thing"><p class="k">If you remember one thing</p><p>The approval is time-boxed, so a stale request lapses instead of waiting to be approved by habit.</p></aside><!-- cs-remember:end -->
 
@@ -277,7 +278,7 @@
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Question</th><th>Where the answer comes from</th></tr></thead>
           <tbody>
-            <tr><td data-label="Question">Why was a human asked about this?</td><td data-label="Where the answer comes from">The reason code on the handoff and the catalog of decisions that need a person</td></tr>
+            <tr><td data-label="Question">Why was a human asked about this?</td><td data-label="Where the answer comes from">The reason code on the handoff and the catalogue of decisions that need a person</td></tr>
             <tr><td data-label="Question">What did the agent recommend, and what else did it consider?</td><td data-label="Where the answer comes from">The decision package as submitted</td></tr>
             <tr><td data-label="Question">Was every handoff complete before a person saw it?</td><td data-label="Where the answer comes from">Gate records, including rejections and the gaps they named</td></tr>
             <tr><td data-label="Question">Who decided, when, and why?</td><td data-label="Where the answer comes from">Decision record with the person, timestamp and reason</td></tr>
@@ -289,7 +290,7 @@
           <thead><tr><th>Standard</th><th>Reference</th><th>What it asks for</th></tr></thead>
           <tbody>
             <tr><td data-label="Standard">NIST AI RMF 1.0 (NIST AI 100-1)</td><td data-label="Reference"><code class="ref">GOVERN 3.2</code></td><td data-label="What it asks for">Policies and procedures that define roles and responsibilities for human-AI configurations and oversight of AI systems.</td></tr>
-            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">MAP 3.5</code></td><td data-label="What it asks for">Processes for human oversight are defined, assessed and documented in accordance with organizational policies.</td></tr>
+            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">MAP 3.5</code></td><td data-label="What it asks for">Processes for human oversight are defined, assessed and documented in accordance with organisational policies.</td></tr>
             <tr><td data-label="Standard">EU AI Act, Regulation (EU) 2024/1689</td><td data-label="Reference"><code class="ref">Art. 14(1)</code></td><td data-label="What it asks for">High-risk AI systems are designed so that people can effectively oversee them while in use, with appropriate human-machine interface tools.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">Art. 14(4)(b)</code></td><td data-label="What it asks for">The people given oversight remain aware of the possible tendency to automatically rely, or over-rely, on the output of the system (automation bias).</td></tr>
           </tbody></table></div>
@@ -334,8 +335,8 @@
           <li><strong>Start from a real reaction.</strong> I begin with something someone said or something I felt when I used a tool, then check it against evidence. If I cannot find evidence, I say so and keep the idea small.</li>
           <li><strong>Separate what I have read from what I have measured.</strong> A survey of executives and a measured outcome are different things. I say which one I am quoting, and I say when I read a summary and not the original.</li>
           <li><strong>Ask who pays.</strong> When someone says a tool saves time, I ask who gets the time and who gets the extra work. The answer often shows up two steps later in the process.</li>
-          <li><strong>Prefer a control to a reminder.</strong> If I want a behavior, I try to build the check into the place where it happens. A reminder fades.</li>
-          <li><strong>Check completeness in the system, and judgment with people.</strong> I let the machine do what a rule can verify and keep the call with a person who can say no.</li>
+          <li><strong>Prefer a control to a reminder.</strong> If I want a behaviour, I try to build the check into the place where it happens. A reminder fades.</li>
+          <li><strong>Check completeness in the system, and judgement with people.</strong> I let the machine do what a rule can verify and keep the call with a person who can say no.</li>
           <li><strong>Make saying no cheap.</strong> If refusing needs a long explanation, people stop refusing. I look at that first when a review process starts to feel like a formality.</li>
           <li><strong>Review the recommender, not just the decision.</strong> A good decision process includes a look back at whether the advice was any good.</li>
         </ul>
@@ -379,11 +380,11 @@
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>
-      <script defer src="/assets/showcase.js?v=20261021b"></script>
+      <script defer src="/assets/showcase.js?v=20261224a"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

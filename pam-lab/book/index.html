@@ -7,6 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#05061a">
 <title>Privilege Is Power: a free PAM book &middot; Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
 <meta name="description" content="Privilege Is Power, a free 110-page book on privileged access: one map, 31 use cases, 20 workflows, a roadmap, cost by tier and 60 predictions tested in public.">
 <link rel="canonical" href="https://roshantrivedi.co.in/pam-lab/book/">
 <meta property="og:type" content="book">
@@ -23,29 +24,26 @@
 <meta name="twitter:title" content="Privilege Is Power: a free PAM book">
 <meta name="twitter:description" content="A decade of PAM, tested where it breaks. 110 pages, PDF and EPUB, free.">
 <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-pam-book.png">
-<link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-800-normal.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-500-normal-B9HHJjqV.woff2" crossorigin>
-<!-- css-bundle: these stylesheets are served joined as b-3aad075b2a.css. Edit the tags here, then run scripts/bundle-css.py
+<!-- css-bundle: these stylesheets are served joined as b-5cff7d0fbb.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
-<link rel="stylesheet" href="/assets/portal.css?v=20261115b">
-<link rel="stylesheet" href="/assets/book.css?v=20261114c">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
+<link rel="stylesheet" href="/assets/portal.css?v=20261224a">
+<link rel="stylesheet" href="/assets/book.css?v=20261224a">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/signup.css?v=20261114c">
 <link rel="stylesheet" href="/assets/signup-topics.css?v=20261223b">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-3aad075b2a.css">
+    <link rel="stylesheet" href="/assets/b-5cff7d0fbb.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Privileged access lab", "item": "https://roshantrivedi.co.in/pam-lab/"}, {"@type": "ListItem", "position": 3, "name": "Privilege Is Power: a free PAM book", "item": "https://roshantrivedi.co.in/pam-lab/book/"}]}, {"@type": "Book", "name": "Privilege Is Power", "alternativeHeadline": "A decade of PAM, tested where it breaks", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "url": "https://roshantrivedi.co.in/pam-lab/book/", "inLanguage": "en", "numberOfPages": 110, "bookFormat": "https://schema.org/EBook", "bookEdition": "First edition", "isAccessibleForFree": true, "datePublished": "2026-11-29", "image": "https://roshantrivedi.co.in/assets/privilege-is-power-cover-640.webp", "description": "Privilege Is Power, a free 110-page book on privileged access: one map, 31 use cases, 20 workflows, a roadmap, cost by tier and 60 predictions tested in public.", "license": "https://creativecommons.org/licenses/by/4.0/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock", "url": "https://roshantrivedi.co.in/pam-lab/privilege-is-power.pdf"}}]}</script>
   </head>
 <body class="pt">
@@ -81,6 +79,7 @@
 .pb-tog:checked + .pb-stage .pb-cover { transform: rotateY(-178deg); }
 .pb-tog:focus-visible + .pb-stage { outline: 3px solid var(--cy); outline-offset: 8px; border-radius: 6px; }
 .pb-hint { color: var(--dim); font-size: .86rem; margin-top: 18px; }
+.pb-hint { position: relative; z-index: 2; padding-top: 26px; } /* clear of the lower edge of the cover */
 .pb-hint b { color: var(--fg); }
 .pb-ch { list-style: none; padding: 0; margin: 0; }
 .pb-ch li { padding: 5px 0; border-top: 1px solid var(--line2); }
@@ -173,7 +172,7 @@
   <div class="wrap">
     <div class="sh"><p class="eyebrow">About the author</p><h2>Roshan Trivedi</h2></div>
     <div class="bk-author card">
-      <img src="/assets/roshan-trivedi-520.webp" width="120" height="120" alt="" loading="lazy">
+      <img src="/assets/roshan-trivedi-272.webp" width="120" height="120" alt="" loading="lazy">
       <div>
         <p>Fourteen years in identity and security, a decade of it in privileged access management. I write about privileged access, machine identity and AI agents, and every lab on this site publishes its guesses before the test runs, including the ones that turn out wrong.</p>
         <p class="row2"><a class="btn sm" href="https://www.linkedin.com/in/roshan-trivedi-ciam/" target="_blank" rel="noopener">LinkedIn</a><a class="btn sm" href="/">roshantrivedi.co.in</a><a class="btn sm" href="https://github.com/trivediroshan1-ui" target="_blank" rel="noopener">GitHub</a><a class="btn sm" href="/book/">All the free books</a></p>
@@ -212,7 +211,7 @@
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="/assets/book.js?v=20261129a" defer></script>
-<script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+<script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
 <script defer src="/assets/events.js?v=20261115b"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
