@@ -254,17 +254,25 @@ html.motion-off .bk3 > span { transition: none; }
 /* a link to #st-door shows the clock and the door, not only the heading below them */
 #st-door { scroll-margin-top: max(270px, calc(50vh - 96px)); } @media (max-width: 900px) { #st-door { scroll-margin-top: max(250px, calc(91vh - 330px)); scroll-margin-top: max(250px, calc(91svh - 330px)); } }
 .vc { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 14px; align-items: center; margin: -8px 0 16px; }
-.vc-dial { position: relative; aspect-ratio: 1; perspective: 700px; touch-action: pan-y; container-type: inline-size; user-select: none; -webkit-user-select: none; }
+.vc-dial { display: block; position: relative; aspect-ratio: 1; perspective: 700px; touch-action: pan-y; container-type: inline-size; user-select: none; -webkit-user-select: none; }
 .vc-tilt { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(var(--rx, 6deg)) rotateY(var(--ry, -12deg)); transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
 .vc-tilt.vc-live { transition-duration: .12s; }
 .vc-tilt > :not(.vc-num), .vc-tilt img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; }
 .vc-ring { transform: translateZ(-16px); } .vc-month { transform: translateZ(-15px); filter: drop-shadow(0 0 5px var(--pal-violet)); }
 .vc-door { filter: drop-shadow(0 9px 12px rgba(2, 3, 20, .5)); } html[data-theme="light"] .vc-door { filter: drop-shadow(0 9px 12px rgba(30, 41, 90, .34)); }
-.vc-slice { transform: translateZ(3px); opacity: 0; transition: opacity .5s; } .vc-slice path { fill: var(--pal-amber); fill-opacity: .5; stroke: var(--pal-amber); stroke-width: 1.6; } .vc-open .vc-slice { opacity: 1; }
+.vc-slice { transform: translateZ(3px); opacity: 0; transition: opacity .5s; } .vc-slice path { fill: var(--pal-amber); fill-opacity: .5; stroke: var(--pal-amber); stroke-width: 1.6; } .vault-open .vc-slice { opacity: 1; }
 .vc-num { position: absolute; left: 72.45%; top: 50%; transform: translate(-50%, -50%) translateZ(4px); font: 700 10px/1 var(--hg-font-display); font-size: 4.75cqw; color: var(--pal-ink-dark); }
 .vc-hour { transform: translateZ(8px); filter: drop-shadow(1px 3px 2px rgba(0, 0, 0, .5)); } .vc-minute { transform: translateZ(14px); filter: drop-shadow(1px 4px 3px rgba(0, 0, 0, .45)); } .vc-hub { transform: translateZ(18px); }
 .vc-hour img, .vc-minute img, .vc-month img { transition: transform .9s cubic-bezier(.3, 1.25, .5, 1); }
-.stop .vc-plate { box-sizing: border-box; aspect-ratio: 480 / 325; margin: 0; display: grid; align-content: center; justify-items: center; gap: 1px; text-align: center; font-family: var(--hg-font-display); line-height: 1.2; color: var(--pal-snow); background: url(/assets/clock/plate.webp) center / 100% 100% no-repeat; container-type: inline-size; }
+/* the clock on the first screen of a wide window. It hangs in the sky beside the city and leads down to the vault */
+.hero .wrap { position: relative; }
+.hc { position: absolute; z-index: 2; top: clamp(26px, 7vh, 84px); right: 24px; width: clamp(256px, 23vw, 370px); text-align: center; text-decoration: none; color: var(--w-ink); border-radius: 22px; }
+.hc .vc { margin: 0 0 10px; gap: 10px; } .hc-go { display: inline-block; padding: 9px 16px; border-radius: 999px; font-weight: 700; font-size: 15px; line-height: 1.3; color: var(--w-ink); border: 1px solid var(--m-line); background: linear-gradient(var(--m-key-top), var(--m-key)); box-shadow: 0 5px 0 var(--m-side); transition: transform .12s, box-shadow .12s; }
+.hc:hover .hc-go { transform: translateY(2px); box-shadow: 0 3px 0 var(--m-side); } .hc:focus-visible { outline: 3px solid var(--lab-mcp); outline-offset: 6px; }
+@media (max-width: 999px) { .hc { display: none; } }
+/* a short window: a smaller card, set lower, so the menu does not cover the clock */
+@media (min-width: 901px) and (max-height: 760px) { #st-door { scroll-margin-top: 206px; } .stop.stop-door { padding-top: 88px; padding-bottom: 14px; } .stop-door .vc { width: 318px; margin-bottom: 8px; } .stop-door .stop-card { padding-block: 20px 18px; } .stop-door .stop-q { display: none; } .stop .vc-say { margin-top: 13px; } }
+.stop .vc-plate, .hc .vc-plate { box-sizing: border-box; aspect-ratio: 480 / 325; margin: 0; display: grid; align-content: center; justify-items: center; gap: 1px; text-align: center; font-family: var(--hg-font-display); line-height: 1.2; color: var(--pal-snow); background: url(/assets/clock/plate.webp) center / 100% 100% no-repeat; container-type: inline-size; }
 .vc-t { font-weight: 700; font-size: 25px; font-size: 17.5cqw; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.1; }
 .vc-d { font-size: 13px; font-size: max(12px, 8.4cqw); } .vc-d b { display: block; color: var(--pal-amber); }
 .stop .vc-ask { margin: 0 0 8px; font-weight: 700; }
@@ -284,7 +292,7 @@ html.motion-off .bk3 > span { transition: none; }
 @media (max-width: 380px) { .vc-key { font-size: 14px; padding-inline: 3px; } }
 @media (max-width: 330px) { .vc { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 6px; } .vc-d { font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { .vc-tilt, .vc img, .vc-slice, .vc-key { transition: none !important; } .vc-no .vc-dial { animation: none; } }
-html.eink .vc { grid-template-columns: minmax(0, 1fr); } html.eink .stop .vc-plate { aspect-ratio: auto; background: none !important; justify-items: start; text-align: left; } html.eink .vc-t { font-size: 28px; } html.eink .vc-d { font-size: 18px; } html.eink .vc-key { background: white !important; border: 1px solid black !important; }
+html.eink .vc { grid-template-columns: minmax(0, 1fr); } html.eink .stop .vc-plate { aspect-ratio: auto; background: none !important; justify-items: start; text-align: left; } html.eink .vc-t { font-size: 28px; } html.eink .vc-d { font-size: 18px; } html.eink .hc { display: none; } html.eink .vc-key { background: white !important; border: 1px solid black !important; }
 @media print { .stop-door { display: none !important; } }
 
 /* world.css */
