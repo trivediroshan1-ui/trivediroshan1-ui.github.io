@@ -29,7 +29,7 @@ for f, t in pages.items():
         if u.startswith(("mailto:", "tel:", "data:", "{{", "javascript:")):
             continue
         if u.startswith("http"):
-            if not u.startswith("https://roshantrivedi.co.in"):
+            if urlparse(u).hostname != "roshantrivedi.co.in":
                 continue
             u = urlparse(u).path or "/"
         if not u.startswith("/"):
