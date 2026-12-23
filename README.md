@@ -1,4 +1,4 @@
-<a href="https://roshantrivedi.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.svg"><img src=".github/banner-light.svg" width="100%" alt="roshantrivedi.co.in. Identity security, tested in public. Five labs, five free books, 22 case studies. 398 results from four labs checked against a guess written first; 29 were wrong and are drawn as larger red dots."></picture></a>
+<a href="https://roshantrivedi.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.svg"><img src=".github/banner-light.svg" width="100%" alt="roshantrivedi.co.in. Identity security, tested in public. Five labs, five free books, 22 case studies. 398 results from four labs checked against a guess written first; 29 were wrong and stand up as red towers."></picture></a>
 
 <p align="center">
   <a href="https://roshantrivedi.co.in"><img alt="Website" src="https://img.shields.io/badge/website-roshantrivedi.co.in-4de2ff?style=flat-square"></a>
