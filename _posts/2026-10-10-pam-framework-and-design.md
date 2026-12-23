@@ -14,6 +14,7 @@ share_label: "Article · Privileged access"
 share_accent: green
 description: "A layered reference framework for privileged access management, from discovery and tiering to vaulting, machine identities, monitoring and governance."
 diagrams: true
+place: vault
 ---
 
 # PAM Framework and Design: What Sits Around the Vault

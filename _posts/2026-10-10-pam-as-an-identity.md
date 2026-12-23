@@ -14,6 +14,7 @@ share_title: "PAM as an Identity"
 share_label: "Article · Privileged access"
 share_accent: green
 description: "Why a privileged account should be managed as an identity with an owner and a lifecycle, and how the plan changes when PAM is linked to IGA."
+place: vault
 ---
 
 # PAM as an Identity: What Changes When the Vault Can Talk to Your Governance System

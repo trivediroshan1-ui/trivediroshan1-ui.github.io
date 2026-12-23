@@ -1,6 +1,6 @@
 (function () {
   var TIERS = [
-    { id: 't0', name: 'Tier 0 \u2014 identity control plane', color: '#ff7a93',
+    { id: 't0', name: 'Tier 0: identity control plane', color: '#ff7a93',
       fix: 'Tier 0 is the domain controllers, PKI, PAM vaults and the admin plane of your cloud identity provider. One admin acting alone here is the whole game.',
       qs: [
         ['Does any Tier 0 action need a second approver (dual control or M-of-N)?', 'Add dual or M-of-N authorization for Tier 0 actions.'],
@@ -8,14 +8,14 @@
         ['Are Tier 0 sessions recorded, with re-authentication every so often?', 'Record Tier 0 sessions and force periodic re-authentication.'],
         ['Is your cloud identity provider\u2019s global admin role governed as strictly as your domain admins?', 'Treat the cloud IdP global admin role as Tier 0, with the same review and controls.']
       ] },
-    { id: 't1', name: 'Tier 1 \u2014 apps, cloud and CI/CD', color: '#f7c873',
+    { id: 't1', name: 'Tier 1: apps, cloud and CI/CD', color: '#f7c873',
       fix: 'Tier 1 is where service accounts, cloud roles and pipelines live, and where combinations of small permissions create big paths.',
       qs: [
         ['Can you see effective permissions across your cloud providers together, including combinations of roles?', 'Get a unified view of effective permissions, reasoning over combinations and not single roles.'],
         ['Does every non-human identity have a named owner and a risk score?', 'Discover non-human identities continuously and tie each one back to an owner.'],
         ['Does your pipeline block a commit that contains a hard-coded credential?', 'Make secret scanning a required pipeline check so it blocks the merge instead of reporting later.']
       ] },
-    { id: 't2', name: 'Tier 2 \u2014 workstations and helpdesk', color: '#7df2d0',
+    { id: 't2', name: 'Tier 2: workstations and helpdesk', color: '#7df2d0',
       fix: 'Tier 2 is where most attacks begin, so what matters is what a stolen workstation credential can reach next.',
       qs: [
         ['Does each machine have its own unique, vaulted local-admin credential?', 'Vault a unique local-admin credential per machine.'],

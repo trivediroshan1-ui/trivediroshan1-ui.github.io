@@ -12,6 +12,7 @@ share_title: "Break-glass access, tested: six cases, one wrong guess"
 share_label: "Article · Privileged access"
 share_accent: green
 description: "Six tested cases on break-glass access. Five matched my guess. The drill found one fault, not two, because another control made the second one harmless."
+place: vault
 ---
 
 # A Break-Glass Architecture, Tested: Six Cases and One Wrong Guess About the Drill

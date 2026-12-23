@@ -11,6 +11,7 @@ share_title: "Can a Person Stay in Control of an AI Agent?"
 share_label: "Article · MCP lab"
 share_accent: violet
 description: "I built a small approval gate for MCP tool calls and tried to break it 210 ways. What held, what did not, and the one gap that matters."
+place: human
 ---
 
 # Can a Person Stay in Control of an AI Agent? I Tried to Break an Approval Gate 210 Ways

@@ -11,6 +11,7 @@ share_title: "I ran the 19 cases I had been putting off"
 share_label: "Article · NHI lab"
 share_accent: green
 description: "19 more machine identity cases on made-up data. Five guesses were wrong, and in 14 control checks nothing changed."
+place: machine
 ---
 
 # I Ran the 19 Cases I Had Been Putting Off. Five Guesses Were Wrong.

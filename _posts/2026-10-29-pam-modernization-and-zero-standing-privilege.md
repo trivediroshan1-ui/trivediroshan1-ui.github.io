@@ -12,6 +12,7 @@ share_title: "From Permanent Admin Rights to Zero Standing Privilege"
 share_label: "Article · Privileged access"
 share_accent: green
 description: "Most PAM programs stop at the vault. This is the path from standing admin rights to short, approved, recorded sessions, with the proof an auditor will ask for."
+place: vault
 ---
 
 # From Permanent Admin Rights to Zero Standing Privilege: A Practical PAM Modernization Path

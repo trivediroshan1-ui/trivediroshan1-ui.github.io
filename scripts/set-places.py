@@ -11,7 +11,7 @@ human = a person approves an agent, plan = overviews and lists, skyline = readin
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VER = "20261223a"
+VER = "20261223b"
 LINK = f'<link rel="stylesheet" href="/assets/world.css?v={VER}">'
 SKIP = {".git", "archive", "scripts", "node_modules", "_site", "workers", "worker"}
 

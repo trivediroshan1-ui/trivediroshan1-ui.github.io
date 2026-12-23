@@ -12,6 +12,7 @@ share_title: "The Hugging Face Intrusion, Read as an Identity Incident"
 share_label: "Post-mortem · Identity security"
 share_accent: cyan
 description: "An identity-first post-mortem of the July 2026 Hugging Face intrusion: the dated timeline, the credentials the agent used, and the controls that stop each step."
+place: ring
 ---
 
 # The Hugging Face Intrusion, Read as an Identity Incident

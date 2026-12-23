@@ -236,3 +236,13 @@ html.eink[data-w="home"] .hello { margin-top: 28px; }
   html[data-w] main .citem summary { grid-template-columns: auto minmax(0, 1fr); } html[data-w] main .citem summary > :nth-child(n + 3) { grid-column: 2; justify-self: start; }
   html[data-w] main .badge { display: inline-block; white-space: normal; margin-block: 2px; }
 }
+/* articles by day: links, tags and words take the day colours, and the night glow stays off */
+html[data-w][data-theme="light"] body.post { --accent: var(--lab-governance); --post-ink: var(--w-ink); }
+html[data-w][data-theme="light"] .post-glow { display: none; }
+html[data-w][data-theme="light"] :is(.hg-series b, .hg-series .more a) { color: var(--lab-governance); } html[data-w][data-theme="light"] .hg-next .grid a span { color: color-mix(in srgb, var(--w-ink) 80%, transparent); opacity: 1; }
+/* browsers from before 2023 cannot mix colours, so they cannot calm the city behind the words: they get a plain page */
+@supports not (color: color-mix(in srgb, red, blue)) {
+  html[data-w]::before { background: var(--w-base) !important; } html[data-w] body::after, html[data-w] .hero::before, .go-tour::before { display: none !important; }
+  html[data-w="home"] .hello { margin-top: 28px; }
+  html[data-w] :is(.stop-card, .tour-h, .hello, .proof, .rt-toc, .view-pop) { background: var(--m-panel) !important; }
+}

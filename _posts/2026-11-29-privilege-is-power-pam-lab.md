@@ -12,6 +12,7 @@ share_title: "Privilege is power. I tested where it breaks."
 share_label: "Article · Privileged access"
 share_accent: amber
 description: "60 predictions locked before any code, run on rule models, real open-source software and two AI approvers. 47 held. The breaks were in the extras and the defaults."
+place: vault
 ---
 
 # Privilege Is Power. After a Decade in PAM, I Tested Where It Breaks
