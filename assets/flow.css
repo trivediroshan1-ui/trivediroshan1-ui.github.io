@@ -39,6 +39,8 @@ html:not([data-theme="light"]) .fl-chips .hg-chip small{color:#9aa8bf}
 .lab-latest{margin:14px 0 0;font-size:.95rem;color:var(--hg-ink-2,#aab4c3)}
 .lab-latest a{white-space:nowrap}
 .lab-index{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+/* Five labs: two wide, then three, so no card sits alone. */
+@media (min-width:900px){.lab-index{grid-template-columns:repeat(6,minmax(0,1fr))}.lab-index li{grid-column:span 2}.lab-index li:nth-child(-n+2){grid-column:span 3}}
 .lab-index a{display:flex;flex-direction:column;gap:6px;height:100%;padding:16px;border:1px solid var(--hg-line,rgba(148,163,184,.25));border-radius:14px;background:var(--hg-surface-1,rgba(15,23,42,.55));color:inherit;text-decoration:none}
 .lab-index a:hover,.lab-index a:focus-visible{border-color:var(--hg-policy,var(--pal-cyan))}
 .lab-index .k{font:600 .75rem/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--hg-policy,var(--pal-cyan))}

@@ -46,6 +46,7 @@
 .nhi .case{overflow-x:auto}.nhi .case .nflow{max-width:800px;margin-inline:auto}
 .nhi .case{background:var(--surface-2,var(--pal-card));border:1px solid var(--border,var(--pal-navy-line));border-radius:14px;padding:12px 14px}
 .nhi .case[hidden]{display:none}
+.nhi .case{scroll-margin-top:84px}
 .nhi .case h3{margin:0 0 6px;font-size:1rem}.nhi .case h3 span{display:block;font-weight:400;color:var(--muted,var(--pal-slate));font-size:.9rem}
 .nhi .ntags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
 .nhi .pill{font-size:.76rem;border-radius:999px;padding:2px 9px;border:1px solid var(--border,var(--pal-navy-line))}
@@ -80,3 +81,6 @@ html[data-theme="light"] .nflow .tx{fill:var(--pal-ink-dark)}
 
 .nhi .hero-vid.sq{max-width:560px}.nhi .hero-vid.sq video{aspect-ratio:1/1}
 .nhi .subs-mid{margin:8px 0 34px}
+.nhi .more-cases{display:block;margin:18px auto 0;min-height:48px;padding:0 26px;border-radius:999px;border:1.5px solid var(--pal-cyan);background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.nhi .more-cases[hidden]{display:none}
+.nhi .more-cases:focus-visible{outline:3px solid var(--pal-cyan);outline-offset:3px}
