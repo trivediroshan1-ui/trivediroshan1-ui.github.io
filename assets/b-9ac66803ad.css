@@ -524,6 +524,22 @@ html[data-theme="light"] .theme-toggle .sun { display: none; } html[data-theme="
 .mcp-numbers p{margin:0}
 html[data-theme="light"] .mcp-numbers{border-color:#0b6378;background:#eef8fb}
 
+/* book3d.css */
+/* A book you can almost pick up: the cover, the page block at its side, a back board and a shadow.
+   <span class="bk3"><span><img ...></span></span>. --t is the thickness. It turns a little on hover or focus. */
+.bk3 { display: block; position: relative; perspective: 1100px; --t: 34px; }
+.bk3 > span { display: block; position: relative; transform-style: preserve-3d; transform: rotateY(-27deg) rotateX(3deg); transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.bk3 img { display: block; width: 100% !important; height: auto; margin: 0; border-radius: 2px 4px 4px 2px !important; box-shadow: none !important; transform: translateZ(calc(var(--t) / 2)) !important; backface-visibility: hidden; }
+.bk3 > span::before { content: ""; position: absolute; inset: 1.2% auto 1.2% 100%; width: var(--t); margin-left: calc(var(--t) / -2 - 1px); transform: rotateY(90deg); background: repeating-linear-gradient(90deg, #e9e4d6 0 1px, #cfc8b6 1px 2.5px); }
+.bk3 > span::after { content: ""; position: absolute; inset: 0; border-radius: 2px 4px 4px 2px; background: var(--pal-night-2); transform: translateZ(calc(var(--t) / -2)); box-shadow: calc(var(--t) * 0.4) calc(var(--t) * 0.65) var(--t) rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(167, 139, 250, 0.35); }
+html[data-theme="light"] .bk3 > span::after { box-shadow: calc(var(--t) * 0.4) calc(var(--t) * 0.65) var(--t) rgba(30, 20, 80, 0.28); }
+a:hover .bk3 > span, a:focus-visible .bk3 > span, .bk3:hover > span { transform: rotateY(-10deg) rotateX(1deg) translateY(-4px); }
+@media (prefers-reduced-motion: reduce) { .bk3 > span { transition: none; } }
+html.motion-off .bk3 > span { transition: none; }
+.cover3d .bk3 { width: min(330px, 74vw); --t: 46px; }
+.cover3d:has(.bk3)::after { display: none; }
+@media (max-width: 960px) { .cover3d .bk3 { width: min(220px, 56vw); --t: 32px; } }
+
 /* book.css */
 /* Book page: small additions on top of portal.css */
 .bk-note { margin: .9rem 0 0; color: var(--dim); font-size: .92rem; }
@@ -1286,5 +1302,6 @@ html[data-theme="light"] .lab-signup .signup button{background:#0a6a85;color:#ff
 .su-topics{border:0;margin:10px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px}
 .su-topics legend{padding:0;margin:0 0 4px;font-size:.88rem;opacity:.85;width:100%}
 .su-topics label{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:.92rem;cursor:pointer}
-.su-topics input{width:20px;height:20px;margin:0;accent-color:currentColor;flex:none}
+/* The email box rules on the forms (.signup input) also match these, so this one has to outrank them. */
+fieldset.su-topics.su-topics label input[type=checkbox]{flex:none;width:24px;height:24px;min-width:0;min-height:0;margin:0;padding:0;border-radius:4px;accent-color:var(--pal-cyan,currentColor)}
 .su-topics input:focus-visible{outline:3px solid currentColor;outline-offset:2px}

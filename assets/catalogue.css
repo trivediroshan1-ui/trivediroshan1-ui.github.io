@@ -50,3 +50,10 @@
 .lib-l li{border:1px solid rgba(127,127,127,.25);border-radius:12px;padding:10px 14px}
 .lib-l a{font-weight:700;display:block;min-height:24px;text-decoration:underline;text-underline-offset:3px}
 .lib-l span{display:block;font-size:.86rem;opacity:.8;margin-top:4px;line-height:1.5}
+.lib-more{margin-top:10px}
+.lib-more>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid rgba(127,127,127,.45);border-radius:999px;font-weight:700;cursor:pointer;list-style:none}
+.lib-more>summary::-webkit-details-marker{display:none}
+.lib-more>summary::after{content:"+";margin-left:10px}
+.lib-more[open]>summary{margin-bottom:10px}
+.lib-more[open]>summary::after{content:"\2212"}
+.lib-more>summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}

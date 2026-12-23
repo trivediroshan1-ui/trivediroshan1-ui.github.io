@@ -2,15 +2,51 @@
 (function () {
   'use strict';
   // ---- case filter ----
+  // The full list is about 22,000 pixels tall, so it opens with the first few and a button for the rest.
+  // Without scripts, in print, and for a link to one case, every card is there.
   var chips = document.querySelectorAll('.nhi .chip');
   var cases = document.querySelectorAll('.nhi .case');
-  chips.forEach(function (c) {
-    c.addEventListener('click', function () {
-      var f = c.getAttribute('data-f');
-      chips.forEach(function (x) { x.classList.toggle('on', x === c); });
-      cases.forEach(function (k) { k.hidden = !(f === 'all' || k.getAttribute('data-g') === f); });
+  var list = document.querySelector('.nhi .cases');
+  if (list && cases.length) {
+    var FEW = 6, filter = 'all', all = false;
+    var more = document.createElement('button');
+    more.type = 'button'; more.className = 'more-cases';
+    list.insertAdjacentElement('afterend', more);
+    var show = function () {
+      var hits = 0;
+      cases.forEach(function (k) {
+        var hit = filter === 'all' || k.getAttribute('data-g') === filter;
+        if (hit) hits++;
+        k.hidden = !hit || (!all && hits > FEW);
+      });
+      more.hidden = hits <= FEW;
+      more.textContent = all ? 'Show fewer' : 'Show all ' + hits + ' cases';
+      more.setAttribute('aria-expanded', String(all));
+    };
+    chips.forEach(function (c) {
+      c.setAttribute('aria-pressed', String(c.classList.contains('on')));
+      c.addEventListener('click', function () {
+        filter = c.getAttribute('data-f'); all = false;
+        chips.forEach(function (x) { x.classList.toggle('on', x === c); x.setAttribute('aria-pressed', String(x === c)); });
+        show();
+      });
     });
-  });
+    more.addEventListener('click', function () {
+      var first = [].filter.call(cases, function (k) { return !k.hidden; })[FEW - 1];
+      all = !all; show();
+      if (!all && first) first.scrollIntoView({ block: 'end' });
+    });
+    var openLinked = function () {
+      var el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (!el || !el.classList.contains('case')) return;
+      filter = 'all'; all = true;
+      chips.forEach(function (x) { var on = x.getAttribute('data-f') === 'all'; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); });
+      show(); el.scrollIntoView();
+    };
+    window.addEventListener('hashchange', openLinked);
+    window.addEventListener('beforeprint', function () { all = true; show(); });
+    show(); openLinked();
+  }
 
   // ---- lab ----
   var lab = document.querySelector('[data-lab]');

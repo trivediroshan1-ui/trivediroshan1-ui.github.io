@@ -267,7 +267,7 @@ Primary or standards bodies:
 Secondary, so treat them as pointers to the primary text:
 
 - NIST SP 800-53 Rev. 5 control titles and CSF 2.0 PR.AA, read through [CSF Tools](https://csf.tools/reference/nist-sp-800-53/r5/ac/ac-6/) and [PR.AA-05](https://csf.tools/reference/nist-cybersecurity-framework/v2-0/pr/pr-aa/pr-aa-05/).
-- CIS Controls v8 safeguard titles, read through the CIS assessment specification for [Control 5](https://controls-assessment-specification.readthedocs.io/en/latest/control-5/) and [Control 6](https://cas.docs.cisecurity.org/en/latest/source/Controls6/).
+- CIS Controls v8 safeguard titles, read through the CIS assessment specification for [Control 5](https://cas.docs.cisecurity.org/en/latest/source/Controls5/) and [Control 6](https://cas.docs.cisecurity.org/en/latest/source/Controls6/).
 - Okta, [Account recovery without password resets](https://sec.okta.com/articles/2025/12/account-recovery-without-password-resets/), vendor documentation used as an example of help desk role limits and time-bound recovery codes.
 - BleepingComputer, [Okta: hackers target IT help desks](https://www.bleepingcomputer.com/news/security/okta-hackers-target-it-help-desks-to-gain-super-admin-disable-mfa/), a news report of Okta's 2023 advisory.
 

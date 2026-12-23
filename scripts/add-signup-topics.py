@@ -12,7 +12,7 @@ PAGES = ["index.html", "ca-mfa-lab/index.html", "_layouts/post.html", "writing/i
          "book/index.html", "ai-governance-lab/index.html", "nhi-lab/index.html"]
 TOPICS = [("pam", "Privileged access and credentials"), ("nhi", "Machine identities and secrets"),
           ("ai-agents", "AI agents and AI governance"), ("sign-in", "Sign-in, MFA and conditional access")]
-CSS = '<link rel="stylesheet" href="/assets/signup-topics.css?v=20261115a">'
+CSS = '<link rel="stylesheet" href="/assets/signup-topics.css?v=20261223b">'
 
 
 def block():

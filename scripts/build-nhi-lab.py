@@ -37,7 +37,7 @@ def method_svg():
     return ''.join(out)
 
 def life_svg():
-    st = [('Discover','Find every identity',4),('Own','A named person',2),('Credential','Rotate, expire, scope',7),('Control','Front door and trust',3),('Privileged','JIT, recording, break-glass',10),('Retire','Remove what is unused',1)]
+    st = [('Discover','Find every identity',4),('Own','A named person',2),('Credential','Rotate, expire, scope',7),('Control','Front door and trust',3),('Privileged','JIT and break-glass',10),('Retire','Remove the unused',1)]
     out = ['<svg class="nflow wide" viewBox="0 0 900 190" role="img" aria-label="The life of a non-human identity: discover, own, credential, control, privileged access, retire. A pulse travels along the loop.">']
     for i, (n, sub, c) in enumerate(st):
         x = 8 + i*148
@@ -98,6 +98,6 @@ for r in R2:
 from nhi_site import subnav
 body = body.replace('{{SUBNAV}}', subnav('overview')).replace('{{ROUND2}}', r2)
 body = body.replace('{{CHIPS}}', chips).replace('{{CASES}}', '\n'.join(cards)).replace('{{METHOD}}', method_svg()).replace('{{LIFE}}', life_svg())
-page = head + '  <body style="--c:#7df2d0">\n    <a class="skip" href="#main">Skip to content</a>\n    ' + nav + '\n' + body + '\n    ' + foot + '\n  <script src="/assets/nhi-lab.js?v=20261102a" defer></script>\n  <script defer src="/assets/chatbot-widget.js?v=20261123b"></script>\n  </body>\n</html>\n'
+page = head + '  <body style="--c:#7df2d0">\n    <a class="skip" href="#main">Skip to content</a>\n    ' + nav + '\n' + body + '\n    ' + foot + '\n  <script src="/assets/nhi-lab.js?v=20261223a" defer></script>\n  <script defer src="/assets/chatbot-widget.js?v=20261123b"></script>\n  </body>\n</html>\n'
 open('nhi-lab/index.html', 'w').write(page)
 print('wrote nhi-lab/index.html', len(page))

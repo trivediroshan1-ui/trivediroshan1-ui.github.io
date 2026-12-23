@@ -212,5 +212,5 @@ body = f'''      <section class="sec cat" aria-labelledby="cat-h">
 page = shell("/labs/cases/", "Every lab case in one list",
              f"All {len(rows)} cases from the five identity security labs, filterable by lab, topic and whether my locked guess was right.",
              body, [("Home", "/"), ("Labs and projects", "/labs/"), ("Every case", "/labs/cases/")], nav_current="/labs/",
-             head_extra='    <link rel="stylesheet" href="/assets/catalogue.css?v=20261115a">\n    <script defer src="/assets/catalogue.js?v=20261115a"></script>')
+             head_extra='    <link rel="stylesheet" href="/assets/catalogue.css?v=20261223a">\n    <script defer src="/assets/catalogue.js?v=20261115a"></script>')
 write("/labs/cases/", page)

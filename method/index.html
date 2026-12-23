@@ -55,7 +55,7 @@
         <p class="eyebrow">Method</p>
         <h1>How I test, count and correct.</h1>
         <p class="dek">Every lab on this site follows the same rules. This page is the short version, so you can judge a result before you trust it or quote it.</p>
-        <p class="dek" style="font-size:.95rem">Last reviewed 15 November 2026.</p>
+        <p class="dek" style="font-size:.95rem">Last reviewed 23 December 2026.</p>
       </header>
       <section><h2>The order is the method</h2>
         <ol class="approach-list">
@@ -81,7 +81,9 @@
       <section><h2>What kind of evidence it is</h2>
         <p>Not every result is the same kind of evidence. Each result is one of these:</p>
         <ul class="approach-list">
-          <li><strong>Model on made-up data.</strong> A script reproduces the logic of a control. No vendor product was involved. Most cases in the conditional access, machine identity and AI governance labs.</li>
+          <li><strong>Model on made-up data.</strong> A script reproduces the logic of a control. No vendor product was involved. Most cases in the conditional access, machine identity and AI governance labs, and rounds 1 and 3 of the privileged access lab.</li>
+          <li><strong>Measured on real open-source software.</strong> A script starts the real software, runs the case and logs what it did. Round 4 of the <a href="/pam-lab/#results">privileged access lab</a>.</li>
+          <li><strong>Range guess on an AI model.</strong> I guess a range, for example how many bad requests a model approves, because a model can answer differently each time. Rounds 2 and 2b of the privileged access lab.</li>
           <li><strong>Hand-run against a real product.</strong> Real software, made-up data. The MCP lab used the official MCP Inspector and a real AI coding client against my own gateway.</li>
           <li><strong>Prediction locked, not yet run.</strong> The guess is committed, the test is not done. Example: <a href="/ca-mfa-lab/run-4/">run 4 of the conditional access lab</a>.</li>
           <li><strong>Drawn from practice, anonymised.</strong> The <a href="/case-studies/">case studies</a>. Built from experience, with no employer or client data.</li>
@@ -91,13 +93,14 @@
         <p>Wrong guesses are published next to the right ones, case by case. When a published number turns out to be wrong, I correct the page, say what changed, and publish an errata note: see the <a href="/ai-governance-lab/errata/">AI governance lab errata</a>. If you find an error, <a href="/talk/?why=feedback">tell me</a>.</p></section>
       <section><h2>What the labs cannot show</h2>
         <ul class="approach-list">
-          <li>How a vendor product behaves. The models copy rule logic, not products.</li>
+          <li>How a commercial product behaves. The models copy rule logic, and the software I ran for real is open source.</li>
           <li>Anything about a real company. All data is made up.</li>
           <li>Speed, cost, scale or legal compliance.</li>
           <li>That my assumptions are right. Several results depend on choices written in the code; change one and a result can change.</li>
         </ul></section>
       <section><h2>The method, lab by lab</h2>
         <ul class="approach-list">
+          <li><a href="/pam-lab/#results">Privileged access lab</a>, with the guess hashes and logs</li>
           <li><a href="/ca-mfa-lab/method/">Conditional access, MFA and AI agent lab</a></li>
           <li><a href="/nhi-lab/method/">Machine identity lab</a>, with every commit hash</li>
           <li><a href="/ai-governance-lab/">AI governance lab</a>, and its <a href="/ai-governance-lab/mac/">second-machine rerun</a></li>

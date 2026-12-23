@@ -129,8 +129,10 @@ for cid, name, about in COLLECTIONS:
         rs = sorted([r for r in mine if r["type"] == k], key=lambda r: (r["url"].count("/"), r["title"].lower()))
         if not rs:
             continue
-        li = "".join(f'<li><a href="{r["url"]}">{esc(r["title"])}</a>' + (f'<span>{esc(r["summary"])}</span>' if r["summary"] else "") + "</li>" for r in rs)
-        groups.append(f'<h3>{LABEL[k]} <small>{len(rs)}</small></h3><ul class="lib-l">{li}</ul>')
+        item = lambda r: f'<li><a href="{r["url"]}">{esc(r["title"])}</a>' + (f'<span>{esc(r["summary"])}</span>' if r["summary"] else "") + "</li>"
+        few, rest = (rs[:6], rs[6:]) if len(rs) > 8 else (rs, [])  # long groups fold after six, so the page can be scanned on a phone
+        more = f'<details class="lib-more"><summary>{len(rest)} more</summary><ul class="lib-l">{"".join(map(item, rest))}</ul></details>' if rest else ""
+        groups.append(f'<h3>{LABEL[k]} <small>{len(rs)}</small></h3><ul class="lib-l">{"".join(map(item, few))}</ul>{more}')
     secs.append(f'<section class="lib-c" id="{cid}" aria-labelledby="h-{cid}"><h2 id="h-{cid}">{esc(name)} <small>{len(mine)} entries</small></h2>'
                 f'<p>{esc(about)}</p>{"".join(groups)}</section>')
 toc = "".join(f'<li><a href="#{c}">{esc(n)}</a></li>' for c, n, _ in COLLECTIONS)
@@ -146,5 +148,5 @@ body = f'''      <section class="sec cat lib" aria-labelledby="lib-h">
       </section>'''
 page = shell("/library/", "Library", "Every page on roshantrivedi.co.in by subject: privileged access, machine identity, sign-in and MFA, and AI agents.",
              body, [("Home", "/"), ("Library", "/library/")],
-             head_extra='    <link rel="stylesheet" href="/assets/catalogue.css?v=20261115a">')
+             head_extra='    <link rel="stylesheet" href="/assets/catalogue.css?v=20261223a">')
 write("/library/", page)

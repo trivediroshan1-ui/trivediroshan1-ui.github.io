@@ -6,7 +6,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Labs and projects &middot; Roshan Trivedi</title>
-    <meta name="description" content="Five identity-security labs tested in the open, with the guesses locked first: privileged access, sign-in and MFA, machine identity, AI governance and the HumanGate MCP approval gate. Plus research and small tools.">
+    <meta name="description" content="Five identity labs tested in the open, with guesses locked first: privileged access, sign-in and MFA, machine identity, AI governance and MCP approvals.">
     <link rel="canonical" href="https://roshantrivedi.co.in/labs/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Labs and projects &middot; Roshan Trivedi">
@@ -16,11 +16,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#05061a">
     <script src="/assets/theme.js?v=20261116a"></script>
-    <!-- css-bundle: these stylesheets are served joined as b-947389ad1d.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-648807f7ca.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
 <link rel="stylesheet" href="/assets/home2.css?v=20261114e">
 <link rel="stylesheet" href="/assets/tokens.css?v=20261116a">
-<link rel="stylesheet" href="/assets/flow.css?v=20261115c">
+<link rel="stylesheet" href="/assets/flow.css?v=20261223a">
 <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/nav.css?v=20261114e">
@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/coming-soon.css?v=20261104e">
 -->
-    <link rel="stylesheet" href="/assets/b-947389ad1d.css">
+    <link rel="stylesheet" href="/assets/b-648807f7ca.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -36,7 +36,7 @@
     <script defer src="/assets/flow.js"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
     <script src="/assets/nav.js?v=20261129c" defer></script>
-    <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Labs and projects", "item": "https://roshantrivedi.co.in/labs/"}]}, {"@type": "CollectionPage", "name": "Labs and projects", "url": "https://roshantrivedi.co.in/labs/", "description": "Identity-security ideas tested in the open: the HumanGate MCP approval lab, research on securing India's national exams, and a credential tiering self-check.", "author": {"@id": "https://roshantrivedi.co.in/#person"}}, {"@type": "SoftwareSourceCode", "name": "HumanGate: MCP human approval gateway", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "codeRepository": "https://github.com/trivediroshan1-ui/mcp-human-approval-gateway", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "description": "Privacy-safe research prototype for deterministic policy and human approval of AI-agent tool actions."}]}</script>
+      <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Labs and projects", "item": "https://roshantrivedi.co.in/labs/"}]}, {"@type": "CollectionPage", "name": "Labs and projects", "url": "https://roshantrivedi.co.in/labs/", "description": "Five identity labs tested in the open, with guesses locked first: privileged access, sign-in and MFA, machine identity, AI governance and MCP approvals.", "author": {"@id": "https://roshantrivedi.co.in/#person"}}, {"@type": "SoftwareSourceCode", "name": "HumanGate: MCP human approval gateway", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "codeRepository": "https://github.com/trivediroshan1-ui/mcp-human-approval-gateway", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "description": "Privacy-safe research prototype for deterministic policy and human approval of AI-agent tool actions."}]}</script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -48,7 +48,7 @@
         <div class="wrap">
           <p class="ey">Labs and projects</p>
           <h1 id="labs-title" class="labs-h1">Ideas I build and test <span class="grad">in the open.</span></h1>
-<p class="lastrev" style="font-size:.85rem;opacity:.8;margin:.5rem 0 0">Last reviewed 28 November 2026</p>
+<p class="lastrev" style="font-size:.85rem;opacity:.8;margin:.5rem 0 0">Last reviewed 23 December 2026</p>
           <p class="lede">Case studies show how I think about a problem. These show what happens when I build something, try to break it, and write down what I got wrong. Every lab follows <a href="/method/">the same method</a>.</p>
           <p class="lab-latest"><b>Latest:</b> 29 November 2026, the privileged access lab: a vendor-neutral PAM architecture and 31 cases: 37 of 41 exact predictions right, 5 measured on real software, plus 10 of 19 range guesses about AI approvers. <a href="/pam-lab/">See the map</a> or read the free book, <a href="/pam-lab/book/"><i>Privilege Is Power</i></a>.</p>
           <ul class="lab-index" aria-label="The five labs">
@@ -62,33 +62,32 @@
         </div>
       </section>
 
-      <section class="sec" aria-labelledby="hg-title">
+      <section class="sec" aria-labelledby="pam-title">
         <div class="wrap">
           <div class="lab-main">
             <div>
-              <p class="ey">Open-source lab &middot; October 2026</p>
-              <h2 id="hg-title">HumanGate: a person in the loop for AI agents</h2>
-              <p class="lede">A small approval gateway for MCP tool calls. Policy decides the risk, a person who is not the requester approves, and the approval is tied to that exact request, works once and expires. I tested it 210 times across three rounds, with made-up tools and data.</p>
+              <p class="ey">Newest lab &middot; November 2026</p>
+              <h2 id="pam-title">Privileged access: where does it break?</h2>
+              <p class="lede">One vendor-neutral PAM architecture, from the person or agent asking to the system they change. I locked 60 guesses before any code, then ran 31 cases on rule models, real open-source software and two AI approvers. 47 guesses held.</p>
               <div class="acts">
-                <a class="btn btn-1" href="/mcp-lab/">Start with the overview</a>
-                <a class="btn btn-2" href="/mcp-lab/portal/">Open the portal</a>
-                <a class="btn btn-2" href="/book/">Read the book</a>
+                <a class="btn btn-1" href="/pam-lab/">Open the lab</a>
+                <a class="btn btn-2" href="/pam-lab/book/">Read the free book</a>
               </div>
             </div>
-            <ul class="lab-links" aria-label="The lab's pages">
-              <li><a href="/mcp-lab/"><b>Overview</b><span>The question, the gateway and what I found</span></a></li>
-              <li><a href="/mcp-lab/results/"><b>Results</b><span>Every case, what I expected and what happened</span></a></li>
-              <li><a href="/mcp-lab/use-cases/"><b>Use cases</b><span>81 documented situations, step by step</span></a></li>
-              <li><a href="/mcp-lab/in-depth/"><b>In depth</b><span>The design, the attacks and the limits</span></a></li>
-              <li><a href="/mcp-lab/portal/"><b>Portal</b><span>161 case cards, a risk score to play with, the full report</span></a></li>
-              <li><a href="/mcp-human-approval-gateway/"><b>The code</b><span>Try the gateway yourself</span></a></li>
+            <ul class="lab-links" aria-label="Inside the privileged access lab">
+              <li><a href="/pam-lab/#map"><b>The map</b><span>Every privileged action rides one of six lines</span></a></li>
+              <li><a href="/pam-lab/#results"><b>Results</b><span>What I guessed, what happened, and each miss</span></a></li>
+              <li><a href="/pam-lab/#flows"><b>Workflows</b><span>Twenty animated walk-throughs</span></a></li>
+              <li><a href="/pam-lab/#cap"><b>Four vendors</b><span>Their parts placed on the same map</span></a></li>
+              <li><a href="/pam-lab/#paths"><b>Build paths</b><span>Small, mid-size and large organisations</span></a></li>
+              <li><a href="/writing/privilege-is-power-pam-lab/"><b>The write-up</b><span>What broke, in one article</span></a></li>
             </ul>
           </div>
         </div>
       </section>
 
       <section class="flow-lab hg block" id="mcp-flow" aria-labelledby="flow-title">
-        <p class="hg-label"><b>MCP lab</b> &middot; follow one request</p>
+        <p class="hg-label"><b>HumanGate, the MCP lab</b> &middot; follow one request</p>
         <h2 id="flow-title" class="section-title">Pick a request. See where it stops.</h2>
         <p class="fl-lead">Six situations from my tests of the approval gateway. Each shows what the gateway did at every stage, and the lab cases that checked it. <strong>Illustrative walk-through</strong> of recorded outcomes with synthetic tools, not a live feed.</p>
         <div class="fl-chips" role="group" aria-label="Choose a request"><button type="button" class="hg-chip" data-s="docs" aria-pressed="false"><span>Look up docs</span><small>low risk</small></button><button type="button" class="hg-chip" data-s="deploy" aria-pressed="true"><span>Deploy to production</span><small>needs a person</small></button><button type="button" class="hg-chip" data-s="changed" aria-pressed="false"><span>Change it after approval</span><small>one field differs</small></button><button type="button" class="hg-chip" data-s="twice" aria-pressed="false"><span>Use the approval twice</span><small>replay</small></button><button type="button" class="hg-chip" data-s="late" aria-pressed="false"><span>Wait too long</span><small>11 minutes</small></button><button type="button" class="hg-chip" data-s="lost" aria-pressed="false"><span>The reply is lost</span><small>tool ran, answer did not arrive</small></button></div>
@@ -97,20 +96,16 @@
         <div class="fl-foot">
           <p class="fl-evidence"><b>213</b> automated tests &middot; <b>76</b> cases in the one-command runner: <b>72</b> as expected, <b>1</b> different, <b>3</b> for information.</p>
           <p class="hg-callout hg-audit fl-limit"><strong>Limits.</strong> Tools are synthetic. Reviewer names are typed in, not proven. One run per case, on my own machines. This shows what this gateway did on these cases. It does not prove it secure.</p>
-          <p class="fl-links"><a class="hg-btn hg-btn-primary" href="/mcp-human-approval-gateway/">Try the lab</a><a class="hg-btn" href="/mcp-lab/">Read the case study</a><a class="hg-btn hg-btn-quiet" href="/mcp-lab/results/">All 76 results</a></p>
+          <p class="fl-links"><a class="hg-btn hg-btn-primary" href="/mcp-human-approval-gateway/">Try the lab</a><a class="hg-btn" href="/mcp-lab/">Read the case study</a><a class="hg-btn hg-btn-quiet" href="/mcp-lab/results/">All 76 results</a><a class="hg-btn hg-btn-quiet" href="/mcp-lab/use-cases/">81 use cases</a><a class="hg-btn hg-btn-quiet" href="/mcp-lab/portal/">The portal</a></p>
         </div>
         <noscript><p class="fl-lead">Turn on JavaScript to switch requests. The full list is on <a href="/mcp-lab/use-cases/">the use-cases page</a>.</p></noscript>
       </section>
-      </div>
 
 
       <section class="sec" aria-labelledby="more-title">
         <div class="wrap">
           <div class="head"><div><p class="ey">More projects</p><h2 id="more-title">Research and small tools</h2></div></div>
           <div class="g3">
-            <a class="card feat" href="/ai-governance-lab/"><span class="vis"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span></span><div><span class="tag">Lab</span><h3>AI governance lab</h3><p>Controls for AI agents tested with made-up Indian data. The register held; a plain filter did not.</p><span class="go">Read the results &rarr;</span></div></a>
-            <a class="card feat" href="/nhi-lab/"><span class="vis"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span></span><div><span class="tag">Lab</span><h3>Non-human identity lab</h3><p>67 machine-identity cases on made-up data, guesses committed first, with a framework, the 2026 market, downloadable audit data and an 83-page book.</p><span class="go">Open the lab &rarr;</span></div></a>
-            <a class="card feat" href="/ca-mfa-lab/"><span class="vis"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span></span><div><span class="tag">Lab</span><h3>Conditional access, MFA and AI agent lab</h3><p>130 cases on conditional access, MFA, 2FA, SSO and AI agents, 124 of them run on small models of my own. I hashed every guess before any code ran. I got 6 wrong, and the perfect runs are the ones I trust least.</p><span class="go">Open the lab &rarr;</span></div></a>
             <a class="card feat" href="/secure-india-exams/"><span class="vis"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6M8 15h3"/></svg></span></span><div><span class="tag">Public research</span><h3>Securing India&rsquo;s National Exams</h3><p>A Zero Trust lifecycle model for high-stakes exams: create, protect, deliver, verify, retire.</p><span class="go">Read the research &rarr;</span></div></a>
             <a class="card feat" href="/tools/tier-check/"><span class="vis"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span></span><div><span class="tag">Tool</span><h3>Credential tiering self-check</h3><p>A few questions that show which tier a credential belongs in, and why Tier 0 is about containment.</p><span class="go">Try the check &rarr;</span></div></a>
             <a class="card feat" href="/case-studies/credential-tiering-model/"><span class="vis"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></span><div><span class="tag">Model</span><h3>The credential tiering model</h3><p>The thinking behind the self-check, written up as a full case study.</p><span class="go">Read the model &rarr;</span></div></a>
