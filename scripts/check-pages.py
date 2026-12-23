@@ -7,9 +7,10 @@ not block a pull request but new ones do.
     python3 scripts/check-pages.py /about/ /labs/     # only these
     python3 scripts/check-pages.py --changed origin/main   # pages whose files changed since that ref
     python3 scripts/check-pages.py --update-baseline  # accept today's issues as the baseline
+    python3 scripts/check-pages.py --site _site       # the articles, from a finished Jekyll build
 
-Serves the repository with Python's own web server, so it checks the static pages. Blog posts are
-built by Jekyll and are not checked here. Needs Playwright with Chromium.
+Serves the repository with Python's own web server, so it checks the static pages. Articles
+are built by Jekyll, so they are checked from a finished build with --site. Needs Playwright with Chromium.
 
 What counts as an issue (each a short, stable signature, so the baseline can match it):
   overflow@W      the page scrolls sideways at width W (320, 390 or 1280 px)
@@ -114,8 +115,13 @@ def changed_pages(ref):
     return sorted(set(out))
 
 
-def check(pages):
-    srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT)], cwd=ROOT,
+def articles(site):
+    """Every page under /writing/ in a finished build."""
+    return sorted("/" + str(f.parent.relative_to(site)) + "/" for f in (site / "writing").rglob("index.html"))
+
+
+def check(pages, root=ROOT):
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT)], cwd=root,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1)
     found = {}
@@ -169,14 +175,19 @@ def check(pages):
 def main(argv):
     update = "--update-baseline" in argv
     args = [a for a in argv if a != "--update-baseline"]
-    if args and args[0] == "--changed":
+    root = ROOT
+    if args and args[0] == "--site":
+        root = pathlib.Path(args[1]).resolve(); pages = args[2:] or articles(root)
+        if len(pages) < 10 and not args[2:]:
+            print(f"Only {len(pages)} article page(s) in {root}. Did the build finish?"); return 1
+    elif args and args[0] == "--changed":
         pages = changed_pages(args[1] if len(args) > 1 else "origin/main")
     else:
         pages = args or pages_from_sitemap()
     if not pages:
         print("No pages to check."); return 0
     print(f"Checking {len(pages)} page(s) at {', '.join(map(str, WIDTHS))} px")
-    found = check(pages)
+    found = check(pages, root)
     base = json.loads(BASE.read_text()) if BASE.exists() else {}
     if update:
         found = {u: [i for i in v if i != "cls"] for u, v in found.items()}
