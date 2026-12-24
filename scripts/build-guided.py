@@ -19,7 +19,7 @@ REVIEWED = "15 November 2026"
 
 GUIDES = {
   "nhi": dict(
-    path="/nhi-lab/guided/", colour="#7df2d0", og="/assets/share/og-nhi-lab.png",
+    path="/nhi-lab/guided/", colour="#7df2d0", og="/assets/og/lab-machine.jpg",
     lab="Non-human identity lab", short="NHI lab",
     title="The non-human identity lab in 10 minutes",
     dek="Three cases about the accounts, keys and agents that are not people. For each one: what happened, a question, then the answer.",
@@ -47,7 +47,7 @@ GUIDES = {
     book="/nhi-lab/nhi-lab-book.pdf", wrong="/nhi-lab/audit/#wrong"),
 
   "ca": dict(
-    path="/ca-mfa-lab/guided/", colour="#7df2d0", og="/assets/share/og-ca-mfa-lab.png",
+    path="/ca-mfa-lab/guided/", colour="#7df2d0", og="/assets/og/lab-signin.jpg",
     lab="Conditional access, MFA and AI agent lab", short="CA and MFA lab",
     title="The conditional access and MFA lab in 10 minutes",
     dek="Three cases where MFA was on and the attacker still got in. For each one: what happened, a question, then the answer.",
@@ -75,7 +75,7 @@ GUIDES = {
     book="/ca-mfa-lab/ca-mfa-lab-book.pdf", wrong="/ca-mfa-lab/what-i-got-wrong/"),
 
   "agl": dict(
-    path="/ai-governance-lab/guided/", colour="#7df2d0", og="/assets/share/og-ai-governance-lab.png",
+    path="/ai-governance-lab/guided/", colour="#7df2d0", og="/assets/og/lab-governance.jpg",
     lab="AI governance lab", short="AI governance lab",
     title="The AI governance lab in 10 minutes",
     dek="Three cases about filters, policies and how I count. For each one: what happened, a question, then the answer.",
@@ -103,7 +103,7 @@ GUIDES = {
     book="/assets/ai-governance-lab-book.pdf", wrong="/ai-governance-lab/what-i-got-wrong/"),
 
   "mcp": dict(
-    path="/mcp-lab/guided/", colour="#4de2ff", og="/assets/og-post-page-mcp-lab-case-study.png",
+    path="/mcp-lab/guided/", colour="#4de2ff", og="/assets/og/mcp-lab.jpg",
     lab="MCP lab", short="MCP lab",
     title="The MCP lab in 10 minutes",
     dek="Three cases about a person approving what an AI agent does. For each one: what happened, a question, then the answer.",

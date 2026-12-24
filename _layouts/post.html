@@ -10,10 +10,11 @@
     <meta name="theme-color" content="#05061a">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <title>{{ page.seo_title | default: page.title }} &middot; Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
     <meta name="description" content="{{ page.description | escape }}">
         <link rel="alternate" type="application/rss+xml" title="Roshan Trivedi: Writing" href="/feed.xml" />
     <link rel="canonical" href="https://roshantrivedi.co.in{{ page.url }}">
-    {% if page.share_title %}{% capture share_image %}https://roshantrivedi.co.in/assets/og-post-{{ page.slug }}.png{% endcapture %}{% else %}{% assign share_image = "https://roshantrivedi.co.in/assets/og-roshan-trivedi.png" %}{% endif %}
+    {% if page.share_title %}{% capture share_image %}https://roshantrivedi.co.in/assets/og/post-{{ page.slug }}.jpg{% endcapture %}{% else %}{% assign share_image = "https://roshantrivedi.co.in/assets/og-city-2026.jpg" %}{% endif %}
     <meta property="og:type" content="article">
     <meta property="og:title" content="{{ page.title | escape }}">
     <meta property="og:description" content="{{ page.description | escape }}">
@@ -41,7 +42,7 @@
     }
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://roshantrivedi.co.in/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://roshantrivedi.co.in/writing/"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"https://roshantrivedi.co.in{{ page.url }}"}]}</script>
-    <link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+    <link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
     <style>
       :root {
         --bg: var(--pal-night); --surface: var(--pal-night-2); --surface-2: var(--pal-card); --border: var(--pal-navy-line); --text: var(--pal-snow); --muted: var(--pal-slate); --accent: var(--pal-violet); --post-ink: #d7deea;
@@ -95,22 +96,22 @@
     <link rel="manifest" href="/site.webmanifest">
       <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
     {% if page.diagrams %}<link rel="stylesheet" href="/assets/diagram.css">{% endif %}
-      <!-- css-bundle: these stylesheets are served joined as b-ce21904f48.css. Edit the tags here, then run scripts/bundle-css.py
+      <!-- css-bundle: these stylesheets are served joined as b-0de28396ca.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/reading.css?v=20261224a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/signup-topics.css?v=20261223b">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-ce21904f48.css">
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <link rel="stylesheet" href="/assets/b-0de28396ca.css">
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
   </head>
 <body class="read post">
   <nav class="hg-sitenav" aria-label="Main"><a class="brand" href="/"><i aria-hidden="true">RT</i><span>Roshan Trivedi</span></a><ul><li><a href="/case-studies/">Work</a></li><li><a href="/labs/">Labs</a></li><li><a href="/book/">Book</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/about/">About</a></li><li class="ct"><a href="/#contact">Contact</a></li><li class="res"><a href="/background/">Background</a></li></ul></nav>
@@ -143,7 +144,7 @@
     <span><a href="/writing/">More writing</a> &middot; <a href="/case-studies/">Case studies</a></span>
   </footer>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
     {% if page.diagrams %}<script src="/assets/diagram.js?v=20261115m" defer></script>{% endif %}
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>

@@ -28,8 +28,8 @@
   var sources = main.querySelectorAll("#sources ol.sources > li, #sources ul.sources > li").length;
 
   var rows = [];
-  if (topic) rows.push(["Topic", topic]);
-  if (role) rows.push(["Perspective", role]);
+  // The label above the title already names the topic, so the strip does not repeat it.
+  if (role && topic.toLowerCase().indexOf(role.toLowerCase()) < 0) rows.push(["Perspective", role]);
   if (reviewed) rows.push(["Last reviewed", reviewed.textContent.replace(/^Last reviewed\s*/i, "")]);
   rows.push(["Length", mins + " min read", chapterCount ? chapterCount + " chapters" : ""]);
   if (sources) rows.push(["Sources", sources + " primary references"]);
@@ -86,7 +86,7 @@
   var slot = pager || next;
   if (slot && !main.querySelector(".byline")) {
     var by = el("aside", "byline"); by.setAttribute("aria-label", "About the author");
-    var img = new Image(); img.src = "/assets/roshan-trivedi-520.webp"; img.alt = ""; img.width = 72; img.height = 72; img.loading = "lazy";
+    var img = new Image(); img.src = "/assets/roshan-trivedi-272.webp"; img.alt = ""; img.width = 72; img.height = 72; img.loading = "lazy";
     var p = el("p");
     p.innerHTML = "<b>Written by Roshan Trivedi</b>I work on privileged access, credentials and, lately, how a person stays in control when an AI agent acts. These pages are my own notes, written to be useful on their own. " +
       '<a href="/about/">More about me</a> &middot; <a href="https://www.linkedin.com/in/roshan-trivedi-ciam/" rel="noopener">LinkedIn</a>';

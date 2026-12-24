@@ -81,3 +81,4 @@ html[data-theme="light"] .bl.ca{--k:#1d4ed8}
 html[data-theme="light"] .bl.pam{--k:#b45309}
 @media (min-width:901px){.bl.pam{grid-column:1/-1}}
 .bl.pam .rstrip svg{max-width:380px!important}
+.subs + h2 { margin-top: 40px; }

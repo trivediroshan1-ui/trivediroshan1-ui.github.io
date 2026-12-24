@@ -19,7 +19,7 @@ place: vault
 
 # PAM as an Identity: What Changes When the Vault Can Talk to Your Governance System
 
-PAM programs often start from the vault: which systems go in, which passwords rotate, which sessions get recorded. Every account in the vault belongs to somebody, or used to, and the vault does not know who.
+PAM programmes often start from the vault: which systems go in, which passwords rotate, which sessions get recorded. Every account in the vault belongs to somebody, or used to, and the vault does not know who.
 
 This post treats the privileged account as an identity, with an owner, a lifecycle and a reason to exist. Then it asks what changes if the PAM platform can be linked to an identity governance and administration (IGA) system. It is vendor-neutral. Any product mentioned comes from public documentation and is only an example.
 
@@ -41,7 +41,7 @@ Once there are two accounts, the link between them matters. The admin account ne
 
 Without it, "disable the leaver's admin accounts" is guesswork.
 
-NIST IA-4 adds two points worth borrowing. Identifiers are authorized before they are assigned, and they are not reused for a defined period. Reusing `adm-jsmith` for a different John Smith later makes an old audit trail point at the wrong person.
+NIST IA-4 adds two points worth borrowing. Identifiers are authorised before they are assigned, and they are not reused for a defined period. Reusing `adm-jsmith` for a different John Smith later makes an old audit trail point at the wrong person.
 
 ### Entitlements, resources and accounts with no person
 
@@ -63,7 +63,7 @@ With no governance system, or one that does not cover privileged access, the PAM
 
 - An account inventory with owners, in a spreadsheet or custom field, and a report to catch owners who leave.
 - Request, approval and joiner, mover, leaver by ticket. HR to service desk to PAM administrator, each hop a delay, and the ticket and the vault are two records that drift.
-- Recertification from PAM reports sent by email, with replies actioned by hand. This is the rubber stamp described in [access recertification](/case-studies/access-recertification/), worse here because reviewers see safe names they do not recognize.
+- Recertification from PAM reports sent by email, with replies actioned by hand. This is the rubber stamp described in [access recertification](/case-studies/access-recertification/), worse here because reviewers see safe names they do not recognise.
 - A reconciliation job comparing HR leavers and movers to PAM accounts and memberships.
 
 It breaks in predictable places:
@@ -108,9 +108,9 @@ Availability depends on the products. Prove each in a proof of concept.
 
 **1. IGA as the authoritative identity source.** The HR-fed record, with manager, department, status and dates, is the source. The admin account carries the person's identifier from day one.
 
-**2. IGA provisions into PAM.** PAM is a target. The IGA creates and disables PAM users and manages group or safe membership through a connector, SCIM or the PAM's REST API. RFC 7644 defines create, read, replace, an optional PATCH, delete, search and bulk. RFC 7643 defines the `active` flag and a Group resource with members. It describes `entitlements` and `roles` as values with no standard vocabulary, and makes a user's `groups` read-only, so membership changes go through the Group resource. SCIM is plumbing, and you still decide what an entitlement means. It does not say what a target does on deactivation, so whether `active=false` ends sessions or triggers rotation is product behavior. Test it.
+**2. IGA provisions into PAM.** PAM is a target. The IGA creates and disables PAM users and manages group or safe membership through a connector, SCIM or the PAM's REST API. RFC 7644 defines create, read, replace, an optional PATCH, delete, search and bulk. RFC 7643 defines the `active` flag and a Group resource with members. It describes `entitlements` and `roles` as values with no standard vocabulary, and makes a user's `groups` read-only, so membership changes go through the Group resource. SCIM is plumbing, and you still decide what an entitlement means. It does not say what a target does on deactivation, so whether `active=false` ends sessions or triggers rotation is product behaviour. Test it.
 
-**3. PAM entitlements become IGA entitlements.** Safe membership, PAM roles and group-to-safe mappings are aggregated into the IGA catalog with descriptions, then requested, approved, certified and checked for separation of duties like any other entitlement. Two public examples show how much vendors differ. SailPoint's connector documentation for CyberArk Privilege Cloud Shared Services lists aggregation of users and groups, creating local users, enabling and disabling accounts, deleting accounts, and adding or removing entitlements. Its entitlements are groups and safes, and group membership indirectly grants safe permissions. The page I read does not list update, unlock or password change. Broadcom's Privileged Access Manager 4.2 documentation for its SailPoint integration says users, roles and user groups populate integration tables, roles and groups are imported as entitlements, and users can be created, modified and deleted. It requires SailPoint's Lifecycle Manager and Simple Table Integration modules, and the integration must be licensed. Neither tells you what yours does.
+**3. PAM entitlements become IGA entitlements.** Safe membership, PAM roles and group-to-safe mappings are aggregated into the IGA catalogue with descriptions, then requested, approved, certified and checked for separation of duties like any other entitlement. Two public examples show how much vendors differ. SailPoint's connector documentation for CyberArk Privilege Cloud Shared Services lists aggregation of users and groups, creating local users, enabling and disabling accounts, deleting accounts, and adding or removing entitlements. Its entitlements are groups and safes, and group membership indirectly grants safe permissions. The page I read does not list update, unlock or password change. Broadcom's Privileged Access Manager 4.2 documentation for its SailPoint integration says users, roles and user groups populate integration tables, roles and groups are imported as entitlements, and users can be created, modified and deleted. It requires SailPoint's Lifecycle Manager and Simple Table Integration modules, and the integration must be licensed. Neither tells you what yours does.
 
 Before you rely on any such integration, confirm with the vendor and in a test:
 
@@ -133,7 +133,7 @@ Before you rely on any such integration, confirm with the vendor and in a test:
 - **IGA must not bypass PAM approval.** If an IGA-provisioned role gives standing access to a safe, the PAM-side approval, justification and time limit on checkout is meaningless. IGA grants the right to request. PAM grants the use.
 - **Break-glass cannot depend on IGA.** Emergency access has to work when the IGA, the directory and the integration are down. Manage break-glass accounts in PAM or offline under their own procedure. The IGA can see them for ownership and review and stays out of the access path. NIST AC-2(2) expects emergency accounts to be removed or disabled automatically after a set time, which you design in the vault, not in the governance workflow.
 - **No circular dependencies.** If the IGA's service credential lives in the vault and the vault needs the IGA to provision its administrators, a failure of either blocks recovery of the other. Break the loop with a documented bootstrap path.
-- **An IGA outage must not block revocation.** PAM should accept a direct disable from an authorized person when the IGA is down, and reconcile when the link returns.
+- **An IGA outage must not block revocation.** PAM should accept a direct disable from an authorised person when the IGA is down, and reconcile when the link returns.
 - **Scope the connector account.** One that can change safe membership is itself a path to everything. Give it minimum operations, monitor it, and review it like any privileged identity.
 - **Secret values never move.** Only identity and entitlement data goes to the IGA.
 
@@ -158,7 +158,7 @@ Before you rely on any such integration, confirm with the vendor and in a test:
 Vault the highest-risk accounts first, and settle the identity model at the start. What should come first, whatever the IGA situation:
 
 1. A privileged account standard: admin account separate from daily account, link to the person's identifier, naming, owner rules for non-person accounts.
-2. The inventory, with owners, from [the PAM program's discovery stage](/case-studies/privileged-access-program/).
+2. The inventory, with owners, from [the PAM programme's discovery stage](/case-studies/privileged-access-program/).
 3. Break-glass procedure, independent of everything else.
 4. Joiner, mover, leaver rules for privileged roles written down, even if run by hand at first.
 
@@ -206,7 +206,7 @@ Auditors commonly ask four things about privileged access: who has it, who appro
 
 The NIST SP 800-53 Rev 5 controls involved are AC-2 (with AC-2(1) automated account management, (2) automatic removal of temporary and emergency accounts, (3) disabling inactive accounts or accounts no longer tied to a user, (4) automated audit of account actions, (7) privileged user accounts and (13) high-risk individuals), AC-5, AC-6 (especially (2), (5), (7) and (9)), IA-4, PS-4 and PS-5.
 
-Map each to a named owner and a piece of evidence in the register, as in [audit and control mapping](/case-studies/audit-mapping/). Two cautions. NIST leaves the time periods to the organization, so "within 24 hours" is your number and you will be held to it. And the evidence must come from systems the PAM and IGA administrators cannot edit.
+Map each to a named owner and a piece of evidence in the register, as in [audit and control mapping](/case-studies/audit-mapping/). Two cautions. NIST leaves the time periods to the organisation, so "within 24 hours" is your number and you will be held to it. And the evidence must come from systems the PAM and IGA administrators cannot edit.
 
 ## 7. Metrics
 

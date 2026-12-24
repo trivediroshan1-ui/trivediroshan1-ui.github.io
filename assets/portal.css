@@ -315,3 +315,5 @@ html[data-theme="light"] .theme-toggle .sun { display: none; } html[data-theme="
 .mcp-numbers{margin:18px auto;max-width:860px;padding:12px 16px;border:1px solid rgba(77,226,255,.35);border-left:4px solid var(--pal-cyan);border-radius:10px;background:rgba(77,226,255,.06);font-size:.95rem;line-height:1.55}
 .mcp-numbers p{margin:0}
 html[data-theme="light"] .mcp-numbers{border-color:#0b6378;background:#eef8fb}
+/* the book bar on phones: the last link fades out instead of being cut, so it is clear the row scrolls */
+@media (max-width: 560px) { .bar .home { display: none !important; } .bar ul { padding-right: 26px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 34px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 34px), transparent); } }

@@ -251,7 +251,7 @@ window.SITE_QA = [
     url: "/ca-mfa-lab/framework/",
     keywords: ["access chain", "seven links", "7 links", "ca framework", "mfa framework", "sign-in framework", "enroll and recover", "watch and end", "where do sign-ins break", "weak spots", "mfa prompt"],
     answer:
-      "The lab sorts every case into the access chain: seven links that each sign-in and each agent action passes through. 1 Enroll and recover (who can add or reset a way to sign in), 2 Prove (how strong the proof is), 3 Trust (who vouches for the user), 4 Decide (does a rule cover this sign-in), 5 Issue (what the token allows, for how long and to whom), 6 Act (is the sensitive action checked when it happens), 7 Watch and end (does access really stop). In 94 cases, switching off one control on its own let the attacker in, and 10 of those sat at the MFA link. The 22 cases built from 2026 incidents and agent research had none at the MFA link; 18 sat at Issue, Act or Watch and end. Roshan notes he chose the cases, so this shows where his sources pointed, not a measure of attacks. The framework page has 15 animated attack patterns and a filter for each link.",
+      "The lab sorts every case into the access chain: seven links that each sign-in and each agent action passes through. 1 Enrol and recover (who can add or reset a way to sign in), 2 Prove (how strong the proof is), 3 Trust (who vouches for the user), 4 Decide (does a rule cover this sign-in), 5 Issue (what the token allows, for how long and to whom), 6 Act (is the sensitive action checked when it happens), 7 Watch and end (does access really stop). In 94 cases, switching off one control on its own let the attacker in, and 10 of those sat at the MFA link. The 22 cases built from 2026 incidents and agent research had none at the MFA link; 18 sat at Issue, Act or Watch and end. Roshan notes he chose the cases, so this shows where his sources pointed, not a measure of attacks. The framework page has 15 animated attack patterns and a filter for each link.",
   },
   {
     id: "ca-mfa-lab-wrong",
@@ -299,7 +299,7 @@ window.SITE_QA = [
     url: "/case-studies/credential-tiering-model/",
     keywords: ["tier 0", "tier 1", "tier 2", "tier 3", "credential tiering", "tiering model", "privileged access tiering", "pam market", "which pam tool", "best pam tool", "cyberark", "delinea", "beyondtrust", "strongdm vs", "mint test", "blast radius"],
     answer:
-      "\"Credential Tiering & the PAM Market: Closing the Tier 0 Gap\" is independent research. A tier is a claim about which credentials can mint access to which other credentials, so a credential belongs in the highest tier of anything it can change, wherever it is stored. Each tier gets a fixed set of controls (storage, rotation, access path, monitoring, approval and session recording) that get stronger toward Tier 0. The page covers six credential classes, a classify-place-control-review workflow with a pipeline deploy key example, how PAM products map to what each tier needs, a profile view of which categories to shortlist by organization shape (large regulated enterprise, mid-market, cloud-native, small first deployment), a phased build, guardrails, audit questions and common mistakes. It says plainly that the examples are not a ranking and that no vendor is the answer for every tier.",
+      "\"Credential Tiering & the PAM Market: Closing the Tier 0 Gap\" is independent research. A tier is a claim about which credentials can mint access to which other credentials, so a credential belongs in the highest tier of anything it can change, wherever it is stored. Each tier gets a fixed set of controls (storage, rotation, access path, monitoring, approval and session recording) that get stronger toward Tier 0. The page covers six credential classes, a classify-place-control-review workflow with a pipeline deploy key example, how PAM products map to what each tier needs, a profile view of which categories to shortlist by organisation shape (large regulated enterprise, mid-market, cloud-native, small first deployment), a phased build, guardrails, audit questions and common mistakes. It says plainly that the examples are not a ranking and that no vendor is the answer for every tier.",
   },
   {
     id: "credential-tiering-workflow",
@@ -315,7 +315,7 @@ window.SITE_QA = [
     url: "/case-studies/credential-tiering-model/",
     keywords: ["pam vendors", "pam shortlist", "wiz security", "clutch security", "teleport", "manageengine", "hashicorp vault", "gitguardian", "nhi market", "pam capabilities"],
     answer:
-      "The tiering page says PAM products are sold as capabilities such as vaulting, session management and just-in-time access, not as tiers, so you write down what each tier needs first and then look at tools. It lists tool categories per tier (PAM vault with session recording for Tier 0, secrets management, cloud entitlement management and scanning for Tier 1, endpoint privilege management for Tier 2, NHI governance and identity governance across tiers) and a profile view by organization shape. The examples are not a league table. It also notes two market signals: GitGuardian's count of new hardcoded secrets in public commits, and consolidation of NHI products into larger platforms.",
+      "The tiering page says PAM products are sold as capabilities such as vaulting, session management and just-in-time access, not as tiers, so you write down what each tier needs first and then look at tools. It lists tool categories per tier (PAM vault with session recording for Tier 0, secrets management, cloud entitlement management and scanning for Tier 1, endpoint privilege management for Tier 2, NHI governance and identity governance across tiers) and a profile view by organisation shape. The examples are not a league table. It also notes two market signals: GitGuardian's count of new hardcoded secrets in public commits, and consolidation of NHI products into larger platforms.",
   },
   {
     id: "credential-tiering-guardrails",
@@ -347,7 +347,7 @@ window.SITE_QA = [
     url: "/",
     keywords: ["case studies", "case study", "portfolio", "projects", "work examples", "list of case studies", "what's on this site", "whats on this site", "what is on the website", "sections"],
     answer:
-      "The site has 22 case studies (employer names, client details and internal metrics are left out of all of them): Credential Management Platform Strategy, PAM Modernization & Zero Standing Privilege, How I Run a Privileged Access Program, Privileged Access Migration Planning, PAM/NHI & Cloud Platform Evaluation, IAM Audit & Control-Mapping Framework, AI as a Security Product Co-worker, Non-Human Identity at Scale, Just-in-Time & Just-Enough-Access Elevation, Break-Glass Emergency Access, Secrets Sprawl & Consolidation, Third-Party & Vendor Privileged Access Governance, Access Recertification & IGA Automation, Passwordless Authentication Rollout, Cloud Entitlement Management (CIEM) at Scale, Agentic AI Identity Governance, the AI Processing Tax research piece, One Key, Every Agent (AI agent credential sharing), the Shadow AI Discovery Gap research piece, and Credential Tiering & the PAM Market (the Tier 0-3 model and where PAM tools fit). There's also the independent Secure India Exams project and a security blog.",
+      "The site has 22 case studies (employer names, client details and internal metrics are left out of all of them): Credential Management Platform Strategy, PAM Modernisation & Zero Standing Privilege, How I Run a Privileged Access Programme, Privileged Access Migration Planning, PAM/NHI & Cloud Platform Evaluation, IAM Audit & Control-Mapping Framework, AI as a Security Product Co-worker, Non-Human Identity at Scale, Just-in-Time & Just-Enough-Access Elevation, Break-Glass Emergency Access, Secrets Sprawl & Consolidation, Third-Party & Vendor Privileged Access Governance, Access Recertification & IGA Automation, Passwordless Authentication Rollout, Cloud Entitlement Management (CIEM) at Scale, Agentic AI Identity Governance, the AI Processing Tax research piece, One Key, Every Agent (AI agent credential sharing), the Shadow AI Discovery Gap research piece, and Credential Tiering & the PAM Market (the Tier 0-3 model and where PAM tools fit). There's also the independent Secure India Exams project and a security blog.",
   },
   {
     id: "credential-platform",
@@ -355,23 +355,23 @@ window.SITE_QA = [
     url: "/case-studies/credential-platform/",
     keywords: ["credential management platform strategy", "credential platform"],
     answer:
-      "\"Credential Management Platform Strategy\" covers how to turn scattered passwords, keys and tokens into one service. Credentials end up in vaults, config files, chat, wikis and pipeline variables, and the usual problem is that nobody owns the whole picture. The platform has three parts: a short service catalog, one named owner for every credential, and a lifecycle that runs the same way for all of them. Where a short-lived identity will do, use it before vaulting a long-lived secret.",
+      "\"Credential Management Platform Strategy\" covers how to turn scattered passwords, keys and tokens into one service. Credentials end up in vaults, config files, chat, wikis and pipeline variables, and the usual problem is that nobody owns the whole picture. The platform has three parts: a short service catalogue, one named owner for every credential, and a lifecycle that runs the same way for all of them. Where a short-lived identity will do, use it before vaulting a long-lived secret.",
   },
   {
     id: "pam-modernization",
-    title: "Case study: PAM Modernization & Zero Standing Privilege",
+    title: "Case study: PAM Modernisation & Zero Standing Privilege",
     url: "/case-studies/pam-modernization/",
     keywords: ["pam modernization", "zero standing privilege"],
     answer:
-      "\"PAM Modernization & Zero Standing Privilege\" is about moving privileged access from permanent admin rights to short, approved, recorded sessions, and proving to an auditor that it works. Most PAM programs stop once passwords are in a vault, and the remaining risk is access that never expires. Modernizing means four things together: vault the secret, rotate it, put a recorded session in front of it, and grant access only for the length of the task, with evidence at every step.",
+      "\"PAM Modernisation & Zero Standing Privilege\" is about moving privileged access from permanent admin rights to short, approved, recorded sessions, and proving to an auditor that it works. Most PAM programmes stop once passwords are in a vault, and the remaining risk is access that never expires. Modernising means four things together: vault the secret, rotate it, put a recorded session in front of it, and grant access only for the length of the task, with evidence at every step.",
   },
   {
     id: "privileged-access-program",
-    title: "Case study: How I Run a Privileged Access Program",
+    title: "Case study: How I Run a Privileged Access Programme",
     url: "/case-studies/privileged-access-program/",
     keywords: ["privileged access program", "pam program", "how i run", "pam roadmap", "pam rollout", "pam architecture", "pam poc", "proof of concept", "pam training", "go-live", "hypercare"],
     answer:
-      "\"How I Run a Privileged Access Program\" is the order I follow from the first conversation to the last training session. It starts with the organization's pain, not a tool: talk to stakeholders, assess any existing tool, run a proof of concept with more than one product against the real problems, then decide and engage professional services. Design and planning cover the architecture, inventory sign-off, wave plan and requirements, and policies such as break-glass and naming are approved before they are built. Delivery goes Dev, pre-prod, production with go/no-go criteria, a rollback plan and a security review of the platform, then training, go-live and hypercare. It also covers privilege beyond people (service accounts, IoT, OT, AI agents) and lists the documents I leave behind.",
+      "\"How I Run a Privileged Access Programme\" is the order I follow from the first conversation to the last training session. It starts with the organisation's pain, not a tool: talk to stakeholders, assess any existing tool, run a proof of concept with more than one product against the real problems, then decide and engage professional services. Design and planning cover the architecture, inventory sign-off, wave plan and requirements, and policies such as break-glass and naming are approved before they are built. Delivery goes Dev, pre-prod, production with go/no-go criteria, a rollback plan and a security review of the platform, then training, go-live and hypercare. It also covers privilege beyond people (service accounts, IoT, OT, AI agents) and lists the documents I leave behind.",
   },
   {
     id: "migration-planning",
@@ -379,7 +379,7 @@ window.SITE_QA = [
     url: "/case-studies/migration-planning/",
     keywords: ["migration planning", "privileged access migration", "pam migration"],
     answer:
-      "\"Privileged Access Migration Planning\" is how I plan a move from one privileged access tool to another so nothing the old tool quietly did gets lost. I start by analyzing what the current tool does, what it fails to do and what is inside it, then run discovery and get the plan signed off before anything moves. Waves follow dependency, risk, access criticality and rollback readiness, every secret is rotated at cutover, and the plan covers archiving logs and recordings and switching the old tool off.",
+      "\"Privileged Access Migration Planning\" is how I plan a move from one privileged access tool to another so nothing the old tool quietly did gets lost. I start by analysing what the current tool does, what it fails to do and what is inside it, then run discovery and get the plan signed off before anything moves. Waves follow dependency, risk, access criticality and rollback readiness, every secret is rotated at cutover, and the plan covers archiving logs and recordings and switching the old tool off.",
   },
   {
     id: "platform-evaluation",
@@ -459,7 +459,7 @@ window.SITE_QA = [
     url: "/case-studies/passwordless-authentication/",
     keywords: ["passwordless", "phishing-resistant", "authentication rollout", "passkey", "passkeys", "security key", "security keys", "fido2"],
     answer:
-      "\"Passwordless Authentication Rollout\" moves a workforce to phishing-resistant sign-in in risk order: privileged users first, then people who reach high-risk apps, then everyone else. A single company-wide date puts the heaviest support load on the worst day. Recovery decides whether the program works, since a lost key fixed by text message or password reset gives attackers an easier route. A fallback stays during each wave and retires only when adoption and help-desk data say it is stable. An advisory per-user risk score proposes the order and a named person approves it. Legacy apps and break-glass accounts get named plans.",
+      "\"Passwordless Authentication Rollout\" moves a workforce to phishing-resistant sign-in in risk order: privileged users first, then people who reach high-risk apps, then everyone else. A single company-wide date puts the heaviest support load on the worst day. Recovery decides whether the programme works, since a lost key fixed by text message or password reset gives attackers an easier route. A fallback stays during each wave and retires only when adoption and help-desk data say it is stable. An advisory per-user risk score proposes the order and a named person approves it. Legacy apps and break-glass accounts get named plans.",
   },
   {
     id: "ciem-at-scale",
@@ -467,7 +467,7 @@ window.SITE_QA = [
     url: "/case-studies/ciem-at-scale/",
     keywords: ["ciem", "cloud entitlement management", "toxic combination", "privilege escalation"],
     answer:
-      "\"Cloud Entitlement Management (CIEM) at Scale\" is about finding toxic entitlement combinations that individual cloud IAM rules miss. Cloud identities hold far more access than they use, and each cloud already records the usage data to measure that gap. What an identity can really do is the union of everything attached to it plus whatever it reaches through trust links. Every cut goes to an owner for approval with a rollback, backed by policy as code and organization-level guardrails. An advisory pass over the entitlement graph proposes combinations and must cite the policy statements behind each finding.",
+      "\"Cloud Entitlement Management (CIEM) at Scale\" is about finding toxic entitlement combinations that individual cloud IAM rules miss. Cloud identities hold far more access than they use, and each cloud already records the usage data to measure that gap. What an identity can really do is the union of everything attached to it plus whatever it reaches through trust links. Every cut goes to an owner for approval with a rollback, backed by policy as code and organisation-level guardrails. An advisory pass over the entitlement graph proposes combinations and must cite the policy statements behind each finding.",
   },
   {
     id: "agentic-ai-identity-governance",
@@ -483,7 +483,7 @@ window.SITE_QA = [
     url: "/case-studies/ai-processing-tax/",
     keywords: ["ai processing tax", "humangate", "decision-package gate", "production cost", "processing cost"],
     answer:
-      "\"The AI Processing Tax\" is independent research. AI made producing work nearly free but did not make deciding on it free, and that cost moves to whoever opens the file next, often the people with the least slack. The page checks the idea against four independent sources and is clear that none measures it directly. The control it specifies is a decision-package gate where an AI agent hands a request to a human: it sends back any handoff that has not done its own thinking first, and checks completeness, never correctness, so the human keeps the judgment. It is a design, not a built system.",
+      "\"The AI Processing Tax\" is independent research. AI made producing work nearly free but did not make deciding on it free, and that cost moves to whoever opens the file next, often the people with the least slack. The page checks the idea against four independent sources and is clear that none measures it directly. The control it specifies is a decision-package gate where an AI agent hands a request to a human: it sends back any handoff that has not done its own thinking first, and checks completeness, never correctness, so the human keeps the judgement. It is a design, not a built system.",
   },
   {
     id: "ai-agent-credential-sharing",
@@ -611,7 +611,7 @@ window.SITE_QA = [
     url: "/background/",
     keywords: ["background", "resume", "cv", "employment history"],
     answer:
-      "Roshan's background page (/background/) lists every role, date and certification. Note: every case study on the site is intentionally anonymized and excludes employer, client and internal operational data. The background page is the deliberate exception, including full employment history for verification.",
+      "Roshan's background page (/background/) lists every role, date and certification. Note: every case study on the site is intentionally anonymised and excludes employer, client and internal operational data. The background page is the deliberate exception, including full employment history for verification.",
   },
   {
     id: "experience-roles",
@@ -718,7 +718,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["neet-ug", "24 lakh", "exam leak cost", "how big is the problem", "exam scale", "crore", "paper leak cost", "why are exams vulnerable"],
     answer:
-      "From the whitepaper: India's national exams serve over 60 lakh candidates a year across 5,000+ centers. NEET-UG alone had 24.06 lakh candidates across ~4,750 centers in 2024. Procedural safeguards keep failing because they depend on humans reliably following rules under pressure. A single NEET-scale cancellation is estimated to cost ₹700 to 1,250 crore (re-exam logistics, candidate travel, academic delay, legal process), against ₹1,419 crore for the entire 3-year security program proposed, i.e. the program roughly breaks even on preventing one incident.",
+      "From the whitepaper: India's national exams serve over 60 lakh candidates a year across 5,000+ centres. NEET-UG alone had 24.06 lakh candidates across ~4,750 centres in 2024. Procedural safeguards keep failing because they depend on humans reliably following rules under pressure. A single NEET-scale cancellation is estimated to cost ₹700 to 1,250 crore (re-exam logistics, candidate travel, academic delay, legal process), against ₹1,419 crore for the entire 3-year security programme proposed, i.e. the programme roughly breaks even on preventing one incident.",
   },
   {
     id: "wp-four-pillars",
@@ -726,7 +726,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["four pillar", "4 pillar", "zero trust architecture", "pillars", "nist 800-207", "identity and access pillar", "secure content lifecycle", "national exam soc", "managed exam infrastructure", "mei", "four-pillar architecture", "four-pillar"],
     answer:
-      "The proposal's four mutually reinforcing pillars (aligned to NIST SP 800-207 Zero Trust Architecture): (1) Identity and access: biometric verification, zero standing privileges, just-in-time access, PAM-vaulted credentials re-authenticated every 15 minutes; (2) Secure content lifecycle: papers encrypted from AI-assisted authoring through HSM vaulting to geo-fenced, time-locked decryption requiring GPS + time window + two administrators together, plus invisible digital watermarking per copy; (3) Threat detection and security operations: AI-driven UEBA, a 24×7 National Exam-SOC with SIEM/SOAR and 20 pre-built playbooks executing in under 2 minutes; (4) Managed Exam Infrastructure (MEI): certificate-enrolled cameras, metal detectors, signal management and computer-vision proctoring hardening all 5,000 centers.",
+      "The proposal's four mutually reinforcing pillars (aligned to NIST SP 800-207 Zero Trust Architecture): (1) Identity and access: biometric verification, zero standing privileges, just-in-time access, PAM-vaulted credentials re-authenticated every 15 minutes; (2) Secure content lifecycle: papers encrypted from AI-assisted authoring through HSM vaulting to geo-fenced, time-locked decryption requiring GPS + time window + two administrators together, plus invisible digital watermarking per copy; (3) Threat detection and security operations: AI-driven UEBA, a 24×7 National Exam-SOC with SIEM/SOAR and 20 pre-built playbooks executing in under 2 minutes; (4) Managed Exam Infrastructure (MEI): certificate-enrolled cameras, metal detectors, signal management and computer-vision proctoring hardening all 5,000 centres.",
   },
   {
     id: "wp-lifecycle",
@@ -734,7 +734,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["exam lifecycle", "d-60", "paper creation", "timeline", "decryption window", "when does the paper decrypt", "how are papers destroyed", "chain of custody"],
     answer:
-      "The proposal specifies a fully logged lifecycle: paper setters go into air-gapped isolation at D-60; AI-assisted paper creation with mandatory SME review and digital signatures at D-45; encrypted distribution to regional vaults at D-14; building lockdown at D-3; and on exam day, a 30-minute decryption window where GPS geo-fence, authorized time window and two administrators must all align before the paper decrypts and its watermark is confirmed. Post-exam, papers move through a 7-year WORM digital archive, and physical copies go through dual-authorised, GPS-tracked shredding within 24 hours.",
+      "The proposal specifies a fully logged lifecycle: paper setters go into air-gapped isolation at D-60; AI-assisted paper creation with mandatory SME review and digital signatures at D-45; encrypted distribution to regional vaults at D-14; building lockdown at D-3; and on exam day, a 30-minute decryption window where GPS geo-fence, authorised time window and two administrators must all align before the paper decrypts and its watermark is confirmed. Post-exam, papers move through a 7-year WORM digital archive, and physical copies go through dual-authorised, GPS-tracked shredding within 24 hours.",
   },
   {
     id: "wp-identity-access",
@@ -742,7 +742,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["aadhaar", "biometric enrollment", "digital admit card", "invigilator selection", "sme isolation", "examination identity number", "ein", "student identity"],
     answer:
-      "Every actor gets a verified digital identity. Students: Aadhaar-verified registration, DigiLocker document pull, biometric enrollment (fingerprint + iris) tied to an Examination Identity Number (EIN), and a time-limited digitally-signed QR admit card. Subject Matter Experts (paper setters): minimum 10 years' experience, no conflicts of interest, randomly drawn from an encrypted National Examiner Registry, identity known only to the DG NTA and one Oversight Board member, isolated with devices surrendered and a ₹1 crore confidentiality penalty clause. Invigilators: notified of exam date at D-21 but told their actual center only the night before (D-1, 8 PM). This is the 'principle of surprise', so no one can pre-negotiate access, and any invigilator can be replaced without notice by a flying squad.",
+      "Every actor gets a verified digital identity. Students: Aadhaar-verified registration, DigiLocker document pull, biometric enrolment (fingerprint + iris) tied to an Examination Identity Number (EIN), and a time-limited digitally-signed QR admit card. Subject Matter Experts (paper setters): minimum 10 years' experience, no conflicts of interest, randomly drawn from an encrypted National Examiner Registry, identity known only to the DG NTA and one Oversight Board member, isolated with devices surrendered and a ₹1 crore confidentiality penalty clause. Invigilators: notified of exam date at D-21 but told their actual centre only the night before (D-1, 8 PM). This is the 'principle of surprise', so no one can pre-negotiate access, and any invigilator can be replaced without notice by a flying squad.",
   },
   {
     id: "wp-threat-model",
@@ -750,7 +750,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["threat model", "stride", "adversary", "risk register", "malicious insider", "organized leak syndicate", "mitre att&ck", "residual risk"],
     answer:
-      "The whitepaper names six adversary personas (malicious insider, organized leak syndicate, external cyber attacker, nation-state actor, opportunist candidate, compromised vendor) and runs a full STRIDE threat analysis. Its top scored risk is an insider leaking a pre-exam paper: inherent risk 20/25 (Critical), reduced to residual risk 6 (Medium) via Zero Standing Privileges, PAM, watermarking and UEBA behavioral analytics. Every other major risk (interception in transit, candidate impersonation, cyber intrusion, AI-tool manipulation, biometric breach, outage, supply-chain compromise, physical breach, collusion) is scored the same way, and SOC detection playbooks are mapped to MITRE ATT&CK tactics for measurable coverage.",
+      "The whitepaper names six adversary personas (malicious insider, organised leak syndicate, external cyber attacker, nation-state actor, opportunist candidate, compromised vendor) and runs a full STRIDE threat analysis. Its top scored risk is an insider leaking a pre-exam paper: inherent risk 20/25 (Critical), reduced to residual risk 6 (Medium) via Zero Standing Privileges, PAM, watermarking and UEBA behavioural analytics. Every other major risk (interception in transit, candidate impersonation, cyber intrusion, AI-tool manipulation, biometric breach, outage, supply-chain compromise, physical breach, collusion) is scored the same way, and SOC detection playbooks are mapped to MITRE ATT&CK tactics for measurable coverage.",
   },
   {
     id: "wp-ai-governance",
@@ -766,7 +766,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["governance structure", "nesc", "oversight board", "who is accountable", "national examination security council", "raci"],
     answer:
-      "A three-tier governance structure with no single point of unilateral authority (not even the DG of NTA): a National Examination Security Council (MoE Secretary, DG NTA, DG NIC, DG CERT-In, a retired Supreme Court judge, independent experts) sets final policy quarterly; a Program Steering Committee handles monthly operational decisions; a Technical Working Group handles weekly technical design; and an Independent Oversight Board (academics, a retired IPS officer, a civil-society rep, a student rep) audits annually and publishes a public transparency report.",
+      "A three-tier governance structure with no single point of unilateral authority (not even the DG of NTA): a National Examination Security Council (MoE Secretary, DG NTA, DG NIC, DG CERT-In, a retired Supreme Court judge, independent experts) sets final policy quarterly; a Programme Steering Committee handles monthly operational decisions; a Technical Working Group handles weekly technical design; and an Independent Oversight Board (academics, a retired IPS officer, a civil-society rep, a student rep) audits annually and publishes a public transparency report.",
   },
   {
     id: "wp-standards-compliance",
@@ -774,7 +774,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["nist csf", "iso 27001", "dpdp act", "cert-in directions", "it act 2000", "public examinations act 2024", "compliance matrix", "aadhaar act"],
     answer:
-      "The architecture is mapped control-by-control against recognized frameworks and Indian law: NIST Cybersecurity Framework 2.0 (Govern/Identify/Protect/Detect/Respond/Recover), ISO/IEC 27001:2022 Annex A, and Indian statutes: the DPDP Act 2023 (consent, purpose limitation, 6-hour breach notice, 3-year biometric erasure), CERT-In Directions 2022 (6-hour incident reporting), the IT Act 2000 (digital signature validity via NE-PKI), the Public Examinations (Prevention of Unfair Means) Act 2024 (watermark forensics as court-admissible evidence), and the Aadhaar Act (authentication-only, no Aadhaar number storage). The goal: compliance designed-in, not bolted on.",
+      "The architecture is mapped control-by-control against recognised frameworks and Indian law: NIST Cybersecurity Framework 2.0 (Govern/Identify/Protect/Detect/Respond/Recover), ISO/IEC 27001:2022 Annex A, and Indian statutes: the DPDP Act 2023 (consent, purpose limitation, 6-hour breach notice, 3-year biometric erasure), CERT-In Directions 2022 (6-hour incident reporting), the IT Act 2000 (digital signature validity via NE-PKI), the Public Examinations (Prevention of Unfair Means) Act 2024 (watermark forensics as court-admissible evidence), and the Aadhaar Act (authentication-only, no Aadhaar number storage). The goal: compliance designed-in, not bolted on.",
   },
   {
     id: "wp-resilience-privacy",
@@ -782,7 +782,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["disaster recovery", "rto rpo", "supply chain security", "sbom", "dpia", "accessibility", "divyang", "persons with disabilities", "privacy by design"],
     answer:
-      "Business continuity targets near-zero downtime: center-level paper decryption tolerates zero downtime via a local offline HSM cache; the national HSM vault recovers in under 15 minutes via active-active DR. Supply-chain controls include vendor risk tiering, mandatory SBOMs, sovereign (Indian-standard) sourcing of HSMs/PKI, and no vendor lock-in via open standards. Privacy is engineered in via a mandatory annual DPIA, data minimization, and biometric template deletion after 3 years. Accessibility is built in without weakening security, for example pre-registered, biometrically-enrolled scribes for candidates with disabilities, VSAT/offline HSM support for low-connectivity areas, and multi-language, separately-watermarked papers.",
+      "Business continuity targets near-zero downtime: centre-level paper decryption tolerates zero downtime via a local offline HSM cache; the national HSM vault recovers in under 15 minutes via active-active DR. Supply-chain controls include vendor risk tiering, mandatory SBOMs, sovereign (Indian-standard) sourcing of HSMs/PKI, and no vendor lock-in via open standards. Privacy is engineered in via a mandatory annual DPIA, data minimisation, and biometric template deletion after 3 years. Accessibility is built in without weakening security, for example pre-registered, biometrically-enrolled scribes for candidates with disabilities, VSAT/offline HSM support for low-connectivity areas, and multi-language, separately-watermarked papers.",
   },
   {
     id: "wp-breach-response",
@@ -790,7 +790,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["breach response", "incident severity", "p1 critical", "rollback", "5-phase response", "continuation vs cancellation", "flying squad response", "if there's a breach"],
     answer:
-      "Incidents are classified P1 (Critical, e.g. confirmed leak or HSM compromise, under 5 minutes to auto-contain) through P4 (Low). The universal response is 5 phases: Detect → Contain → Eradicate → Recover → Review. For a confirmed insider paper leak, the playbook auto-suspends sessions and revokes PAM credentials at T+0, identifies the source center via watermark extraction by T+5 minutes, notifies CERT-In and police by T+15, and requires a decision (rotate the question pool or halt the exam) by T+20 minutes. Within 30 days of any P1/P2 incident, the Independent Oversight Board must publish a public incident summary. Concealing a breach is treated as its own governance failure.",
+      "Incidents are classified P1 (Critical, e.g. confirmed leak or HSM compromise, under 5 minutes to auto-contain) through P4 (Low). The universal response is 5 phases: Detect → Contain → Eradicate → Recover → Review. For a confirmed insider paper leak, the playbook auto-suspends sessions and revokes PAM credentials at T+0, identifies the source centre via watermark extraction by T+5 minutes, notifies CERT-In and police by T+15, and requires a decision (rotate the question pool or halt the exam) by T+20 minutes. Within 30 days of any P1/P2 incident, the Independent Oversight Board must publish a public incident summary. Concealing a breach is treated as its own governance failure.",
   },
   {
     id: "wp-budget-kpis",
@@ -798,7 +798,7 @@ window.SITE_QA = [
     url: "/secure-india-exams/",
     keywords: ["budget", "3 year plan", "implementation timeline", "kpi", "cost per candidate", "roi", "phase 1 phase 2 phase 3", "36 month", "how much would this cost"],
     answer:
-      "A phased 36-month, 3-phase rollout across all 5,000 centers, totalling ₹1,419 crore (Phase 1: ₹385cr foundation: SOC, PAM, HSM/PKI, 200-centre pilot; Phase 2: ₹539cr core deployment: encrypted distribution, universal watermarking, 2,000 centers on MEI; Phase 3: ₹495cr full scale: all 5,000 centers, post-quantum crypto, ISO 27001). That works out to about ₹790 per candidate per year during the build (₹1,419 crore over 3 years for about 60 lakh candidates), and about ₹350 a year from Year 4. Target KPIs by Year 3: paper leak incidents down from 3 to 5 a year to 0, mean time to detect an anomaly under 5 minutes, 100% of staff on zero standing privileges, and 99.9% exam-day system uptime.",
+      "A phased 36-month, 3-phase rollout across all 5,000 centres, totalling ₹1,419 crore (Phase 1: ₹385cr foundation: SOC, PAM, HSM/PKI, 200-centre pilot; Phase 2: ₹539cr core deployment: encrypted distribution, universal watermarking, 2,000 centres on MEI; Phase 3: ₹495cr full scale: all 5,000 centres, post-quantum crypto, ISO 27001). That works out to about ₹790 per candidate per year during the build (₹1,419 crore over 3 years for about 60 lakh candidates), and about ₹350 a year from Year 4. Target KPIs by Year 3: paper leak incidents down from 3 to 5 a year to 0, mean time to detect an anomaly under 5 minutes, 100% of staff on zero standing privileges, and 99.9% exam-day system uptime.",
   },
   {
     id: "ai-governance-lab",
@@ -862,7 +862,7 @@ window.SITE_QA = [
     url: "/ai-governance-lab/round-7/",
     keywords: ["round seven", "round 7", "hr approval", "hire event", "pre-hire", "onboarding", "joiner", "entra", "active directory", "mfa", "sso", "birthright access", "talent acquisition", "bu hr", "background verification", "vendor onboarding", "reconciliation", "consent", "data collected"],
     answer:
-      "Round seven starts where an identity really starts: in HR. Talent acquisition HR and BU HR (two different people) approve, background verification must be clear, and only then does a hire event exist. That event is the only trigger. It carries only the minimum (name, email, team, job code, manager, start date); PAN, Aadhaar and bank details stay in HR. The AI agent prepares and proposes, and the gateway refuses a create request that no approved event backs. The account is created through an API, stays off until the start date, then turns on with only the access for the job code. MFA enrollment and the signed acceptable-use policy come on day one. Extra access the agent proposes from peers waits for the manager, and toxic combinations are refused. An auditor reconciles HR against the directory and flags accounts with no HR record. 12 cases (H1 to H12), all as guessed; the HR system, identity tool and directory are small models I wrote, not Workday, SailPoint or Entra. Re-counted on 25 Oct 2026 with the stricter rule, 12 of 14 control-off checks were noticed (first published as 14 of 14); H4, the same person may give both approvals, and H8, the signed policy is not required, were not (see /ai-governance-lab/errata/).",
+      "Round seven starts where an identity really starts: in HR. Talent acquisition HR and BU HR (two different people) approve, background verification must be clear, and only then does a hire event exist. That event is the only trigger. It carries only the minimum (name, email, team, job code, manager, start date); PAN, Aadhaar and bank details stay in HR. The AI agent prepares and proposes, and the gateway refuses a create request that no approved event backs. The account is created through an API, stays off until the start date, then turns on with only the access for the job code. MFA enrolment and the signed acceptable-use policy come on day one. Extra access the agent proposes from peers waits for the manager, and toxic combinations are refused. An auditor reconciles HR against the directory and flags accounts with no HR record. 12 cases (H1 to H12), all as guessed; the HR system, identity tool and directory are small models I wrote, not Workday, SailPoint or Entra. Re-counted on 25 Oct 2026 with the stricter rule, 12 of 14 control-off checks were noticed (first published as 14 of 14); H4, the same person may give both approvals, and H8, the signed policy is not required, were not (see /ai-governance-lab/errata/).",
   },
   {
     id: "ai-governance-lab-bypass",

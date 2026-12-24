@@ -22,9 +22,17 @@
     }).catch(function () { n.textContent = "The search index did not load. Try again, or use the topics page."; });
     return loading;
   }
+  // The site is in British spelling; a search in American spelling (or the other way round) finds the same pages.
+  var PAIRS = [["organis", "organiz"], ["authoris", "authoriz"], ["recognis", "recogniz"], ["summaris", "summariz"], ["standardis", "standardiz"], ["centralis", "centraliz"], ["minimis", "minimiz"], ["anonymis", "anonymiz"], ["prioritis", "prioritiz"], ["normalis", "normaliz"], ["modernis", "moderniz"], ["synchronis", "synchroniz"], ["analyse", "analyze"], ["behaviour", "behavior"], ["colour", "color"], ["catalogue", "catalog"], ["programme", "program"], ["judgement", "judgment"], ["centre", "center"], ["licence", "license"], ["enrolment", "enrollment"], ["defence", "defense"]];
+  function forms(w) {
+    var out = [w];
+    PAIRS.forEach(function (p) { [[p[0], p[1]], [p[1], p[0]]].forEach(function (d) { if (w.indexOf(d[0]) === 0 || (d[0].length > 6 && w.indexOf(d[0]) >= 0)) { var o = w.replace(d[0], d[1]); if (out.indexOf(o) < 0) out.push(o); } }); });
+    return out.filter(function (f) { return !out.some(function (g) { return g !== f && f.indexOf(g) >= 0; }); }); // "program" already finds "programme"
+  }
   function count(hay, w) { var c = 0, i = hay.indexOf(w); while (i >= 0 && c < 5) { c++; i = hay.indexOf(w, i + w.length); } return c; }
   function snippet(p, ws) {
     var i = -1;
+    ws = [].concat.apply([], ws.map(forms));
     ws.some(function (w) { i = p.lx.indexOf(w); return i >= 0; });
     var start = Math.max(0, i - 90), s = p.x.slice(start, start + 260);
     var html = (start > 0 ? "…" : "") + esc(s) + (start + 260 < p.x.length ? "…" : "");
@@ -41,11 +49,12 @@
     if (!ws.length) { n.textContent = raw ? "Type at least two letters." : ""; return; }
     load().then(function () {
       if (!data || q.value.trim() !== raw) return;
-      var phrase = ws.join(" "), pages = {}, order = [];
+      var fs = ws.map(forms), phrase = ws.join(" "), pages = {}, order = [];
       data.forEach(function (p) {
         var s = 0;
         for (var i = 0; i < ws.length; i++) {
-          var w = ws[i], c = count(p.lx, w), inT = p.lt.indexOf(w) >= 0, inH = p.lh.indexOf(w) >= 0;
+          var c = 0, inT = false, inH = false;
+          fs[i].forEach(function (w) { c += count(p.lx, w); inT = inT || p.lt.indexOf(w) >= 0; inH = inH || p.lh.indexOf(w) >= 0; });
           if (!c && !inT && !inH) return;
           s += c + (inT ? 4 : 0) + (inH ? 3 : 0);
         }

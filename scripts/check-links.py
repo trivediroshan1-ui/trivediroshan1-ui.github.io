@@ -29,7 +29,7 @@ for f, t in pages.items():
         if u.startswith(("mailto:", "tel:", "data:", "{{", "javascript:")):
             continue
         if u.startswith("http"):
-            if not u.startswith("https://roshantrivedi.co.in"):
+            if urlparse(u).hostname != "roshantrivedi.co.in":
                 continue
             u = urlparse(u).path or "/"
         if not u.startswith("/"):
@@ -39,7 +39,7 @@ for f, t in pages.items():
         if not exists(u):
             bad.add((f, u))
 # Share images: every og:image and twitter:image must exist, and so must the
-# image each post will ask for (assets/og-post-<slug>.png when it has share_title).
+# image each post will ask for (assets/og/post-<slug>.jpg when it has share_title).
 for f, t in pages.items():
     for m in re.finditer(r'<meta[^>]+(?:og:image|twitter:image)"[^>]+content="https://roshantrivedi\.co\.in(/[^"{?]+)', t):
         if not os.path.isfile(m.group(1).lstrip("/")):
@@ -47,7 +47,7 @@ for f, t in pages.items():
 if os.path.isdir("_posts"):
     for name in sorted(os.listdir("_posts")):
         if name.endswith(".md") and re.search(r"^share_title:", open(os.path.join("_posts", name), encoding="utf-8").read(), re.M):
-            img = "assets/og-post-" + re.sub(r"^\d{4}-\d{2}-\d{2}-", "", name[:-3]) + ".png"
+            img = "assets/og/post-" + re.sub(r"^\d{4}-\d{2}-\d{2}-", "", name[:-3]) + ".jpg"
             if not os.path.isfile(img):
                 bad.add(("_posts/" + name, "/" + img + " (share image)"))
 

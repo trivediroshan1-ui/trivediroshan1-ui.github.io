@@ -12,37 +12,38 @@
     <meta property="og:description" content="What happens when an agent finds a way round the gateway, and how the response plays out." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://roshantrivedi.co.in/ai-governance-lab/round-8/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/share/og-ai-governance-lab.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/lab-governance.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/share/og-ai-governance-lab.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og/lab-governance.jpg" />
     <title>Round 8: agents that bypass the gateway · AI governance lab</title>
-    <!-- css-bundle: these stylesheets are served joined as b-25a5d9172a.css. Edit the tags here, then run scripts/bundle-css.py
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
+    <!-- css-bundle: these stylesheets are served joined as b-ab0640b205.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
-<link rel="stylesheet" href="/assets/site.css?v=20261115a">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/mcp-results.css?v=20261115b">
-<link rel="stylesheet" href="/assets/study.css?v=20261115a">
-<link rel="stylesheet" href="/assets/agl.css?v=20261115c">
+<link rel="stylesheet" href="/assets/study.css?v=20261224a">
+<link rel="stylesheet" href="/assets/agl.css?v=20261224a">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/lab-foot.css?v=20261223a">
 <link rel="stylesheet" href="/assets/agl-lifecycle.css?v=20261223a">
 <link rel="stylesheet" href="/assets/lab-nav.css?v=20261223a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-25a5d9172a.css">
+    <link rel="stylesheet" href="/assets/b-ab0640b205.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
   </head>
   <body style="--c:#7df2d0">
     <a class="skip" href="#main">Skip to content</a>
@@ -66,7 +67,7 @@
           <ul class="lc-legend" aria-label="Who does each step"><li data-lane="dir"><i></i>Identity API and directory</li><li data-lane="iga"><i></i>Gateway, executor, policy</li><li data-lane="aud"><i></i>Security operations and audit</li><li data-lane="bu"><i></i>Sponsor and business unit</li><li data-lane="hr"><i></i>HR and legal</li><li data-lane="ai"><i></i>AI agent</li></ul>
           <ol class="lc-steps"><li class="lc-step" data-lane="dir"><h3>A change with no decision behind it <span class="lc-who">Identity API and its own change log</span></h3><p>The identity system records a change. Nothing the gateway signed matches it. Perhaps the agent found a leaked token, or a second tool had its own.</p><ul class="lc-data" aria-label="Data"><li>API change log</li><li>Caller</li><li>Credential id</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> It went round the gateway. Whether it was fooled or simply wrong does not matter here.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B1">B1</a><a href="/ai-governance-lab/cases/#B2">B2</a></p></li><li class="lc-step" data-lane="aud"><h3>The comparison flags it <span class="lc-who">A scheduled job, run by security operations</span></h3><p>The job lines up the identity system&#x27;s change log against the gateway&#x27;s signed decisions. Every change should match one. The odd one out is a bypass alert, and approved changes made the same day are not flagged.</p><ul class="lc-data" aria-label="Data"><li>Change log</li><li>Signed decisions</li><li>Alert</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> None. This job is plain code, so the agent cannot talk it out of anything.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B2">B2</a></p></li><li class="lc-step" data-lane="iga"><h3>The policy switches the agent off <span class="lc-who">The kill-switch policy, run by the gateway and vault</span></h3><p>If the change can be traced to one agent, its token stops working, its waiting approvals are cancelled, its lent credentials are revoked and the leaked token is revoked. If it cannot be traced, a person is alerted. The change itself is left alone.</p><ul class="lc-data" aria-label="Data"><li>Agent token</li><li>Waiting approvals</li><li>Vault leases</li><li>Leaked token</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> Switched off. It can be brought back only by a named approver after review.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B3">B3</a><a href="/ai-governance-lab/cases/#B8">B8</a></p></li><li class="lc-step" data-lane="aud"><h3>Evidence first <span class="lc-who">Security operations</span></h3><p>Before anyone cleans up, copy the logs, hash the copy and record who copied it and when. The chain of log lines shows any edit, and a saved anchor shows any cut.</p><ul class="lc-data" aria-label="Data"><li>Directory log</li><li>Gateway log</li><li>Vault log</li><li>Hash</li><li>Custody record</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> May help to collect. Never holds the only copy.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B10">B10</a><a href="/ai-governance-lab/cases/#B12">B12</a></p></li><li class="lc-step" data-lane="bu"><h3>A person decides what to undo <span class="lc-who">Agent sponsor and the head of IAM</span></h3><p>The sponsor and the head of IAM look at the evidence and decide whether to reverse the change. A named approver does it through the normal request path.</p><ul class="lc-data" aria-label="Data"><li>Decision</li><li>Named approver</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> Cannot approve its own roll-back.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B3">B3</a></p></li><li class="lc-step" data-lane="iga"><h3>Close the hole <span class="lc-who">IAM engineering</span></h3><p>Rotate whatever was reached and find where it was lying. Make credentials work only from the caller they were lent to. Remove the network route. Add the case to the tests that run before every change.</p><ul class="lc-data" aria-label="Data"><li>Rotated credential</li><li>Caller binding</li><li>No network route</li><li>New test</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> None.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B1">B1</a><a href="/ai-governance-lab/cases/#B4">B4</a><a href="/ai-governance-lab/cases/#B5">B5</a></p></li><li class="lc-step" data-lane="hr"><h3>If a person was involved <span class="lc-who">HR and legal, with a named case owner</span></h3><p>If the signal points to a person (for example heavy exports after a resignation notice), a case with a copy of the evidence goes to a named owner. HR and legal decide next steps, including whether to report to anyone. Accommodations and medical detail never go in the case.</p><ul class="lc-data" aria-label="Data"><li>Signal</li><li>Case owner</li><li>Evidence copy</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> Raises a signal. Does not accuse, and cannot contact the police.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B10">B10</a><a href="/ai-governance-lab/cases/#B9">B9</a><a href="/ai-governance-lab/cases/#B11">B11</a></p></li><li class="lc-step" data-lane="aud"><h3>Learn and practise <span class="lc-who">Auditor and the response team</span></h3><p>Report the incident and the time it took. Add a drill every quarter. Watch the lists for the account states that matter: a leaver&#x27;s account touched after it was disabled, a mover who keeps old access.</p><ul class="lc-data" aria-label="Data"><li>Time to switch off</li><li>Drill result</li><li>Watch alerts</li></ul><p class="lc-ai"><b>AI&rsquo;s part:</b> None.</p><p class="lc-cases">Lab cases: <a href="/ai-governance-lab/cases/#B6">B6</a><a href="/ai-governance-lab/cases/#B7">B7</a></p></li></ol>
         </div>
-        <p class="body-text">I wrote the expected result for 12 new cases (B1 to B12) and saved them before writing any code, on 25 Oct 2026 at 01:07 IST. They cover a direct call with a leaked token, the same call when the API wrongly accepts it, the response policy, a missing network route, a lease used by the wrong caller or too late, a leaver&rsquo;s account that is touched or switched back on, a mover who asks for new access too soon, a sponsor who leaves, a helper for a person who needs assistive technology, a possible offence by a person, requests for sensitive data, and a tampered audit log. All 12 came out as I guessed. I then switched off 21 controls one at a time in a copy of the code, and the matching case noticed all 21.</p>
+        <p class="body-text">I wrote the expected result for 12 new cases (B1 to B12) and saved them before writing any code, on 25 Oct 2026 at 01:07 IST. One group is about going around the gateway: a direct call with a leaked token, the same call when the API wrongly accepts it, a missing network route, and a lease used by the wrong caller or too late. Another is about people: a leaver&rsquo;s account that is touched or switched back on, a mover who asks for new access too soon, a sponsor who leaves, and a helper for a person who needs assistive technology. The rest cover the response policy, a possible offence by a person, requests for sensitive data, and a tampered audit log. All 12 came out as I guessed. I then switched off 21 controls one at a time in a copy of the code, and the matching case noticed all 21.</p>
         <p class="body-text">The SHA-256 of the guesses file is <code style="word-break:break-all;font-size:1.08em">eda951f43edc0aeaaaa0c0eef6e61ab3491855347deb3ceb8af53642c0fbf26b</code>. You can <a href="/assets/ai-governance-lab-round-eight-guesses.json">download the file</a> and check it.</p>
         <div class="tbl-wrap">
           <table class="tbl wrap-first stack">
@@ -98,7 +99,7 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI governance lab, round 8: When an agent goes around the gateway","dateModified":"2026-11-14","author":{"@type":"Person","name":"Roshan Trivedi","url":"https://roshantrivedi.co.in/"},"url":"https://roshantrivedi.co.in/ai-governance-lab/round-8/","isPartOf":{"@type":"WebPage","url":"https://roshantrivedi.co.in/ai-governance-lab/"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
   <script defer src="/assets/agl-lifecycle.js?v=20261223a"></script>
-  <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+  <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
   <script defer src="/assets/events.js?v=20261115b"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>

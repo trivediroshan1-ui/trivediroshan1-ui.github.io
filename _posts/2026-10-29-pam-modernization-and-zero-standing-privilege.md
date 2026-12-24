@@ -1,9 +1,9 @@
 ---
-title: "From Permanent Admin Rights to Zero Standing Privilege: A Practical PAM Modernization Path"
+title: "From Permanent Admin Rights to Zero Standing Privilege: A Practical PAM Modernisation Path"
 layout: post
 bg: post-plan
 motif: grid
-seo_title: "PAM Modernization to Zero Standing Privilege"
+seo_title: "PAM Modernisation to Zero Standing Privilege"
 date: 2026-10-29 13:00:00 +0530
 author: Roshan Trivedi
 series: pam
@@ -11,11 +11,11 @@ tags: [pam, zero-standing-privilege, privileged-access, iam, just-in-time]
 share_title: "From Permanent Admin Rights to Zero Standing Privilege"
 share_label: "Article · Privileged access"
 share_accent: green
-description: "Most PAM programs stop at the vault. This is the path from standing admin rights to short, approved, recorded sessions, with the proof an auditor will ask for."
+description: "Most PAM programmes stop at the vault. This is the path from standing admin rights to short, approved, recorded sessions, with the proof an auditor will ask for."
 place: vault
 ---
 
-# From Permanent Admin Rights to Zero Standing Privilege: A Practical PAM Modernization Path
+# From Permanent Admin Rights to Zero Standing Privilege: A Practical PAM Modernisation Path
 
 *Filed under: Privileged Access · Zero Standing Privilege*
 
@@ -23,7 +23,7 @@ place: vault
 
 ## The short version
 
-Most PAM programs stop once the passwords are in a vault. The risk that is left is access that never expires. Modernizing means four things working together: vault the secret, rotate it, put a recorded session in front of it, and grant access only for the length of the task. Each of those steps has to leave evidence an auditor can check without asking you to explain it.
+Most PAM programmes stop once the passwords are in a vault. The risk that is left is access that never expires. Modernising means four things working together: vault the secret, rotate it, put a recorded session in front of it, and grant access only for the length of the task. Each of those steps has to leave evidence an auditor can check without asking you to explain it.
 
 ## The problem
 
@@ -31,7 +31,7 @@ Privileged accounts are the ones that can change the system itself: domain admin
 
 Standing privilege makes it worse. If an admin group has forty members, then forty people, and any malware running as them, can reach every system that group covers, at any hour, whether or not they are doing admin work. When an admin signs in interactively to a workstation, credential material can stay in that machine's memory. That is why credential dumping (T1003) is such a common step right after the first foothold.
 
-## Where PAM programs stall
+## Where PAM programmes stall
 
 - **The vault is there, but the old door is still open.** Passwords are stored centrally, yet admins can still log in directly because nobody closed the direct path.
 - **Rotation skips the hard accounts.** The accounts nobody dares touch are the ones hard-coded in scripts or shared between teams.
@@ -102,6 +102,6 @@ The order matters. Finish each phase, and prove it, before starting the next.
 
 ## Read more
 
-The full case study, with the diagrams and the audit questions, is on my site: [PAM Modernization and Zero Standing Privilege](https://roshantrivedi.co.in/case-studies/pam-modernization/). The earlier posts in this series cover [PAM as an identity](https://roshantrivedi.co.in/writing/pam-as-an-identity/) and a [project plan by organization tier](https://roshantrivedi.co.in/writing/pam-project-plan-by-organization-tier/).
+The full case study, with the diagrams and the audit questions, is on my site: [PAM Modernisation and Zero Standing Privilege](https://roshantrivedi.co.in/case-studies/pam-modernization/). The earlier posts in this series cover [PAM as an identity](https://roshantrivedi.co.in/writing/pam-as-an-identity/) and a [project plan by organisation tier](https://roshantrivedi.co.in/writing/pam-project-plan-by-organization-tier/).
 
 **Roshan Trivedi** writes about privileged access, identity and AI governance at [roshantrivedi.co.in](https://roshantrivedi.co.in). Newsletter: [buttondown.com/trivedi](https://buttondown.com/trivedi).

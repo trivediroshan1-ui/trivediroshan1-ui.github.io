@@ -30,3 +30,4 @@ html[data-theme="light"] .bk-limits b{color:#864a08}
 
 @media(min-width:900px){#booklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}}
 html[data-theme="light"] #booklist [data-book="ca"] .tag{color:#1d4ed8!important}
+.cta + p.bk-note { margin-top: 1rem; }

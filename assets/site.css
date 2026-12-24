@@ -86,3 +86,4 @@ header.hero::before {
   }
 }
 @media print { main > section { animation: none !important; opacity: 1 !important; transform: none !important; } header.hero::before { display: none; } }
+:is(p, h2) + .approach-list { margin-top: 14px; } .approach-list + p { margin-top: 16px; } /* lists of cards keep their distance from the words around them */

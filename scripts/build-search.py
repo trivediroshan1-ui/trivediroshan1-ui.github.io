@@ -26,5 +26,5 @@ body = f'''      <section class="sec cat" aria-labelledby="sr-h">
 page = shell("/search/", "Search", "Search the full text of every page on roshantrivedi.co.in: labs, case studies, books and articles.",
              body, [("Home", "/"), ("Search", "/search/")],
              head_extra='    <link rel="stylesheet" href="/assets/catalogue.css?v=20261223a">\n'
-                        f'    <script defer src="/assets/search.js?v=20261115a" data-index="/assets/chatbot-index.json?v={stamp}"></script>')
+                        f'    <script defer src="/assets/search.js?v=20261224a" data-index="/assets/chatbot-index.json?v={stamp}"></script>')
 write("/search/", page)

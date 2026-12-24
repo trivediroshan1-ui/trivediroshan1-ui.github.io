@@ -7,38 +7,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#05061a" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
-    <meta name="description" content="A case study on finding the toxic entitlement combinations that individual cloud IAM rules miss." />
+    <meta name="description" content="How to find the toxic entitlement combinations that individual cloud IAM rules miss, cut excess access, and keep it from growing back." />
     <link rel="canonical" href="https://roshantrivedi.co.in/case-studies/ciem-at-scale/" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Cloud Entitlement Management (CIEM) at Scale" />
-    <meta property="og:description" content="A public-safe case study on cloud entitlement management, including an AI-advisory pass over the entitlement graph for toxic combinations." />
+    <meta property="og:description" content="How to find the toxic entitlement combinations that individual cloud IAM rules miss, cut excess access, and keep it from growing back." />
     <meta property="og:url" content="https://roshantrivedi.co.in/case-studies/ciem-at-scale/" />
-    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og-case-ciem-at-scale.png" />
+    <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/case-ciem-at-scale.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-case-ciem-at-scale.png" />
+    <meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og/case-ciem-at-scale.jpg" />
     <title>Cloud Entitlements (CIEM) at Scale &middot; Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
 
-    <!-- css-bundle: these stylesheets are served joined as b-b222bf4cb5.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-5fe7aacdc6.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/fonts.css?v=20261022b">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
 <link rel="stylesheet" href="/assets/polish.css?v=20261019d">
-<link rel="stylesheet" href="/assets/site.css?v=20261115a">
-<link rel="stylesheet" href="/assets/study.css?v=20261115a">
+<link rel="stylesheet" href="/assets/site.css?v=20261224a">
+<link rel="stylesheet" href="/assets/study.css?v=20261224a">
 <link rel="stylesheet" href="/assets/casestudy.css?v=20261104h">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/refresh.css?v=20261019e">
-<link rel="stylesheet" href="/assets/reading.css?v=20261104h">
-<link rel="stylesheet" href="/assets/nav.css?v=20261223a">
+<link rel="stylesheet" href="/assets/reading.css?v=20261224a">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
 <link rel="stylesheet" href="/assets/themes.css?v=20261114e">
 <link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
 <link rel="stylesheet" href="/assets/cs-discuss.css?v=20261104a">
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
-<link rel="stylesheet" href="/assets/world.css?v=20261223d">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-b222bf4cb5.css">
+    <link rel="stylesheet" href="/assets/b-5fe7aacdc6.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -48,7 +49,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Cloud Entitlement Management at Scale",
-  "description": "A case study on finding the toxic entitlement combinations that individual cloud IAM rules miss.",
+  "description": "How to find the toxic entitlement combinations that individual cloud IAM rules miss, cut excess access, and keep it from growing back.",
   "author": {
     "@type": "Person",
     "name": "Roshan Trivedi",
@@ -62,7 +63,7 @@
   "datePublished": "2026-07-27",
   "dateModified": "2026-10-01",
   "mainEntityOfPage": "https://roshantrivedi.co.in/case-studies/ciem-at-scale/",
-  "image": "https://roshantrivedi.co.in/assets/og-case-ciem-at-scale.png",
+  "image": "https://roshantrivedi.co.in/assets/og/case-ciem-at-scale.jpg",
   "articleSection": "Cloud identity",
   "isPartOf": {
     "@type": "CollectionPage",
@@ -71,9 +72,9 @@
   "keywords": "ciem, cloud iam, least privilege"
 }
     </script>
-    <script src="/assets/theme.js?v=20261223a"></script>
+    <script src="/assets/theme.js?v=20261224a"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261223f" defer></script>
+    <script src="/assets/nav.js?v=20261224a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://roshantrivedi.co.in/case-studies/"}, {"@type": "ListItem", "position": 3, "name": "Cloud Entitlement Management (CIEM) at Scale", "item": "https://roshantrivedi.co.in/case-studies/ciem-at-scale/"}]}]}</script>
   </head>
   <body class="read" style="--c:#c4b5fd">
@@ -95,9 +96,9 @@
         <svg class="doodle" viewBox="0 0 96 96" width="88" height="88" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 62 q-14 -2 -12 -16 q2 -12 16 -10 q4 -16 22 -14 q16 2 18 18 q16 0 14 16 q-2 8 -12 6 z"/><path d="M32 48 q16 -14 32 0 q-16 14 -32 0 z"/><circle cx="48" cy="48" r="4"/></svg>
         <h2>The short version</h2>
         <ul>
-          <li>Cloud identities hold far more access than they use. That gap is the main thing a cloud entitlement program works on, and each cloud already records the usage data needed to measure it.</li>
+          <li>Cloud identities hold far more access than they use. That gap is the main thing a cloud entitlement programme works on, and each cloud already records the usage data needed to measure it.</li>
           <li>Reviewing one role or one policy at a time misses combinations. What an identity can really do is the union of everything attached to it, plus whatever it can reach through trust links to other accounts.</li>
-          <li>Every cut goes to an owner for approval, ships with a rollback, and is backed by policy as code and organization-level guardrails, so the excess does not return.</li>
+          <li>Every cut goes to an owner for approval, ships with a rollback, and is backed by policy as code and organisation-level guardrails, so the excess does not return.</li>
         </ul>
       </div>
 
@@ -105,7 +106,7 @@
         <h2>The problem</h2>
         <p class="body-text">Cloud permissions pile up. A role is created for a project and given broad rights so the launch does not slip. A person changes teams and keeps their old access. A pipeline&rsquo;s service account gets one more policy each time a deploy fails. Nobody takes anything away, because removing access can break something and nobody can say for sure that it will not.</p>
         <p class="body-text">Four kinds of identity sit in that pile: people, workloads, federated identities that arrive through a corporate directory or an outside provider, and service accounts that exist for one job. Each cloud models them in its own way. The names, the policy languages and the ways of attaching permissions all differ, so a view built for one cloud tells you little about the next.</p>
-        <p class="body-text">Two problems come out of this. The first is size. Granted permissions are much larger than used permissions, and that gap is attack surface. The second is shape. When policies are reviewed one at a time, combinations go unseen. An identity can hold two permissions that each look reasonable and that together let it change its own access, or reach data that another account controls. The real entitlement is the union of every policy attached to the identity. In the program this page describes, that was the starting point: policies reviewed singly, with risky combinations found late or by chance.</p>
+        <p class="body-text">Two problems come out of this. The first is size. Granted permissions are much larger than used permissions, and that gap is attack surface. The second is shape. When policies are reviewed one at a time, combinations go unseen. An identity can hold two permissions that each look reasonable and that together let it change its own access, or reach data that another account controls. The real entitlement is the union of every policy attached to the identity. In the programme this page describes, that was the starting point: policies reviewed singly, with risky combinations found late or by chance.</p>
       </section>
 
       <section id="identities">
@@ -127,14 +128,14 @@
         <p class="body-text">Three words carry most of the confusion in this area, so I define them early and keep them fixed.</p>
         <ul class="plain-list">
           <li><strong>Granted</strong> is what is written in the policies attached to an identity.</li>
-          <li><strong>Effective</strong> is what the identity can do once everything is combined: direct policies, group or role membership, resource policies, permission boundaries, organization-level guardrails, deny rules and trust relationships. Effective permissions are what an attacker inherits.</li>
+          <li><strong>Effective</strong> is what the identity can do once everything is combined: direct policies, group or role membership, resource policies, permission boundaries, organisation-level guardrails, deny rules and trust relationships. Effective permissions are what an attacker inherits.</li>
           <li><strong>Used</strong> is what the logs show the identity did over a stated window.</li>
         </ul>
-        <p class="body-text">The work is the gap between effective and used, and the paths hidden inside effective. The three major clouds each publish usage data that helps. The table below summarizes what their documentation says, without ranking them.</p>
+        <p class="body-text">The work is the gap between effective and used, and the paths hidden inside effective. The three major clouds each publish usage data that helps. The table below summarises what their documentation says, without ranking them.</p>
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Need</th><th>AWS</th><th>Microsoft Azure and Entra</th><th>Google Cloud</th></tr></thead>
           <tbody>
-            <tr><td data-label="Need">Report on unused access</td><td data-label="AWS">IAM Access Analyzer unused access findings cover unused roles, access keys and passwords, and unused services and actions for active roles and users. The tracking period can be set from 1 to 365 days, for one account or a whole organization.</td><td data-label="Microsoft Azure and Entra">Access reviews can be limited to inactive users, for up to 730 days. Reviewers see the person&rsquo;s last sign-in or last application access as a recommendation.</td><td data-label="Google Cloud">The IAM recommender compares the permissions a principal holds with those it used, using at most the most recent 90 days of data.</td></tr>
+            <tr><td data-label="Need">Report on unused access</td><td data-label="AWS">IAM Access Analyzer unused access findings cover unused roles, access keys and passwords, and unused services and actions for active roles and users. The tracking period can be set from 1 to 365 days, for one account or a whole organisation.</td><td data-label="Microsoft Azure and Entra">Access reviews can be limited to inactive users, for up to 730 days. Reviewers see the person&rsquo;s last sign-in or last application access as a recommendation.</td><td data-label="Google Cloud">The IAM recommender compares the permissions a principal holds with those it used, using at most the most recent 90 days of data.</td></tr>
             <tr><td data-label="Need">Right-size from observed use</td><td data-label="AWS">Policy generation reads up to 90 days of CloudTrail activity and drafts a policy from the actions it finds.</td><td data-label="Microsoft Azure and Entra">Access reviews cover Azure resource roles and Entra roles in Privileged Identity Management, including service principals with direct access.</td><td data-label="Google Cloud">Role recommendations suggest removing a role, replacing it with a less permissive one, or creating a custom role from the permissions observed.</td></tr>
             <tr><td data-label="Need">Per-identity last use</td><td data-label="AWS">Last accessed information shows service and action use, including denied attempts. Service information is tracked for at least 400 days.</td><td data-label="Microsoft Azure and Entra">Sign-in and application activity shown to reviewers.</td><td data-label="Google Cloud">Recommendations consider direct API calls and use through the console.</td></tr>
             <tr><td data-label="Need">Applying and undoing</td><td data-label="AWS">A generated policy is reviewed, edited and attached by a person.</td><td data-label="Microsoft Azure and Entra">An optional setting applies review results automatically and removes denied access.</td><td data-label="Google Cloud">Recommendations are never applied automatically. Applied or dismissed choices can be reverted from the history for 90 days.</td></tr>
@@ -166,7 +167,7 @@
           <li><h3>Draft the smallest change that keeps real work running</h3><p>Remove what is unused first. Narrow wildcards to observed resources. Split roles that serve two jobs. Add by hand any permission the logs cannot show. Run the draft through policy validation before a person sees it.</p><div class="why"><span><b>Guardrail</b>Policy checks pass before review</span><span><b>Evidence</b>Before and after diff</span></div></li>
           <li><h3>Approve</h3><p>The resource owner confirms the work still runs. Security confirms the risk. This is the same approval gate used for standing privileged access changes, so remediation follows a process people already know and auditors already trust.</p><div class="why"><span><b>Guardrail</b>The author of a change cannot approve it</span><span><b>Evidence</b>Approval record</span></div></li>
           <li><h3>Apply in stages, with a rollback ready</h3><p>Start in the lowest-risk environment. Keep the previous policy in version control and rehearse the restore before the cut. Watch denied calls for a set period afterwards and treat a new denial as a signal to look, not as proof the cut was wrong.</p><div class="why"><span><b>Guardrail</b>Rollback tested before the change</span><span><b>Evidence</b>Change record and rollback copy</span></div></li>
-          <li><h3>Keep it from growing back</h3><p>Move the new policy into code, so the repository is the source of truth. Put organization-level boundaries in place for the grants nobody should make. Re-run the loop on a schedule.</p><div class="why"><span><b>Guardrail</b>Console changes outside the pipeline raise an alert</span><span><b>Evidence</b>Drift report and review record</span></div></li>
+          <li><h3>Keep it from growing back</h3><p>Move the new policy into code, so the repository is the source of truth. Put organisation-level boundaries in place for the grants nobody should make. Re-run the loop on a schedule.</p><div class="why"><span><b>Guardrail</b>Console changes outside the pipeline raise an alert</span><span><b>Evidence</b>Drift report and review record</span></div></li>
         </ol>
         <h3 style="font:800 17px var(--display);margin:26px 0 0">Example: a nightly pipeline role</h3>
         <p class="body-text" style="margin-top:6px">This is an illustration, not a specific event.</p>
@@ -182,7 +183,7 @@
         <p class="body-text">A cleanup that ends is a cleanup that reverses. Three mechanisms work together.</p>
         <ul class="plain-list">
           <li><strong>Policy as code.</strong> Policies live in a repository and ship through a pipeline. AWS describes custom policy checks in IAM Access Analyzer that compare an updated policy with the existing one and report new access, or confirm that specified access is not allowed. Wired into the pipeline, a change that adds access stops there for review.</li>
-          <li><strong>Organization-level boundaries.</strong> Service control policies in AWS Organizations do not grant permissions. They set the outer limit of what can be granted, so an undesired permission cannot take effect even when an attached policy allows it. They govern principals inside the organization, and they do not apply to the management account. Google Cloud offers deny policies, which override allow policies. Both are blunt tools, so I write each one narrowly, with a named exception route.</li>
+          <li><strong>Organisation-level boundaries.</strong> Service control policies in AWS Organizations do not grant permissions. They set the outer limit of what can be granted, so an undesired permission cannot take effect even when an attached policy allows it. They govern principals inside the organisation, and they do not apply to the management account. Google Cloud offers deny policies, which override allow policies. Both are blunt tools, so I write each one narrowly, with a named exception route.</li>
           <li><strong>A rhythm of review.</strong> Entra access reviews, with owners or managers as reviewers, give a scheduled way to confirm human and service principal access. For the rest, I rerun the analysis on a calendar and compare it with the last snapshot.</li>
         </ul>
       </section>
@@ -194,7 +195,7 @@
           <li><b>2. Get read-only visibility</b>Collect identities, grants and activity logs. Confirm logging is on and complete before trusting any usage number.<small><em>Done when</em>One inventory exists, and gaps in logging are written down.</small></li>
           <li><b>3. Take the easy cuts</b>Retire identities, keys and roles with no use and no owner, through the approval gate.<small><em>Done when</em>The first batch is approved, applied and recorded, with rollback proven.</small></li>
           <li><b>4. Tackle combinations and trust</b>Review cross-account and federated trust, then escalation paths from the analysis.<small><em>Done when</em>Every trust link has an owner and a reason.</small></li>
-          <li><b>5. Add prevention</b>Put policies in code, add organization-level boundaries and turn on drift alerts.<small><em>Done when</em>A broad grant made outside the pipeline is caught or blocked.</small></li>
+          <li><b>5. Add prevention</b>Put policies in code, add organisation-level boundaries and turn on drift alerts.<small><em>Done when</em>A broad grant made outside the pipeline is caught or blocked.</small></li>
           <li><b>6. Run it on a rhythm</b>Schedule the loop, keep the exception register and report to owners.<small><em>Done when</em>The loop runs without me asking for it.</small></li>
         </ol>
       </section>
@@ -212,7 +213,7 @@
             <tr><td data-label="Guardrail">Findings cite the statements behind them</td><td data-label="What it stops">Conclusions nobody can check</td><td data-label="How you check it">Sample findings and re-derive them by hand</td></tr>
             <tr><td data-label="Guardrail">Author cannot approve their own change</td><td data-label="What it stops">One person changing access alone</td><td data-label="How you check it">Approval log shows two different people</td></tr>
             <tr><td data-label="Guardrail">Rollback tested before the change</td><td data-label="What it stops">A broken service staying broken while people search for the old policy</td><td data-label="How you check it">Restore drill in a test account</td></tr>
-            <tr><td data-label="Guardrail">Organization-level boundaries and policy checks</td><td data-label="What it stops">Broad grants reappearing later</td><td data-label="How you check it">Try a forbidden grant in a test account and confirm it fails</td></tr>
+            <tr><td data-label="Guardrail">Organisation-level boundaries and policy checks</td><td data-label="What it stops">Broad grants reappearing later</td><td data-label="How you check it">Try a forbidden grant in a test account and confirm it fails</td></tr>
             <tr><td data-label="Guardrail">Audit logs outside the control of the people reviewed</td><td data-label="What it stops">Evidence changing after the fact</td><td data-label="How you check it">Confirm administrators cannot edit the log store</td></tr>
           </tbody></table></div>
       </section>
@@ -226,7 +227,7 @@
             <tr><td data-label="Question">How do you know this access is still needed?</td><td data-label="Where the answer comes from">Usage report with window dates, and the owner&rsquo;s confirmation</td></tr>
             <tr><td data-label="Question">What was removed last quarter, and who approved it?</td><td data-label="Where the answer comes from">Change records and approval records</td></tr>
             <tr><td data-label="Question">Which accounts and outside identity providers are trusted?</td><td data-label="Where the answer comes from">Trust inventory and external-access findings</td></tr>
-            <tr><td data-label="Question">Who can change the guardrails?</td><td data-label="Where the answer comes from">Repository history and the access list for the repository and the organization root</td></tr>
+            <tr><td data-label="Question">Who can change the guardrails?</td><td data-label="Where the answer comes from">Repository history and the access list for the repository and the organisation root</td></tr>
             <tr><td data-label="Question">Can a bad change be undone?</td><td data-label="Where the answer comes from">Rollback copy and the last restore drill</td></tr>
             <tr><td data-label="Question">Are administrative actions logged?</td><td data-label="Where the answer comes from">Logging configuration and a completeness check</td></tr>
           </tbody></table></div>
@@ -234,14 +235,14 @@
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Standard</th><th>Reference</th><th>What it asks for</th></tr></thead>
           <tbody>
-            <tr><td data-label="Standard">NIST SP 800-53 Rev. 5</td><td data-label="Reference"><code class="ref">AC-6</code></td><td data-label="What it asks for">Employ least privilege, allowing only authorized accesses that are necessary for assigned tasks.</td></tr>
+            <tr><td data-label="Standard">NIST SP 800-53 Rev. 5</td><td data-label="Reference"><code class="ref">AC-6</code></td><td data-label="What it asks for">Employ least privilege, allowing only authorised accesses that are necessary for assigned tasks.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AC-6(5)</code>, <code class="ref">AC-6(7)</code>, <code class="ref">AC-6(9)</code></td><td data-label="What it asks for">Enhancements titled Privileged Accounts, Review of User Privileges, and Log Use of Privileged Functions.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AC-2</code>, <code class="ref">AC-2(3)</code>, <code class="ref">AC-2(4)</code></td><td data-label="What it asks for">Account management, including monitoring account use and reviewing accounts. Disabling accounts that are expired or inactive. Automatically auditing account changes.</td></tr>
-            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-12</code></td><td data-label="What it asks for">Audit record generation for the event types the organization has chosen to log.</td></tr>
+            <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">AU-12</code></td><td data-label="What it asks for">Audit record generation for the event types the organisation has chosen to log.</td></tr>
             <tr><td data-label="Standard"></td><td data-label="Reference"><code class="ref">CM-3</code></td><td data-label="What it asks for">Configuration-controlled changes are reviewed, approved or disapproved with security impact in mind, documented, implemented, and recorded.</td></tr>
             <tr><td data-label="Standard">CIS AWS Foundations Benchmark</td><td data-label="Reference">IAM section</td><td data-label="What it asks for">Includes recommendations titled &ldquo;IAM user credentials unused for 45 days should be removed&rdquo;, &ldquo;IAM users should not have IAM policies attached&rdquo;, and &ldquo;IAM Access Analyzer external access analyzer should be enabled&rdquo;. Recommendation numbers differ between benchmark versions, so check the version you use.</td></tr>
           </tbody></table></div>
-        <p class="body-text" style="margin-top:14px">Two caveats. I read the NIST control text through a public mirror of the catalog and the CIS titles through AWS Security Hub documentation, and both are secondary sources, listed as such below. I did not verify CIS benchmarks for other clouds, so I leave them out.</p>
+        <p class="body-text" style="margin-top:14px">Two caveats. I read the NIST control text through a public mirror of the catalogue and the CIS titles through AWS Security Hub documentation, and both are secondary sources, listed as such below. I did not verify CIS benchmarks for other clouds, so I leave them out.</p>
       </section>
 
       <section id="governance">
@@ -249,8 +250,8 @@
         <div class="tbl-wrap"><table class="tbl wrap-first stack">
           <thead><tr><th>Role</th><th>Owns</th></tr></thead>
           <tbody>
-            <tr><td data-label="Role">Program owner</td><td data-label="Owns">Scope, roadmap, the approval process and the exception register</td></tr>
-            <tr><td data-label="Role">Cloud platform teams</td><td data-label="Owns">Account structure, organization-level boundaries and the pipeline that ships policy</td></tr>
+            <tr><td data-label="Role">Programme owner</td><td data-label="Owns">Scope, roadmap, the approval process and the exception register</td></tr>
+            <tr><td data-label="Role">Cloud platform teams</td><td data-label="Owns">Account structure, organisation-level boundaries and the pipeline that ships policy</td></tr>
             <tr><td data-label="Role">Identity and resource owners</td><td data-label="Owns">Each identity: its purpose, its access and its retirement</td></tr>
             <tr><td data-label="Role">Security architecture</td><td data-label="Owns">Risk rules, escalation patterns and exception criteria</td></tr>
             <tr><td data-label="Role">Internal audit</td><td data-label="Owns">Independent checking, separate from those who run the controls</td></tr>
@@ -270,7 +271,7 @@
           <li><strong>Cuts land too fast.</strong> One broken service teaches a whole company to resist the next cleanup. Go in stages, and start with what has no owner and no use.</li>
           <li><strong>Tool output gets treated as the answer.</strong> A report of unused access is a question for the owner. It is not a decision.</li>
           <li><strong>Trust links are missed.</strong> Each account looks fine on its own, and the problem sits in the link between two of them.</li>
-          <li><strong>Blunt guardrails cause outages.</strong> An organization-level deny or boundary applies everywhere it is attached. A wrong one blocks legitimate work across many teams, so test it first in a small scope.</li>
+          <li><strong>Blunt guardrails cause outages.</strong> An organisation-level deny or boundary applies everywhere it is attached. A wrong one blocks legitimate work across many teams, so test it first in a small scope.</li>
           <li><strong>Fixes drift back.</strong> Without policy as code and alerts on console changes, the next urgent deploy puts the wildcard back.</li>
         </ul>
       </section>
@@ -288,7 +289,7 @@
           <li><strong>I write the exception route into the guardrail.</strong> People will find a way around a boundary with no door. A documented door with an owner and an end date is easier to watch.</li>
           <li><strong>I report open exceptions, not a single score.</strong> A number invites debate about the number. A list of named exceptions gets closed.</li>
         </ul>
-        <p class="body-text">The method behind the approval gate and the wave planning is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Program</a>.</p>
+        <p class="body-text">The method behind the approval gate and the wave planning is in <a href="/case-studies/privileged-access-program/">How I Run a Privileged Access Programme</a>.</p>
       </section>
 
       <section id="sources">
@@ -308,7 +309,7 @@
           <li><a href="https://docs.cloud.google.com/policy-intelligence/docs/review-apply-role-recommendations">Google Cloud: Review and apply role recommendations</a></li>
           <li><a href="https://docs.cloud.google.com/iam/docs/deny-access">Google Cloud: Deny access to resources</a></li>
           <li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST SP 800-53 Rev. 5, Security and Privacy Controls</a></li>
-          <li><a href="https://csf.tools/reference/nist-sp-800-53/r5/ac/ac-6/">CSF Tools: AC-6 Least Privilege</a>, <a href="https://csf.tools/reference/nist-sp-800-53/r5/ac/ac-2/">AC-2</a>, <a href="https://csf.tools/reference/nist-sp-800-53/r5/au/">AU family (AU-12)</a>, <a href="https://csf.tools/reference/nist-sp-800-53/r5/cm/">CM family (CM-3)</a> (secondary mirror of the NIST catalog, used to read control text)</li>
+          <li><a href="https://csf.tools/reference/nist-sp-800-53/r5/ac/ac-6/">CSF Tools: AC-6 Least Privilege</a>, <a href="https://csf.tools/reference/nist-sp-800-53/r5/ac/ac-2/">AC-2</a>, <a href="https://csf.tools/reference/nist-sp-800-53/r5/au/">AU family (AU-12)</a>, <a href="https://csf.tools/reference/nist-sp-800-53/r5/cm/">CM family (CM-3)</a> (secondary mirror of the NIST catalogue, used to read control text)</li>
         </ol>
         <p class="note-box">This is a reference approach, not a description of any employer&rsquo;s system. It contains no client or internal data. The worked example is illustrative. Provider features are cited only as sources of the facts stated, were read in vendor documentation on 1 Oct 2026, and change often, so check current documentation before relying on them. Control references are as published in the standards listed above.</p>
       </section>
@@ -331,11 +332,11 @@
     <footer class="hg-foot"><div><span>&copy; 2026 Roshan Trivedi &middot; Bengaluru, India &middot; No employer or client data</span><nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/speaking/">Speaking</a><a href="/#contact">Contact</a><a href="/feed.xml">RSS</a></nav></div></footer>
     <script src="/assets/diagram.js?v=20261115m" defer></script>
     <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b" />
-    <script defer src="/assets/chatbot-widget.js?v=20261223e"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
       <script defer src="/assets/casestudy.js?v=20261021b"></script>
       <script defer src="/assets/cs-discuss.js?v=20261104a"></script>
-      <script defer src="/assets/showcase.js?v=20261021b"></script>
+      <script defer src="/assets/showcase.js?v=20261224a"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
