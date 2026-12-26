@@ -20,7 +20,7 @@ COLLECTIONS = [
     ("ai", "AI agents and governance", "AI agents acting with real access, approvals for tool calls, and governing AI use."),
     ("site", "About me and finding your way", "Who I am, how I work, and the pages that help you find things."),
 ]
-PREFIX = [("/ca-mfa-lab/", "signin"), ("/nhi-lab/", "nhi"), ("/ai-governance-lab/", "ai"), ("/mcp-lab/", "ai"),
+PREFIX = [("/agent-token-lab/", "ai"), ("/writing/the-agent-that-kept-working/", "ai"), ("/writing/use-ai-dont-hand-it-the-keys/", "ai"), ("/ca-mfa-lab/", "signin"), ("/nhi-lab/", "nhi"), ("/ai-governance-lab/", "ai"), ("/mcp-lab/", "ai"),
           ("/mcp-human-approval-gateway/", "ai"), ("/writing/pam-", "pam"), ("/tools/tier-check/", "pam")]
 SITE_PAGES = {"/", "/about/", "/background/", "/ai/", "/talk/", "/speaking/", "/now/", "/writing/", "/case-studies/", "/book/",
               "/labs/", "/labs/cases/", "/design-system/", "/start/", "/topics/", "/glossary/", "/privacy/", "/method/",
@@ -35,7 +35,7 @@ WORDS = {  # checked in this order; the first collection with a match wins
     "pam": ["privileg", "pam", "vault", "break-glass", "credential", "jit", "recertif", "audit", "vendor", "migration", "platform"],
 }
 TYPES = [("/labs/cases/", "Catalogue"), ("/case-studies/", "Case study"), ("/writing/", "Article"), ("/book/", "Books"),
-         ("/tools/", "Tool"), ("/nhi-lab/book/", "Books"), ("/ca-mfa-lab/book/", "Books"), ("/ca-mfa-lab/", "Lab"), ("/nhi-lab/", "Lab"), ("/ai-governance-lab/", "Lab"), ("/mcp-lab/", "Lab"),
+         ("/tools/", "Tool"), ("/nhi-lab/book/", "Books"), ("/agent-token-lab/book/", "Books"), ("/agent-token-lab/", "Lab"), ("/ca-mfa-lab/book/", "Books"), ("/ca-mfa-lab/", "Lab"), ("/nhi-lab/", "Lab"), ("/ai-governance-lab/", "Lab"), ("/mcp-lab/", "Lab"),
          ("/mcp-human-approval-gateway/", "Lab"), ("/secure-india-exams/", "Research")]
 
 pal = (ROOT / "assets/palette-data.js").read_text(encoding="utf-8")

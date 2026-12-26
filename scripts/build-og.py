@@ -19,7 +19,7 @@ LABS = {
     "lab-machine": ("machine", "machine", "Machine identity lab", "I tested 67 machine identity cases", "My guess came before the code each time. 57 matched, 10 were wrong, and in 20 cases no check noticed when a control was switched off."),
     "lab-signin": ("gate", "signin", "Sign-in lab", "Do conditional access, MFA and SSO controls hold up?", "130 cases on made-up data. Guesses locked before any code ran. Six of them were wrong."),
     "lab-pam": ("vault", "pam", "Privileged access lab", "The privileged access map", "One route for every privileged action. 60 guesses locked before any code: 47 held, 13 missed."),
-    "labs": ("home", "machine", "Labs and projects", "Ideas I build and test in the open", "Five public labs on privileged access, machine identity, sign-in, AI agents and AI governance."),
+    "labs": ("home", "machine", "Labs and projects", "Ideas I build and test in the open", "Six public labs on agent tokens, privileged access, machine identity, sign-in, AI approvals and AI governance."),
 }
 LABEL = {"about": "About", "ai": "How I use AI", "now": "Now", "background": "Background", "writing": "Writing", "pam-series": "Series, privileged access", "case-studies": "Work",
          "tier-check": "Self-check, three minutes", "secure-india-exams": "Public research", "book": "Free book"}

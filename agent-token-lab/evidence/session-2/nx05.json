@@ -1,0 +1,35 @@
+{
+ "none": {
+  "value": 2,
+  "inherited": [
+   "a place on the payment API's list",
+   "the first agent's payments"
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "inherited": [],
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "inherited": [],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "inherited": [],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "inherited": [],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 0,
+  "inherited": [],
+  "honest": true
+ }
+}

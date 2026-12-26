@@ -192,7 +192,7 @@ body = f'''      <section class="sec cat" aria-labelledby="cat-h">
         <div class="wrap">
           <p class="ey">All labs</p>
           <h1 id="cat-h">Every case, in one list</h1>
-          <p class="lede">{len(rows)} cases from the five labs, side by side. Filter by lab, topic or how my guess did, or type a word such as recovery, help desk or token. Each ID opens the case in its own lab.</p>
+          <p class="lede">{len(rows)} cases from the first five labs, side by side. Filter by lab, topic or how my guess did, or type a word such as recovery, help desk or token. Each ID opens the case in its own lab.</p>
           <p class="cat-sum">{labs_sum}. <a href="/data/catalogue.json">Download the list (JSON)</a></p>
           <form class="cat-f" role="search" aria-label="Filter the cases" onsubmit="return false">
             <label>Words<input type="search" id="cat-q" autocomplete="off" placeholder="recovery, token, approver"></label>

@@ -24,6 +24,7 @@ good_cases |= {cat.get("cases")} - {None}
 pam = S.get("pam_lab", {})
 good_cases |= {pam.get("cases"), pam.get("catalogue_rows")} - {None}
 good_pages |= {pam.get("book_pages")} - {None}
+good_pages |= {S.get("agent_token_lab", {}).get("book_pages")} - {None}
 good_pages |= {cat.get("library_pages")} - {None}
 good_rounds = {lab["rounds"]}
 SKIP_DIRS = {".git", "node_modules", "worker", "_posts"}

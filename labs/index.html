@@ -7,21 +7,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Labs and projects &middot; Roshan Trivedi</title>
     <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
-    <meta name="description" content="Five identity labs tested in the open, with guesses locked first: privileged access, sign-in and MFA, machine identity, AI governance and MCP approvals.">
+    <meta name="description" content="Six identity labs tested in the open, with guesses locked first: agent tokens, privileged access, sign-in and MFA, machine identity, AI governance and MCP approvals.">
     <link rel="canonical" href="https://roshantrivedi.co.in/labs/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Labs and projects &middot; Roshan Trivedi">
-    <meta property="og:description" content="Five identity-security labs tested in the open, with the guesses locked first, plus research and small tools.">
+    <meta property="og:description" content="Six identity-security labs tested in the open, with the guesses locked first, plus research and small tools.">
     <meta property="og:url" content="https://roshantrivedi.co.in/labs/">
     <meta property="og:image" content="https://roshantrivedi.co.in/assets/og/labs.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#05061a">
     <script src="/assets/theme.js?v=20261224a"></script>
-    <!-- css-bundle: these stylesheets are served joined as b-5718d5bc48.css. Edit the tags here, then run scripts/bundle-css.py
+    <!-- css-bundle: these stylesheets are served joined as b-0085d82104.css. Edit the tags here, then run scripts/bundle-css.py
 <link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
 <link rel="stylesheet" href="/assets/home2.css?v=20261114e">
 <link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
-<link rel="stylesheet" href="/assets/flow.css?v=20261223a">
+<link rel="stylesheet" href="/assets/flow.css?v=20261227a">
 <link rel="stylesheet" href="/assets/chatbot-widget.css?v=20261116b">
 <link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
 <link rel="stylesheet" href="/assets/nav.css?v=20261224a">
@@ -31,14 +31,14 @@
 <link rel="stylesheet" href="/assets/depth.css?v=20261223a">
 <link rel="stylesheet" href="/assets/world.css?v=20261224a">
 -->
-    <link rel="stylesheet" href="/assets/b-5718d5bc48.css">
+    <link rel="stylesheet" href="/assets/b-0085d82104.css">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <script defer src="/assets/flow-data.js"></script>
     <script defer src="/assets/flow.js"></script>
     <script src="/assets/palette.js?v=20261123a" defer></script>
-    <script src="/assets/nav.js?v=20261224a" defer></script>
+    <script src="/assets/nav.js?v=20261227a" defer></script>
     <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Labs and projects", "item": "https://roshantrivedi.co.in/labs/"}]}, {"@type": "CollectionPage", "name": "Labs and projects", "url": "https://roshantrivedi.co.in/labs/", "description": "Five identity labs tested in the open, with guesses locked first: privileged access, sign-in and MFA, machine identity, AI governance and MCP approvals.", "author": {"@id": "https://roshantrivedi.co.in/#person"}}, {"@type": "SoftwareSourceCode", "name": "HumanGate: MCP human approval gateway", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "codeRepository": "https://github.com/trivediroshan1-ui/mcp-human-approval-gateway", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "description": "Research prototype for deterministic policy and human approval of AI-agent tool actions."}]}</script>
   </head>
   <body>
@@ -51,17 +51,43 @@
         <div class="wrap">
           <p class="ey">Labs and projects</p>
           <h1 id="labs-title" class="labs-h1">Ideas I build and test <span class="grad">in the open.</span></h1>
-<p class="lastrev" style="font-size:.85rem;opacity:.8;margin:.5rem 0 0">Last reviewed 23 December 2026</p>
+<p class="lastrev" style="font-size:.85rem;opacity:.8;margin:.5rem 0 0">Last reviewed 27 December 2026</p>
           <p class="lede">Case studies show how I think about a problem. These show what happens when I build something, try to break it, and write down what I got wrong. Every lab follows <a href="/method/">the same method</a>.</p>
-          <p class="lab-latest"><b>Latest:</b> 29 November 2026, the privileged access lab: a vendor-neutral PAM architecture and 31 cases: 37 of 41 exact predictions right, 5 measured on real software, plus 10 of 19 range guesses about AI approvers. <a href="/pam-lab/">See the map</a> or read the free book, <a href="/pam-lab/book/"><i>Privilege Is Power</i></a>.</p>
-          <ul class="lab-index" aria-label="The five labs">
+          <p class="lab-latest"><b>Latest:</b> 27 December 2026, the agent token lab: what an AI agent can still do when the job is over. 16 cases, 138 guesses locked first, 45 held. <a href="/agent-token-lab/">Watch the cases in 3D</a> or read the free book, <a href="/agent-token-lab/book/"><i>The Agent That Kept Working</i></a>.</p>
+          <p class="lab-latest"><b>Before that:</b> 29 November 2026, the privileged access lab: a vendor-neutral PAM architecture and 31 cases: 37 of 41 exact predictions right, 5 measured on real software, plus 10 of 19 range guesses about AI approvers. <a href="/pam-lab/">See the map</a> or read the free book, <a href="/pam-lab/book/"><i>Privilege Is Power</i></a>.</p>
+          <ul class="lab-index" aria-label="The six labs">
+            <li><a href="/agent-token-lab/"><span class="k">AI agents and tokens</span><b>The agent that kept working</b><span>16 cases on temporary identities and tokens. 45 of my 138 guesses held.</span><span class="d">Updated 27 Dec 2026</span></a></li>
             <li><a href="/pam-lab/"><span class="k">Privileged access</span><b>The privileged access map and lab</b><span>41 exact predictions, 37 right. 19 range guesses on AI approvers, 10 right. Every miss explained.</span><span class="d">Updated 29 Nov 2026</span></a></li>
             <li><a href="/ca-mfa-lab/"><span class="k">Sign-in and MFA</span><b>Conditional access, MFA and AI agent lab</b><span>130 cases. 118 of the 124 I could run matched my locked guesses.</span><span class="d">Updated 14 Nov 2026</span></a></li>
             <li><a href="/nhi-lab/"><span class="k">Machine identity</span><b>Service accounts, keys and tokens lab</b><span>67 cases. 10 of my guesses were wrong, all published.</span><span class="d">Updated 10 Nov 2026</span></a></li>
             <li><a href="/ai-governance-lab/"><span class="k">AI governance</span><b>Do AI governance controls hold?</b><span>164 cases over 13 rounds, each control tested on and off.</span><span class="d">Updated 25 Oct 2026</span></a></li>
             <li><a href="/mcp-lab/portal/"><span class="k">AI agents and MCP</span><b>HumanGate: a person in the loop</b><span>210 scripted checks on an approval gateway for agent tool calls.</span><span class="d">Updated 17 Oct 2026</span></a></li>
           </ul>
-          <p class="lab-latest"><b>All cases:</b> <a href="/labs/cases/">every case from the five labs in one list</a>, with filters by lab, topic and whether my guess was right.</p>
+          <p class="lab-latest"><b>All cases:</b> <a href="/labs/cases/">every case from the first five labs in one list</a>, with filters by lab, topic and whether my guess was right. The agent token lab has <a href="/agent-token-lab/#results">its own table</a>.</p>
+        </div>
+      </section>
+
+      <section class="sec" aria-labelledby="atl-title">
+        <div class="wrap">
+          <div class="lab-main">
+            <div>
+              <p class="ey">Newest lab &middot; December 2026</p>
+              <h2 id="atl-title">AI agents: does the access end with the job?</h2>
+              <p class="lede">An AI agent gets a temporary identity and a token for one job. I tested what it can still do when the job is over. Every case moves in 3D, and you can lock your own guess before you see mine.</p>
+              <div class="acts">
+                <a class="btn btn-1" href="/agent-token-lab/">Open the lab</a>
+                <a class="btn btn-2" href="/agent-token-lab/book/">Read the free book</a>
+              </div>
+            </div>
+            <ul class="lab-links" aria-label="Inside the agent token lab">
+              <li><a href="/agent-token-lab/#nx12"><b>The stop button</b><span>Somebody pressed stop, and 61 more came</span></a></li>
+              <li><a href="/agent-token-lab/#results"><b>Results</b><span>All 16 cases in one table</span></a></li>
+              <li><a href="/agent-token-lab/framework/"><b>The framework</b><span>Ten controls, from birth to end</span></a></li>
+              <li><a href="/agent-token-lab/#run"><b>Run it yourself</b><span>The real lab, in Docker or a codespace</span></a></li>
+              <li><a href="/agent-token-lab/agents-need-an-ending-white-paper.pdf"><b>The white paper</b><span>17 pages for people who decide</span></a></li>
+              <li><a href="/writing/the-agent-that-kept-working/"><b>The write-up</b><span>What happened, in one article</span></a></li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -69,7 +95,7 @@
         <div class="wrap">
           <div class="lab-main">
             <div>
-              <p class="ey">Newest lab &middot; November 2026</p>
+              <p class="ey">Privileged access lab &middot; November 2026</p>
               <h2 id="pam-title">Privileged access: where does it break?</h2>
               <p class="lede">One vendor-neutral PAM architecture, from the person or agent asking to the system they change. I locked 60 guesses before any code, then ran 31 cases on rule models, real open-source software and two AI approvers. 47 guesses held.</p>
               <div class="acts">
@@ -123,7 +149,7 @@
         <nav aria-label="Footer"><a href="/case-studies/">Work</a><a href="/labs/">Labs</a><a href="/book/">Book</a><a href="/start/">Start here</a><a href="/topics/">Topics</a><a href="/glossary/">Glossary</a><a href="/writing/">Writing</a><a href="/about/">About</a><a href="/now/">Now</a><a href="/method/">Method</a><a href="/ai/">How I use AI</a><a href="/privacy/">Privacy</a><a href="/copyright/">Copyright</a><a href="/feed.xml">RSS</a></nav>
       </div>
     </footer>
-    <script defer src="/assets/chatbot-widget.js?v=20261224a"></script>
+    <script defer src="/assets/chatbot-widget.js?v=20261227a"></script>
     <script defer src="/assets/events.js?v=20261115b"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
   </body>

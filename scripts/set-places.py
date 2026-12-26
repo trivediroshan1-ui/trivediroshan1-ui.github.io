@@ -19,7 +19,7 @@ SKIP = {".git", "archive", "scripts", "node_modules", "_site", "workers", "worke
 RULES = [
     ("home", r"^$|^case-studies/$"),
     ("gate", r"^ca-mfa-lab/|conditional-access|passwordless|vendor-privileged"),
-    ("machine", r"^nhi-lab/|non-human|ciem|ai-agent-credential|secrets-consolidation|machine"),
+    ("machine", r"^nhi-lab/|^agent-token-lab|non-human|ciem|ai-agent-credential|secrets-consolidation|machine"),
     ("human", r"^mcp-lab|mcp-human|agentic-ai|stay-in-control|ai-coworker|^ai/$"),
     ("ring", r"^ai-governance-lab|audit-mapping|recertification|shadow-ai|processing-tax|governance|^method/|evidence|breach"),
     ("vault", r"^pam-lab|credential|pam-|privileg|jit-|break-glass|tier-check|migration-planning|platform-evaluation|pam"),

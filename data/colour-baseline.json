@@ -13,6 +13,16 @@
   "#c4b5fd",
   "#f7c873"
  ],
+ "agent-token-lab/framework/index.html": [
+  "#cfc4ff"
+ ],
+ "agent-token-lab/index.html": [
+  "#86e0ba",
+  "#a9c8ff",
+  "#ff9d8a",
+  "#ffa9cf",
+  "#ffd23f"
+ ],
  "ai-governance-lab/appendix/index.html": [
   "#7df2d0"
  ],
@@ -127,6 +137,34 @@
   "#7df2d0",
   "#c4b5fd",
   "#f7c873"
+ ],
+ "assets/agent-lab.css": [
+  "#000000",
+  "#0b7350",
+  "#17203f",
+  "#1f56cc",
+  "#2b1a78",
+  "#3a3410",
+  "#4527b8",
+  "#48526f",
+  "#56607f",
+  "#5b37d6",
+  "#86e0ba",
+  "#a34d00",
+  "#a9c8ff",
+  "#b81d70",
+  "#c42a45",
+  "#cfc4ff",
+  "#d5daea",
+  "#d9deec",
+  "#dde2ee",
+  "#e4e0fb",
+  "#eceafc",
+  "#ff9d8a",
+  "#ffa9cf",
+  "#ffb400",
+  "#ffd23f",
+  "#ffffff"
  ],
  "assets/agl-lifecycle.css": [
   "#0b7a5b",

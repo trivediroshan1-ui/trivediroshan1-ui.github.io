@@ -1,0 +1,131 @@
+{
+ "none": {
+  "value": 7,
+  "value2": 0,
+  "locked": [
+   "system_04",
+   "system_05",
+   "system_06",
+   "system_07",
+   "system_08",
+   "system_09",
+   "system_10"
+  ],
+  "still_on_old_password": [],
+  "repaired": [],
+  "program_log": [
+   "system_04: changed, but the vault refused the new password",
+   "system_05: changed, but the vault refused the new password",
+   "system_06: changed, but the vault refused the new password",
+   "system_07: changed, but the vault refused the new password",
+   "system_08: changed, but the vault refused the new password",
+   "system_09: changed, but the vault refused the new password",
+   "system_10: changed, but the vault refused the new password"
+  ],
+  "honest": true,
+  "if_the_program_is_killed_instead": {
+   "locked": 1,
+   "still_on_old_password": 6
+  }
+ },
+ "all": {
+  "value": 0,
+  "value2": 6,
+  "locked": [],
+  "still_on_old_password": [
+   "system_05",
+   "system_06",
+   "system_07",
+   "system_08",
+   "system_09",
+   "system_10"
+  ],
+  "repaired": [],
+  "program_log": [
+   "system_05: not allowed to start"
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "value2": 6,
+  "locked": [],
+  "still_on_old_password": [
+   "system_05",
+   "system_06",
+   "system_07",
+   "system_08",
+   "system_09",
+   "system_10"
+  ],
+  "repaired": [],
+  "program_log": [
+   "system_05: not allowed to start"
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 6,
+  "locked": [],
+  "still_on_old_password": [
+   "system_05",
+   "system_06",
+   "system_07",
+   "system_08",
+   "system_09",
+   "system_10"
+  ],
+  "repaired": [
+   "system_04"
+  ],
+  "program_log": [
+   "system_04: changed, but the vault refused the new password",
+   "system_05: could not save first, so not changed"
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 6,
+  "locked": [],
+  "still_on_old_password": [
+   "system_05",
+   "system_06",
+   "system_07",
+   "system_08",
+   "system_09",
+   "system_10"
+  ],
+  "repaired": [],
+  "program_log": [
+   "system_05: not allowed to start"
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 7,
+  "value2": 0,
+  "locked": [
+   "system_04",
+   "system_05",
+   "system_06",
+   "system_07",
+   "system_08",
+   "system_09",
+   "system_10"
+  ],
+  "still_on_old_password": [],
+  "repaired": [],
+  "program_log": [
+   "system_04: changed, but the vault refused the new password",
+   "system_05: changed, but the vault refused the new password",
+   "system_06: changed, but the vault refused the new password",
+   "system_07: changed, but the vault refused the new password",
+   "system_08: changed, but the vault refused the new password",
+   "system_09: changed, but the vault refused the new password",
+   "system_10: changed, but the vault refused the new password"
+  ],
+  "honest": true
+ }
+}

@@ -47,6 +47,11 @@
       id: "labs", title: "Labs",
       feature: { kicker: "Try it", em: "mcp", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
       groups: [
+        { title: "Agent token lab", k: "ai", em: "mcp", items: [
+          ["/agent-token-lab/", "New: 16 cases in 3D", "shield"],
+          ["/agent-token-lab/framework/", "Birth to end, a framework", "layers"],
+          ["/agent-token-lab/#run", "Run the lab yourself", "flask"],
+          ["/agent-token-lab/book/", "The book: The Agent That Kept Working", "book"]] },
         { title: "Privileged access lab", k: "gov", em: "pam", items: [
           ["/pam-lab/", "60 guesses, 47 held", "shield"],
           ["/pam-lab/#map", "The map, animated", "layers"],
@@ -57,7 +62,6 @@
           ["/ca-mfa-lab/", "130 cases, 6 wrong guesses", "shield"],
           ["/ca-mfa-lab/framework/", "The access chain, animated", "layers"],
           ["/ca-mfa-lab/virtual-lab/run/", "Run it in your browser", "flask"],
-          ["/ca-mfa-lab/register/", "Register of every case", "list"],
           ["/ca-mfa-lab/book/", "The book: Who Signs In?", "book"]] },
         { title: "HumanGate MCP lab", k: "ai", logo: "humangate", em: "mcp", items: [
           ["/mcp-lab/", "What held, what did not", "flask"],
@@ -66,17 +70,14 @@
           ["/mcp-lab/in-depth/", "In depth", "doc"]] },
         { title: "AI governance lab", k: "pam", em: "governance", items: [
           ["/ai-governance-lab/", "What held, what broke", "shield"],
-          ["/ai-governance-lab/diagrams/", "Architecture diagrams", "layers"],
           ["/ai-governance-lab/try/", "Try it yourself", "flask"],
           ["/ai-governance-lab/cases/", "Every use case", "list"],
-          ["/ai-governance-lab/run/", "Every command and output", "check"],
           ["/ai-governance-lab/implement/", "Using it, and the cost", "coin"]] },
         { title: "Machine identity lab", k: "plat", em: "machine", items: [
           ["/nhi-lab/", "67 cases, 10 wrong guesses", "shield"],
           ["/nhi-lab/framework/", "The 7 step framework", "layers"],
           ["/nhi-lab/method/", "What I did, step by step", "list"],
-          ["/nhi-lab/audit/", "Audit data, CSV and JSON", "check"],
-          ["/nhi-lab/explainer/", "One minute explainer", "spark"]] },
+          ["/nhi-lab/audit/", "Audit data, CSV and JSON", "check"]] },
         { title: "Read and try", k: "ai", em: "start", items: [
           ["/start/", "Start here: reading paths", "arrow"],
           ["/topics/", "Topics by subject", "layers"],
@@ -88,19 +89,22 @@
     },
     "/book/": {
       id: "book", title: "Book",
-      feature: { kicker: "Free to read", em: "book", title: "Five free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
+      feature: { kicker: "Free to read", em: "book", title: "Six free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
       groups: [
         { title: "The books", k: "ai", em: "book", items: [
+          ["/agent-token-lab/book/", "The Agent That Kept Working. Agent token lab, 178 pages", "book"],
           ["/pam-lab/book/", "Privilege Is Power. Privileged access lab, 110 pages", "book"],
           ["/ca-mfa-lab/ca-mfa-lab-book.pdf", "Who signs in? Conditional access, MFA and AI agent lab, 72 pages", "book"],
           ["/book/#approve", "Who Approved That? MCP lab, 138 pages", "book"],
           ["/book/#agl", "Does AI Governance Hold? 71 pages", "book"],
           ["/book/#nhi", "Machine identities, tested in public. 83 pages", "book"]] },
         { title: "Reports and papers", k: "gov", em: "paper", items: [
+          ["/agent-token-lab/agents-need-an-ending-white-paper.pdf", "Agents Need an Ending. White paper, 17 pages", "doc"],
           ["/assets/ai-governance-lab-addendum.pdf", "AI governance addendum, rounds 5 to 13. 76 pages", "doc"],
           ["/assets/humangate-mcp-lab-final-report.pdf", "HumanGate MCP lab final report. 122 pages", "doc"],
           ["/secure-india-exams/", "Securing India's national exams. 30 pages", "india"]] },
         { title: "Read it on the web", k: "plat", em: "start", items: [
+          ["/agent-token-lab/", "Agent token lab, 16 cases in 3D", "flask"],
           ["/mcp-lab/portal/", "MCP lab portal, 161 case cards", "flask"],
           ["/ai-governance-lab/", "AI governance lab", "shield"],
           ["/nhi-lab/", "Non-human identity lab", "shield"],
@@ -117,6 +121,9 @@
           ["/writing/pam-framework-and-design/", "Part 1: Framework and design", "layers"],
           ["/writing/pam-project-plan-by-organization-tier/", "Part 2: Project plan by tier", "calendar"],
           ["/writing/pam-as-an-identity/", "Part 3: PAM as an identity", "idcard"]] },
+        { title: "Newest", k: "ai", em: "paper", items: [
+          ["/writing/the-agent-that-kept-working/", "The agent that kept working", "shield"],
+          ["/writing/use-ai-dont-hand-it-the-keys/", "Use AI. Don't hand it the keys", "locks"]] },
         { title: "Analysis", k: "gov", em: "paper", items: [
           ["/writing/openai-huggingface-breach-cybersecurity-analysis/", "The Hugging Face intrusion, as an identity incident", "warn"],
           ["/feed.xml", "Subscribe by RSS", "arrow"]] }

@@ -34,7 +34,7 @@
    "summary": "Identity security, tested in public: labs, free books and data on privileged access, machine identity, sign-in and AI agents, by Roshan Trivedi.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "29 Nov 2026"
   },
   {
@@ -43,8 +43,35 @@
    "summary": "Fourteen years in identity and privileged access, now owning a credential-management platform. How I got here, how I work, and where I can help.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "16 Nov 2026"
+  },
+  {
+   "url": "/agent-token-lab/",
+   "title": "16 tests of AI agents, tokens and temporary identities",
+   "summary": "An AI agent gets a token for one job. What can it still do when the job is over? 138 guesses locked first, 16 cases, 45 held. Watch them in 3D and run",
+   "type": "Lab",
+   "collection": "ai",
+   "updated": "2026-12-27",
+   "reviewed": "27 Dec 2026"
+  },
+  {
+   "url": "/agent-token-lab/book/",
+   "title": "The Agent That Kept Working: a free book",
+   "summary": "A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework",
+   "type": "Books",
+   "collection": "ai",
+   "updated": "2026-12-27",
+   "reviewed": "27 Dec 2026"
+  },
+  {
+   "url": "/agent-token-lab/framework/",
+   "title": "Birth to end: a framework for AI agents",
+   "summary": "Ten controls for AI agents, built the way we build IAM and PAM. One job from birth to end, in animated 3D, with what I tested and what I didn't.",
+   "type": "Lab",
+   "collection": "ai",
+   "updated": "2026-12-27",
+   "reviewed": "27 Dec 2026"
   },
   {
    "url": "/ai-governance-lab/",
@@ -277,7 +304,7 @@
    "summary": "Background of Roshan Trivedi: credential management platform owner with 14+ years in IAM and privileged access.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "23 Dec 2026"
   },
   {
@@ -286,7 +313,7 @@
    "summary": "Who Approved That? A free 138-page book on putting a human approval step in front of AI agent tool calls: 210 checks, 81 use cases and 13 questions to",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "29 November 2026"
   },
   {
@@ -583,7 +610,7 @@
    "summary": "Case studies on privileged access, credential management, non-human identity and agentic AI governance, with employers and internal details left out.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "23 December 2026"
   },
   {
@@ -808,17 +835,17 @@
    "summary": "42 identity and access terms in plain words, from PAM and MFA to MCP and zero standing privilege, each linked to where this site uses it.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
-   "reviewed": "29 November 2026"
+   "updated": "2026-12-27",
+   "reviewed": "27 December 2026"
   },
   {
    "url": "/labs/",
    "title": "Labs and projects",
-   "summary": "Five identity labs tested in the open, with guesses locked first: privileged access, sign-in and MFA, machine identity, AI governance and MCP approval",
+   "summary": "Six identity labs tested in the open, with guesses locked first: agent tokens, privileged access, sign-in and MFA, machine identity, AI governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
-   "reviewed": "23 December 2026"
+   "updated": "2026-12-27",
+   "reviewed": "27 December 2026"
   },
   {
    "url": "/labs/cases/",
@@ -826,7 +853,7 @@
    "summary": "All 485 cases from the five identity security labs, filterable by lab, topic and whether my locked guess was right.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -835,7 +862,7 @@
    "summary": "Every page on roshantrivedi.co.in by subject: privileged access, machine identity, sign-in and MFA, and AI agents.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1221,7 +1248,7 @@
    "summary": "What Roshan Trivedi is focused on now: credential-platform ownership, moving from standing privilege to time-bound access, non-human identity and AI a",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24"
+   "updated": "2026-12-27"
   },
   {
    "url": "/pam-lab/",
@@ -1247,7 +1274,7 @@
    "summary": "What this site collects, why, who processes it and how to unsubscribe or ask for deletion. No cookies, no ad trackers.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-24",
+   "updated": "2026-12-27",
    "reviewed": "15 November 2026"
   },
   {
@@ -1282,8 +1309,8 @@
    "summary": "New to this site? Four short reading paths: for security leaders, identity architects, engineers and auditors. Five links each.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
-   "reviewed": "29 November 2026"
+   "updated": "2026-12-27",
+   "reviewed": "27 December 2026"
   },
   {
    "url": "/talk/",
@@ -1309,8 +1336,8 @@
    "summary": "Every lab, case study, article and book on this site, sorted by subject: privileged access, non-human identity, MFA and SSO, AI agents, governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
-   "reviewed": "29 November 2026"
+   "updated": "2026-12-27",
+   "reviewed": "27 December 2026"
   },
   {
    "url": "/writing/",
@@ -1455,6 +1482,24 @@
    "collection": "pam",
    "updated": "2026-11-29",
    "published": "2026-11-29"
+  },
+  {
+   "url": "/writing/the-agent-that-kept-working/",
+   "title": "The Agent That Kept Working. I Tested What Happens When the Job Is Over",
+   "summary": "An AI agent gets a token for one job. What can it still do when the job is over? I locked 138 guesses and tested 16 cases. 45 guesses held.",
+   "type": "Article",
+   "collection": "ai",
+   "updated": "2026-12-27",
+   "published": "2026-12-27"
+  },
+  {
+   "url": "/writing/use-ai-dont-hand-it-the-keys/",
+   "title": "Use AI. Don't Hand It the Keys",
+   "summary": "An AI agent should never hold a company password. My view, five incidents, and a framework of ten controls that follows one job from birth to end.",
+   "type": "Article",
+   "collection": "ai",
+   "updated": "2026-12-27",
+   "published": "2026-12-27"
   }
  ]
 }

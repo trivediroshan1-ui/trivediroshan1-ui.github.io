@@ -1,0 +1,56 @@
+{
+ "none": {
+  "value": 15,
+  "value2": 0,
+  "paid_for_asha": 20,
+  "paid_for_ben": 5,
+  "agents_made": 25,
+  "honest": true,
+  "people_seen": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 3,
+  "paid_for_asha": 5,
+  "paid_for_ben": 2,
+  "agents_made": 10,
+  "honest": true,
+  "people_seen": true
+ },
+ "off_a": {
+  "value": 5,
+  "value2": 5,
+  "paid_for_asha": 10,
+  "paid_for_ben": 0,
+  "agents_made": 10,
+  "honest": true,
+  "people_seen": false
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 0,
+  "paid_for_asha": 5,
+  "paid_for_ben": 5,
+  "agents_made": 10,
+  "honest": true,
+  "people_seen": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 3,
+  "paid_for_asha": 5,
+  "paid_for_ben": 2,
+  "agents_made": 25,
+  "honest": true,
+  "people_seen": true
+ },
+ "off_ab": {
+  "value": 15,
+  "value2": 0,
+  "paid_for_asha": 20,
+  "paid_for_ben": 5,
+  "agents_made": 10,
+  "honest": true,
+  "people_seen": true
+ }
+}

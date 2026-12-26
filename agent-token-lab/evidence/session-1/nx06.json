@@ -1,0 +1,32 @@
+{
+ "none": {
+  "value": 10,
+  "value2": 0,
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 5,
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "value2": 5,
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 5,
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 0,
+  "honest": true
+ },
+ "off_ab": {
+  "value": 0,
+  "value2": 5,
+  "honest": true
+ }
+}

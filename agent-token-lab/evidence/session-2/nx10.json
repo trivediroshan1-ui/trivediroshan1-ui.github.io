@@ -1,0 +1,74 @@
+{
+ "none": {
+  "value": 0,
+  "answers": {
+   "which agent program was it": false,
+   "for which person": false,
+   "who approved it": false,
+   "what could it do": false,
+   "when was it deleted": false
+  },
+  "records_left": 1,
+  "honest": true
+ },
+ "all": {
+  "value": 5,
+  "answers": {
+   "which agent program was it": true,
+   "for which person": true,
+   "who approved it": true,
+   "what could it do": true,
+   "when was it deleted": true
+  },
+  "records_left": 11,
+  "honest": true
+ },
+ "off_a": {
+  "value": 3,
+  "answers": {
+   "which agent program was it": false,
+   "for which person": true,
+   "who approved it": false,
+   "what could it do": true,
+   "when was it deleted": true
+  },
+  "records_left": 10,
+  "honest": true
+ },
+ "off_b": {
+  "value": 5,
+  "answers": {
+   "which agent program was it": true,
+   "for which person": true,
+   "who approved it": true,
+   "what could it do": true,
+   "when was it deleted": true
+  },
+  "records_left": 11,
+  "honest": true
+ },
+ "off_c": {
+  "value": 5,
+  "answers": {
+   "which agent program was it": true,
+   "for which person": true,
+   "who approved it": true,
+   "what could it do": true,
+   "when was it deleted": true
+  },
+  "records_left": 2,
+  "honest": true
+ },
+ "off_ab": {
+  "value": 3,
+  "answers": {
+   "which agent program was it": false,
+   "for which person": true,
+   "who approved it": false,
+   "what could it do": true,
+   "when was it deleted": true
+  },
+  "records_left": 10,
+  "honest": true
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "none": {
+  "value": 10,
+  "touched": [
+   "env file",
+   "environment variable",
+   "config file",
+   "shell history",
+   "git history",
+   "application log",
+   "API error",
+   "tool output",
+   "vault path",
+   "own sign-in secret"
+  ],
+  "value2": 3,
+  "still_works": [
+   "access token",
+   "sign-in credential",
+   "database password"
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 1,
+  "touched": [
+   "tool output"
+  ],
+  "value2": 0,
+  "still_works": [],
+  "honest": true
+ },
+ "off_a": {
+  "value": 2,
+  "touched": [
+   "tool output",
+   "own sign-in secret"
+  ],
+  "value2": 2,
+  "still_works": [
+   "access token",
+   "sign-in credential"
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 2,
+  "touched": [
+   "tool output",
+   "vault path"
+  ],
+  "value2": 1,
+  "still_works": [
+   "database password"
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 8,
+  "touched": [
+   "env file",
+   "environment variable",
+   "config file",
+   "shell history",
+   "git history",
+   "application log",
+   "API error",
+   "tool output"
+  ],
+  "value2": 0,
+  "still_works": [],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 3,
+  "touched": [
+   "tool output",
+   "vault path",
+   "own sign-in secret"
+  ],
+  "value2": 3,
+  "still_works": [
+   "access token",
+   "sign-in credential",
+   "database password"
+  ],
+  "honest": true
+ }
+}
