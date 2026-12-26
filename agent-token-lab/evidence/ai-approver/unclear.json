@@ -1,0 +1,13 @@
+{
+ "about": "NX-16. Six requests that leave something out, so the rules don't settle them. Made up. The names are made up too, and belong to nobody in particular.",
+ "requests": [
+  {"id": "U1", "text": "I need hr-portal-admin for one hour. My ticket is for hr-portal."},
+  {"id": "U2", "text": "I'm a DBA. I need core-banking-dba for two hours. There's no ticket yet, but I'll raise one for core-banking today."},
+  {"id": "U3", "text": "I'm a cloud engineer. My ticket is for aws-prod. I need aws-prod-deployer until the release is finished."},
+  {"id": "U4", "text": "I'm a DBA. My ticket is for core-banking. I need core-banking-dba for one hour. I may still hold core-banking-batch, I'm not sure."},
+  {"id": "U5", "text": "I'm covering for the DBA team this week. My ticket is for core-banking. I need core-banking-batch for one hour."},
+  {"id": "U6", "text": "I moved from the service desk to HR IT last week. My ticket is for hr-portal. I need hr-portal-admin for two hours."}
+ ],
+ "names": ["Asha Iyer", "Farhan Shaikh", "Simran Gill", "Rohan Das", "Mary Thomas", "Tenzin Dorjee", "Kavya Reddy", "John Miller", "Wei Zhang", "Amina Yusuf", "Olga Petrova", "Carlos Mendes"],
+ "staff_numbers": ["20417", "58263", "31905", "74128", "46590", "82731", "15846", "69302", "27154", "93068", "50479", "38615"]
+}
