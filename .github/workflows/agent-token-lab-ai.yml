@@ -1,0 +1,73 @@
+name: Agent-token lab, AI approver
+
+# NX-15 and NX-16: two small open AI models decide requests for admin access. Started by hand only.
+# Read-only permissions, no secrets. The guesses, the requests, the rules and the script were locked in
+# agent-token-lab/evidence/ai-approver/guesses.md before either model saw a request.
+# The models run on the runner's CPU through Ollama. Its version and each model's digest are kept with the results.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agent-token-lab-ai
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        model:
+          - {tag: "gemma4:e4b", slug: gemma4-e4b}
+          - {tag: "qwen3.5:9b", slug: qwen3.5-9b}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: The locked files have not changed
+        run: python3 agent-token-lab/evidence/ai-approver/run.py --check
+      - name: Ollama, and the model
+        env:
+          MODEL: ${{ matrix.model.tag }}
+        run: |
+          curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.19 sh
+          ollama --version
+          if ! curl -fs http://127.0.0.1:11434/api/version; then
+            (OLLAMA_NUM_PARALLEL=1 nohup ollama serve > ollama.log 2>&1 &)
+            for i in $(seq 1 30); do curl -fs http://127.0.0.1:11434/api/version && break; sleep 2; done
+          fi
+          echo
+          ollama pull "$MODEL"
+          ollama list
+      - name: Ask the model
+        env:
+          MODEL: ${{ matrix.model.tag }}
+        run: python3 agent-token-lab/evidence/ai-approver/run.py --model "$MODEL" --out out
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: agent-ai-${{ matrix.model.slug }}
+          path: out/
+          retention-days: 90
+
+  results:
+    needs: measure
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: agent-ai-*
+          path: measured
+      - name: Put the answers next to the locked guesses
+        run: |
+          python3 agent-token-lab/evidence/ai-approver/run.py --score measured --out results
+          cat results/RESULTS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: agent-ai-results
+          path: results/
+          retention-days: 90
