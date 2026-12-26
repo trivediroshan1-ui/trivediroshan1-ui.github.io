@@ -2,7 +2,7 @@
 
 Keycloak can let an agent act for a person. What happens at the edges? Fourteen cases on real Keycloak 26.8.4 and PostgreSQL 16, plus OpenBao 2.6.4 in session 3b. You guess first, lock the guess, then run.
 
-All data is made up. The agents are small programs, not AI models. The two AI model cases are in [`../evidence/ai-approver`](../evidence/ai-approver).
+All data is made up. The agents are small programs, not AI models. The two AI model cases are in [`evidence/ai-approver`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/ai-approver).
 
 | Folder | Cases | Time to run |
 |---|---|---|
@@ -47,4 +47,4 @@ Don't open `lab/cases.py` before you lock. It tells you too much.
 
 One case isn't here yet, because it's still being checked.
 
-The code is under the licence of this repository.
+The code is under the MIT licence.

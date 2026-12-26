@@ -427,7 +427,7 @@
     // are skipped too: the card sits over the contents list and the diagrams there.
     skip: /^\/((agent-token-lab|ca-mfa-lab|pam-lab|labs|writing|case-studies|book|nhi-lab\/book|mcp-lab)\/.*|book|writing|case-studies)?$/,
     kicker: "New",
-    text: "The job was over. The AI agent still had admin access 290 seconds later. 16 cases in 3D, and a free book.",
+    text: "The admin window had closed. The agent was still admin 290 seconds later. 16 cases in 3D, and a free book.",
     href: "/agent-token-lab/",
     linkText: "Watch it",
     ask: "What did the agent token lab find?",

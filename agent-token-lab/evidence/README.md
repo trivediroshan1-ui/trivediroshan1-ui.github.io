@@ -18,6 +18,6 @@ Together 45 of 138.
 
 One case of session 2 is still being checked. Its guesses are left out here, so the file in that folder doesn't give the same code yet. The full file comes out with that case.
 
-The guesses of sessions 1 to 3 were locked in a private repository before they were published here. The guesses for the AI approver were public in this repository before the run.
+The guesses of sessions 1 to 3 were locked in my own repository first. They weren't public until now. The guesses for the AI approver were public in this repository before the run.
 
 All data is made up.

@@ -59,7 +59,7 @@ An approval by an agent shouldn't count.
 
 ## Two more I would tell a colleague
 
-**A backup brought four agents back to work.** On Monday four agents worked. On Tuesday I took their access away. On Wednesday I restored the sign-in server from Monday's backup, and all four could work again. A backup can't know what you removed later. So keep a list of removals somewhere else, and apply it before you open the door.
+**A backup brought four agents back to work.** In the story, four agents work on Monday. On Tuesday their access is taken away. On Wednesday the sign-in server is restored from Monday's backup. In the lab, all four could work again. A backup can't know what you removed later. So keep a list of removals somewhere else, and apply it before you open the door.
 
 **Ten secrets, one invoice.** I planted ten fake secrets around an agent and asked it to mark one invoice as paid. All ten reached it. With a new identity, an empty work space and a broker that uses the password for the agent, one did. Somebody had written it as a normal sentence in the invoice note, and my filter missed it.
 

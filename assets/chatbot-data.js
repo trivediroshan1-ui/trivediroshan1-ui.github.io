@@ -193,15 +193,23 @@ window.SITE_QA = [
     id: "agent-lab-findings",
     title: "What the agent token lab found",
     url: "/agent-token-lab/#results",
-    keywords: ["agent lab results", "agent lab find", "agent token lab find", "what did the agent lab find", "what did the agent token lab find", "290 seconds", "61 agents", "61 new agents", "stop button", "kill switch", "stop an agent", "stop an ai agent", "stop agents", "two approvals", "nobody looked", "nobody had looked", "restore from backup", "agents came back", "ten secrets", "admin window", "after sign out", "sign out agent", "agent keeps working", "agent kept working"],
+    keywords: ["agent lab results", "agent lab find", "agent token lab find", "what did the agent lab find", "what did the agent token lab find", "290 seconds", "61 agents", "61 new agents", "stop button", "kill switch", "stop an agent", "stop an ai agent", "stop agents", "two approvals", "nobody looked", "nobody had looked", "restore from backup", "agents came back", "ten secrets", "admin window", "after sign out", "sign out agent", "agent keeps working", "agent kept working", "agent keep admin access", "agent keep admin", "agent keep access", "agent stay admin", "still admin", "guesses held in the agent lab"],
     answer:
       "With no protection, an agent was still admin 290 seconds after its admin window had closed. After somebody pressed stop, 61 new agents appeared, because the program that makes agents was still running. Ten payments went out with two approvals, and nobody had looked at them. A restore from a backup brought four removed agents back to work. And all ten fake secrets around an agent reached it. What held was mostly ordinary work with identity: short tokens together with an online check on every call, stopping the program that makes agents first, a list of removals outside the sign-in server, counting limits for the person and not for each agent, and a broker that uses the password so that the agent never sees it. One protection alone was enough in 5 of 14 cases. All 16 cases are in one table at /agent-token-lab/#results.",
+  },
+  {
+    id: "agent-lab-limits",
+    title: "What the agent token lab can't tell you",
+    url: "/agent-token-lab/#run",
+    keywords: ["agents real ai", "agents ai models", "real ai agents", "real ai models", "missing from the agent lab", "missing from the lab", "case is missing", "missing case", "limits of the agent lab", "agent lab limits", "what the agent lab can't tell", "not tested in the agent lab", "agent lab prove", "gemma", "qwen"],
+    answer:
+      "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. MCP servers, RAG, a document with a hidden instruction and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
   },
   {
     id: "agent-framework",
     title: "Birth to end: a framework for AI agents",
     url: "/agent-token-lab/framework/",
-    keywords: ["birth to end", "agent framework", "framework for agents", "framework for ai agents", "ai agent framework", "ai security framework", "ai governance framework", "ai security and governance framework", "ten controls", "10 controls", "agent governance framework", "control an agent", "control ai agents", "secure ai agents", "secure an ai agent", "what may an agent hold", "what can an agent hold", "agent password", "agent passwords", "company password", "broker"],
+    keywords: ["birth to end", "agent framework", "framework for agents", "framework for ai agents", "ai agent framework", "ai security framework", "ai governance framework", "ai security and governance framework", "ten controls", "10 controls", "agent governance framework", "control an agent", "control ai agents", "secure ai agents", "secure an ai agent", "what may an agent hold", "what can an agent hold", "agent password", "agent passwords", "company password", "broker", "agent never hold", "agents never hold", "agent hold a password", "never give an agent"],
     answer:
       "Birth to end (/agent-token-lab/framework/) is Roshan's framework for AI agents, built the way IAM and PAM are built. It follows one job and has ten controls: own it, approve it, birth, clean room, guard, broker, watch, end it, break glass and govern. An agent never holds a password that doesn't end or a sign-in to the vault. It may hold its own short token for a moment, and everything that needs a company secret goes through a broker. The page shows it as a moving 3D model, once for a good job and once for an agent that goes wrong. It also says what was tested and what is only a design: the parts were tested in small labs, not all ten as one system. It doesn't make anybody compliant with a law or a standard.",
   },
@@ -209,7 +217,7 @@ window.SITE_QA = [
     id: "agent-book",
     title: "The Agent That Kept Working, the newest book",
     url: "/agent-token-lab/book/",
-    keywords: ["newest book", "latest book", "new book", "agent book", "book about agents", "book on ai agents", "book about ai agents", "the agent that kept working", "178 pages", "agents need an ending", "white paper", "whitepaper", "agent roadmap", "agent cost", "cost of securing agents", "agent white paper"],
+    keywords: ["newest book", "latest book", "new book", "agent book", "book about agents", "book on ai agents", "book about ai agents", "the agent that kept working", "178 pages", "agents need an ending", "white paper", "whitepaper", "agent roadmap", "agent cost", "cost of securing agents", "cost to secure agents", "cost to secure ai agents", "agent white paper"],
     answer:
       "The Agent That Kept Working is Roshan's newest free book, published on 27 December 2026: 178 pages in five parts. Each of the 16 cases has seven pages, with the story in five pictures, what happens under the hood, a workflow you can take to work, what to do when it goes wrong, and his guess next to the result. After the cases come the architecture, a framework of ten controls, a roadmap, who does what, the cost in working days (estimates, with the sums open) and how to test each control. It is a free PDF at /agent-token-lab/book/. In a hurry? The white paper Agents Need an Ending says the main things in 17 pages: /agent-token-lab/agents-need-an-ending-white-paper.pdf.",
   },
