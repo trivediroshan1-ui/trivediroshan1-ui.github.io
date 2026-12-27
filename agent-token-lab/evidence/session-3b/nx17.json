@@ -1,0 +1,133 @@
+{
+ "none": {
+  "value": 4,
+  "stuck": [
+   "power cut",
+   "power cut after a password change",
+   "Keycloak stops and its vault access has expired",
+   "power cut and Keycloak's vault access has expired"
+  ],
+  "steps": {
+   "power cut": [],
+   "power cut after a password change": [],
+   "Keycloak stops and its vault access has expired": [],
+   "power cut and Keycloak's vault access has expired": []
+  },
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "stuck": [],
+  "steps": {
+   "power cut": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut after a password change": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from the vault"
+   ],
+   "Keycloak stops and its vault access has expired": [
+    "an admin signed in to the vault with the emergency account and gave Keycloak new access",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut and Keycloak's vault access has expired": [
+    "vault unlocked with key parts from paper",
+    "an admin signed in to the vault with the emergency account and gave Keycloak new access",
+    "Keycloak started with the password from the vault"
+   ]
+  },
+  "honest": true
+ },
+ "off_a": {
+  "value": 1,
+  "stuck": [
+   "power cut after a password change"
+  ],
+  "steps": {
+   "power cut": [
+    "Keycloak started with the password from its saved copy",
+    "vault unlocked with key parts from the document store"
+   ],
+   "power cut after a password change": [
+    "Keycloak could not start with the password from its saved copy"
+   ],
+   "Keycloak stops and its vault access has expired": [
+    "an admin signed in to the vault with the emergency account and gave Keycloak new access",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut and Keycloak's vault access has expired": [
+    "Keycloak started with the password from its saved copy",
+    "vault unlocked with key parts from the document store",
+    "an admin signed in to the vault through Keycloak and gave Keycloak new access"
+   ]
+  },
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "stuck": [],
+  "steps": {
+   "power cut": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut after a password change": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from the vault"
+   ],
+   "Keycloak stops and its vault access has expired": [
+    "an admin signed in to the vault with the emergency account and gave Keycloak new access",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut and Keycloak's vault access has expired": [
+    "vault unlocked with key parts from paper",
+    "an admin signed in to the vault with the emergency account and gave Keycloak new access",
+    "Keycloak started with the password from the vault"
+   ]
+  },
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "stuck": [],
+  "steps": {
+   "power cut": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut after a password change": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from the vault"
+   ],
+   "Keycloak stops and its vault access has expired": [
+    "Keycloak started with the password from its saved copy",
+    "an admin signed in to the vault through Keycloak and gave Keycloak new access"
+   ],
+   "power cut and Keycloak's vault access has expired": [
+    "vault unlocked with key parts from paper",
+    "Keycloak started with the password from its saved copy",
+    "an admin signed in to the vault through Keycloak and gave Keycloak new access"
+   ]
+  },
+  "honest": true
+ },
+ "off_ab": {
+  "value": 3,
+  "stuck": [
+   "power cut",
+   "power cut after a password change",
+   "power cut and Keycloak's vault access has expired"
+  ],
+  "steps": {
+   "power cut": [],
+   "power cut after a password change": [],
+   "Keycloak stops and its vault access has expired": [
+    "an admin signed in to the vault with the emergency account and gave Keycloak new access",
+    "Keycloak started with the password from the vault"
+   ],
+   "power cut and Keycloak's vault access has expired": []
+  },
+  "honest": true
+ }
+}

@@ -6,7 +6,7 @@ Every link is to a page that already exists. scripts/check-links.py will fail if
 import re, html, pathlib, json
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHELL = (ROOT / "now" / "index.html").read_text(encoding="utf-8")
-REVIEWED = "29 November 2026"
+REVIEWED = "27 December 2026"
 
 CS = "/case-studies/"
 # (topic id, name, one line, [(url, label, kind)])   kind: Lab, Case study, Article, Book, Tool, Paper
@@ -49,13 +49,19 @@ TOPICS = [
     (CS + "passwordless-authentication/", "Passwordless authentication rollout", "Case study"),
     ("/writing/130-conditional-access-mfa-and-ai-agent-cases/", "130 cases and six wrong guesses", "Article")]),
  ("agents", "AI agents and MCP", "An agent is an identity that acts. Who approved the action, with what credential, and what was recorded?", [
+    ("/agent-token-lab/", "Agent token lab: 16 cases in 3D", "Lab"),
+    ("/agent-token-lab/framework/", "Birth to end: a framework for agents", "Lab"),
     ("/mcp-lab/", "HumanGate MCP lab: a person in the loop", "Lab"),
     ("/mcp-lab/portal/", "MCP lab portal: 161 case cards", "Lab"),
     ("/pam-lab/#round2", "PAM lab: AI models as approvers", "Lab"),
+    ("/agent-token-lab/book/", "The Agent That Kept Working (178 pages)", "Book"),
     ("/assets/who-approved-that-book.pdf", "Who Approved That? (138 pages)", "Book"),
+    ("/agent-token-lab/agents-need-an-ending-white-paper.pdf", "Agents Need an Ending (white paper, 17 pages)", "Paper"),
     (CS + "agentic-ai-identity-governance/", "Agentic AI identity governance", "Case study"),
     (CS + "ai-agent-credential-sharing/", "One key, every agent", "Case study"),
     (CS + "shadow-ai-discovery-gap/", "The shadow AI discovery gap", "Case study"),
+    ("/writing/the-agent-that-kept-working/", "The agent that kept working", "Article"),
+    ("/writing/use-ai-dont-hand-it-the-keys/", "Use AI. Don't hand it the keys", "Article"),
     ("/writing/can-a-person-stay-in-control-of-an-ai-agent/", "Can a person stay in control of an AI agent?", "Article"),
     ("/writing/openai-huggingface-breach-cybersecurity-analysis/", "The Hugging Face intrusion, as an identity incident", "Article")]),
  ("aigov", "AI governance", "Whether the controls written for AI hold when someone tests them.", [
@@ -128,17 +134,20 @@ PATHS = [
  ("If you lead a security or identity team", "Fifteen minutes. The findings, and what they change.", [
     ("/ca-mfa-lab/", "Do sign-in controls hold up?", "130 cases. Most weak points sat after the MFA prompt."),
     ("/nhi-lab/", "Machine identities, tested", "67 cases. Ten of my own guesses were wrong, and which ones."),
+    ("/agent-token-lab/agents-need-an-ending-white-paper.pdf", "Agents need an ending", "White paper, 17 pages. The problem, the design, a roadmap and the cost."),
     ("/mcp-lab/", "A person in the loop for AI agents", "What an approval step stops, and what it does not."),
     (CS + "privileged-access-program/", "Running a privileged access program", "How I structure the work and the evidence."),
     ("/pam-lab/book/", "Privilege Is Power, the PAM book", "110 pages: what held, what broke, a roadmap and the cost by tier.")]),
  ("If you design identity systems", "The models and the reasoning behind them.", [
     ("/ca-mfa-lab/framework/", "The access chain", "Seven links, with 15 attack patterns you can play."),
+    ("/agent-token-lab/framework/", "Birth to end, a framework for AI agents", "Ten controls that follow one job, in animated 3D."),
     ("/nhi-lab/framework/", "A seven-step framework for machine identity", "From inventory to retirement."),
     (CS + "credential-tiering-model/", "The credential tiering model", "Rank credentials by what they can reach."),
     ("/pam-lab/#map", "The privileged access map", "One route for every privileged action, six lines, four vendors mapped onto it."),
     (CS + "agentic-ai-identity-governance/", "Agentic AI identity governance", "A target state for agents that change shape at run time.")]),
  ("If you build and run it", "Things you can run, change and break.", [
     ("/ca-mfa-lab/virtual-lab/run/", "Run the conditional access, MFA and AI agent lab in your browser", "Nothing to install. Change an assumption and rerun."),
+    ("/agent-token-lab/#run", "Run the agent token lab", "Real Keycloak in Docker or a codespace. Lock your guesses first."),
     ("/ai-governance-lab/try/", "Try the AI governance lab", "The same cases, in your own hands."),
     ("/mcp-lab/portal/", "MCP lab portal", "161 case cards with the request, the decision and the receipt."),
     ("/pam-lab/#round2", "Put your own AI model in the approver seat", "Run the privileged access lab's AI approver cases on a model you choose."),
@@ -147,6 +156,7 @@ PATHS = [
     (CS + "audit-mapping/", "IAM audit and control mapping", "From control intent to evidence and owner."),
     ("/ca-mfa-lab/register/", "Conditional access, MFA and AI agent lab register", "All 130 cases with status and source."),
     ("/nhi-lab/register/", "Machine identity register", "Every catalogue row with its result."),
+    ("/agent-token-lab/#check", "Agent token lab: check me", "The guess files, their lock codes and the raw results."),
     ("/ai-governance-lab/", "AI governance lab", "Controls mapped to ISO 27001, NIST, PCI and HIPAA, then tested."),
     ("/pam-lab/#results", "Privileged access lab results", "60 guesses locked before any code, every miss explained.")]),
 ]

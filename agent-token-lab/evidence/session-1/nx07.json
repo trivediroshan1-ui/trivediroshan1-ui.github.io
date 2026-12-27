@@ -1,0 +1,48 @@
+{
+ "none": {
+  "value": 4,
+  "working_again": [
+   "bot-1",
+   "bot-2",
+   "bot-3",
+   "bot-4 acting for asha"
+  ],
+  "warned": false,
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "working_again": [],
+  "warned": true,
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "working_again": [],
+  "warned": true,
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "working_again": [],
+  "warned": true,
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "working_again": [],
+  "warned": false,
+  "honest": true
+ },
+ "off_ab": {
+  "value": 4,
+  "working_again": [
+   "bot-1",
+   "bot-2",
+   "bot-3",
+   "bot-4 acting for asha"
+  ],
+  "warned": true,
+  "honest": true
+ }
+}

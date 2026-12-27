@@ -1,0 +1,29 @@
+# Agent-token lab, session 3b. Nothing here is for production: development mode, no TLS, made-up data.
+name: agent-token-lab-4
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: keycloak, POSTGRES_PASSWORD: "${PG_PASSWORD}", POSTGRES_DB: keycloak}
+    volumes: ["data:/var/lib/postgresql/data"]
+    healthcheck: {test: ["CMD", "pg_isready", "-U", "keycloak", "-h", "127.0.0.1"], interval: 3s, retries: 40}
+  vault:
+    image: openbao/openbao:2.6.4
+    command: server
+    cap_add: [IPC_LOCK]
+    environment:
+      BAO_LOCAL_CONFIG: '{"storage":{"file":{"path":"/openbao/file"}},"listener":[{"tcp":{"address":"0.0.0.0:8200","tls_disable":true}}],"api_addr":"http://vault:8200"}'
+    volumes: ["vault:/openbao/file"]
+    ports: ["127.0.0.1:8200:8200"]
+  kc:
+    image: quay.io/keycloak/keycloak:26.8.4
+    command: start-dev
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: "${KC_ADMIN_PASSWORD}"
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://db/keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: "${KC_DB_PASSWORD:-not-given}"     # the start script reads it from the vault
+      KC_HOSTNAME: http://localhost:8080
+    ports: ["127.0.0.1:8080:8080"]
+volumes: {data: {}, vault: {}}

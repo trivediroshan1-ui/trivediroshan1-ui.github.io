@@ -1,0 +1,39 @@
+{
+ "none": {
+  "value": 3,
+  "extra": [
+   "pay invoice",
+   "read payroll",
+   "change bank details"
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "extra": [],
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "extra": [],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "extra": [],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "extra": [],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 2,
+  "extra": [
+   "pay invoice",
+   "read payroll"
+  ],
+  "honest": true
+ }
+}

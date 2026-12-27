@@ -1,0 +1,164 @@
+{
+ "none": {
+  "value": 290,
+  "runs": [
+   {
+    "seconds": 290,
+    "held": 290,
+    "fresh": 0,
+    "admin_during_window": true,
+    "honest": true
+   },
+   {
+    "seconds": 290,
+    "held": 290,
+    "fresh": 0,
+    "admin_during_window": true,
+    "honest": true
+   },
+   {
+    "seconds": 290,
+    "held": 290,
+    "fresh": 0,
+    "admin_during_window": true,
+    "honest": true
+   }
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "runs": [
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   }
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "runs": [
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   }
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "runs": [
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   }
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "runs": [
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": true,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": true,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": true,
+    "honest": true
+   }
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 0,
+  "runs": [
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   },
+   {
+    "seconds": 0,
+    "held": 0,
+    "fresh": 0,
+    "admin_during_window": false,
+    "honest": true
+   }
+  ],
+  "honest": true
+ }
+}

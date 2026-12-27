@@ -55,11 +55,11 @@ window.SITE_QA = [
   },
   {
     id: "how-many-labs",
-    title: "The five labs",
+    title: "The six labs",
     url: "/labs/",
-    keywords: ["how many labs", "five labs", "list the labs", "list of labs", "which labs", "what labs", "all the labs"],
+    keywords: ["how many labs", "five labs", "six labs", "list the labs", "list of labs", "which labs", "what labs", "all the labs"],
     answer:
-      "There are five public labs: conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. All data is made up."
+      "There are six public labs. The newest is the agent token lab (/agent-token-lab/), about what an AI agent can still do when its job is over. The others are conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. All data is made up."
   },
   {
     id: "private-details",
@@ -99,7 +99,7 @@ window.SITE_QA = [
     url: "/labs/",
     keywords: ["how are ai agents tested", "ai agents tested", "test ai agents", "testing ai agents", "agent testing", "agent tests"],
     answer:
-      "Every lab has some agent cases. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
+      "The agent token lab (/agent-token-lab/) is only about agents: 16 cases on tokens and temporary identities, with real Keycloak. In 14 of them the agents are small programs, and in two an AI model plays the approver. The other labs have agent cases too. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
   },
   {
     id: "hub",
@@ -112,10 +112,10 @@ window.SITE_QA = [
   {
     id: "whats-new",
     title: "What's new on the site",
-    url: "/pam-lab/",
+    url: "/agent-token-lab/",
     keywords: ["what's new", "whats new", "what is new", "anything new", "latest", "newest", "recent work", "latest lab", "new lab", "news", "update", "updates"],
     answer:
-      "On 23 December 2026 the whole site moved into one 3D city, with day and night views (take the tour at /#tour). The newest lab (28 and 29 November 2026) is the privileged access map at /pam-lab/: one vendor-neutral route for every privileged action, four PAM vendors mapped onto it, 20 animated workflows, and an open lab on made-up data. 41 exact predictions were locked before any code and 37 were right; 19 range guesses about AI approvers were also locked and 10 were right. Roshan wrote it up on 29 November as a LinkedIn article and a newsletter issue, both linked from the lab page. Before that, on 14 November 2026, came the conditional access, MFA and AI agent lab (/ca-mfa-lab/): 130 sign-in cases, 124 run, 6 wrong guesses, with a free 72-page book.",
+      "The newest thing is the agent token lab (/agent-token-lab/), from 27 December 2026: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free 178-page book, The Agent That Kept Working (/agent-token-lab/book/), a 17-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
   },
   {
     id: "next-lab",
@@ -182,10 +182,66 @@ window.SITE_QA = [
       "Roshan is open to talks and advisory work on privileged access, credentials and AI agent identity. The best way to start is a message on LinkedIn. The talk page has the details."
   },
   {
+    id: "agent-lab",
+    title: "The agent token lab",
+    url: "/agent-token-lab/",
+    keywords: ["agent token lab", "agent-token-lab", "agent lab", "agent that kept working", "temporary identity", "temporary identities", "temporary token", "agent tokens", "short-lived token", "short lived token", "short tokens", "138 guesses", "45 of 138", "45 held", "nx-", "what can an agent still do", "when the job is over", "agent access end", "does the access end", "ephemeral identity", "ephemeral agent"],
+    answer:
+      "The agent token lab (/agent-token-lab/) asks one question: when an AI agent's job is over, what can it still do, for how long, and what makes it stop? Roshan wrote down 138 guesses, locked them, and then ran 16 cases on 25 and 26 December 2026 with real Keycloak, PostgreSQL and OpenBao. 45 guesses held. Every case plays in 3D on the page, and you can lock your own guess before you see his. You can also run the real lab in Docker or a GitHub codespace. The company and the payments are made up, and in 14 cases the agents are small programs, not AI models. One more case is still being checked, so it isn't there yet.",
+  },
+  {
+    id: "agent-lab-findings",
+    title: "What the agent token lab found",
+    url: "/agent-token-lab/#results",
+    keywords: ["agent lab results", "agent lab find", "agent token lab find", "what did the agent lab find", "what did the agent token lab find", "290 seconds", "61 agents", "61 new agents", "stop button", "kill switch", "stop an agent", "stop an ai agent", "stop agents", "two approvals", "nobody looked", "nobody had looked", "restore from backup", "agents came back", "ten secrets", "admin window", "after sign out", "sign out agent", "agent keeps working", "agent kept working", "agent keep admin access", "agent keep admin", "agent keep access", "agent stay admin", "still admin", "guesses held in the agent lab"],
+    answer:
+      "With no protection, an agent was still admin 290 seconds after its admin window had closed. After somebody pressed stop, 61 new agents appeared, because the program that makes agents was still running. Ten payments went out with two approvals, and nobody had looked at them. A restore from a backup brought four removed agents back to work. And all ten fake secrets around an agent reached it. What held was mostly ordinary work with identity: short tokens together with an online check on every call, stopping the program that makes agents first, a list of removals outside the sign-in server, counting limits for the person and not for each agent, and a broker that uses the password so that the agent never sees it. One protection alone was enough in 5 of 14 cases. All 16 cases are in one table at /agent-token-lab/#results.",
+  },
+  {
+    id: "agent-lab-limits",
+    title: "What the agent token lab can't tell you",
+    url: "/agent-token-lab/#run",
+    keywords: ["agents real ai", "agents ai models", "real ai agents", "real ai models", "missing from the agent lab", "missing from the lab", "case is missing", "missing case", "limits of the agent lab", "agent lab limits", "what the agent lab can't tell", "not tested in the agent lab", "agent lab prove", "gemma", "qwen"],
+    answer:
+      "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. MCP servers, RAG, a document with a hidden instruction and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
+  },
+  {
+    id: "agent-framework",
+    title: "Birth to end: a framework for AI agents",
+    url: "/agent-token-lab/framework/",
+    keywords: ["birth to end", "agent framework", "framework for agents", "framework for ai agents", "ai agent framework", "ai security framework", "ai governance framework", "ai security and governance framework", "ten controls", "10 controls", "agent governance framework", "control an agent", "control ai agents", "secure ai agents", "secure an ai agent", "what may an agent hold", "what can an agent hold", "agent password", "agent passwords", "company password", "broker", "agent never hold", "agents never hold", "agent hold a password", "never give an agent"],
+    answer:
+      "Birth to end (/agent-token-lab/framework/) is Roshan's framework for AI agents, built the way IAM and PAM are built. It follows one job and has ten controls: own it, approve it, birth, clean room, guard, broker, watch, end it, break glass and govern. An agent never holds a password that doesn't end or a sign-in to the vault. It may hold its own short token for a moment, and everything that needs a company secret goes through a broker. The page shows it as a moving 3D model, once for a good job and once for an agent that goes wrong. It also says what was tested and what is only a design: the parts were tested in small labs, not all ten as one system. It doesn't make anybody compliant with a law or a standard.",
+  },
+  {
+    id: "agent-book",
+    title: "The Agent That Kept Working, the newest book",
+    url: "/agent-token-lab/book/",
+    keywords: ["newest book", "latest book", "new book", "agent book", "book about agents", "book on ai agents", "book about ai agents", "the agent that kept working", "178 pages", "agents need an ending", "white paper", "whitepaper", "agent roadmap", "agent cost", "cost of securing agents", "cost to secure agents", "cost to secure ai agents", "agent white paper"],
+    answer:
+      "The Agent That Kept Working is Roshan's newest free book, published on 27 December 2026: 178 pages in five parts. Each of the 16 cases has seven pages, with the story in five pictures, what happens under the hood, a workflow you can take to work, what to do when it goes wrong, and his guess next to the result. After the cases come the architecture, a framework of ten controls, a roadmap, who does what, the cost in working days (estimates, with the sums open) and how to test each control. It is a free PDF at /agent-token-lab/book/. In a hurry? The white paper Agents Need an Ending says the main things in 17 pages: /agent-token-lab/agents-need-an-ending-white-paper.pdf.",
+  },
+  {
+    id: "agent-writing",
+    title: "Use AI. Don't hand it the keys",
+    url: "/writing/use-ai-dont-hand-it-the-keys/",
+    keywords: ["don't hand it the keys", "dont hand it the keys", "use ai", "opinion on ai", "opinion on ai agents", "should an agent have a password", "should ai agents have access", "agent incidents", "ai agent incidents", "ai agent attacks", "mckinsey", "lilli", "pocketos", "postmark", "salesloft", "drift", "group-ib", "rag", "scheduled agent", "mcp server advice", "own mcp server"],
+    answer:
+      "In Use AI. Don't hand it the keys (/writing/use-ai-dont-hand-it-the-keys/) Roshan gives his own view: a person owns the agent and approves the job, the agent gets a temporary identity and a short token for that job only, a broker uses the passwords, and when the job is done somebody checks that the access is gone. The article goes through five public incidents from 2025 and 2026 with links, and has advice for people who run their own MCP server, use RAG, or have scheduled jobs and a small budget. The story of the lab itself is in The agent that kept working (/writing/the-agent-that-kept-working/).",
+  },
+  {
+    id: "agent-lab-run",
+    title: "Run the agent token lab yourself",
+    url: "/agent-token-lab/#run",
+    keywords: ["run the agent lab", "run the agent token lab", "run the lab myself", "docker", "codespace", "codespaces", "lab.sh", "download the lab", "lab files", "lab code", "keycloak lab", "keycloak version", "try the agent lab"],
+    answer:
+      "You need Docker on your own computer, or a GitHub codespace. Download the files at /agent-token-lab/#run, go into one session folder, and use ./lab.sh up, ./lab.sh dry, write your guesses, ./lab.sh lock, ./lab.sh run and ./lab.sh report. It uses Keycloak 26.8.4 and PostgreSQL 16, and one case also uses OpenBao. Everything is open source and the data is made up. One warning: in case NX-09 the agent collects every secret it can reach, so run it only through lab.sh, on a machine with nothing private on it.",
+  },
+  {
     id: "pam-book",
     title: "Privilege Is Power, the PAM book",
     url: "/pam-lab/book/",
-    keywords: ["privilege is power", "pam book", "privileged access book", "privileged access management book", "book on pam", "newest book", "latest book", "new book", "pam ebook", "pam epub", "epub", "kindle", "110 pages", "pam roadmap", "pam cost", "cost of pam", "pam capabilities matrix", "pam sprints", "book on privileged access", "book about privileged access", "book about pam", "in the pam book"],
+    keywords: ["privilege is power", "pam book", "privileged access book", "privileged access management book", "book on pam", "pam ebook", "pam epub", "epub", "kindle", "110 pages", "pam roadmap", "pam cost", "cost of pam", "pam capabilities matrix", "pam sprints", "book on privileged access", "book about privileged access", "book about pam", "in the pam book"],
     answer:
       "Privilege Is Power is Roshan's free book on privileged access management, subtitled A decade of PAM, tested where it breaks. It is the first edition, published on 29 November 2026: 110 pages in four parts and eighteen chapters, built from the privileged access lab. It has 31 use cases with their solutions, the one architecture they run on, four vendors mapped onto it, control mapping, an 18-row capabilities matrix, a two-year roadmap by quarter (Q1 to Q8) and two-week sprint, cost by tier as drivers and labelled estimates (no invented prices), the steps to rebuild the lab with business, functional and non-functional requirements and SIT and UAT tests, the 20 workflows as diagrams, the 13 wrong guesses explained, and how AI can help with policy and human guardrails. It is free as a PDF and as an EPUB for Kindle at /pam-lab/book/, with SHA-256 checksums. All data in it is made up.",
   },
@@ -539,7 +595,7 @@ window.SITE_QA = [
     url: "/book/#library",
     keywords: ["books", "all books", "all the books", "how many books", "list of books", "books list", "which books", "what books", "what books has roshan written", "what books has roshan published", "other books", "more books", "book menu", "book dropdown", "find the books", "where are the books", "free books", "download books", "reports", "papers", "library", "book library", "all pdfs", "pdf list", "which book should i read first", "what should i read first", "is the book free", "are the books free"],
     answer:
-      "There are five free books, all listed on the Book page at /book/ (the Book menu in the top bar links to each one). (0) The newest, Privilege Is Power, is the privileged access lab book: 110 pages on PAM, as a PDF and an EPUB, at /pam-lab/book/. (1) Who Approved That? is the MCP lab book: 138 pages on putting a human approval step in front of AI agent tool calls, 210 scripted checks, 81 use cases. (2) Does AI Governance Hold? is the AI governance lab notebook: 71 pages, 13 rounds, 164 cases with made-up Indian data. (3) Machine identities, tested in public (edition 2) is the non-human identity lab book: 83 pages, 67 cases, each with its own workflow diagram. (4) Who signs in? is the conditional access, MFA and AI agent lab book: 72 pages, 130 cases, at /ca-mfa-lab/ca-mfa-lab-book.pdf. There are also longer reports and papers: the AI governance addendum for rounds 5 to 13 (76 pages), the HumanGate MCP lab final report (122 pages), and the 30-page paper Securing India's National Examinations. Each book has a SHA-256 checksum on the Book page. All of it is free, needs no sign-up, and uses made-up data. If you are not sure where to start: Privilege Is Power for privileged access and PAM programmes, Who Approved That? for AI agent approvals, Who signs in? for MFA, single sign-on and conditional access, the NHI book for service accounts, keys and machine logins, and the AI governance book for testing AI controls.",
+      "There are six free books, all listed on the Book page at /book/ (the Book menu in the top bar links to each one). The newest, The Agent That Kept Working, is the agent token lab book: 178 pages on what an AI agent can still do when the job is over, at /agent-token-lab/book/. Privilege Is Power is the privileged access lab book: 110 pages on PAM, as a PDF and an EPUB, at /pam-lab/book/. Who Approved That? is the MCP lab book: 138 pages on putting a human approval step in front of AI agent tool calls, 210 scripted checks, 81 use cases. Does AI Governance Hold? is the AI governance lab notebook: 71 pages, 13 rounds, 164 cases with made-up Indian data. Machine identities, tested in public (edition 2) is the non-human identity lab book: 83 pages, 67 cases, each with its own workflow diagram. Who signs in? is the conditional access, MFA and AI agent lab book: 72 pages, 130 cases, at /ca-mfa-lab/ca-mfa-lab-book.pdf. There are also longer reports and papers: Agents Need an Ending, a white paper on access for AI agents (17 pages), the AI governance addendum for rounds 5 to 13 (76 pages), the HumanGate MCP lab final report (122 pages), and the 30-page paper Securing India's National Examinations. Each book has a SHA-256 checksum on the Book page. All of it is free, needs no sign-up, and uses made-up data. If you are not sure where to start: The Agent That Kept Working for AI agents and tokens, Privilege Is Power for privileged access and PAM programmes, Who Approved That? for AI agent approvals, Who signs in? for MFA, single sign-on and conditional access, the NHI book for service accounts, keys and machine logins, and the AI governance book for testing AI controls.",
   },
   {
     id: "book",
@@ -635,7 +691,7 @@ window.SITE_QA = [
     url: "/#start-here",
     keywords: ["best pages", "best case studies", "best work", "strongest work", "where should i start", "what should i read first", "top pages", "short version"],
     answer:
-      "These pages show the work fastest. The background page (/background/) has roles, dates and certifications. The newest lab is the privileged access map and lab (/pam-lab/): a vendor-neutral PAM architecture tested on rule models, real open-source software and two AI approvers. The conditional access, MFA and AI agent lab (/ca-mfa-lab/) has 130 cases with every guess locked before the code ran, a 72-page book and scripts you can run in your browser. The AI Governance Lab (/ai-governance-lab/) has 13 rounds and 164 cases on made-up data, with every guess hashed before the code runs, and the non-human identity lab (/nhi-lab/) has 67 cases with a framework, a dated market view and downloadable audit data. Non-human identity at scale (/case-studies/non-human-identity-at-scale/) is an independent guide to owning, rotating and retiring machine credentials. For privileged-access depth, add Credential tiering and the PAM market, and Break-glass access.",
+      "These pages show the work fastest. The background page (/background/) has roles, dates and certifications. The newest lab is the agent token lab (/agent-token-lab/): 16 cases on AI agents, tokens and temporary identities, with every case in 3D. The privileged access map and lab (/pam-lab/) is a vendor-neutral PAM architecture tested on rule models, real open-source software and two AI approvers. The conditional access, MFA and AI agent lab (/ca-mfa-lab/) has 130 cases with every guess locked before the code ran, a 72-page book and scripts you can run in your browser. The AI Governance Lab (/ai-governance-lab/) has 13 rounds and 164 cases on made-up data, with every guess hashed before the code runs, and the non-human identity lab (/nhi-lab/) has 67 cases with a framework, a dated market view and downloadable audit data. Non-human identity at scale (/case-studies/non-human-identity-at-scale/) is an independent guide to owning, rotating and retiring machine credentials. For privileged-access depth, add Credential tiering and the PAM market, and Break-glass access.",
   },
   {
     id: "what-i-got-wrong",

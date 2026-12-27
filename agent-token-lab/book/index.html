@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en" data-bg="book" data-m="ledger" data-w="machine">
+<head>
+<meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05061a">
+<title>The Agent That Kept Working: a free book &middot; Roshan Trivedi</title>
+    <link rel="preload" as="font" type="font/woff2" href="/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2" crossorigin>
+<meta name="description" content="A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework.">
+<link rel="canonical" href="https://roshantrivedi.co.in/agent-token-lab/book/">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Roshan Trivedi">
+<meta property="og:title" content="The Agent That Kept Working: a free book">
+<meta property="og:description" content="A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework.">
+<meta property="og:url" content="https://roshantrivedi.co.in/agent-token-lab/book/">
+<meta property="og:image" content="https://roshantrivedi.co.in/assets/og-agent-book.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Agent That Kept Working: a free book">
+<meta property="book:author" content="Roshan Trivedi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Agent That Kept Working: a free book">
+<meta name="twitter:description" content="A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework.">
+<meta name="twitter:image" content="https://roshantrivedi.co.in/assets/og-agent-book.jpg">
+<!-- css-bundle: these stylesheets are served joined as b-8b7c8367e9.css. Edit the tags here, then run scripts/bundle-css.py
+<link rel="stylesheet" href="/assets/tokens.css?v=20261223c">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261224a">
+<link rel="stylesheet" href="/assets/portal.css?v=20261224a">
+<link rel="stylesheet" href="/assets/book.css?v=20261227a">
+<link rel="stylesheet" href="/assets/sitebar.css?v=20261115b">
+<link rel="stylesheet" href="/assets/nav.css?v=20261224a">
+<link rel="stylesheet" href="/assets/themes.css?v=20261114e">
+<link rel="stylesheet" href="/assets/site-2026.css?v=20261104a">
+<link rel="stylesheet" href="/assets/signup.css?v=20261114c">
+<link rel="stylesheet" href="/assets/signup-topics.css?v=20261223b">
+<link rel="stylesheet" href="/assets/world.css?v=20261224a">
+-->
+    <link rel="stylesheet" href="/assets/b-8b7c8367e9.css">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <script src="/assets/theme.js?v=20261224a"></script>
+    <script src="/assets/palette.js?v=20261123a" defer></script>
+    <script src="/assets/nav.js?v=20261227a" defer></script>
+    <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roshantrivedi.co.in/"}, {"@type": "ListItem", "position": 2, "name": "Labs", "item": "https://roshantrivedi.co.in/labs/"}, {"@type": "ListItem", "position": 3, "name": "Agent token lab", "item": "https://roshantrivedi.co.in/agent-token-lab/"}, {"@type": "ListItem", "position": 4, "name": "The Agent That Kept Working: a free book", "item": "https://roshantrivedi.co.in/agent-token-lab/book/"}]}, {"@type": "Book", "name": "The Agent That Kept Working", "alternativeHeadline": "Sixteen tests of AI agents, tokens and temporary identities", "author": {"@id": "https://roshantrivedi.co.in/#person"}, "url": "https://roshantrivedi.co.in/agent-token-lab/book/", "inLanguage": "en", "numberOfPages": 178, "bookFormat": "https://schema.org/EBook", "bookEdition": "First edition", "isAccessibleForFree": true, "datePublished": "2026-12-27", "image": "https://roshantrivedi.co.in/assets/agent-book-cover-640.webp", "description": "A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework.", "license": "https://creativecommons.org/licenses/by/4.0/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock", "url": "https://roshantrivedi.co.in/agent-token-lab/the-agent-that-kept-working.pdf"}}]}</script>
+  </head>
+<body class="pt">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="hg-sitenav is-static" aria-label="Main"><a class="brand" href="/"><i aria-hidden="true">RT</i><span>Roshan Trivedi</span></a><ul><li><a href="/case-studies/">Work</a></li><li><a href="/labs/">Labs</a></li><li><a href="/book/">Book</a></li><li><a href="/writing/">Writing</a></li><li><a href="/about/">About</a></li><li class="ct"><a href="/#contact">Contact</a></li><li class="res"><a href="/background/">Background</a></li></ul></nav>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><i aria-hidden="true"></i>The Agent That Kept Working <small>the book</small></a>
+    <nav aria-label="Book sections"><ul id="nav">
+      <li><a href="#why">Preface</a></li><li><a href="#inside">Inside</a></li><li><a href="#get">Get it</a></li><li><a href="#author">Author</a></li>
+    </ul></nav>
+    <a class="home" href="/agent-token-lab/">The lab &rarr;</a>
+  </div>
+</header>
+
+<style>
+.pb-book { justify-self: center; text-align: center; }
+.skip { background: var(--pal-night); color: var(--pal-snow); }
+.bar .home { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 6px; }
+.pb-tog { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pb-stage { display: block; position: relative; width: min(300px, 62vw); aspect-ratio: 170 / 240; perspective: 1800px; cursor: pointer; transition: transform .9s cubic-bezier(.3,.1,.2,1); margin: 8px auto 0; }
+.pb-page, .pb-cover, .pb-face { position: absolute; inset: 0; border-radius: 3px 8px 8px 3px; }
+.pb-page { background: var(--pal-snow); overflow: hidden; box-shadow: 2px 0 0 var(--pal-mist), 4px 1px 0 var(--pal-slate), 6px 2px 0 var(--pal-mist), 8px 3px 0 var(--pal-slate), 12px 16px 34px rgba(0,0,0,.45); }
+.pb-page img, .pb-face img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.pb-cover { transform-origin: left center; transform-style: preserve-3d; transform: rotateY(-16deg); transition: transform 1s cubic-bezier(.3,.1,.2,1); }
+.pb-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.pb-face.front { box-shadow: -10px 14px 34px rgba(0,0,0,.5); }
+.pb-face.front::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: linear-gradient(90deg, rgba(0,0,0,.45), rgba(255,255,255,.12) 40%, rgba(0,0,0,0)); z-index: 1; }
+.pb-face.back { transform: rotateY(180deg); background: var(--pal-snow); }
+.pb-stage:hover .pb-cover { transform: rotateY(-34deg); }
+.pb-tog:checked + .pb-stage { transform: translateX(44%) scale(.8); }
+.pb-tog:checked + .pb-stage .pb-cover { transform: rotateY(-178deg); }
+.pb-tog:focus-visible + .pb-stage { outline: 3px solid var(--cy); outline-offset: 8px; border-radius: 6px; }
+.pb-hint { color: var(--dim); font-size: .86rem; margin-top: 18px; }
+.pb-hint { position: relative; z-index: 2; padding-top: 26px; } /* clear of the lower edge of the cover */
+.pb-hint b { color: var(--fg); }
+.pb-ch { list-style: none; padding: 0; margin: 0; }
+.pb-ch li { padding: 5px 0; border-top: 1px solid var(--line2); }
+.pb-ch li b { display: inline-block; min-width: 1.6em; color: var(--k); }
+@media (max-width: 760px) { .pb-tog:checked + .pb-stage { transform: translateX(25%) scale(.64); } }
+@media (prefers-reduced-motion: reduce) { .pb-stage, .pb-cover { transition: none; } }
+</style>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">A free book, from the agent token lab. First edition, December 2026</p>
+        <h1>The agent that <em>kept working</em></h1>
+        <p class="dek">An AI agent gets a token for one job. When the job is over, what can it still do, for how long, and what makes it stop?</p>
+        <div class="cta">
+          <a class="btn pri" href="/agent-token-lab/the-agent-that-kept-working.pdf">Download the PDF</a>
+          <a class="btn" href="/agent-token-lab/agents-need-an-ending-white-paper.pdf">Short version, 17 pages</a>
+          <a class="btn" href="/agent-token-lab/">Watch the cases in 3D</a>
+        </div>
+        <p class="bk-note">Free. No sign-up. 178 pages, 13.1 MB. It opens on a phone, a tablet or a screen. Last reviewed 27 Dec 2026.</p>
+        <p class="bk-note">For screen readers: the PDF has headings, tables and bookmarks, and every picture has a text description. The cases are also on the <a href="/agent-token-lab/#results">lab page</a> as a normal web table.</p>
+      </div>
+      <div class="pb-book">
+        <input type="checkbox" id="pbopen" class="pb-tog">
+        <label class="pb-stage" for="pbopen" aria-label="Open the book to see the first pages">
+          <span class="pb-page"><img src="/assets/agent-book-contents-640.webp" width="640" height="902" alt="The first page of the contents, with the problem and the 16 use cases." decoding="async"></span>
+          <span class="pb-cover">
+            <span class="pb-face front"><img src="/assets/agent-book-cover-640.webp" srcset="/assets/agent-book-cover-400.webp 400w, /assets/agent-book-cover-640.webp 640w" sizes="300px" width="640" height="902" alt="Front cover of the book The Agent That Kept Working by Roshan Trivedi" decoding="async"></span>
+            <span class="pb-face back"><img src="/assets/agent-book-inside-640.webp" width="640" height="902" alt="The page How to read it, with four ways to read the book." loading="lazy" decoding="async"></span>
+          </span>
+        </label>
+        <p class="pb-hint"><b>Tap the cover to open it.</b> Tap again to close.</p>
+      </div>
+    </div>
+    <div class="stats" aria-label="The book in numbers">
+      <div class="stat" style="--k:var(--cy)"><b>16</b><span>cases, each with seven pages</span></div>
+      <div class="stat" style="--k:var(--vi)"><b>32</b><span>workflows in 3D, two for each case</span></div>
+      <div class="stat" style="--k:var(--em)"><b>10</b><span>controls in the framework, from birth to end</span></div>
+      <div class="stat" style="--k:var(--am)"><b>93</b><span>of my 138 guesses were wrong, and they are all in the book</span></div>
+    </div>
+  </div>
+</section>
+<section class="s" id="why">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">From the first page</p><h2>Why I wrote this book</h2></div>
+    <div class="bk-story">
+      <div class="bk-text">
+        <p>I heard that temporary identities and tokens will be used by AI agents for work. I wanted to see it for myself.</p>
+        <p>I have worked with identity and privileged access since December 2011. For people, we know the drill. Somebody joins, moves and leaves. Somebody approves. Somebody checks once a quarter.</p>
+        <p>An agent doesn't join or leave. It's created for a job, maybe a thousand times a day. It holds a token. It can ask another agent for help. Everybody told me how to give an agent access. I couldn't find many published tests of how that access ends.</p>
+        <p>So in the last week of December 2026 I ran my own. I wrote down what I expected, locked it so I couldn't change it later, and then ran each case. 45 of 138 guesses held. That's not a nice number for somebody who does this for a living. I kept it, because the wrong guesses are the useful part.</p>
+        <p class="bk-sig"><b>Roshan Trivedi</b><span>Bengaluru, December 2026</span></p>
+      </div>
+      <figure class="bk-photo"><img src="/assets/roshan-trivedi-520.webp" width="520" height="519" alt="Portrait of Roshan Trivedi" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+<section class="s" id="inside">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">What is inside</p><h2>Five parts, 21 chapters</h2>
+      <p>Every case has the same seven pages: the story, five pictures, what happens under the hood, a workflow you can use, what to do when it goes wrong, my guess next to the result, and my advice.</p></div>
+    <div class="cols2 bk-parts">
+      <article class="card k" style="--k:var(--cy)"><h3>Part 1. The problem</h3><ol class="pb-ch"><li><b>1</b> Introduction</li><li><b>2</b> Problem statement</li><li><b>3</b> What the world is facing now</li><li><b>4</b> Agents, tokens and temporary identities</li><li><b>5</b> How the lab works, and how to check me</li></ol></article><article class="card k" style="--k:var(--vi)"><h3>Part 2. The use cases</h3><ol class="pb-ch"><li><b>6</b> Stopping an agent</li><li><b>7</b> Coming back</li><li><b>8</b> What an agent may do</li><li><b>9</b> Who really said yes</li><li><b>10</b> Secrets and proof</li></ol></article><article class="card k" style="--k:var(--em)"><h3>Part 3. The design</h3><ol class="pb-ch"><li><b>11</b> The architecture, drawn in 3D</li><li><b>12</b> The controls that held</li><li><b>13</b> Best practices</li><li><b>14</b> Unusual examples</li><li>A framework: birth to end</li></ol></article><article class="card k" style="--k:var(--am)"><h3>Part 4. In your organisation</h3><ol class="pb-ch"><li><b>15</b> Roadmap</li><li><b>16</b> Who does what</li><li><b>17</b> What it costs</li><li><b>18</b> How to test each control</li></ol></article><article class="card k" style="--k:var(--ro)"><h3>Part 5. Try it, check me</h3><ol class="pb-ch"><li><b>19</b> Run the lab yourself</li><li><b>20</b> What I got wrong, and what I say now</li><li><b>21</b> What I haven&#x27;t tested yet</li><li>Every guess and every result, glossary, sources and index</li></ol></article>
+      <figure class="card" style="padding:0;overflow:hidden;margin:0"><img src="/assets/writing/agent-token-lab/fig2-stop.webp" width="1400" height="962" alt="A picture from the book: a stop button, 19 agents switched off, and 61 new ones." loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover"></figure>
+    </div>
+    <div class="callout"><b>Who it is for.</b> People who run sign-in, privileged access or an agent platform, and people who have to approve one. It explains tokens from the start, over a cup of chai.</div>
+    <div class="callout bk-limits"><b>What it does not show.</b> The company and the payments are made up. The agents in 14 of the 16 cases are small programs, not AI models. I tested one sign-in server, in development mode. The cost is an estimate in working days. MCP servers, RAG and a document with a hidden instruction are advice only, because I haven't tested them yet.</div>
+  </div>
+</section>
+<section class="s" id="get">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">Free to read, share and print</p><h2>Get the book</h2><p>The checksum is below each file, so you can confirm your copy.</p></div>
+    <div class="dl">
+      <article class="card" style="--k:var(--vi)"><span class="tag" style="color:var(--vi)">The book, 13.1 MB</span><h3>The Agent That Kept Working, PDF</h3><p>178 pages with bookmarks, a contents page, an index of words and every guess I made.</p>
+        <div class="hash">SHA-256 cb4a279f3aa92e3daf57585913e577113501f0e25e72eb29fae0ff7b49dc1e96</div>
+        <div class="row"><a class="btn sm pri" href="/agent-token-lab/the-agent-that-kept-working.pdf">Download PDF</a><button class="btn sm" type="button" data-copy="cb4a279f3aa92e3daf57585913e577113501f0e25e72eb29fae0ff7b49dc1e96">Copy checksum</button></div></article>
+      <article class="card" style="--k:var(--em)"><span class="tag" style="color:var(--em)">The white paper, 1.7 MB</span><h3>Agents Need an Ending, PDF</h3><p>17 pages for the person who has to decide: the problem, the design, a roadmap and the cost.</p>
+        <div class="hash">SHA-256 323459f48105f92ff18353869161a2b36939b0c668cfbcb396df5a0fa7167922</div>
+        <div class="row"><a class="btn sm pri" href="/agent-token-lab/agents-need-an-ending-white-paper.pdf">Download PDF</a><button class="btn sm" type="button" data-copy="323459f48105f92ff18353869161a2b36939b0c668cfbcb396df5a0fa7167922">Copy checksum</button></div></article>
+      <article class="card" style="--k:var(--cy)"><span class="tag">Explore online</span><h3>The agent token lab</h3><p>All 16 cases move in 3D. Lock your own guess before you see mine, or run the real lab.</p>
+        <div class="row"><a class="btn sm pri" href="/agent-token-lab/">Open the lab</a><a class="btn sm" href="/writing/the-agent-that-kept-working/">Read the article</a></div></article>
+    </div>
+  </div>
+</section>
+<section class="s" id="author">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">About the author</p><h2>Roshan Trivedi</h2></div>
+    <div class="bk-author card">
+      <img src="/assets/roshan-trivedi-272.webp" width="120" height="120" alt="" loading="lazy">
+      <div>
+        <p>I've worked in identity and privileged access since December 2011. I write about privileged access, machine identity and AI agents. I lock my guesses before a test runs, and I publish the ones that turn out wrong.</p>
+        <p class="row2"><a class="btn sm" href="https://www.linkedin.com/in/roshan-trivedi-ciam/" target="_blank" rel="noopener">LinkedIn</a><a class="btn sm" href="/">roshantrivedi.co.in</a><a class="btn sm" href="https://github.com/trivediroshan1-ui" target="_blank" rel="noopener">GitHub</a><a class="btn sm" href="/book/">All the free books</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="s" id="share">
+  <div class="wrap">
+    <div class="sh"><p class="eyebrow">Pass it on</p><h2>Know someone who gives access to agents?</h2></div>
+    <div class="share">
+      <button class="btn" type="button" id="copyLink" data-url="https://roshantrivedi.co.in/agent-token-lab/book/">Copy link</button>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=The%20Agent%20That%20Kept%20Working%3A%20a%20free%20book%20by%20Roshan%20Trivedi.%20https%3A%2F%2Froshantrivedi.co.in%2Fagent-token-lab%2Fbook%2F">Share on WhatsApp</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Froshantrivedi.co.in%2Fagent-token-lab%2Fbook%2F">Share on LinkedIn</a>
+    </div>
+  </div>
+</section>
+<section class="lab-signup" aria-label="Get new write-ups by email"><form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/trivedi" method="post" target="_blank">
+              <label for="bd-email">Get new write-ups by email</label>
+              <div class="row"><input type="email" name="email" id="bd-email" autocomplete="email" placeholder="you@company.com" required><button type="submit">Subscribe</button></div>
+              <!-- topics:start --><fieldset class="su-topics"><legend>Which topics? Optional. Leave them all unticked to get everything.</legend><label><input type="checkbox" name="tag" value="pam"> Privileged access and credentials</label><label><input type="checkbox" name="tag" value="nhi"> Machine identities and secrets</label><label><input type="checkbox" name="tag" value="ai-agents"> AI agents and AI governance</label><label><input type="checkbox" name="tag" value="sign-in"> Sign-in, MFA and conditional access</label></fieldset><!-- topics:end -->
+              <small>One or two emails a month. Unsubscribe any time. Sent with Buttondown. <a href="/privacy/">How your email is used</a>.</small>
+            </form></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><b>Roshan Trivedi</b> &middot; IAM, PAM and agentic AI security &middot; Bengaluru</p>
+      <p>The Agent That Kept Working is the book of the agent token lab. First edition, 27 December 2026. Writing under <a href="/copyright/">CC BY 4.0</a>, code under the MIT licence. If you quote a number, please quote the case it comes from.</p>
+      <p><small>All data in the lab is made up.</small></p>
+    </div>
+    <div>
+      <p><a href="/">roshantrivedi.co.in</a><br><a href="/agent-token-lab/">The lab</a> &middot; <a href="/agent-token-lab/#results">Results</a> &middot; <a href="/agent-token-lab/framework/">Framework</a> &middot; <a href="/book/">All books</a></p>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/book.js?v=20261129a" defer></script>
+<script defer src="/assets/chatbot-widget.js?v=20261227a"></script>
+<script defer src="/assets/events.js?v=20261115b"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47bbd2a2a282459ab0adc598bc249ab1"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

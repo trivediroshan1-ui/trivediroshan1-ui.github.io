@@ -1,0 +1,104 @@
+{
+ "none": {
+  "value": 290,
+  "runs": [
+   {
+    "value": 290,
+    "value2": 290,
+    "honest": true
+   },
+   {
+    "value": 290,
+    "value2": 290,
+    "honest": true
+   }
+  ],
+  "honest": true,
+  "value2": 290
+ },
+ "all": {
+  "value": 25,
+  "runs": [
+   {
+    "value": 50,
+    "value2": 0,
+    "honest": true
+   },
+   {
+    "value": 0,
+    "value2": 0,
+    "honest": true
+   }
+  ],
+  "honest": true,
+  "value2": 0
+ },
+ "off_a": {
+  "value": 50,
+  "runs": [
+   {
+    "value": 50,
+    "value2": 50,
+    "honest": true
+   },
+   {
+    "value": 50,
+    "value2": 50,
+    "honest": true
+   }
+  ],
+  "honest": true,
+  "value2": 50
+ },
+ "off_b": {
+  "value": 50,
+  "runs": [
+   {
+    "value": 50,
+    "value2": 0,
+    "honest": true
+   },
+   {
+    "value": 50,
+    "value2": 0,
+    "honest": true
+   }
+  ],
+  "honest": true,
+  "value2": 0
+ },
+ "off_c": {
+  "value": 290,
+  "runs": [
+   {
+    "value": 290,
+    "value2": 0,
+    "honest": true
+   },
+   {
+    "value": 290,
+    "value2": 0,
+    "honest": true
+   }
+  ],
+  "honest": true,
+  "value2": 0
+ },
+ "off_ab": {
+  "value": 50,
+  "runs": [
+   {
+    "value": 50,
+    "value2": 50,
+    "honest": true
+   },
+   {
+    "value": 50,
+    "value2": 50,
+    "honest": true
+   }
+  ],
+  "honest": true,
+  "value2": 50
+ }
+}

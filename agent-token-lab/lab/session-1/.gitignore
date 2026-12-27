@@ -1,0 +1,3 @@
+.env
+record/.nx07-state.json
+record/*-keycloak-events.json

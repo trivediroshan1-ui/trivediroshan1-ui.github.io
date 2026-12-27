@@ -1,4 +1,4 @@
-<a href="https://roshantrivedi.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.svg"><img src=".github/banner-light.svg" width="100%" alt="roshantrivedi.co.in. Identity security, tested in public. Five labs, five free books, 22 case studies. 398 results from four labs checked against a guess written first; 29 were wrong and stand up as red towers."></picture></a>
+<a href="https://roshantrivedi.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.svg"><img src=".github/banner-light.svg" width="100%" alt="roshantrivedi.co.in. Identity security, tested in public. Six labs, six free books, 22 case studies. 398 results from four labs checked against a guess written first; 29 were wrong and stand up as red towers."></picture></a>
 
 <p align="center">
   <a href="https://roshantrivedi.co.in"><img alt="Website" src="https://img.shields.io/badge/website-roshantrivedi.co.in-4de2ff?style=flat-square"></a>
@@ -8,7 +8,7 @@
   <img alt="Licence" src="https://img.shields.io/badge/code-MIT%20·%20writing%20CC%20BY%204.0-f7c873?style=flat-square">
 </p>
 
-The source of [roshantrivedi.co.in](https://roshantrivedi.co.in), Roshan Trivedi's site on privileged access, machine identity, sign-in and AI agents. It holds five public labs, five free books, 22 case studies and the writing. Every lab follows the same rule: the guess is written down and committed before the test runs, and the wrong guesses stay on the page.
+The source of [roshantrivedi.co.in](https://roshantrivedi.co.in), Roshan Trivedi's site on privileged access, machine identity, sign-in and AI agents. It holds six public labs, six free books, 22 case studies and the writing. Every lab follows the same rule: the guess is written down and committed before the test runs, and the wrong guesses stay on the page.
 
 ## Ask the vault for access
 
@@ -32,12 +32,13 @@ These are real 3D models. Click one, then turn it with your finger or your mouse
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Where | What it is |
 |---|---|---|
+| <img src="assets/emblems/mcp.webp" width="44" alt=""> | [`agent-token-lab/`](agent-token-lab/) | Agent token lab: 16 cases on AI agents, tokens and temporary identities. 138 guesses locked first, 45 held. The lab you can run is in [`lab/`](agent-token-lab/lab/), guesses and results in [`evidence/`](agent-token-lab/evidence/). |
 | <a href="models/vault-door.stl"><img src="models/vault-door-still.webp" width="44" alt="3D model"></a> | [`pam-lab/`](pam-lab/) | Privileged access lab: 31 cases, 60 guesses, 47 held. Rule models, real open-source software and two AI approvers. Code and logs in [`evidence/`](pam-lab/evidence/). |
 | <a href="models/gate.stl"><img src="models/gate-still.webp" width="44" alt="3D model"></a> | [`ca-mfa-lab/`](ca-mfa-lab/) | Conditional access, MFA and AI agent lab: 130 cases, 124 run, 6 wrong guesses. Runs in the browser. |
 | <a href="models/machines.stl"><img src="models/machines-still.webp" width="44" alt="3D model"></a> | [`nhi-lab/`](nhi-lab/) | Machine identity lab: 67 cases on service accounts, keys, tokens and break-glass. 10 wrong guesses. |
 | <a href="models/ring.stl"><img src="models/ring-still.webp" width="44" alt="3D model"></a> | [`ai-governance-lab/`](ai-governance-lab/) | AI governance lab: 13 rounds, 164 cases on made-up Indian data. |
 | <a href="models/approval.stl"><img src="models/approval-still.webp" width="44" alt="3D model"></a> | [`mcp-lab/`](mcp-lab/) | HumanGate MCP lab: a human approval gate for AI tool calls, 81 use cases and 210 scripted checks. |
-| <img src="assets/emblems/book.webp" width="44" alt=""> | [`book/`](book/), the lab folders | Five free books, 71 to 138 pages, as PDFs, some also as web pages or EPUB. The newest is [*Privilege Is Power*](pam-lab/book/). |
+| <img src="assets/emblems/book.webp" width="44" alt=""> | [`book/`](book/), the lab folders | Six free books, 71 to 178 pages, as PDFs, some also as web pages or EPUB. The newest is [*The Agent That Kept Working*](agent-token-lab/book/). |
 | <img src="assets/emblems/paper.webp" width="44" alt=""> | [`case-studies/`](case-studies/) | 21 practitioner guides, written without employer or client data. With the exam security research in [`secure-india-exams/`](secure-india-exams/), they make the 22 case studies. |
 | <img src="assets/emblems/writing.webp" width="44" alt=""> | [`_posts/`](_posts/) | The writing, built by Jekyll and served under `/writing/`. |
 | <img src="assets/emblems/implement.webp" width="44" alt=""> | [`scripts/`](scripts/) | The Python that builds pages, books, share images, bundles and checks. |

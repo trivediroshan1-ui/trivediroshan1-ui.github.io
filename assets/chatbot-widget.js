@@ -98,7 +98,7 @@
   // ---------- greetings and thanks ----------
   var SMALLTALK = [
     [/^(hi|hii+|hello|hey|hey there|hi there|hello there|namaste|good (morning|afternoon|evening))$/,
-      "Hello! Ask me about privileged access, machine identities, sign-in and MFA, or AI agents. I can also point you to the labs, the five free books, or a way to reach Roshan."],
+      "Hello! Ask me about privileged access, machine identities, sign-in and MFA, or AI agents. I can also point you to the labs, the six free books, or a way to reach Roshan."],
     [/^(thanks|thank you|thanks a lot|thank you so much|thx|ok|okay|ok thanks|cool|great|nice)$/,
       "You're welcome. Ask me anything else, or pick a place to begin on the Start here page.", "/start/"],
     [/^(bye|goodbye|see you)$/, "Bye, and thanks for visiting."],
@@ -198,7 +198,7 @@
     INDEX_WAITERS.push(cb);
     if (INDEX_STATE === "loading") return;
     INDEX_STATE = "loading";
-    fetch("/assets/chatbot-index.json?v=20261224a")
+    fetch("/assets/chatbot-index.json?v=20261227a")
       .then(function (res) { if (!res.ok) throw new Error("status " + res.status); return res.json(); })
       .then(function (raw) { buildIndex(raw); INDEX_STATE = "ready"; })
       .catch(function () { INDEX_STATE = "failed"; })
@@ -254,7 +254,7 @@
   var DEFAULT_SUGGESTIONS = [
     "What's new on the site?",
     "How do identity, privilege and governance fit together?",
-    "What did the privileged access lab find?",
+    "What did the agent token lab find?",
     "Which free books are there?",
     "Who is Roshan?",
   ];
@@ -262,6 +262,15 @@
   // Page-aware suggestions: shown instead of the defaults when the visitor
   // opens the widget from a page this section matches (checked in order).
   var PAGE_SUGGESTIONS = [
+    {
+      test: /^\/agent-token-lab\/?/,
+      suggestions: [
+        "What did the agent token lab find?",
+        "How do I stop an AI agent?",
+        "What is Birth to end?",
+        "Can I run the agent token lab?",
+      ],
+    },
     {
       test: /^\/pam-lab\/?/,
       suggestions: [
@@ -403,7 +412,7 @@
     if (DATA_STATE === "loading") return;
     DATA_STATE = "loading";
     var s = document.createElement("script");
-    s.src = "/assets/chatbot-data.js?v=20261224a";
+    s.src = "/assets/chatbot-data.js?v=20261227a";
     s.onload = s.onerror = function () { DATA_STATE = "ready"; var w = DATA_WAITERS; DATA_WAITERS = []; w.forEach(function (f) { f(); }); };
     document.head.appendChild(s);
   }
@@ -412,16 +421,16 @@
   // piece of news; a new id shows it again to people who closed the old one.
   // It stops showing after `until`, and never on the pages it points to.
   var NOTICE = {
-    id: "pam-book-2026-12",
+    id: "agent-lab-2026-12",
     until: "2027-01-31",
     // The home and lab pages have their own banner. Long reading pages (case studies, articles, books)
     // are skipped too: the card sits over the contents list and the diagrams there.
-    skip: /^\/((ca-mfa-lab|pam-lab|labs|writing|case-studies|book|nhi-lab\/book|mcp-lab)\/.*|book|writing|case-studies)?$/,
+    skip: /^\/((agent-token-lab|ca-mfa-lab|pam-lab|labs|writing|case-studies|book|nhi-lab\/book|mcp-lab)\/.*|book|writing|case-studies)?$/,
     kicker: "New",
-    text: "Privilege Is Power: 60 guesses about privileged access, 47 held. A free 110-page book, and the lab behind it.",
-    href: "/pam-lab/book/",
-    linkText: "Read the book",
-    ask: "What did the privileged access lab find?",
+    text: "The admin window had closed. The agent was still admin 290 seconds later. 16 cases in 3D, and a free book.",
+    href: "/agent-token-lab/",
+    linkText: "Watch it",
+    ask: "What did the agent token lab find?",
   };
 
   var DOODLE_BOX =
