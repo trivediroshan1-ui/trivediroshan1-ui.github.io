@@ -19,7 +19,7 @@ place: machine
 
 *Filed under: AI agents · Lab write-up*
 
-*Independent research on my own time. Last reviewed 27 December 2026. All data in the lab is made up, and nothing here describes any employer's systems. You can watch every case in 3D on the [lab page](/agent-token-lab/).*
+*Independent research on my own time. Last reviewed 27 December 2026. All data in the lab is made up, and nothing here describes any employer's systems. The same piece is on [LinkedIn](https://www.linkedin.com/pulse/agent-kept-working-i-tested-what-happens-when-job-over-roshan-trivedi-dhrqf), if you want to comment there. You can watch every case in 3D on the [lab page](/agent-token-lab/).*
 
 I heard that temporary identities and tokens will be used by AI agents for work. I wanted to see it for myself.
 
