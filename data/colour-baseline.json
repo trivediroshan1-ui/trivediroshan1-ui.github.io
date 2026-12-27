@@ -500,6 +500,16 @@
   "#fbbf24",
   "#ffffff"
  ],
+ "assets/poster.css": [
+  "#17203f",
+  "#a3122f",
+  "#c08e08",
+  "#dca50e",
+  "#f3bd1c",
+  "#ffd23f",
+  "#ffe48a",
+  "#ffffff"
+ ],
  "assets/reading.css": [
   "#000000",
   "#111111",

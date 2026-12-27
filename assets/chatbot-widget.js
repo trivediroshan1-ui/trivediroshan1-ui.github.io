@@ -255,6 +255,7 @@
     "What's new on the site?",
     "How do identity, privilege and governance fit together?",
     "What did the agent token lab find?",
+    "Show me the poster",
     "Which free books are there?",
     "Who is Roshan?",
   ];
@@ -412,7 +413,7 @@
     if (DATA_STATE === "loading") return;
     DATA_STATE = "loading";
     var s = document.createElement("script");
-    s.src = "/assets/chatbot-data.js?v=20261227a";
+    s.src = "/assets/chatbot-data.js?v=20261227b";
     s.onload = s.onerror = function () { DATA_STATE = "ready"; var w = DATA_WAITERS; DATA_WAITERS = []; w.forEach(function (f) { f(); }); };
     document.head.appendChild(s);
   }
@@ -433,6 +434,30 @@
     ask: "What did the agent token lab find?",
   };
 
+  // The welcome poster (poster.js): a 3D card that opens once for each visitor. A new id shows a new
+  // poster to everybody again. It opens on the main pages only, so nobody who came to read an article,
+  // use a lab or write a message gets something in the way. Add ?poster to any address to see it again.
+  var POSTER = {
+    id: "agent-lab-2026-12",
+    until: "2027-01-31",
+    show: /^\/((about|ai|background|book|case-studies|labs|library|method|now|speaking|start|tools|topics|writing)\/?)?(index\.html)?$/,
+    from: /\/agent-token-lab\//,
+  };
+  function posterSeen() { try { return window.localStorage.getItem("rt-poster") === POSTER.id; } catch (e) { return true; } }
+  function posterWanted() {
+    if (/[?&]poster\b/.test(window.location.search)) return true;
+    if (new Date() > new Date(POSTER.until + "T23:59:59") || window.location.hash || posterSeen()) return false;
+    return POSTER.show.test(window.location.pathname || "/") && !(document.referrer.indexOf(window.location.origin) === 0 && POSTER.from.test(document.referrer));
+  }
+  function openPoster() {
+    function go() { if (!window.RTPoster) return; window.RTPoster.open(); try { window.localStorage.setItem("rt-poster", POSTER.id); } catch (e) {} }
+    if (window.RTPoster) { go(); return; }
+    var s = document.createElement("script");
+    s.src = "/assets/poster.js?v=20261227b";
+    s.onload = go;
+    document.head.appendChild(s);
+  }
+
   var DOODLE_BOX =
     '<svg class="sc-nd-box" viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true">' +
     '<path pathLength="1" d="M8 12 C70 4 200 9 291 7 C296 50 293 100 294 141 C200 146 90 143 9 145 C5 100 7 50 8 12 Z"></path></svg>';
@@ -446,6 +471,7 @@
   function noticeWanted() {
     if (!NOTICE || !NOTICE.id) return false;
     if (new Date() > new Date(NOTICE.until + "T23:59:59")) return false;
+    if (posterWanted() || posterSeen()) return false; // the poster has the same news
     if (NOTICE.skip && NOTICE.skip.test(window.location.pathname || "/")) return false;
     try { if (window.localStorage.getItem("sc-notice-closed") === NOTICE.id) return false; } catch (e) {}
     return true;
@@ -580,6 +606,7 @@
         results.filter(function (r, i) { return i === 0 || r.score >= results[0].score * 0.95; }).forEach(function (r) {
           var html = linkify(r.entry.answer, r.entry.url);
           if (CONTACT_ENTRY_IDS[r.entry.id]) html += contactActionsHtml();
+          if (r.entry.id === "welcome-poster") html += '<div class="sc-actions"><button type="button" class="sc-action" style="border:0;cursor:pointer;font-family:inherit;min-height:32px" data-poster>Show the poster</button></div>';
           addMessage(html, "bot");
         });
       }
@@ -669,6 +696,9 @@
       else closePanel();
     });
     closeBtn.addEventListener("click", closePanel);
+    messagesEl.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest("[data-poster]")) { closePanel(); openPoster(); }
+    });
 
     formEl.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -684,6 +714,10 @@
     // The doodle notice: appears after a short pause, blinks gently, and is shown
     // once per visitor. Opening the chat also hides it for this visit.
     var notice = null;
+    if (posterWanted()) {
+      var showPoster = function () { setTimeout(function () { if (panel.style.display === "none" && !document.hidden) openPoster(); }, 900); };
+      if (document.readyState === "complete") showPoster(); else window.addEventListener("load", showPoster);
+    }
     function hideNotice(forever) {
       if (!notice) return;
       notice.classList.add("sc-nd-out");
