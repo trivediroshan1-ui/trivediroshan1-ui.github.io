@@ -214,6 +214,14 @@ window.SITE_QA = [
       "Roshan's newest LinkedIn article is from 27 December 2026: The agent that kept working. I tested what happens when the job is over. The same piece, with links into the 3D cases, is on this site at /writing/the-agent-that-kept-working/, and the LinkedIn link is at the top of that page. His opinion is a separate article: Use AI. Don't hand it the keys (/writing/use-ai-dont-hand-it-the-keys/). It says why an AI agent should never hold a company password.",
   },
   {
+    id: "agent-lab-newsletter",
+    title: "The newest newsletter issue",
+    url: "/now/",
+    keywords: ["newsletter issue", "agent newsletter", "newsletter about agents", "newsletter on agents", "latest newsletter", "newest newsletter", "last newsletter", "latest newsletter issue", "newest newsletter issue", "latest issue", "two safety ideas", "made it worse"],
+    answer:
+      "The newest newsletter issue is from 27 December 2026: Two safety ideas that made it worse. It tells two cases from the agent token lab. In one, every payment got a new agent, and 15 payments went over the limit. In the other, somebody pressed stop halfway, and nobody could log in to seven of ten databases. The Now page (/now/) links to it. To get the next issue by email, use the form at the bottom of the home page.",
+  },
+  {
     id: "agent-lab-limits",
     title: "What the agent token lab can't tell you",
     url: "/agent-token-lab/#run",
@@ -305,7 +313,7 @@ window.SITE_QA = [
     id: "pam-lab-writeups",
     title: "PAM lab write-ups: LinkedIn article and newsletter",
     url: "/pam-lab/",
-    keywords: ["pam article", "pam linkedin article", "linkedin article on pam", "article on pam", "pam linkedin", "linkedin pam", "pam write-up", "linkedin article pam", "privilege is power", "pam newsletter", "newsletter issue", "decade in pam", "70 to 80", "70-80%", "build solid", "pam strategy"],
+    keywords: ["pam article", "pam linkedin article", "linkedin article on pam", "article on pam", "pam linkedin", "linkedin pam", "pam write-up", "linkedin article pam", "privilege is power", "pam newsletter", "pam newsletter issue", "decade in pam", "70 to 80", "70-80%", "build solid", "pam strategy"],
     answer:
       "Roshan wrote the lab up on 29 November 2026 in two places: a LinkedIn article, Privilege is power. After a decade in PAM, I tested where it breaks (https://www.linkedin.com/pulse/privilege-power-after-decade-pam-i-tested-where-breaks-roshan-trivedi-rmigf), and a newsletter issue (https://buttondown.com/trivedi/archive/privilege-is-power-i-tested-where-it-breaks/). His view from a decade in PAM is that good PAM stops 70 to 80% of what is thrown at it, not 100%; that is his own estimate from practice, not a measured figure. His argument is to build fewer, stronger, tested parts rather than a sprawling ecosystem: keep Tier 0 small, fail closed with one watched way in, put plain code in front of anything clever, test controls in pairs, and prefer removing access over watching it.",
   },
@@ -361,7 +369,7 @@ window.SITE_QA = [
     id: "ca-mfa-lab-media",
     title: "Video, article and newsletter on the conditional access, MFA and AI agent lab",
     url: "/ca-mfa-lab/",
-    keywords: ["video", "lab video", "mfa linkedin article", "linkedin article on mfa", "mfa article", "conditional access article", "sign-in article", "weak spots have moved", "newsletter issue", "buttondown", "blog post on the lab"],
+    keywords: ["video", "lab video", "mfa linkedin article", "linkedin article on mfa", "mfa article", "conditional access article", "sign-in article", "weak spots have moved", "mfa newsletter", "sign-in newsletter", "buttondown", "blog post on the lab"],
     answer:
       "The lab overview at /ca-mfa-lab/ has a 96-second video with a text version underneath. Roshan wrote about the lab three ways: a blog post on the six wrong guesses (/writing/130-conditional-access-mfa-and-ai-agent-cases/), a newsletter issue on Buttondown, and a LinkedIn article, The weak spots have moved past the MFA prompt, which sorts the cases by where they break and ends with seven questions for an identity review. All three are linked from the lab overview.",
   },
