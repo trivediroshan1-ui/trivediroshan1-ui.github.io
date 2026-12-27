@@ -115,7 +115,15 @@ window.SITE_QA = [
     url: "/agent-token-lab/",
     keywords: ["what's new", "whats new", "what is new", "anything new", "latest", "newest", "recent work", "latest lab", "new lab", "news", "update", "updates"],
     answer:
-      "The newest thing is the agent token lab (/agent-token-lab/), from 27 December 2026: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free 178-page book, The Agent That Kept Working (/agent-token-lab/book/), a 17-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
+      "The newest thing is the agent token lab (/agent-token-lab/), from 27 December 2026: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free 178-page book, The Agent That Kept Working (/agent-token-lab/book/), a 17-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. A 3D poster on the main pages shows it to new visitors. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
+  },
+  {
+    id: "welcome-poster",
+    title: "The welcome poster",
+    url: "/agent-token-lab/",
+    keywords: ["poster", "the poster", "show me the poster", "show the poster", "poster again", "3d poster", "animated poster", "welcome poster", "pop-up", "popup", "pop up", "yellow card", "yellow robots", "robots on the poster", "robot on the poster", "what was that animation", "who is the violet robot"],
+    answer:
+      "The poster is a 3D pop-up card for the newest lab. A field of agents is switched off, and one violet agent at the front keeps working. It stands for case NX-04 in the agent token lab: the admin window had closed, and the agent was still admin 290 seconds later. The poster opens once for each visitor. Your browser remembers that on your own device, and it is never sent to Roshan. You can pause it, or close it with the cross, the Escape key or a tap outside the card.",
   },
   {
     id: "next-lab",
