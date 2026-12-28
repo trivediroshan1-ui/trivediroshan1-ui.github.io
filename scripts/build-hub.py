@@ -61,6 +61,7 @@ TOPICS = [
     (CS + "agentic-ai-identity-governance/", "Agentic AI identity governance", "Case study"),
     (CS + "ai-agent-credential-sharing/", "One key, every agent", "Case study"),
     (CS + "shadow-ai-discovery-gap/", "The shadow AI discovery gap", "Case study"),
+    ("/writing/access-you-can-take-back/", "How to give an AI agent access you can take back", "Guide"),
     ("/writing/who-holds-the-stop-button/", "Who holds the stop button for your AI agent?", "Article"),
     ("/writing/the-agent-that-kept-working/", "The agent that kept working", "Article"),
     ("/writing/use-ai-dont-hand-it-the-keys/", "Use AI. Don't hand it the keys", "Article"),

@@ -230,12 +230,20 @@ window.SITE_QA = [
       "Roshan wasn't the first. Sunil Mehta tested nine ways to stop an agent on Keycloak and published it on 23 December 2026. MojoAuth simulated a stop in the middle of a task in August 2026 and got nearly the same number as his NX-04. A paper called Stop Means Stop tested six agent frameworks. These and others are named under What others did better, at /agent-token-lab/part-two/#others, and next to each case. If you know one he missed, tell him and he'll add it.",
   },
   {
+    id: "take-back-guide",
+    title: "How to give an AI agent access you can take back",
+    url: "/writing/access-you-can-take-back/",
+    keywords: ["newest writing", "latest writing", "newest post", "latest post", "guardrails", "guardrails for ai agents", "agent guardrails", "agent governance", "governance for ai agents", "ai agent policy", "policy for ai agents", "roadmap for ai agents", "agent roadmap", "who owns an agent", "who is responsible for an agent", "first 30 days", "stop runbook"],
+    answer:
+      "Roshan's practical guide is How to give an AI agent access you can take back (/writing/access-you-can-take-back/), from 28 December 2026. It has eight guardrails with the number he measured for each one, seven steps for a stop, six people who answer for an agent (job owner, IAM, PAM, agent platform, security operations and audit), six lines for a policy, and a roadmap for one year. The year goes like this: know your agents in the first 30 days, end them properly in quarter 1, give them less in quarter 2, approve and prove in quarter 3, and practise coming back in quarter 4. The guardrails were tested in the lab. The roadmap and the six names are his own design.",
+  },
+  {
     id: "stop-button-article",
     title: "Who holds the stop button for your AI agent?",
     url: "/writing/who-holds-the-stop-button/",
-    keywords: ["newest writing", "latest writing", "newest post", "latest post", "stop button article", "who holds the stop button", "who can stop an agent", "who should be able to stop an agent", "stop service", "manage-clients", "right to stop an agent"],
+    keywords: ["stop button article", "who holds the stop button", "who can stop an agent", "who should be able to stop an agent", "stop service", "manage-clients", "right to stop an agent"],
     answer:
-      "Roshan's newest article on this site is Who holds the stop button for your AI agent? (/writing/who-holds-the-stop-button/), from 28 December 2026. It takes two cases from part two of the agent token lab. In the first, he pressed six stop buttons on one agent and three of seven ways in stayed open. In the second, he gave a made-up colleague the smallest right he found in Keycloak that can stop one agent. With that right the colleague could also do six of ten other things, like signing in as the agent. A small stop service that knows one order brought it down to 0 of 10, but it needs protecting itself. His view: treat the stop button as privileged access.",
+      "Who holds the stop button for your AI agent? (/writing/who-holds-the-stop-button/) is an article from 28 December 2026. It takes two cases from part two of the agent token lab. In the first, he pressed six stop buttons on one agent and three of seven ways in stayed open. In the second, he gave a made-up colleague the smallest right he found in Keycloak that can stop one agent. With that right the colleague could also do six of ten other things, like signing in as the agent. A small stop service that knows one order brought it down to 0 of 10, but it needs protecting itself. His view: treat the stop button as privileged access.",
   },
   {
     id: "agent-lab-writeups",
@@ -273,7 +281,7 @@ window.SITE_QA = [
     id: "agent-book",
     title: "The Agent That Kept Working, the newest book",
     url: "/agent-token-lab/book/",
-    keywords: ["newest book", "latest book", "new book", "agent book", "book about agents", "book on ai agents", "book about ai agents", "the agent that kept working", "214 pages", "second edition", "178 pages", "agents need an ending", "white paper", "whitepaper", "agent roadmap", "agent cost", "cost of securing agents", "cost to secure agents", "cost to secure ai agents", "agent white paper"],
+    keywords: ["newest book", "latest book", "new book", "agent book", "book about agents", "book on ai agents", "book about ai agents", "the agent that kept working", "214 pages", "second edition", "178 pages", "agents need an ending", "white paper", "whitepaper", "agent cost", "cost of securing agents", "cost to secure agents", "cost to secure ai agents", "agent white paper"],
     answer:
       "The Agent That Kept Working is Roshan's newest free book, published on 27 December 2026. The second edition came a day later: 214 pages in six parts, with all 30 cases. Each of the first 16 cases has seven pages, with the story in five pictures, what happens under the hood, a workflow you can take to work, what to do when it goes wrong, and his guess next to the result. The 14 new cases are in part 6, from page 179, with two pages each. The book also has the architecture, a framework of ten controls, a roadmap, who does what, the cost in working days (estimates, with the sums open) and how to test each control. It is a free PDF at /agent-token-lab/book/. In a hurry? The white paper Agents Need an Ending says the main things in 18 pages: /agent-token-lab/agents-need-an-ending-white-paper.pdf.",
   },
