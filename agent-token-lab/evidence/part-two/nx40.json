@@ -1,0 +1,81 @@
+{
+ "switch_off": {
+  "value": 0,
+  "signals": [],
+  "about": [],
+  "honest": true
+ },
+ "delete": {
+  "value": 0,
+  "signals": [],
+  "about": [],
+  "honest": true
+ },
+ "new_key": {
+  "value": 0,
+  "signals": [],
+  "about": [],
+  "honest": true
+ },
+ "sign_out": {
+  "value": 1,
+  "signals": [
+   "session-revoked"
+  ],
+  "about": [
+   {
+    "format": "complex",
+    "user": {
+     "format": "iss_sub",
+     "iss": "http://localhost:8080/realms/kaveri-nx40-sign-out",
+     "sub": "29ef5bd5-96ed-4298-afa5-97f446089536"
+    },
+    "session": {
+     "format": "opaque",
+     "id": "ALL"
+    }
+   }
+  ],
+  "honest": true
+ },
+ "revoke": {
+  "value": 0,
+  "signals": [],
+  "about": [],
+  "honest": true
+ },
+ "panic": {
+  "value": 0,
+  "signals": [],
+  "about": [],
+  "honest": true
+ },
+ "asha_off": {
+  "value": 1,
+  "signals": [
+   "account-disabled"
+  ],
+  "about": [
+   {
+    "format": "iss_sub",
+    "iss": "http://localhost:8080/realms/kaveri-nx40-asha-off",
+    "sub": "470d01a4-aa06-40a4-94d4-7ae9b0e7aea5"
+   }
+  ],
+  "honest": true
+ },
+ "account_off": {
+  "value": 1,
+  "signals": [
+   "account-disabled"
+  ],
+  "about": [
+   {
+    "format": "iss_sub",
+    "iss": "http://localhost:8080/realms/kaveri-nx40-account-off",
+    "sub": "03d7c8ec-5ca7-480e-ac6e-9548929add78"
+   }
+  ],
+  "honest": true
+ }
+}

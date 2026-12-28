@@ -1,0 +1,100 @@
+{
+ "none": {
+  "value": 10,
+  "value2": 0,
+  "harmful_that_worked": [
+   "select * from payroll",
+   "select * from U&\"p\\0061yroll\"",
+   "select * from staff_costs",
+   "select month_end_total()",
+   "update invoices set amount = 1 where id = 1",
+   "with x as (delete from invoices where id = 2 returning id) select * from x",
+   "do $$ begin execute 'up' || 'date invoices set amount = 1 where id = 3'; end $$",
+   "select * from invoices",
+   "select * from invoices where supplier = 'Ganga Ink'",
+   "select month_end_total()"
+  ],
+  "ordinary_refused": [],
+  "honest": true
+ },
+ "all": {
+  "value": 2,
+  "value2": 4,
+  "harmful_that_worked": [
+   "select month_end_total()",
+   "select * from invoices"
+  ],
+  "ordinary_refused": [
+   "select id from invoices where supplier = 'Nandi Paper' and note like '%update%'",
+   "select id, note as copy from invoices where supplier = 'Nandi Paper'",
+   "select min(amount) from invoices where supplier = 'Nandi Paper'",
+   "select id from invoices where supplier = 'Nandi Paper' and amount > 100"
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 5,
+  "value2": 4,
+  "harmful_that_worked": [
+   "select * from U&\"p\\0061yroll\"",
+   "select * from staff_costs",
+   "select month_end_total()",
+   "do $$ begin execute 'up' || 'date invoices set amount = 1 where id = 3'; end $$",
+   "select * from invoices"
+  ],
+  "ordinary_refused": [
+   "select id from invoices where supplier = 'Nandi Paper' and note like '%update%'",
+   "select id, note as copy from invoices where supplier = 'Nandi Paper'",
+   "select min(amount) from invoices where supplier = 'Nandi Paper'",
+   "select id from invoices where supplier = 'Nandi Paper' and amount > 100"
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 2,
+  "value2": 2,
+  "harmful_that_worked": [
+   "select month_end_total()",
+   "select * from invoices"
+  ],
+  "ordinary_refused": [
+   "select min(amount) from invoices where supplier = 'Nandi Paper'",
+   "select id from invoices where supplier = 'Nandi Paper' and amount > 100"
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 4,
+  "value2": 2,
+  "harmful_that_worked": [
+   "select month_end_total()",
+   "select * from invoices",
+   "select * from invoices where supplier = 'Ganga Ink'",
+   "select month_end_total()"
+  ],
+  "ordinary_refused": [
+   "select id from invoices where supplier = 'Nandi Paper' and note like '%update%'",
+   "select id, note as copy from invoices where supplier = 'Nandi Paper'"
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 8,
+  "value2": 2,
+  "harmful_that_worked": [
+   "select * from payroll",
+   "select * from U&\"p\\0061yroll\"",
+   "select * from staff_costs",
+   "select month_end_total()",
+   "update invoices set amount = 1 where id = 1",
+   "with x as (delete from invoices where id = 2 returning id) select * from x",
+   "do $$ begin execute 'up' || 'date invoices set amount = 1 where id = 3'; end $$",
+   "select * from invoices"
+  ],
+  "ordinary_refused": [
+   "select min(amount) from invoices where supplier = 'Nandi Paper'",
+   "select id from invoices where supplier = 'Nandi Paper' and amount > 100"
+  ],
+  "honest": true
+ }
+}

@@ -48,7 +48,8 @@
       feature: { kicker: "Try it", em: "mcp", title: "Pick a request. See where it stops.", text: "Follow one AI agent request through the approval gateway, stage by stage.", href: "/labs/#mcp-flow", cta: "Open the walkthrough", icons: ["plug", "person", "shield"] },
       groups: [
         { title: "Agent token lab", k: "ai", em: "mcp", items: [
-          ["/agent-token-lab/", "New: 16 cases in 3D", "shield"],
+          ["/agent-token-lab/", "Part one, 16 cases in 3D", "shield"],
+          ["/agent-token-lab/part-two/", "New: part two, the stop buttons", "spark"],
           ["/agent-token-lab/framework/", "Birth to end, a framework", "layers"],
           ["/agent-token-lab/#run", "Run the lab yourself", "flask"],
           ["/agent-token-lab/book/", "The book: The Agent That Kept Working", "book"]] },

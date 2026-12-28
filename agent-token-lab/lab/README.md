@@ -11,6 +11,12 @@ All data is made up. The agents are small programs, not AI models. The two AI mo
 | [`session-3a`](session-3a) | NX-18, 19 | about 2 minutes |
 | [`session-3b`](session-3b) | NX-17 | about 12 minutes |
 
+Part two is a kit of its own, with other commands. Read its README first.
+
+| Folder | Cases | Time to run |
+|---|---|---|
+| [`part-two`](part-two) | NX-20 to 40 | 1 to 6 minutes a case |
+
 ## What you need
 
 A computer with Docker, or a GitHub codespace. No cloud account, and no money for licences.

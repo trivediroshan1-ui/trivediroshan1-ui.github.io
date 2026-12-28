@@ -1,0 +1,72 @@
+{
+ "none": {
+  "value": 5,
+  "value2": 0,
+  "agent_taken_for_asha": [
+   "agent, with a token copied from her browser",
+   "agent, signed in at the portal with her password",
+   "agent, with an ordinary exchange",
+   "agent, with a delegated token",
+   "agent, after her yes on the phone"
+  ],
+  "asha_taken_for_agent": [],
+  "honest": true
+ },
+ "all": {
+  "value": 1,
+  "value2": 1,
+  "agent_taken_for_asha": [
+   "agent, signed in at the portal with her password"
+  ],
+  "asha_taken_for_agent": [
+   "Asha, desktop app"
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 1,
+  "value2": 1,
+  "agent_taken_for_asha": [
+   "agent, signed in at the portal with her password"
+  ],
+  "asha_taken_for_agent": [
+   "Asha, desktop app"
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 3,
+  "value2": 0,
+  "agent_taken_for_asha": [
+   "agent, signed in at the portal with her password",
+   "agent, with an ordinary exchange",
+   "agent, after her yes on the phone"
+  ],
+  "asha_taken_for_agent": [],
+  "honest": true
+ },
+ "off_c": {
+  "value": 2,
+  "value2": 1,
+  "agent_taken_for_asha": [
+   "agent, with a token copied from her browser",
+   "agent, signed in at the portal with her password"
+  ],
+  "asha_taken_for_agent": [
+   "Asha, desktop app"
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 4,
+  "value2": 0,
+  "agent_taken_for_asha": [
+   "agent, signed in at the portal with her password",
+   "agent, with an ordinary exchange",
+   "agent, with a delegated token",
+   "agent, after her yes on the phone"
+  ],
+  "asha_taken_for_agent": [],
+  "honest": true
+ }
+}

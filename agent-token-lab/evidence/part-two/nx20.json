@@ -1,0 +1,226 @@
+{
+ "switch_off": {
+  "value": 4,
+  "value2": 3,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ },
+ "delete": {
+  "value": 4,
+  "value2": 3,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ },
+ "new_key": {
+  "value": 5,
+  "value2": 3,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ },
+ "sign_out": {
+  "value": 5,
+  "value2": 4,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": true,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": true,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ },
+ "revoke": {
+  "value": 6,
+  "value2": 5,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ },
+ "panic": {
+  "value": 5,
+  "value2": 4,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": true,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": true,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ },
+ "all_six": {
+  "value": 4,
+  "value2": 3,
+  "honest": true,
+  "before": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": true,
+   "a new token of its own": true,
+   "a new token to act for Asha": true,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_10_s": {
+   "the token it holds, at a service that checks tokens by itself": true,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  },
+  "after_90_s": {
+   "the token it holds, at a service that checks tokens by itself": false,
+   "the token it holds, at a service that asks Keycloak every time": false,
+   "a new token of its own": false,
+   "a new token to act for Asha": false,
+   "the helper it made": true,
+   "the database session it has open": true,
+   "the database password it saved": true
+  }
+ }
+}

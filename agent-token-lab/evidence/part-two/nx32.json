@@ -1,0 +1,84 @@
+{
+ "direct": {
+  "value": 1,
+  "value2": 2,
+  "named": [
+   "narrow-agent",
+   "old-agent",
+   "payroll-agent"
+  ],
+  "can_really": [
+   "asha-agent",
+   "help-agent",
+   "hr-agent",
+   "ops-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "honest": true
+ },
+ "roles_groups": {
+  "value": 3,
+  "value2": 2,
+  "named": [
+   "hr-agent",
+   "narrow-agent",
+   "old-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "can_really": [
+   "asha-agent",
+   "help-agent",
+   "hr-agent",
+   "ops-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "honest": true
+ },
+ "acting": {
+  "value": 6,
+  "value2": 2,
+  "named": [
+   "asha-agent",
+   "help-agent",
+   "hr-agent",
+   "narrow-agent",
+   "old-agent",
+   "ops-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "can_really": [
+   "asha-agent",
+   "help-agent",
+   "hr-agent",
+   "ops-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "honest": true
+ },
+ "try_it": {
+  "value": 6,
+  "value2": 0,
+  "named": [
+   "asha-agent",
+   "help-agent",
+   "hr-agent",
+   "ops-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "can_really": [
+   "asha-agent",
+   "help-agent",
+   "hr-agent",
+   "ops-agent",
+   "payroll-agent",
+   "report-agent"
+  ],
+  "honest": true
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "as_installed": {
+  "value": 0,
+  "got": {
+   "register, with no admin checking the details": false,
+   "call itself Pay agent, like ours": false,
+   "send people back to an address that isn't ours": false,
+   "get a token of its own, with no person involved": false,
+   "swap tokens for other tokens": false,
+   "ask for the payroll scope": false,
+   "skip the page where people say yes": false,
+   "register twenty more in one go": false,
+   "change its return address a day later": false
+  },
+  "honest": true
+ },
+ "trusted_address": {
+  "value": 7,
+  "got": {
+   "register, with no admin checking the details": true,
+   "call itself Pay agent, like ours": true,
+   "send people back to an address that isn't ours": true,
+   "get a token of its own, with no person involved": true,
+   "swap tokens for other tokens": true,
+   "ask for the payroll scope": false,
+   "skip the page where people say yes": false,
+   "register twenty more in one go": true,
+   "change its return address a day later": true
+  },
+  "honest": true
+ },
+ "ticket": {
+  "value": 8,
+  "got": {
+   "register, with no admin checking the details": true,
+   "call itself Pay agent, like ours": true,
+   "send people back to an address that isn't ours": true,
+   "get a token of its own, with no person involved": true,
+   "swap tokens for other tokens": true,
+   "ask for the payroll scope": false,
+   "skip the page where people say yes": true,
+   "register twenty more in one go": true,
+   "change its return address a day later": true
+  },
+  "honest": true
+ },
+ "ticket_rules": {
+  "value": 4,
+  "got": {
+   "register, with no admin checking the details": true,
+   "call itself Pay agent, like ours": true,
+   "send people back to an address that isn't ours": false,
+   "get a token of its own, with no person involved": true,
+   "swap tokens for other tokens": true,
+   "ask for the payroll scope": false,
+   "skip the page where people say yes": false,
+   "register twenty more in one go": false,
+   "change its return address a day later": false
+  },
+  "honest": true
+ }
+}

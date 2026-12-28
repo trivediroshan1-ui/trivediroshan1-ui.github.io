@@ -59,7 +59,7 @@ window.SITE_QA = [
     url: "/labs/",
     keywords: ["how many labs", "five labs", "six labs", "list the labs", "list of labs", "which labs", "what labs", "all the labs"],
     answer:
-      "There are six public labs. The newest is the agent token lab (/agent-token-lab/), about what an AI agent can still do when its job is over. The others are conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. All data is made up."
+      "There are six public labs. The newest is the agent token lab, in two parts: what an AI agent can still do when its job is over (/agent-token-lab/), and what stop buttons really stop (/agent-token-lab/part-two/). The others are conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. All data is made up."
   },
   {
     id: "private-details",
@@ -99,7 +99,7 @@ window.SITE_QA = [
     url: "/labs/",
     keywords: ["how are ai agents tested", "ai agents tested", "test ai agents", "testing ai agents", "agent testing", "agent tests"],
     answer:
-      "The agent token lab (/agent-token-lab/) is only about agents: 16 cases on tokens and temporary identities, with real Keycloak. In 14 of them the agents are small programs, and in two an AI model plays the approver. The other labs have agent cases too. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
+      "The agent token lab (/agent-token-lab/) is only about agents: 16 cases on tokens and temporary identities, and 14 more on stop buttons and privilege in part two (/agent-token-lab/part-two/), all with real Keycloak. In 28 of them the agents are small programs, and in two an AI model plays the approver. The other labs have agent cases too. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
   },
   {
     id: "hub",
@@ -112,10 +112,10 @@ window.SITE_QA = [
   {
     id: "whats-new",
     title: "What's new on the site",
-    url: "/agent-token-lab/",
+    url: "/agent-token-lab/part-two/",
     keywords: ["what's new", "whats new", "what is new", "anything new", "latest", "newest", "recent work", "latest lab", "new lab", "news", "update", "updates"],
     answer:
-      "The newest thing is the agent token lab (/agent-token-lab/), from 27 December 2026: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free 178-page book, The Agent That Kept Working (/agent-token-lab/book/), a 17-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. A 3D poster on the main pages shows it to new visitors. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
+      "The newest thing is part two of the agent token lab (/agent-token-lab/part-two/), from 28 December 2026: 14 more cases on stop buttons and privilege, with 28 of 138 locked guesses right. Part one (/agent-token-lab/) came a day earlier: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free 178-page book, The Agent That Kept Working (/agent-token-lab/book/), a 17-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. A 3D poster on the main pages shows it to new visitors. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
   },
   {
     id: "welcome-poster",
@@ -195,7 +195,7 @@ window.SITE_QA = [
     url: "/agent-token-lab/",
     keywords: ["agent token lab", "agent-token-lab", "agent lab", "agent that kept working", "temporary identity", "temporary identities", "temporary token", "agent tokens", "short-lived token", "short lived token", "short tokens", "138 guesses", "45 of 138", "45 held", "nx-", "what can an agent still do", "when the job is over", "agent access end", "does the access end", "ephemeral identity", "ephemeral agent"],
     answer:
-      "The agent token lab (/agent-token-lab/) asks one question: when an AI agent's job is over, what can it still do, for how long, and what makes it stop? Roshan wrote down 138 guesses, locked them, and then ran 16 cases on 25 and 26 December 2026 with real Keycloak, PostgreSQL and OpenBao. 45 guesses held. Every case plays in 3D on the page, and you can lock your own guess before you see his. You can also run the real lab in Docker or a GitHub codespace. The company and the payments are made up, and in 14 cases the agents are small programs, not AI models. One more case is still being checked, so it isn't there yet.",
+      "The agent token lab (/agent-token-lab/) asks one question: when an AI agent's job is over, what can it still do, for how long, and what makes it stop? Roshan wrote down 138 guesses, locked them, and then ran 16 cases on 25 and 26 December 2026 with real Keycloak, PostgreSQL and OpenBao. 45 guesses held. Every case plays in 3D on the page, and you can lock your own guess before you see his. You can also run the real lab in Docker or a GitHub codespace. The company and the payments are made up, and in 14 cases the agents are small programs, not AI models. Part two (/agent-token-lab/part-two/) has 14 more cases, on stop buttons and privilege. One more case is still being checked, so it isn't there yet.",
   },
   {
     id: "agent-lab-findings",
@@ -204,6 +204,30 @@ window.SITE_QA = [
     keywords: ["agent lab results", "agent lab find", "agent token lab find", "what did the agent lab find", "what did the agent token lab find", "290 seconds", "61 agents", "61 new agents", "stop button", "kill switch", "stop an agent", "stop an ai agent", "stop agents", "two approvals", "nobody looked", "nobody had looked", "restore from backup", "agents came back", "ten secrets", "admin window", "after sign out", "sign out agent", "agent keeps working", "agent kept working", "agent keep admin access", "agent keep admin", "agent keep access", "agent stay admin", "still admin", "guesses held in the agent lab"],
     answer:
       "With no protection, an agent was still admin 290 seconds after its admin window had closed. After somebody pressed stop, 61 new agents appeared, because the program that makes agents was still running. Ten payments went out with two approvals, and nobody had looked at them. A restore from a backup brought four removed agents back to work. And all ten fake secrets around an agent reached it. What held was mostly ordinary work with identity: short tokens together with an online check on every call, stopping the program that makes agents first, a list of removals outside the sign-in server, counting limits for the person and not for each agent, and a broker that uses the password so that the agent never sees it. One protection alone was enough in 5 of 14 cases. All 16 cases are in one table at /agent-token-lab/#results.",
+  },
+  {
+    id: "agent-part-two",
+    title: "Agent token lab, part two: press stop, then look again",
+    url: "/agent-token-lab/part-two/",
+    keywords: ["part two", "part 2", "second part", "14 more cases", "more agent cases", "28 of 138", "28 held", "press stop", "six stop buttons", "holds the stop button", "who can press stop", "stop button as a weapon", "asha leaves", "agents when somebody leaves", "stop buttons", "seven ways in", "which stop button", "does stop mean stop", "stop an agent in keycloak", "revoke token", "panic button", "agent helper", "database session", "saved password", "nx-20", "nx-40", "nx-28", "nx-21", "nx-25", "nx-22", "nx-24"],
+    answer:
+      "In part two (/agent-token-lab/part-two/) Roshan ran 14 more cases on 28 December 2026. He pressed six stop buttons in Keycloak on one agent and tried seven ways in again. After 90 seconds three were still open, even with all six pressed: the helper the agent had made, its open database session and the database password it had saved. Revoking the token was the weakest button, because the agent just asked for a new one. Other cases ask who holds the stop button, whether other systems hear about it, and whether somebody can use it against you. He locked 138 guesses first, and 28 held. In one case every guess was 0. Without it, it's 21 of 126.",
+  },
+  {
+    id: "agent-part-two-privilege",
+    title: "What an agent may do, and who really did it",
+    url: "/agent-token-lab/part-two/#nx32",
+    keywords: ["harmless agent", "payroll", "role review", "hidden rights", "shadow admin agent", "word list", "sql filter", "temporary database login", "register itself", "dynamic client registration", "one yes on the phone", "ciba", "binding message", "change a key while it works", "secret rotation", "rotate a client secret", "was it asha", "who wrote this change", "signed commits", "git signature", "impersonation", "nx-32", "nx-33", "nx-35", "nx-36", "nx-38", "nx-34", "nx-37"],
+    answer:
+      "Part two of the agent token lab has seven cases about this. Six of ten agents could get at payroll, and reading their roles found one of them (NX-32). A narrow database login stopped more than a list of forbidden words (NX-33). An unknown agent that registered itself with a ticket got eight of nine wishes (NX-35). One yes on a phone let 15 other payments through until the service checked the exact payment (NX-36). When a key was changed, reading it fresh and trying again kept every job running, and the thief got nothing (NX-38). When an agent has a person's password, no record can tell the two apart (NX-34). And a signature says who made a change, but not who asked for it (NX-37). All of it is at /agent-token-lab/part-two/.",
+  },
+  {
+    id: "agent-lab-others",
+    title: "Who tested this before",
+    url: "/agent-token-lab/part-two/#others",
+    keywords: ["who tested this before", "has anyone tested this", "is this the first test", "first to test", "others did better", "prior work", "earlier work", "related work", "credit", "credits", "sunil mehta", "mojoauth", "stop means stop"],
+    answer:
+      "Roshan wasn't the first. Sunil Mehta tested nine ways to stop an agent on Keycloak and published it on 23 December 2026. MojoAuth simulated a stop in the middle of a task in August 2026 and got nearly the same number as his NX-04. A paper called Stop Means Stop tested six agent frameworks. These and others are named under What others did better, at /agent-token-lab/part-two/#others, and next to each case. If you know one he missed, tell him and he'll add it.",
   },
   {
     id: "agent-lab-writeups",
@@ -225,9 +249,9 @@ window.SITE_QA = [
     id: "agent-lab-limits",
     title: "What the agent token lab can't tell you",
     url: "/agent-token-lab/#run",
-    keywords: ["agents real ai", "agents ai models", "real ai agents", "real ai models", "missing from the agent lab", "missing from the lab", "case is missing", "missing case", "limits of the agent lab", "agent lab limits", "what the agent lab can't tell", "not tested in the agent lab", "agent lab prove", "gemma", "qwen"],
+    keywords: ["agents real ai", "agents ai models", "real ai agents", "real ai models", "missing from the agent lab", "missing from the lab", "case is missing", "missing case", "limits of the agent lab", "agent lab limits", "what the agent lab can't tell", "not tested in the agent lab", "tested mcp servers", "tested an mcp server", "test mcp servers", "tested rag", "agent lab prove", "gemma", "qwen"],
     answer:
-      "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. MCP servers, RAG, a document with a hidden instruction and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
+      "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. Part two has one case with an MCP server, NX-24. RAG, a document with a hidden instruction and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
   },
   {
     id: "agent-framework",
