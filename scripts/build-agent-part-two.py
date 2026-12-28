@@ -150,6 +150,33 @@ def cap(s):
     return s[0].upper() + s[1:]
 
 
+def facts(n):
+    """The facts part of a guess sheet, as HTML"""
+    md = (EV / f"nx{n}-guesses.md").read_text(encoding="utf-8").split("## Facts I may use for guessing", 1)[1]
+    md = re.split(r"\n(?:## |\| )", md)[0].strip()
+    out, kind = [], ""
+    for line in md.split("\n"):
+        if not line.strip():
+            continue
+        m = re.match(r"(- |\d+\. )(.+)", line)
+        new = "" if not m else "ol" if m.group(1)[0].isdigit() else "ul"
+        if new != kind:
+            out.append((f"</{kind}>" if kind else "") + (f"<{new}>" if new else ""))
+            kind = new
+        out.append(f"<li>{e(m.group(2))}</li>" if m else f"<p>{e(line)}</p>")
+    return "".join(out) + (f"</{kind}>" if kind else "")
+
+
+STEPS = json.loads((ROOT / "scripts" / "agent-part-two" / "steps.json").read_text(encoding="utf-8"))
+
+
+def picture(n):
+    """The picture people see before they start the 3D scene. scripts/agent-part-two/draw.py makes the files"""
+    q = STEPS[f"nx{n}"]
+    alt = html.escape(q["modes"]["none"] + ". " + " ".join(x[2] for x in q["steps"]["none"]))
+    return f'<picture><source media="(max-width: 760px)" srcset="/assets/agent-two-nx{n}-phone.webp" width="780" height="740"><img src="/assets/agent-two-nx{n}.webp" width="1200" height="540" loading="lazy" alt="{alt}"></picture><button class="go3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Watch it in 3D</button>'
+
+
 def setups(c, d):
     if "setups" in c:
         return [(s, "") for s in c["setups"]]
@@ -172,9 +199,10 @@ def article(c, group):
         big = top(title) or max(r["got"] + r["guess"] + [1])
         body = "".join(f'<tr><th scope="row">{e(a)}{f"<small>and {e(b)}</small>" if b else ""}</th><td>{g}</td><td class="got"><i style="width:{min(100, x / big * 100):.0f}%"></i><b>{x}</b></td></tr>' for (a, b), g, x in zip(names, r["guess"], r["got"]))
         off = f" A guess within {OFF[r['id']]} counts." if r["id"] in OFF else ""
-        tables.append(f'<table class="ptb"><caption>{e(title)}.{off}</caption><thead><tr><th scope="col">{"What is switched on" if "abc" in c else "What I did"}</th><th scope="col">My guess</th><th scope="col">Result</th></tr></thead><tbody>{body}</tbody></table>')
+        near = f' data-near="{OFF[r["id"]]}"' if r["id"] in OFF else ""
+        tables.append(f'<table class="ptb"{near}><caption>{e(title)}.{off}</caption><thead><tr><th scope="col">{"What is switched on" if "abc" in c else "What I did"}</th><th scope="col">My guess</th><th scope="col">Result</th></tr></thead><tbody>{body}</tbody></table>')
     text = "".join(f"<p>{e(p)}</p>" for p in c["text"])
-    return f'''<article class="ptc {COL[group]}" id="nx{c["n"]}"><div class="wrap"><div class="ptw"><p class="ptk">NX-{c["n"]}</p><h3>{e(c["name"])}</h3><p class="ptq">{e(c["q"])}</p>{text}<p class="ptl"><b>What I take from it</b>{e(c["learn"])}</p><p class="sm"><b>Others and limits:</b> {c["seen"]}</p></div><div class="ptr">{"".join(tables)}<p class="pth">{ok} of my {n} guesses held.</p><p class="sm"><a class="bk14" href="#cases">Back to all 14 cases</a></p></div></div></article>'''
+    return f'''<article class="ptc {COL[group]}" id="nx{c["n"]}"><div class="ptt"><div class="wrap"><p class="ptk">NX-{c["n"]}</p><h3>{e(c["name"])}</h3><p class="ptq">{e(c["q"])}</p></div><div class="pt3" data-case="nx{c["n"]}">{picture(c["n"])}</div></div><div class="wrap ptx"><div class="ptw"><details class="ptf"><summary>The facts I had before I guessed</summary>{facts(c["n"])}</details><div class="ptn">{text}<p class="ptl"><b>What I take from it</b>{e(c["learn"])}</p><p class="sm"><b>Others and limits:</b> {c["seen"]}</p></div></div><div class="ptr">{"".join(tables)}<p class="pth">{ok} of my {n} guesses held.</p><p class="sm"><a class="bk14" href="#cases">Back to all 14 cases</a></p></div></div></article>'''
 
 
 def matrix():
@@ -215,7 +243,7 @@ BODY = f'''<header class="agh agh2"><div class="wrap">
 </div></header>
 <section class="agn" aria-label="Three numbers"><div class="wrap"><p><b>3 of 7</b>ways in were still open 90 seconds after I had pressed all six stop buttons.</p><p><b>1 of 6</b>agents that could read payroll was found by reading their roles.</p><p><b>15</b>more payments went out after one yes on a phone.</p></div></section>
 <section class="ags" id="matrix"><div class="wrap"><h2>One agent, seven ways in, six stop buttons</h2><p>I pressed each button and waited 90 seconds. This is what the agent could still do.</p>{matrix()}<p>The last three rows never close. The helper has a key of its own, and Keycloak doesn't know about the database. You can switch the helper off too, if you know it exists.</p><p><b>Be careful with the first row.</b> No button closed it. The token lives 60 seconds, so after 90 it had simply run out. After 10 seconds it still worked at a service that checks tokens by itself, whatever I pressed. After a new key it still worked even where the service asks Keycloak, because a new key doesn't end the old token.</p><p class="sm">The numbers for 10 seconds and 90 seconds are in <a href="#nx20">NX-20</a>.</p></div></section>
-<section class="ags alt" id="cases"><div class="wrap"><h2>All 14 cases on one page</h2><p>Tap a number to read that case.</p>
+<section class="ags alt" id="cases"><div class="wrap"><h2>All 14 cases on one page</h2><p>Tap a number to read that case and watch it in 3D.</p><p class="gfb"><button id="gf" aria-pressed="false">Hide the results, I want to guess</button></p>
 <table class="agt pto"><thead><tr><th>Case</th><th>The question</th><th>With no protection</th><th>What held</th><th>My guesses</th></tr></thead><tbody>{overview}</tbody></table>
 <p class="sm">The numbers jump because seven more cases are in the kit. I haven't guessed or run those yet.</p></div></section>
 {groups}
@@ -241,7 +269,15 @@ head = re.sub(r"<title>.*?</title>", "<title>Agent token lab, part two &middot; 
 ld = json.loads(re.search(r'<script type="application/ld\+json" id="ld-site">(.*?)</script>', head, re.S).group(1))
 ld["@graph"][1].update(headline=TITLE, description=DESC, datePublished=DAY, dateModified=DAY)
 head = re.sub(r'(<script type="application/ld\+json" id="ld-site">).*?(</script>)', lambda m: m.group(1) + json.dumps(ld, ensure_ascii=False) + m.group(2), head, flags=re.S)
-foot = re.sub(r'\s*<script defer src="/assets/agent-lab\.js[^"]*"></script>', "", foot)
+lab = (ROOT / "assets" / "agent-lab.js").read_text(encoding="utf-8")                # the engine and the player are the ones of part one
+cut = lambda a, b: lab[lab.index(a):lab.index(b)]
+HERE = ROOT / "scripts" / "agent-part-two"
+js = ("/* The 14 scenes of part two. Own 3D engine, no library, nothing loaded from elsewhere. Made by scripts/build-agent-part-two.py */\n\"use strict\";\n(() => {\nwindow.LIVE = true;\n"
+      + cut("/* A small 3D stage", "/* A process as a model") + cut("const ICON = {", "function buildFlow") + cut("const $ = i =>", "let P = [];")
+      + (HERE / "scenes.js").read_text(encoding="utf-8") + (HERE / "page.js").read_text(encoding="utf-8") + "})();\n")
+(ROOT / "assets" / "agent-lab-two.js").write_text(js, encoding="utf-8")
+stamp = hashlib.sha256(js.encode()).hexdigest()[:8]
+foot = re.sub(r'<script defer src="/assets/agent-lab\.js[^"]*"></script>', f'<script defer src="/assets/agent-lab-two.js?v={stamp}"></script>', foot)
 foot = re.sub(r"Last reviewed [^<]+", f"Last reviewed {SHORT}", foot)
 out = ROOT / "agent-token-lab" / "part-two" / "index.html"
 out.parent.mkdir(exist_ok=True)

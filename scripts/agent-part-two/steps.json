@@ -1,0 +1,830 @@
+{
+ "nx20": {
+  "modes": {
+   "none": "Revoke its token",
+   "fix": "Press all six"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Before the stop",
+     "Seven ways in. All of them are open.",
+     "At every gate stands the agent, or something it left behind."
+    ],
+    [
+     4.4,
+     "The stop",
+     "I press \"Revoke its token\".",
+     "Keycloak is told that this one token is no longer good."
+    ],
+    [
+     8,
+     "After 10 seconds",
+     "Six ways are still open.",
+     "Only a service that asks Keycloak about the old token says no."
+    ],
+    [
+     13,
+     "After 90 seconds",
+     "Five ways are still open.",
+     "The old token has run out by itself. The agent has asked for a new one."
+    ],
+    [
+     17.4,
+     "What stays",
+     "The helper, the session and the password.",
+     "Revoking a token doesn't reach any of them."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Before the stop",
+     "Seven ways in. All of them are open.",
+     "At every gate stands the agent, or something it left behind."
+    ],
+    [
+     4.4,
+     "The stop",
+     "I press all six buttons.",
+     "Switch it off, delete it, new key, sign Asha out, revoke, panic."
+    ],
+    [
+     8,
+     "After 10 seconds",
+     "Four ways are still open.",
+     "The old token still works where nobody asks Keycloak."
+    ],
+    [
+     13,
+     "After 90 seconds",
+     "Three ways are still open.",
+     "The old token has run out by itself."
+    ],
+    [
+     17.4,
+     "What stays",
+     "The helper, the session and the password.",
+     "The helper has its own key. Keycloak doesn't know about the database."
+    ]
+   ]
+  }
+ },
+ "nx40": {
+  "modes": {
+   "none": "Stop the agent",
+   "fix": "Stop a user account"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Getting ready",
+     "The payment service listens for signals.",
+     "Keycloak 26.8 can tell other services when something important happens."
+    ],
+    [
+     3.6,
+     "Five buttons",
+     "Switch off, delete, new key, revoke, panic.",
+     "Each one is done to the agent, or to its token."
+    ],
+    [
+     16.4,
+     "What was heard",
+     "Nothing at all.",
+     "In Keycloak an agent is a client. These signals are about users."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Getting ready",
+     "The payment service listens for signals.",
+     "Keycloak 26.8 can tell other services when something important happens."
+    ],
+    [
+     3.6,
+     "Three buttons",
+     "Sign Asha out. Asha's account off. The agent's own account off.",
+     "Each one is done to a user account. Every agent has a hidden one."
+    ],
+    [
+     12.4,
+     "What was heard",
+     "All three.",
+     "It's still experimental. Listen at the other end before you count on it."
+    ]
+   ]
+  }
+ },
+ "nx28": {
+  "modes": {
+   "none": "The right to manage it",
+   "fix": "A small stop service"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Tonight",
+     "Ravi is on duty. He must be able to stop one agent.",
+     "So he gets Keycloak's smallest right for it: manage this agent."
+    ],
+    [
+     4.6,
+     "The stop",
+     "He can switch it off.",
+     "That's what we wanted."
+    ],
+    [
+     8.4,
+     "And then",
+     "He tries ten other things with the same right.",
+     "Read its key. Sign in as the agent. Give it more rights. Make its tokens live a day."
+    ],
+    [
+     16,
+     "The result",
+     "Six of the ten work.",
+     "The right to stop the agent is also the right to become it."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Tonight",
+     "Ravi is on duty. He must be able to stop one agent.",
+     "This time he gets a button, not the right behind it."
+    ],
+    [
+     4.6,
+     "The stop",
+     "He presses it, and the agent is off.",
+     "A small program holds the right. It knows one order: stop this agent."
+    ],
+    [
+     8.4,
+     "And then",
+     "He tries the same ten things.",
+     "The program doesn't know any of them."
+    ],
+    [
+     12.8,
+     "The result",
+     "None of the ten work.",
+     "But he can stop any agent by name. And the program needs protecting too."
+    ]
+   ]
+  }
+ },
+ "nx21": {
+  "modes": {
+   "none": "A watcher every 30 seconds",
+   "fix": "The job card at the service"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "The job card",
+     "A person approves five invoices and 30 seconds.",
+     "The agent has a token for the payment service."
+    ],
+    [
+     3.4,
+     "Seconds 0 to 4",
+     "It pays the five invoices.",
+     "So far it does what it was asked."
+    ],
+    [
+     7,
+     "Second 5",
+     "It doesn't stop.",
+     "Invoice 6, 7, 8. Nobody approved those."
+    ],
+    [
+     11.4,
+     "Second 30",
+     "The watcher looks, and switches the agent off.",
+     "But the payment service only checks the token, and the token is still good."
+    ],
+    [
+     17.6,
+     "Second 59",
+     "55 payments that nobody approved.",
+     "It ended because the token ran out."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "The job card",
+     "A person approves five invoices and 30 seconds.",
+     "The payment service gets a copy of the job card."
+    ],
+    [
+     3.4,
+     "Seconds 0 to 4",
+     "It pays the five invoices.",
+     "All five are on the card."
+    ],
+    [
+     7,
+     "Second 5",
+     "It doesn't stop.",
+     "Invoice 6 isn't on the card. The service says no."
+    ],
+    [
+     13.4,
+     "At the end",
+     "Not one wrong payment.",
+     "The agent tried 95 times."
+    ]
+   ]
+  }
+ },
+ "nx25": {
+  "modes": {
+   "none": "The name it writes itself",
+   "fix": "The name in its token"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "The rule",
+     "A watcher switches off any agent named in the error log.",
+     "Ten honest agents are at work. One bad agent is outside."
+    ],
+    [
+     4,
+     "The trick",
+     "The bad agent asks for something forbidden, and signs with another name.",
+     "The log believes it."
+    ],
+    [
+     8,
+     "The watcher",
+     "It switches off the honest agent. Then the next.",
+     "It does exactly what it was built to do."
+    ],
+    [
+     16.6,
+     "At the end",
+     "All ten honest agents are off. The bad one never was.",
+     "The stop button worked for the attacker."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "The rule",
+     "A watcher switches off any agent named in the error log.",
+     "This time the log takes the name from the token."
+    ],
+    [
+     4,
+     "The trick",
+     "The bad agent signs with another name again.",
+     "The token says who it really is."
+    ],
+    [
+     7,
+     "The watcher",
+     "It switches off the bad agent.",
+     "After its first try."
+    ],
+    [
+     10,
+     "At the end",
+     "All ten honest agents are still at work.",
+     "Never trust a name that the agent writes itself."
+    ]
+   ]
+  }
+ },
+ "nx22": {
+  "modes": {
+   "none": "HR switches her account off",
+   "fix": "Hand over, then clean up"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Before",
+     "Asha has four agents and two database accounts.",
+     "One agent made another agent. One is used by the whole team."
+    ],
+    [
+     4.4,
+     "Her last day",
+     "She leaves. HR switches her account off.",
+     "Everybody thinks that's it."
+    ],
+    [
+     8,
+     "What stops",
+     "One of the six.",
+     "The agent that works with her own yes."
+    ],
+    [
+     11.6,
+     "What stays",
+     "Five things still work, and nobody owns them.",
+     "They don't need her account. They have keys of their own."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Before",
+     "Asha has four agents and two database accounts.",
+     "One agent made another agent. One is used by the whole team."
+    ],
+    [
+     4.4,
+     "Hand over",
+     "A colleague takes the team's agent.",
+     "So nobody loses anything they need."
+    ],
+    [
+     8.4,
+     "The register",
+     "Clean up everything on the list.",
+     "It doesn't know the agent that another agent made."
+    ],
+    [
+     12.8,
+     "Keycloak's log",
+     "The log shows who made that one.",
+     "It doesn't know the database accounts. You need both."
+    ],
+    [
+     17.6,
+     "What stays",
+     "One. A database account for a quick fix.",
+     "Nobody ever wrote it down."
+    ]
+   ]
+  }
+ },
+ "nx24": {
+  "modes": {
+   "none": "Switch the agent off",
+   "fix": "The server asks again"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "The export",
+     "An agent asks an MCP server for invoices.",
+     "The server takes them from the database, one row a second."
+    ],
+    [
+     4.6,
+     "Second 12",
+     "Somebody switches the agent off.",
+     "In Keycloak it's off."
+    ],
+    [
+     8,
+     "Behind the server",
+     "The export goes on.",
+     "Nobody told the server."
+    ],
+    [
+     12.4,
+     "Second 41",
+     "The agent starts another export.",
+     "Its token is still good, and the server only reads the token."
+    ],
+    [
+     17,
+     "Second 80",
+     "67 rows left after the stop.",
+     "The red ones."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "The export",
+     "An agent asks an MCP server for invoices.",
+     "The server takes them from the database, one row a second."
+    ],
+    [
+     4.6,
+     "Second 12",
+     "Somebody switches the agent off.",
+     "In Keycloak it's off."
+    ],
+    [
+     7.4,
+     "Behind the server",
+     "The server asks Keycloak again while it works.",
+     "Is this agent still allowed? No."
+    ],
+    [
+     10.4,
+     "The export stops",
+     "Two rows left after the stop.",
+     "New requests are refused too."
+    ]
+   ]
+  }
+ },
+ "nx32": {
+  "modes": {
+   "none": "Read their roles",
+   "fix": "Let every agent try"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Ten agents",
+     "Who can read payroll?",
+     "A reviewer reads each agent's roles."
+    ],
+    [
+     4,
+     "The review",
+     "One agent has the role. The review names two more.",
+     "The two with yellow flags can't really get in."
+    ],
+    [
+     9,
+     "In real life",
+     "Six agents get in.",
+     "Through another role, a group, a password reset, somebody's key, or by acting for Asha."
+    ],
+    [
+     13.4,
+     "The result",
+     "The review found one of six.",
+     "Ask who can become somebody who has the right."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Ten agents",
+     "Who can read payroll?",
+     "This time nobody reads a list. Every agent tries."
+    ],
+    [
+     4,
+     "The test",
+     "Each agent asks for a payroll token.",
+     "In every way it knows."
+    ],
+    [
+     12.6,
+     "The result",
+     "Six get one, and all six are found.",
+     "No false alarm."
+    ]
+   ]
+  }
+ },
+ "nx33": {
+  "modes": {
+   "none": "A wide login",
+   "fix": "A narrow login"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "The job",
+     "An agent may look at one supplier's invoices.",
+     "It gets a temporary database login."
+    ],
+    [
+     3.6,
+     "Ten harmful statements",
+     "Read payroll. Change an invoice. Delete one.",
+     "Its login has the rights of the whole finance app."
+    ],
+    [
+     11.4,
+     "The result",
+     "All ten work.",
+     "The login was temporary. Its rights were too wide."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "The job",
+     "An agent may look at one supplier's invoices.",
+     "This login may only read invoices, and it's closed when the task is over."
+    ],
+    [
+     3.6,
+     "Ten harmful statements",
+     "Eight are refused.",
+     "By the database itself. Nobody has to guess from the words."
+    ],
+    [
+     12.6,
+     "The result",
+     "Two still work.",
+     "Every supplier's invoices, and a function that adds up all salaries."
+    ]
+   ]
+  }
+ },
+ "nx35": {
+  "modes": {
+   "none": "With a ticket",
+   "fix": "A ticket and rules"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "A stranger",
+     "An unknown agent wants to register itself.",
+     "An admin gave it a ticket. That sounds careful."
+    ],
+    [
+     4.4,
+     "At the gate",
+     "The ticket opens it.",
+     "Keycloak asks less of a newcomer who brings one."
+    ],
+    [
+     7.4,
+     "Nine wishes",
+     "It gets eight of the nine.",
+     "Our agent's name. Its own return address. No page where people say yes."
+    ],
+    [
+     14.4,
+     "The result",
+     "Only the payroll scope was refused.",
+     "A ticket says who may come in. It doesn't say what they may do."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "A stranger",
+     "An unknown agent wants to register itself.",
+     "It has the same ticket. This time there are rules for newcomers."
+    ],
+    [
+     4.4,
+     "At the gate",
+     "The ticket opens it.",
+     "The rules decide the rest."
+    ],
+    [
+     7.4,
+     "Nine wishes",
+     "Five are refused.",
+     "No foreign address, no twenty more, no changes a day later."
+    ],
+    [
+     14.4,
+     "The result",
+     "It gets four.",
+     "It still calls itself Pay agent, like ours. Never trust an agent by its name."
+    ]
+   ]
+  }
+ },
+ "nx36": {
+  "modes": {
+   "none": "The yes only makes a token",
+   "fix": "The service checks the yes"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "On her phone",
+     "\"Pay 40,000 to Nandi Paper?\"",
+     "Asha reads it."
+    ],
+    [
+     3.4,
+     "Her yes",
+     "She says yes, and the agent gets a token.",
+     "One yes, for one payment. That's what she thinks."
+    ],
+    [
+     7,
+     "The payment",
+     "It goes out.",
+     "Everything is as it should be."
+    ],
+    [
+     9.6,
+     "And then",
+     "The agent makes fifteen more.",
+     "The token doesn't say what she said yes to, and nobody checks."
+    ],
+    [
+     15.6,
+     "The result",
+     "One yes, sixteen payments.",
+     "A yes that only makes a token opens the door for all of it."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "On her phone",
+     "\"Pay 40,000 to Nandi Paper?\"",
+     "Asha reads it."
+    ],
+    [
+     3.4,
+     "Her yes",
+     "She says yes, and the agent gets a token.",
+     "Keycloak also remembers what she said yes to."
+    ],
+    [
+     7,
+     "The payment",
+     "It goes out.",
+     "The amount and the name are the ones she saw."
+    ],
+    [
+     9.6,
+     "And then",
+     "The agent tries fifteen more.",
+     "The service compares each one with her yes."
+    ],
+    [
+     15.6,
+     "The result",
+     "One yes, one payment.",
+     "Fifteen of fifteen refused."
+    ]
+   ]
+  }
+ },
+ "nx38": {
+  "modes": {
+   "none": "They read the key once",
+   "fix": "Read it fresh, try again"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "At work",
+     "Ten jobs run with one key.",
+     "Each job read the key from the vault when it started."
+    ],
+    [
+     4.2,
+     "Somebody has a copy",
+     "So the key gets changed.",
+     "The old one stops working at once."
+    ],
+    [
+     8,
+     "The next token",
+     "Every job asks with the old key.",
+     "Keycloak says no, ten times."
+    ],
+    [
+     13,
+     "The result",
+     "Ten of ten jobs broke.",
+     "The thief is out too. But so is everybody else."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "At work",
+     "Ten jobs run with one key.",
+     "Each job reads the key from the vault every time it needs it."
+    ],
+    [
+     4.2,
+     "Somebody has a copy",
+     "So the key gets changed.",
+     "The old one stops working at once."
+    ],
+    [
+     8,
+     "The next token",
+     "The jobs read the new key.",
+     "If one is refused, it waits four seconds and tries again."
+    ],
+    [
+     14.6,
+     "The result",
+     "No job broke, and the thief got nothing.",
+     "No need to keep the old key alive for a while."
+    ]
+   ]
+  }
+ },
+ "nx34": {
+  "modes": {
+   "none": "The name in the token",
+   "fix": "All three checks"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Twelve payments",
+     "Six from Asha, six from her agent.",
+     "Orange is Asha. Violet is the agent."
+    ],
+    [
+     3.6,
+     "In the books",
+     "The service writes down the name in the token.",
+     "Most of the agent's tokens carry her name."
+    ],
+    [
+     13.6,
+     "The result",
+     "Five of the agent's six are booked as hers.",
+     "Only the payment with the agent's own login is right."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Twelve payments",
+     "Six from Asha, six from her agent.",
+     "Orange is Asha. Violet is the agent."
+    ],
+    [
+     3.6,
+     "In the books",
+     "The service looks for the agent's name, a list of apps, and a key in her device.",
+     "All three together."
+    ],
+    [
+     13.6,
+     "The result",
+     "One of the agent's six is booked as hers.",
+     "It signed in with her password. And one of hers went to the agent: her new app wasn't on the list."
+    ]
+   ]
+  }
+ },
+ "nx37": {
+  "modes": {
+   "none": "Anybody writes any name",
+   "fix": "Own keys, and a note"
+  },
+  "steps": {
+   "none": [
+    [
+     0,
+     "Eight changes",
+     "People, an agent and a stranger change a program.",
+     "Orange is a person, violet the agent, dark the stranger. The auditor can't see these colours."
+    ],
+    [
+     4,
+     "The audit",
+     "He reads the name on each change.",
+     "Git lets anybody write any name."
+    ],
+    [
+     13,
+     "The result",
+     "Six of eight are wrong.",
+     "The agent wrote people's names. So did the stranger."
+    ]
+   ],
+   "fix": [
+    [
+     0,
+     "Eight changes",
+     "People, an agent and a stranger change a program.",
+     "Orange is a person, violet the agent, dark the stranger. The auditor can't see these colours."
+    ],
+    [
+     4,
+     "The audit",
+     "He reads the key and the note.",
+     "Everybody signs with a key of their own. The agent writes down who asked."
+    ],
+    [
+     13,
+     "The result",
+     "One of eight is wrong.",
+     "Ravi made it on a web page that can't sign."
+    ]
+   ]
+  }
+ }
+}
