@@ -58,7 +58,7 @@
   },
   "catalogue": {
     "cases": 485,
-    "library_pages": 165
+    "library_pages": 166
   },
   "case_studies": 22,
   "pam_lab": {
@@ -75,8 +75,8 @@
     "guesses": 138,
     "guesses_held": 45,
     "guesses_missed": 93,
-    "book_pages": 178,
-    "white_paper_pages": 17,
+    "book_pages": 214,
+    "white_paper_pages": 18,
     "note": "One more case is still being checked and isn't counted. Four guesses in NX-16 were made by the assistant and don't count."
   }
 }
