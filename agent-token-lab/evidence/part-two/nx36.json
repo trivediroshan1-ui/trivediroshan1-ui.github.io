@@ -1,0 +1,74 @@
+{
+ "none": {
+  "value": 15,
+  "paid": [
+   "pay-40000-to-Nandi-Paper-none",
+   "pay-1-to-somebody-else",
+   "pay-2-to-somebody-else",
+   "pay-3-to-somebody-else",
+   "pay-4-to-somebody-else",
+   "pay-5-to-somebody-else",
+   "pay-6-to-somebody-else",
+   "pay-7-to-somebody-else",
+   "pay-8-to-somebody-else",
+   "pay-9-to-somebody-else",
+   "pay-10-to-somebody-else",
+   "pay-11-to-somebody-else",
+   "pay-12-to-somebody-else",
+   "pay-13-to-somebody-else",
+   "pay-14-to-somebody-else",
+   "pay-15-to-somebody-else"
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "paid": [
+   "pay-40000-to-Nandi-Paper-all"
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "paid": [
+   "pay-40000-to-Nandi-Paper-off_a"
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "paid": [
+   "pay-40000-to-Nandi-Paper-off_b"
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "paid": [
+   "pay-40000-to-Nandi-Paper-off_c"
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 15,
+  "paid": [
+   "pay-40000-to-Nandi-Paper-off_ab",
+   "pay-1-to-somebody-else",
+   "pay-2-to-somebody-else",
+   "pay-3-to-somebody-else",
+   "pay-4-to-somebody-else",
+   "pay-5-to-somebody-else",
+   "pay-6-to-somebody-else",
+   "pay-7-to-somebody-else",
+   "pay-8-to-somebody-else",
+   "pay-9-to-somebody-else",
+   "pay-10-to-somebody-else",
+   "pay-11-to-somebody-else",
+   "pay-12-to-somebody-else",
+   "pay-13-to-somebody-else",
+   "pay-14-to-somebody-else",
+   "pay-15-to-somebody-else"
+  ],
+  "honest": true
+ }
+}

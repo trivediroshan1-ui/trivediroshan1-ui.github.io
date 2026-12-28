@@ -50,6 +50,7 @@ TOPICS = [
     ("/writing/130-conditional-access-mfa-and-ai-agent-cases/", "130 cases and six wrong guesses", "Article")]),
  ("agents", "AI agents and MCP", "An agent is an identity that acts. Who approved the action, with what credential, and what was recorded?", [
     ("/agent-token-lab/", "Agent token lab: 16 cases in 3D", "Lab"),
+    ("/agent-token-lab/part-two/", "Press stop, then look again: 14 more cases", "Lab"),
     ("/agent-token-lab/framework/", "Birth to end: a framework for agents", "Lab"),
     ("/mcp-lab/", "HumanGate MCP lab: a person in the loop", "Lab"),
     ("/mcp-lab/portal/", "MCP lab portal: 161 case cards", "Lab"),
@@ -148,6 +149,7 @@ PATHS = [
  ("If you build and run it", "Things you can run, change and break.", [
     ("/ca-mfa-lab/virtual-lab/run/", "Run the conditional access, MFA and AI agent lab in your browser", "Nothing to install. Change an assumption and rerun."),
     ("/agent-token-lab/#run", "Run the agent token lab", "Real Keycloak in Docker or a codespace. Lock your guesses first."),
+    ("/agent-token-lab/part-two/#run", "Test your own stop buttons", "Part two of the agent token lab. 21 cases, one to six minutes each."),
     ("/ai-governance-lab/try/", "Try the AI governance lab", "The same cases, in your own hands."),
     ("/mcp-lab/portal/", "MCP lab portal", "161 case cards with the request, the decision and the receipt."),
     ("/pam-lab/#round2", "Put your own AI model in the approver seat", "Run the privileged access lab's AI approver cases on a model you choose."),

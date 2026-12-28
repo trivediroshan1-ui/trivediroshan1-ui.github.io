@@ -34,7 +34,7 @@
    "summary": "Identity security, tested in public: labs, free books and data on privileged access, machine identity, sign-in and AI agents, by Roshan Trivedi.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "29 Nov 2026"
   },
   {
@@ -43,7 +43,7 @@
    "summary": "Fourteen years in identity and privileged access, now owning a credential-management platform. How I got here, how I work, and where I can help.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -52,8 +52,8 @@
    "summary": "An AI agent gets a token for one job. What can it still do when the job is over? 138 guesses locked first, 16 cases, 45 held. Watch them in 3D and run",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-27",
-   "reviewed": "27 Dec 2026"
+   "updated": "2026-12-28",
+   "reviewed": "28 Dec 2026"
   },
   {
    "url": "/agent-token-lab/book/",
@@ -61,8 +61,8 @@
    "summary": "A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework",
    "type": "Books",
    "collection": "ai",
-   "updated": "2026-12-27",
-   "reviewed": "27 Dec 2026"
+   "updated": "2026-12-28",
+   "reviewed": "28 Dec 2026"
   },
   {
    "url": "/agent-token-lab/framework/",
@@ -70,8 +70,17 @@
    "summary": "Ten controls for AI agents, built the way we build IAM and PAM. One job from birth to end, in animated 3D, with what I tested and what I didn't.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-27",
-   "reviewed": "27 Dec 2026"
+   "updated": "2026-12-28",
+   "reviewed": "28 Dec 2026"
+  },
+  {
+   "url": "/agent-token-lab/part-two/",
+   "title": "14 more tests of AI agents, stop buttons and privilege",
+   "summary": "I pressed six stop buttons on one AI agent and three ways in stayed open. 14 more cases, 138 guesses locked first, 28 held. With the raw results and a",
+   "type": "Lab",
+   "collection": "ai",
+   "updated": "2026-12-28",
+   "reviewed": "28 Dec 2026"
   },
   {
    "url": "/ai-governance-lab/",
@@ -304,7 +313,7 @@
    "summary": "Background of Roshan Trivedi: credential management platform owner with 14+ years in IAM and privileged access.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "23 Dec 2026"
   },
   {
@@ -610,7 +619,7 @@
    "summary": "Case studies on privileged access, credential management, non-human identity and agentic AI governance, with employers and internal details left out.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "23 December 2026"
   },
   {
@@ -844,8 +853,8 @@
    "summary": "Six identity labs tested in the open, with guesses locked first: agent tokens, privileged access, sign-in and MFA, machine identity, AI governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
-   "reviewed": "27 December 2026"
+   "updated": "2026-12-28",
+   "reviewed": "28 December 2026"
   },
   {
    "url": "/labs/cases/",
@@ -1248,7 +1257,7 @@
    "summary": "What Roshan Trivedi is focused on now: credential-platform ownership, moving from standing privilege to time-bound access, non-human identity and AI a",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "url": "/pam-lab/",
@@ -1309,7 +1318,7 @@
    "summary": "New to this site? Four short reading paths: for security leaders, identity architects, engineers and auditors. Five links each.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
+   "updated": "2026-12-28",
    "reviewed": "27 December 2026"
   },
   {
@@ -1336,7 +1345,7 @@
    "summary": "Every lab, case study, article and book on this site, sorted by subject: privileged access, non-human identity, MFA and SSO, AI agents, governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-11-14",
+   "updated": "2026-12-28",
    "reviewed": "27 December 2026"
   },
   {

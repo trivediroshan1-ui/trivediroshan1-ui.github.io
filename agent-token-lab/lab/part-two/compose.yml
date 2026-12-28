@@ -1,0 +1,33 @@
+# Agent-token lab, the last session. Nothing here is for production: development mode, preview and experimental features, made-up data.
+name: agent-token-lab-final
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: keycloak, POSTGRES_PASSWORD: "${PG_PASSWORD}", POSTGRES_DB: keycloak}
+    volumes: ["data:/var/lib/postgresql/data"]
+    healthcheck: {test: ["CMD", "pg_isready", "-U", "keycloak", "-h", "127.0.0.1"], interval: 3s, retries: 40}
+  kc:
+    image: quay.io/keycloak/keycloak:26.8.4
+    # ssf is experimental and only nx40 uses it. The last option tells Keycloak where Asha's made-up phone is, for nx34 and nx36
+    command:
+      - start-dev
+      - --features=token-exchange-delegation,parameterized-scopes,ssf
+      - --spi-ciba-auth-channel--ciba-http-auth-channel--http-authentication-channel-uri=http://localhost:9200/ask
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: "${KC_ADMIN_PASSWORD}"
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://db/keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: "${PG_PASSWORD}"
+      KC_HOSTNAME: http://localhost:8080
+    ports: ["127.0.0.1:8080:8080"]          # reachable from this computer only
+    depends_on: {db: {condition: service_healthy}}
+  lab:
+    build: .
+    profiles: [tools]
+    network_mode: "service:kc"              # so that localhost means the same computer for Keycloak and the lab
+    environment: {KC_ADMIN_PASSWORD: "${KC_ADMIN_PASSWORD}", PG_PASSWORD: "${PG_PASSWORD}", PG_HOST: db}
+    volumes: ["./record:/record"]           # the ONLY folder shared with this computer. Never add another one
+    depends_on: [kc]
+volumes: {data: {}}
