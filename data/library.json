@@ -58,7 +58,7 @@
   {
    "url": "/agent-token-lab/book/",
    "title": "The Agent That Kept Working: a free book",
-   "summary": "A free 178-page book: 16 tests of AI agents, tokens and temporary identities, a workflow you can use for each one, a roadmap, the cost and a framework",
+   "summary": "A free 214-page book: 30 tests of AI agents, tokens and temporary identities, with workflows you can use, a roadmap, the cost and a framework.",
    "type": "Books",
    "collection": "ai",
    "updated": "2026-12-28",
@@ -322,7 +322,7 @@
    "summary": "Who Approved That? A free 138-page book on putting a human approval step in front of AI agent tool calls: 210 checks, 81 use cases and 13 questions to",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "29 November 2026"
   },
   {
@@ -871,7 +871,7 @@
    "summary": "Every page on roshantrivedi.co.in by subject: privileged access, machine identity, sign-in and MFA, and AI agents.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1354,7 +1354,7 @@
    "summary": "Writing by Roshan Trivedi on AI security, agentic AI governance, identity and privileged access.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1498,7 +1498,7 @@
    "summary": "An AI agent gets a token for one job. What can it still do when the job is over? I locked 138 guesses and tested 16 cases. 45 guesses held.",
    "type": "Article",
    "collection": "ai",
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "published": "2026-12-27"
   },
   {
@@ -1509,6 +1509,15 @@
    "collection": "ai",
    "updated": "2026-12-27",
    "published": "2026-12-27"
+  },
+  {
+   "url": "/writing/who-holds-the-stop-button/",
+   "title": "Who Holds the Stop Button for Your AI Agent?",
+   "summary": "I pressed six stop buttons on one AI agent, and three ways in stayed open. Then I gave somebody the right to stop it, and he could sign in as the agen",
+   "type": "Article",
+   "collection": "ai",
+   "updated": "2026-12-28",
+   "published": "2026-12-28"
   }
  ]
 }

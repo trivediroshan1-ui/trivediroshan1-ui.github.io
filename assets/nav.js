@@ -93,14 +93,14 @@
       feature: { kicker: "Free to read", em: "book", title: "Six free books, one for each lab", text: "Each one is a PDF you can read on a phone. Pick a book below, or open the library to see them side by side.", href: "/book/#library", cta: "Open the library", icons: ["book", "doc", "book"] },
       groups: [
         { title: "The books", k: "ai", em: "book", items: [
-          ["/agent-token-lab/book/", "The Agent That Kept Working. Agent token lab, 178 pages", "book"],
+          ["/agent-token-lab/book/", "The Agent That Kept Working. Agent token lab, 214 pages", "book"],
           ["/pam-lab/book/", "Privilege Is Power. Privileged access lab, 110 pages", "book"],
           ["/ca-mfa-lab/ca-mfa-lab-book.pdf", "Who signs in? Conditional access, MFA and AI agent lab, 72 pages", "book"],
           ["/book/#approve", "Who Approved That? MCP lab, 138 pages", "book"],
           ["/book/#agl", "Does AI Governance Hold? 71 pages", "book"],
           ["/book/#nhi", "Machine identities, tested in public. 83 pages", "book"]] },
         { title: "Reports and papers", k: "gov", em: "paper", items: [
-          ["/agent-token-lab/agents-need-an-ending-white-paper.pdf", "Agents Need an Ending. White paper, 17 pages", "doc"],
+          ["/agent-token-lab/agents-need-an-ending-white-paper.pdf", "Agents Need an Ending. White paper, 18 pages", "doc"],
           ["/assets/ai-governance-lab-addendum.pdf", "AI governance addendum, rounds 5 to 13. 76 pages", "doc"],
           ["/assets/humangate-mcp-lab-final-report.pdf", "HumanGate MCP lab final report. 122 pages", "doc"],
           ["/secure-india-exams/", "Securing India's national exams. 30 pages", "india"]] },
@@ -123,7 +123,8 @@
           ["/writing/pam-project-plan-by-organization-tier/", "Part 2: Project plan by tier", "calendar"],
           ["/writing/pam-as-an-identity/", "Part 3: PAM as an identity", "idcard"]] },
         { title: "Newest", k: "ai", em: "paper", items: [
-          ["/writing/the-agent-that-kept-working/", "The agent that kept working", "shield"],
+          ["/writing/who-holds-the-stop-button/", "Who holds the stop button?", "shield"],
+          ["/writing/the-agent-that-kept-working/", "The agent that kept working", "clock"],
           ["/writing/use-ai-dont-hand-it-the-keys/", "Use AI. Don't hand it the keys", "locks"]] },
         { title: "Analysis", k: "gov", em: "paper", items: [
           ["/writing/openai-huggingface-breach-cybersecurity-analysis/", "The Hugging Face intrusion, as an identity incident", "warn"],
