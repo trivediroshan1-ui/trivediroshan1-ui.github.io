@@ -123,6 +123,7 @@
           ["/writing/pam-project-plan-by-organization-tier/", "Part 2: Project plan by tier", "calendar"],
           ["/writing/pam-as-an-identity/", "Part 3: PAM as an identity", "idcard"]] },
         { title: "Newest", k: "ai", em: "paper", items: [
+          ["/writing/access-you-can-take-back/", "AI agents: guardrails and a roadmap", "layers"],
           ["/writing/who-holds-the-stop-button/", "Who holds the stop button?", "shield"],
           ["/writing/the-agent-that-kept-working/", "The agent that kept working", "clock"],
           ["/writing/use-ai-dont-hand-it-the-keys/", "Use AI. Don't hand it the keys", "locks"]] },

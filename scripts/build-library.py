@@ -20,7 +20,7 @@ COLLECTIONS = [
     ("ai", "AI agents and governance", "AI agents acting with real access, approvals for tool calls, and governing AI use."),
     ("site", "About me and finding your way", "Who I am, how I work, and the pages that help you find things."),
 ]
-PREFIX = [("/agent-token-lab/", "ai"), ("/writing/the-agent-that-kept-working/", "ai"), ("/writing/who-holds-the-stop-button/", "ai"), ("/writing/use-ai-dont-hand-it-the-keys/", "ai"), ("/ca-mfa-lab/", "signin"), ("/nhi-lab/", "nhi"), ("/ai-governance-lab/", "ai"), ("/mcp-lab/", "ai"),
+PREFIX = [("/agent-token-lab/", "ai"), ("/writing/the-agent-that-kept-working/", "ai"), ("/writing/who-holds-the-stop-button/", "ai"), ("/writing/access-you-can-take-back/", "ai"), ("/writing/use-ai-dont-hand-it-the-keys/", "ai"), ("/ca-mfa-lab/", "signin"), ("/nhi-lab/", "nhi"), ("/ai-governance-lab/", "ai"), ("/mcp-lab/", "ai"),
           ("/mcp-human-approval-gateway/", "ai"), ("/writing/pam-", "pam"), ("/tools/tier-check/", "pam")]
 SITE_PAGES = {"/", "/about/", "/background/", "/ai/", "/talk/", "/speaking/", "/now/", "/writing/", "/case-studies/", "/book/",
               "/labs/", "/labs/cases/", "/design-system/", "/start/", "/topics/", "/glossary/", "/privacy/", "/method/",
