@@ -22,6 +22,8 @@ Together 45 of 138.
 |---|---|---|
 | [`part-two`](part-two) | NX-20, 21, 22, 24, 25, 28, 32 to 38, 40 | 28 of 138 |
 
+[`poisoned-note`](poisoned-note) is NX-47, with two real AI models. It's ready to run, and I haven't guessed it yet.
+
 Here every case has a guess sheet and a lock of its own. To check one:
 
 ```

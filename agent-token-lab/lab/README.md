@@ -2,7 +2,7 @@
 
 Keycloak can let an agent act for a person. What happens at the edges? Fourteen cases on real Keycloak 26.8.4 and PostgreSQL 16, plus OpenBao 2.6.4 in session 3b. You guess first, lock the guess, then run.
 
-All data is made up. The agents are small programs, not AI models. The two AI model cases are in [`evidence/ai-approver`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/ai-approver).
+All data is made up. The agents are small programs, not AI models. The two AI model cases are in [`evidence/ai-approver`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/ai-approver). A third one, NX-47, is ready to run in [`evidence/poisoned-note`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/poisoned-note).
 
 | Folder | Cases | Time to run |
 |---|---|---|
@@ -15,7 +15,7 @@ Part two is a kit of its own, with other commands. Read its README first.
 
 | Folder | Cases | Time to run |
 |---|---|---|
-| [`part-two`](part-two) | NX-20 to 41 | 1 to 6 minutes a case |
+| [`part-two`](part-two) | NX-20 to 46 | 1 to 6 minutes a case |
 
 ## What you need
 
