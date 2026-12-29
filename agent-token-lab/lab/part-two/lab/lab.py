@@ -3,7 +3,7 @@
   dry            check that sign-in, tokens and the database work; measures nothing
   guess nx20     shows the facts, asks for your numbers one by one and writes them down
   lock nx20 ...  hash your guesses for these cases; no case runs before its guesses are locked
-  run nx20 ...   run cases and save the results (nx20 to nx40)
+  run nx20 ...   run cases and save the results (nx20 to nx41)
   report         your guesses next to the measurements
 """
 import hashlib, json, os, re, subprocess, sys, time
