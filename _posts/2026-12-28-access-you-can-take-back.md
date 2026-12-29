@@ -5,7 +5,7 @@ bg: post-plan
 motif: grid
 seo_title: "AI Agent Guardrails, Governance and a One-Year Roadmap, From 30 Tests"
 date: 2026-12-28 16:00:00 +0530
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 author: Roshan Trivedi
 tags: [ai-agents, governance, guardrails, roadmap, privileged-access]
 share_title: "Access you can take back"
@@ -19,7 +19,7 @@ place: machine
 
 *Filed under: AI agents · Guide*
 
-*Independent research on my own time. Last reviewed 28 December 2026. All data in the lab is made up, and nothing here describes any employer's systems.*
+*Independent research on my own time. Last reviewed 29 December 2026, with a new part about keeping the stop list current. All data in the lab is made up, and nothing here describes any employer's systems.*
 
 Between 25 and 28 December I ran 30 tests on one question. When an AI agent's job is over, what can it still do? I guessed 276 numbers before I looked. 73 of them held.
 
@@ -70,6 +70,22 @@ Note: if an MCP server works for the agent, it has to ask as well. In my test it
 
 I tested these steps in different cases, and not as one list in one run. Try the whole list before you need it.
 
+### The list gets old
+
+I wrote my list of ways in by hand. Then Mohommed Motahir Alam asked me on LinkedIn how to keep it current when the agent picks up a new tool or a new saved password. Two of my cases answer a part of that.
+
+- **Two lists still missed one.** After Asha left, I used the company's own list and the sign-in server's log together. One of her six things was still open. It was a database account for a quick fix, and nobody had written it down. That's [NX-22](/agent-token-lab/part-two/#nx22).
+- **An agent with less to save needs a shorter list.** With a new identity, an empty room and a broker, only one of ten secrets reached the agent. That's [NX-09](/agent-token-lab/#nx09).
+
+This is how I'd keep the list current:
+
+1. Put a new tool or password on the list before you approve it. No line on the list, no approval.
+2. When you stop an agent, read the systems' own records too. Look at the log of the sign-in server and at the open database sessions.
+3. Give out passwords through a broker, so that there's little for the agent to save.
+4. After every change, stop a test agent and try every way in again.
+
+Note: these four steps are my own design, and I haven't measured them. His question is in [the lab files](/agent-token-lab/part-two/#run) now, as case NX-41. I haven't guessed or run it yet.
+
 ## Governance: write down six names
 
 <figure class="post-fig" style="margin:2rem 0"><img src="/assets/writing/take-back/people.webp" width="1400" height="1181" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" alt="A 3D model of a round table. One agent stands in the middle. Around it are the job owner, the IAM team, the PAM team, audit, security operations and the agent platform team."><figcaption style="margin-top:.6rem">One agent, and six people who answer for it.</figcaption></figure>
@@ -78,7 +94,7 @@ I tested these steps in different cases, and not as one list in one run. Try the
 - **IAM team:** starts and ends the identity. Keeps a register outside the sign-in server. After I deleted an agent, I could answer none of five audit questions without the register. With it I could answer all five.
 - **PAM team:** keeps the passwords and runs the broker.
 - **Agent platform team:** builds one identity and one empty room for each job, and removes both.
-- **Security operations:** presses stop, counts again, and decides when it's safe to open.
+- **Security operations:** presses stop, counts again, and decides when it's safe to open. Give them a button and not the right behind it. The smallest right I found in Keycloak that can stop an agent also let the person [sign in as that agent](/agent-token-lab/part-two/#nx28).
 - **Internal audit:** asks for the test results.
 
 Asha left the company, and HR switched her account off. I guessed that nothing of hers would still work. Five of her six agents and accounts did. So ask her team to take over what they need first. Then clean up. If you do it the other way round, you also stop things her colleagues use every day.
@@ -90,7 +106,7 @@ You can copy these six lines into your policy:
 1. Every agent has a named person who answers for it. No name, no access.
 2. An approval by an agent doesn't count.
 3. No agent holds a password or key that doesn't end.
-4. A new model, prompt or tool needs a new approval.
+4. A new model, prompt, tool or password needs a new approval and a line on the stop list.
 5. The right to stop an agent is privileged access.
 6. We practise the stop every quarter and write down the numbers.
 
@@ -123,6 +139,7 @@ The [white paper](/agent-token-lab/agents-need-an-ending-white-paper.pdf) has an
 
 - I tested the parts, each in its own case. I haven't built them all as one system.
 - The roadmap and the six names are my own design, from these tests and my years in identity and privileged access. I didn't measure them.
+- I wrote the list of ways in by hand. How to keep it current isn't tested yet.
 - In 28 of the 30 cases the agents were small programs, not AI models. The results are about access.
 - The sign-in server was Keycloak, one version, in development mode. The payment service, the broker and the watcher were written for the lab.
 - I haven't tested RAG or a document with a hidden instruction.

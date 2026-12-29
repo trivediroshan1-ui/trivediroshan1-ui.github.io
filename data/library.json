@@ -79,8 +79,8 @@
    "summary": "I pressed six stop buttons on one AI agent and three ways in stayed open. 14 more cases, 138 guesses locked first, 28 held. With the raw results and a",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-28",
-   "reviewed": "28 Dec 2026"
+   "updated": "2026-12-29",
+   "reviewed": "29 Dec 2026"
   },
   {
    "url": "/ai-governance-lab/",
@@ -1257,7 +1257,7 @@
    "summary": "What Roshan Trivedi is focused on now: credential-platform ownership, moving from standing privilege to time-bound access, non-human identity and AI a",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "url": "/pam-lab/",
@@ -1318,7 +1318,7 @@
    "summary": "New to this site? Four short reading paths: for security leaders, identity architects, engineers and auditors. Five links each.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "reviewed": "27 December 2026"
   },
   {
@@ -1365,6 +1365,15 @@
    "collection": "signin",
    "updated": "2026-11-14",
    "published": "2026-11-14"
+  },
+  {
+   "url": "/writing/access-you-can-take-back/",
+   "title": "How to Give an AI Agent Access You Can Take Back",
+   "summary": "Eight guardrails, the order of a stop, who answers for what, and a roadmap for one year. All of it comes from 30 tests of what an AI agent can still d",
+   "type": "Article",
+   "collection": "ai",
+   "updated": "2026-12-29",
+   "published": "2026-12-28"
   },
   {
    "url": "/writing/break-glass-architecture-tested/",
@@ -1516,7 +1525,7 @@
    "summary": "I pressed six stop buttons on one AI agent, and three ways in stayed open. Then I gave somebody the right to stop it, and he could sign in as the agen",
    "type": "Article",
    "collection": "ai",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "published": "2026-12-28"
   }
  ]

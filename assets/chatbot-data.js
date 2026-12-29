@@ -235,7 +235,15 @@ window.SITE_QA = [
     url: "/writing/access-you-can-take-back/",
     keywords: ["newest writing", "latest writing", "newest post", "latest post", "guardrails", "guardrails for ai agents", "agent guardrails", "agent governance", "governance for ai agents", "ai agent policy", "policy for ai agents", "roadmap for ai agents", "agent roadmap", "who owns an agent", "who is responsible for an agent", "first 30 days", "stop runbook"],
     answer:
-      "Roshan's practical guide is How to give an AI agent access you can take back (/writing/access-you-can-take-back/), from 28 December 2026. It has eight guardrails with the number he measured for each one, seven steps for a stop, six people who answer for an agent (job owner, IAM, PAM, agent platform, security operations and audit), six lines for a policy, and a roadmap for one year. The year goes like this: know your agents in the first 30 days, end them properly in quarter 1, give them less in quarter 2, approve and prove in quarter 3, and practise coming back in quarter 4. The guardrails were tested in the lab. The roadmap and the six names are his own design.",
+      "Roshan's practical guide is How to give an AI agent access you can take back (/writing/access-you-can-take-back/), from 28 December 2026. It has eight guardrails with the number he measured for each one, seven steps for a stop, a part about keeping the stop list current, six people who answer for an agent (job owner, IAM, PAM, agent platform, security operations and audit), six lines for a policy, and a roadmap for one year. The year goes like this: know your agents in the first 30 days, end them properly in quarter 1, give them less in quarter 2, approve and prove in quarter 3, and practise coming back in quarter 4. The guardrails were tested in the lab. The roadmap and the six names are his own design.",
+  },
+  {
+    id: "stop-list-current",
+    title: "How do you keep the stop list current?",
+    url: "/writing/access-you-can-take-back/#the-list-gets-old",
+    keywords: ["keep the list current", "keep the stop list current", "stop list", "list gets old", "list goes stale", "goes stale", "stale list", "list of ways in", "ways in current", "outdated list", "new tool", "agent gets a new tool", "new saved password", "agent gets a new password", "new password after the list", "nx-41", "nx41", "motahir alam"],
+    answer:
+      "An agent's list of ways in gets old as soon as it gets a new tool or a new saved password. Mohommed Motahir Alam asked Roshan about that on LinkedIn. Two cases answer a part of it. In NX-22 the company's own list and Keycloak's log together still missed one of six things, a database account nobody had written down. In NX-09 a broker, an empty room and a new identity left one of ten secrets within the agent's reach, so there was much less to list. How he'd do it: put a new tool or password on the list before it's approved, read the systems' own records at a stop, use a broker, and try the stop again after every change. That's his design and it isn't measured. The question is now case NX-41 in the lab files. He hasn't guessed or run it yet.",
   },
   {
     id: "stop-button-article",
