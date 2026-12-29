@@ -1,6 +1,6 @@
 # What changed since my session
 
-I ran 14 of these cases on 28 December 2026. After that I changed two things.
+I ran 14 of these cases on 28 December 2026. After that I changed three things.
 
 **28 December 2026**
 
@@ -9,5 +9,6 @@ I ran 14 of these cases on 28 December 2026. After that I changed two things.
 **29 December 2026**
 
 - A new case, nx41, in a file of its own: `lab/cases_d.py`. It asks what happens when the list of ways in gets old. The question is Mohommed Motahir Alam's, from a comment on LinkedIn. I haven't guessed or run it yet.
+- Five more new cases, nx42 to nx46, in `lab/cases_e.py` and `lab/room.py`. Not guessed or run yet either.
 
 The other cases, the tolerances and the way they're measured are exactly the same.

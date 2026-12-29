@@ -1,6 +1,6 @@
 # Part two: does stop mean stop, and what else is missing?
 
-One kit, 22 cases. I ran 14 of them on 28 December 2026: nx20, 21, 22, 24, 25, 28, 32 to 38 and 40. My guesses and results are in [`evidence/part-two`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/part-two). The other eight are ready to run, but I haven't guessed them yet. The newest one, nx41, comes from a reader's question.
+One kit, 27 cases. I ran 14 of them on 28 December 2026: nx20, 21, 22, 24, 25, 28, 32 to 38 and 40. My guesses and results are in [`evidence/part-two`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/part-two). The other 13 are ready to run, but I haven't guessed them yet. The newest six, nx41 to nx46, come from readers' questions and from what people ask in talks and forums.
 
 You need Docker, or a GitHub codespace with nothing private in it. All data is made up.
 
@@ -24,6 +24,8 @@ Every case has its own guess sheet and its own lock, so you can stop after any o
 | | nx28 | Who holds the stop button, and what else can that person do? | 1 |
 | | nx40 | Which button makes a noise that other systems can hear? (experimental feature) | 1 |
 | | nx41 | The agent got new tools and passwords after you wrote the stop list. What does the stop miss? | 2 |
+| | nx43 | One door out and a time limit. What do they close, and what not? | 2 |
+| | nx45 | The stopped agent has friends. What do they do for it? | 2 |
 | 2. Privilege | nx32 | Ten agents look harmless. Which can read payroll? | 1 |
 | | nx33 | Checked at the door. What happens inside the session? | 1 |
 | | nx34 | Was it Asha or her agent? | 1 |
@@ -40,6 +42,11 @@ Every case has its own guess sheet and its own lock, so you can stop after any o
 | | nx27 | It was the wrong agent. What does it cost to bring it back? | 1 |
 | | nx30 | A yes is taken back while the payment waits | 1 |
 | | nx31 | Ten agents share one login. Can you stop just one? | 3 |
+| 5. Every day | nx42 | What does it cost to ask Keycloak on every call, and what do you lose if you ask less? | 2 |
+| | nx44 | One help agent, three people. Who gets whose answers? | 1 |
+| | nx46 | You watch an agent for a week and give it what it used. What did you miss? | 1 |
+
+nx47 uses two real AI models, so it isn't in this kit. It runs on GitHub: [`evidence/poisoned-note`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/poisoned-note).
 
 Don't open the files in `lab/` before you lock. They tell you too much.
 
@@ -54,6 +61,11 @@ It uses port 8080, so stop the older labs first. If something breaks, `./lab.sh 
 - nx31: VERA, arXiv 2608.30091, cuts off one agent without cutting off the ones that share its access
 - nx39: Heartbeat-bound credentials, arXiv 2605.20704
 - nx41: the question is Mohommed Motahir Alam's, from a comment on LinkedIn. AgentValet describes a drill that tries every credential an agent holds, 29 October 2026
+- nx42: arXiv 2612.25435 measured how long one check with Keycloak takes, on every call of an agent. "7 ways to revoke an AI agent's access in under a minute" (Security Boulevard, December 2026) explains why the memory of the service decides how fast a stop is
+- nx43: the idea comes from Marcin Marzec's comment on LinkedIn
+- nx44: known as the confused deputy. Many people have written about it, with examples
+- nx45: github.com/oomny-nl/agent-delegation uses tied tokens (DPoP) with Keycloak for agents. The story of the message board was told by OpenAI at Black Hat, August 2026
+- nx46: building rights from what was used is old advice. I couldn't find a published test of what a quiet week leaves out
 - Where the questions of block 2 come from: CyberArk (now Idira), Delinea, BeyondTrust, SailPoint, Ping Identity, Okta, NIST and the Cloud Security Alliance
 
 What I changed after my own session is in [CHANGES.md](CHANGES.md). The code is under the MIT licence.
