@@ -52,6 +52,7 @@ TOPICS = [
     ("/agent-token-lab/", "Agent token lab: 16 cases in 3D", "Lab"),
     ("/agent-token-lab/part-two/", "Press stop, then look again: 14 more cases in 3D", "Lab"),
     ("/agent-token-lab/questions/", "You asked. I tested it: 15 readers' questions", "Lab"),
+    ("/agent-token-lab/record/", "The lab record: every command, value and result", "Lab"),
     ("/agent-token-lab/framework/", "Birth to end: a framework for agents", "Lab"),
     ("/mcp-lab/", "HumanGate MCP lab: a person in the loop", "Lab"),
     ("/mcp-lab/portal/", "MCP lab portal: 161 case cards", "Lab"),
@@ -162,6 +163,7 @@ PATHS = [
     ("/ca-mfa-lab/register/", "Conditional access, MFA and AI agent lab register", "All 130 cases with status and source."),
     ("/nhi-lab/register/", "Machine identity register", "Every catalogue row with its result."),
     ("/agent-token-lab/#check", "Agent token lab: check me", "The guess files, their lock codes and the raw results."),
+    ("/agent-token-lab/record/", "Agent token lab: the lab record", "Every command, value and result of 45 cases, and why it came out like that."),
     ("/ai-governance-lab/", "AI governance lab", "Controls mapped to ISO 27001, NIST, PCI and HIPAA, then tested."),
     ("/pam-lab/#results", "Privileged access lab results", "60 guesses locked before any code, every miss explained.")]),
 ]

@@ -83,6 +83,7 @@ def nx03(repeats=2, last=605):
             c = kc.ask_keycloak(token, "invoice-api", api) if "a" in on else verified(token)
             return bool(c) and c.get("active", True) and "invoice.read" in scopes(c)
         honest, uid = works(box[0]), a.user_id(user)
+        time.sleep(2)                           # changed after the lock, see record/CHANGES.md
         if how == "logout":                     # she clicks Sign out: her own session ends
             for s in a.call("GET", f"/users/{uid}/sessions").json():
                 a.call("DELETE", f"/sessions/{s['id']}")

@@ -32,7 +32,7 @@ These are real 3D models. Click one, then turn it with your finger or your mouse
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Where | What it is |
 |---|---|---|
-| <img src="assets/emblems/mcp.webp" width="44" alt=""> | [`agent-token-lab/`](agent-token-lab/) | Agent token lab: 45 cases on AI agents, tokens and stop buttons, 15 of them questions from readers. 334 guesses locked first, 84 held. The lab you can run is in [`lab/`](agent-token-lab/lab/), guesses and results in [`evidence/`](agent-token-lab/evidence/). |
+| <img src="assets/emblems/mcp.webp" width="44" alt=""> | [`agent-token-lab/`](agent-token-lab/) | Agent token lab: 45 cases on AI agents, tokens and stop buttons, 15 of them questions from readers. 334 guesses locked first, 84 held. The lab you can run is in [`lab/`](agent-token-lab/lab/), guesses and results in [`evidence/`](agent-token-lab/evidence/), and every command and value in the [lab record](agent-token-lab/record/). |
 | <a href="models/vault-door.stl"><img src="models/vault-door-still.webp" width="44" alt="3D model"></a> | [`pam-lab/`](pam-lab/) | Privileged access lab: 31 cases, 60 guesses, 47 held. Rule models, real open-source software and two AI approvers. Code and logs in [`evidence/`](pam-lab/evidence/). |
 | <a href="models/gate.stl"><img src="models/gate-still.webp" width="44" alt="3D model"></a> | [`ca-mfa-lab/`](ca-mfa-lab/) | Conditional access, MFA and AI agent lab: 130 cases, 124 run, 6 wrong guesses. Runs in the browser. |
 | <a href="models/machines.stl"><img src="models/machines-still.webp" width="44" alt="3D model"></a> | [`nhi-lab/`](nhi-lab/) | Machine identity lab: 67 cases on service accounts, keys, tokens and break-glass. 10 wrong guesses. |

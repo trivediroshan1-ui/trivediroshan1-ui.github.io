@@ -41,6 +41,10 @@ cat nx20-guesses.lock
 
 `history.txt` lists when each guess sheet was locked and when its results were saved, from my own repository. In NX-25 every guess is 0. Without that case it's 21 of 126.
 
+## The lab record, 31 December 2026
+
+Forty cases ran once more on the evening of 31 December, and every request was recorded. 414 of 418 numbers were the same. The [lab record](https://roshantrivedi.co.in/agent-token-lab/record/) has all of it: a PDF with two pages for each case, and a zip with the whole output.
+
 ## About part one
 
 One case of session 2 is still being checked. Its guesses are left out here, so the file in that folder doesn't give the same code yet. The full file comes out with that case.
