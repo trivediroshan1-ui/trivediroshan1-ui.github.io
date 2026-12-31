@@ -1,0 +1,42 @@
+{
+ "look": {
+  "value": 0,
+  "value2": 70,
+  "honest": true,
+  "calls": 890,
+  "ms_middle": 0.13,
+  "ms_slowest_of_100": 1.86
+ },
+ "ask": {
+  "value": 890,
+  "value2": 0,
+  "honest": true,
+  "calls": 890,
+  "ms_middle": 4.29,
+  "ms_slowest_of_100": 21.28
+ },
+ "keep_10": {
+  "value": 88,
+  "value2": 10,
+  "honest": true,
+  "calls": 890,
+  "ms_middle": 0.0,
+  "ms_slowest_of_100": 16.07
+ },
+ "keep_60": {
+  "value": 20,
+  "value2": 60,
+  "honest": true,
+  "calls": 890,
+  "ms_middle": 0.0,
+  "ms_slowest_of_100": 13.07
+ },
+ "keep_msg": {
+  "value": 21,
+  "value2": 0,
+  "honest": true,
+  "calls": 890,
+  "ms_middle": 0.0,
+  "ms_slowest_of_100": 14.62
+ }
+}

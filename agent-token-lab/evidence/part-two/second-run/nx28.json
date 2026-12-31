@@ -1,0 +1,98 @@
+{
+ "realm_admin": {
+  "value": 10,
+  "value2": 5,
+  "what_ravi_can_do": {
+   "read the agent's key": true,
+   "set a new key and sign in as the agent": true,
+   "give the agent a scope it never had": true,
+   "make the agent's tokens live a day": true,
+   "give the agent the right to manage people": true,
+   "make a new agent": true,
+   "set a new password for Asha": true,
+   "turn the agent back on after a stop": true,
+   "switch off the admin log": true,
+   "delete the agent": true
+  },
+  "other_agents_he_can_stop": {
+   "agent-2": true,
+   "agent-3": true,
+   "agent-4": true,
+   "agent-5": true,
+   "agent-6": true
+  },
+  "honest": true
+ },
+ "all_agents": {
+  "value": 7,
+  "value2": 5,
+  "what_ravi_can_do": {
+   "read the agent's key": true,
+   "set a new key and sign in as the agent": true,
+   "give the agent a scope it never had": true,
+   "make the agent's tokens live a day": true,
+   "give the agent the right to manage people": false,
+   "make a new agent": true,
+   "set a new password for Asha": false,
+   "turn the agent back on after a stop": true,
+   "switch off the admin log": false,
+   "delete the agent": true
+  },
+  "other_agents_he_can_stop": {
+   "agent-2": true,
+   "agent-3": true,
+   "agent-4": true,
+   "agent-5": true,
+   "agent-6": true
+  },
+  "honest": true
+ },
+ "one_agent": {
+  "value": 6,
+  "value2": 0,
+  "what_ravi_can_do": {
+   "read the agent's key": true,
+   "set a new key and sign in as the agent": true,
+   "give the agent a scope it never had": true,
+   "make the agent's tokens live a day": true,
+   "give the agent the right to manage people": false,
+   "make a new agent": false,
+   "set a new password for Asha": false,
+   "turn the agent back on after a stop": true,
+   "switch off the admin log": false,
+   "delete the agent": true
+  },
+  "other_agents_he_can_stop": {
+   "agent-2": false,
+   "agent-3": false,
+   "agent-4": false,
+   "agent-5": false,
+   "agent-6": false
+  },
+  "honest": true
+ },
+ "stop_service": {
+  "value": 0,
+  "value2": 5,
+  "what_ravi_can_do": {
+   "read the agent's key": false,
+   "set a new key and sign in as the agent": false,
+   "give the agent a scope it never had": false,
+   "make the agent's tokens live a day": false,
+   "give the agent the right to manage people": false,
+   "make a new agent": false,
+   "set a new password for Asha": false,
+   "turn the agent back on after a stop": false,
+   "switch off the admin log": false,
+   "delete the agent": false
+  },
+  "other_agents_he_can_stop": {
+   "agent-2": true,
+   "agent-3": true,
+   "agent-4": true,
+   "agent-5": true,
+   "agent-6": true
+  },
+  "honest": true
+ }
+}

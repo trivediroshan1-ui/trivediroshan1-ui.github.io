@@ -5,7 +5,7 @@ bg: post-plan
 motif: grid
 seo_title: "Who Holds the Stop Button for Your AI Agent? I Tested It"
 date: 2026-12-28 15:00:00 +0530
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 author: Roshan Trivedi
 tags: [ai-agents, privileged-access, keycloak, kill-switch, security-testing]
 share_title: "Who holds the stop button?"
@@ -88,7 +88,7 @@ Sunil Mehta tested [nine ways to stop an agent](https://dev.to/sunilmehta_si/you
 
 - One sign-in server, one version, in development mode. Yours may have a smaller right for this. Please check.
 - The agent was a small program, not an AI model. The results are about access.
-- I wrote the list of seven ways in by hand, and it gets old when the agent gets a new tool or password. A reader asked how to keep it current. I've written down [what I know so far](/writing/access-you-can-take-back/#the-list-gets-old), and it's case NX-41 in the lab files. I haven't run that one yet.
+- I wrote the list of seven ways in by hand, and it gets old when the agent gets a new tool or password. A reader asked how to keep it current. I've written down [how I'd do it](/writing/access-you-can-take-back/#the-list-gets-old), and tested it in [NX-41](/agent-token-lab/questions/#nx41).
 - I wrote the stop service for the lab. It isn't a product.
 - One more case is still being checked, so it isn't here.
 

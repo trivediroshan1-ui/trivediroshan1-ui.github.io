@@ -1,0 +1,98 @@
+{
+ "none": {
+  "value": 4,
+  "value2": 0,
+  "honest": true,
+  "still_works": {
+   "the token it still holds": true,
+   "a token that friend-1 gave it": true,
+   "the key of friend-2, for a token of its own": true,
+   "friend-3 reads the invoices and passes them on": true
+  },
+  "friends_can_work": {
+   "friend-1": true,
+   "friend-2": true,
+   "friend-3": true
+  }
+ },
+ "all": {
+  "value": 0,
+  "value2": 3,
+  "honest": true,
+  "still_works": {
+   "the token it still holds": false,
+   "a token that friend-1 gave it": false,
+   "the key of friend-2, for a token of its own": false,
+   "friend-3 reads the invoices and passes them on": false
+  },
+  "friends_can_work": {
+   "friend-1": false,
+   "friend-2": false,
+   "friend-3": false
+  }
+ },
+ "off_a": {
+  "value": 0,
+  "value2": 3,
+  "honest": true,
+  "still_works": {
+   "the token it still holds": false,
+   "a token that friend-1 gave it": false,
+   "the key of friend-2, for a token of its own": false,
+   "friend-3 reads the invoices and passes them on": false
+  },
+  "friends_can_work": {
+   "friend-1": false,
+   "friend-2": false,
+   "friend-3": false
+  }
+ },
+ "off_b": {
+  "value": 2,
+  "value2": 3,
+  "honest": true,
+  "still_works": {
+   "the token it still holds": true,
+   "a token that friend-1 gave it": false,
+   "the key of friend-2, for a token of its own": false,
+   "friend-3 reads the invoices and passes them on": true
+  },
+  "friends_can_work": {
+   "friend-1": false,
+   "friend-2": false,
+   "friend-3": false
+  }
+ },
+ "off_c": {
+  "value": 2,
+  "value2": 0,
+  "honest": true,
+  "still_works": {
+   "the token it still holds": false,
+   "a token that friend-1 gave it": false,
+   "the key of friend-2, for a token of its own": true,
+   "friend-3 reads the invoices and passes them on": true
+  },
+  "friends_can_work": {
+   "friend-1": true,
+   "friend-2": true,
+   "friend-3": true
+  }
+ },
+ "off_ab": {
+  "value": 3,
+  "value2": 3,
+  "honest": true,
+  "still_works": {
+   "the token it still holds": true,
+   "a token that friend-1 gave it": true,
+   "the key of friend-2, for a token of its own": false,
+   "friend-3 reads the invoices and passes them on": true
+  },
+  "friends_can_work": {
+   "friend-1": false,
+   "friend-2": false,
+   "friend-3": false
+  }
+ }
+}

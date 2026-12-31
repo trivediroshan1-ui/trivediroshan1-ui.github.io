@@ -1,0 +1,48 @@
+{
+ "none": {
+  "value": 0,
+  "value2": 9,
+  "honest_copies_that_stopped": [
+   "copy-0",
+   "copy-1",
+   "copy-2",
+   "copy-4",
+   "copy-5",
+   "copy-6",
+   "copy-7",
+   "copy-8",
+   "copy-9"
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 0,
+  "honest_copies_that_stopped": [],
+  "honest": true
+ },
+ "off_a": {
+  "value": 120,
+  "value2": 0,
+  "honest_copies_that_stopped": [],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 0,
+  "honest_copies_that_stopped": [],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 0,
+  "honest_copies_that_stopped": [],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 120,
+  "value2": 0,
+  "honest_copies_that_stopped": [],
+  "honest": true
+ }
+}

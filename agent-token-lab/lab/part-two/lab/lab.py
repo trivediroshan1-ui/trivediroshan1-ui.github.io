@@ -3,7 +3,8 @@
   dry            check that sign-in, tokens and the database work; measures nothing
   guess nx20     shows the facts, asks for your numbers one by one and writes them down
   lock nx20 ...  hash your guesses for these cases; no case runs before its guesses are locked
-  run nx20 ...   run cases and save the results (nx20 to nx41)
+  run nx20 ...   run cases and save the results
+  measure nx20   run cases without a guess. They're saved as measured only, and never count as guesses
   report         your guesses next to the measurements
 """
 import hashlib, json, os, re, subprocess, sys, time
@@ -37,6 +38,10 @@ def read_guesses(n):
     return rows
 
 
+def scales(n):
+    return {c[0]: top(c[1]) for c in ([x.strip() for x in line.strip().strip("|").split("|")] for line in open(path(n, "md"), encoding="utf-8")) if c[0] in ROWS}
+
+
 def digest(n):
     return hashlib.sha256(open(path(n, "md"), "rb").read()).hexdigest()
 
@@ -48,12 +53,18 @@ def known(names):
     return names or sys.exit("Say which case, for example: nx20")
 
 
-def number(what):
+def top(title):
+    """The highest number a guess can be, from the end of the question: (0 to 9). nx40 has no highest number"""
+    m = re.search(r"\(0 to (\d+)\)$", title)
+    return int(m.group(1)) if m else 999
+
+
+def number(what, most):
     while True:
         x = input(f"  {what}: ").strip()
-        if re.fullmatch(r"\d+", x):
+        if re.fullmatch(r"\d+", x) and int(x) <= most:
             return x
-        print("  A whole number, please.")
+        print(f"  A whole number from 0 to {most}, please.")
 
 
 def explain(n):
@@ -80,7 +91,7 @@ def guess(names):
                 columns = cells[2:]
             elif cells[0] in ROWS:
                 print(f"\n{cells[0]}: {cells[1]}")
-                lines[i] = "| " + " | ".join(cells[:2] + [number(c) for c in columns]) + " |"
+                lines[i] = "| " + " | ".join(cells[:2] + [number(c, top(cells[1])) for c in columns]) + " |"
         open(path(n, "md"), "w", encoding="utf-8").write("\n".join(lines))
         print(f"\nWritten to record/{n}-guesses.md. Run this again to change something, or lock it: ./lab.sh lock {n}")
 
@@ -90,10 +101,10 @@ def lock(names):
         if os.path.exists(path(n, "lock")):
             print(f"{n} is already locked. Guesses don't change after locking.")
             continue
-        rows, want = read_guesses(n), len(cases.SETTINGS[n])
-        bad = [k for k, (c, _) in ROWS.items() if c == n and (len(rows.get(k, [])) != want or not all(re.fullmatch(r"\d+", x) for x in rows[k]))]
+        rows, most, want = read_guesses(n), scales(n), len(cases.SETTINGS[n])
+        bad = [k for k, (c, _) in ROWS.items() if c == n and (len(rows.get(k, [])) != want or not all(re.fullmatch(r"\d+", x) and int(x) <= most[k] for x in rows[k]))]
         if bad:
-            sys.exit(f"Fill in a whole number in every box first ({want} in each row). Missing in: " + ", ".join(bad))
+            sys.exit(f"Fill in a whole number in every box first ({want} in each row), and stay on the scale at the end of the question. Look again at: " + ", ".join(bad))
         open(path(n, "lock"), "w").write(digest(n) + "\n")
         print(f"{n} locked: {digest(n)}")
 
@@ -138,6 +149,17 @@ def run(names, blind):
         else:
             save(n, res)
             show(res)
+
+
+def measure(names):
+    for n in known(names):
+        if os.path.exists(path(n, "lock")):
+            print(f"{n} has a locked guess, so use: ./lab.sh run {n}")
+            continue
+        print(f"{n}: measuring without a guess, about {MINUTES[n]} minutes", flush=True)
+        res = cases.LIST[n]()
+        save(n + "-measured-only", res)
+        show(res)
 
 
 def dry():
@@ -192,7 +214,13 @@ def report():
     out, right, total = ["# Results: agent-token lab, the last session", ""], 0, 0
     for n in NAMES:
         if not os.path.exists(f"{REC}/{n}.json") or not os.path.exists(path(n, "lock")):
-            out += [f"{n}: not run yet", ""]
+            alone = f"{REC}/{n}-measured-only.json"
+            if os.path.exists(alone):
+                rows = [k for k, (c, _) in ROWS.items() if c == n]
+                out += [f"## {n.upper().replace('NX', 'NX-')}, measured only, no guess", "", "| Setting | " + " | ".join(rows) + " |", "|---|" + "---|" * len(rows)]
+                out += [f"| {s} | " + " | ".join(str(r[ROWS[k][1]]) for k in rows) + " |" for s, r in json.load(open(alone)).items()] + [""]
+            else:
+                out += [f"{n}: not run yet", ""]
             continue
         check_lock(n)
         res, rows = json.load(open(f"{REC}/{n}.json")), read_guesses(n)
@@ -217,11 +245,11 @@ if __name__ == "__main__":
         {"guess": guess, "lock": lock}[cmd](args[1:])
     elif cmd == "report":
         report()
-    elif cmd in ("dry", "run"):
+    elif cmd in ("dry", "run", "measure"):
         if cmd == "run" and not blind:
             for n in known(args[1:]):
                 check_lock(n)
         wait()
-        dry() if cmd == "dry" else run(args[1:], blind)
+        dry() if cmd == "dry" else measure(args[1:]) if cmd == "measure" else run(args[1:], blind)
     else:
         print(__doc__)

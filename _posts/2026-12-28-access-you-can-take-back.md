@@ -5,7 +5,7 @@ bg: post-plan
 motif: grid
 seo_title: "AI Agent Guardrails, Governance and a One-Year Roadmap, From 30 Tests"
 date: 2026-12-28 16:00:00 +0530
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 author: Roshan Trivedi
 tags: [ai-agents, governance, guardrails, roadmap, privileged-access]
 share_title: "Access you can take back"
@@ -84,7 +84,7 @@ This is how I'd keep the list current:
 3. Give out passwords through a broker, so that there's little for the agent to save.
 4. After every change, stop a test agent and try every way in again.
 
-Note: these four steps are my own design, and I haven't measured them. His question is in [the lab files](/agent-token-lab/part-two/#run) now, as case NX-41. I haven't guessed or run it yet.
+Update, 31 December 2026: I've tested his question now, in [NX-41](/agent-token-lab/questions/#nx41). With steps 1 and 2 together, one of nine ways in stayed open. It was a tool that somebody had added in a hurry, without a request, so it was on no list and the log pointed at somebody else. Step 3 closed the passwords, but not the tools. Step 4 is still my own advice, and I haven't measured it.
 
 ## Governance: write down six names
 

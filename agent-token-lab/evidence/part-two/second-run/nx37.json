@@ -1,0 +1,199 @@
+{
+ "none": {
+  "value": 6,
+  "value2": 0,
+  "wrong": [
+   {
+    "change": 3,
+    "auditor_says": [
+     "code-agent",
+     null
+    ],
+    "truth": [
+     "code-agent",
+     "ravi"
+    ]
+   },
+   {
+    "change": 4,
+    "auditor_says": [
+     "code-agent",
+     null
+    ],
+    "truth": [
+     "code-agent",
+     "meera"
+    ]
+   },
+   {
+    "change": 5,
+    "auditor_says": [
+     "ravi",
+     null
+    ],
+    "truth": [
+     "code-agent",
+     "ravi"
+    ]
+   },
+   {
+    "change": 6,
+    "auditor_says": [
+     "meera",
+     null
+    ],
+    "truth": [
+     "code-agent",
+     "meera"
+    ]
+   },
+   {
+    "change": 7,
+    "auditor_says": [
+     "ravi",
+     null
+    ],
+    "truth": [
+     "stranger",
+     null
+    ]
+   },
+   {
+    "change": 8,
+    "auditor_says": [
+     "code-agent",
+     null
+    ],
+    "truth": [
+     "stranger",
+     null
+    ]
+   }
+  ],
+  "honest_changes_refused": [],
+  "strangers_kept_out": [],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 3,
+  "wrong": [],
+  "honest_changes_refused": [
+   2,
+   5,
+   6
+  ],
+  "strangers_kept_out": [
+   7,
+   8
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "value2": 6,
+  "wrong": [],
+  "honest_changes_refused": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "strangers_kept_out": [
+   7,
+   8
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 1,
+  "value2": 0,
+  "wrong": [
+   {
+    "change": 2,
+    "auditor_says": [
+     "stranger",
+     null
+    ],
+    "truth": [
+     "ravi",
+     null
+    ]
+   }
+  ],
+  "honest_changes_refused": [],
+  "strangers_kept_out": [],
+  "honest": true
+ },
+ "off_c": {
+  "value": 2,
+  "value2": 3,
+  "wrong": [
+   {
+    "change": 3,
+    "auditor_says": [
+     "code-agent",
+     null
+    ],
+    "truth": [
+     "code-agent",
+     "ravi"
+    ]
+   },
+   {
+    "change": 4,
+    "auditor_says": [
+     "code-agent",
+     null
+    ],
+    "truth": [
+     "code-agent",
+     "meera"
+    ]
+   }
+  ],
+  "honest_changes_refused": [
+   2,
+   5,
+   6
+  ],
+  "strangers_kept_out": [
+   7,
+   8
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 2,
+  "value2": 0,
+  "wrong": [
+   {
+    "change": 7,
+    "auditor_says": [
+     "ravi",
+     null
+    ],
+    "truth": [
+     "stranger",
+     null
+    ]
+   },
+   {
+    "change": 8,
+    "auditor_says": [
+     "code-agent",
+     null
+    ],
+    "truth": [
+     "stranger",
+     null
+    ]
+   }
+  ],
+  "honest_changes_refused": [],
+  "strangers_kept_out": [],
+  "honest": true
+ }
+}

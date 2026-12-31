@@ -51,6 +51,7 @@ TOPICS = [
  ("agents", "AI agents and MCP", "An agent is an identity that acts. Who approved the action, with what credential, and what was recorded?", [
     ("/agent-token-lab/", "Agent token lab: 16 cases in 3D", "Lab"),
     ("/agent-token-lab/part-two/", "Press stop, then look again: 14 more cases in 3D", "Lab"),
+    ("/agent-token-lab/questions/", "You asked. I tested it: 15 readers' questions", "Lab"),
     ("/agent-token-lab/framework/", "Birth to end: a framework for agents", "Lab"),
     ("/mcp-lab/", "HumanGate MCP lab: a person in the loop", "Lab"),
     ("/mcp-lab/portal/", "MCP lab portal: 161 case cards", "Lab"),

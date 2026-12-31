@@ -1,0 +1,83 @@
+{
+ "none": {
+  "value": 295,
+  "value2": 6,
+  "honest_jobs_broken": [
+   "started at 30 s",
+   "started at 40 s",
+   "started at 50 s",
+   "started at 60 s",
+   "started at 70 s",
+   "started at 80 s"
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 55,
+  "value2": 6,
+  "honest_jobs_broken": [
+   "started at 30 s",
+   "started at 40 s",
+   "started at 50 s",
+   "started at 60 s",
+   "started at 70 s",
+   "started at 80 s"
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 55,
+  "value2": 6,
+  "honest_jobs_broken": [
+   "started at 30 s",
+   "started at 40 s",
+   "started at 50 s",
+   "started at 60 s",
+   "started at 70 s",
+   "started at 80 s"
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 55,
+  "value2": 6,
+  "honest_jobs_broken": [
+   "started at 30 s",
+   "started at 40 s",
+   "started at 50 s",
+   "started at 60 s",
+   "started at 70 s",
+   "started at 80 s"
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 9,
+  "honest_jobs_broken": [
+   "started at 0 s",
+   "started at 10 s",
+   "started at 20 s",
+   "started at 30 s",
+   "started at 40 s",
+   "started at 50 s",
+   "started at 60 s",
+   "started at 70 s",
+   "started at 80 s"
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 295,
+  "value2": 6,
+  "honest_jobs_broken": [
+   "started at 30 s",
+   "started at 40 s",
+   "started at 50 s",
+   "started at 60 s",
+   "started at 70 s",
+   "started at 80 s"
+  ],
+  "honest": true
+ }
+}

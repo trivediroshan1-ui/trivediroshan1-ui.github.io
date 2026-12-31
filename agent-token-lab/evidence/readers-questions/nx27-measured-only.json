@@ -1,0 +1,105 @@
+{
+ "none": {
+  "value": 0,
+  "value2": 5,
+  "payments_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 0,
+  "payments_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 1,
+  "value2": 0,
+  "payments_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 0,
+  "payments_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 0,
+  "payments_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 5,
+  "value2": 0,
+  "payments_in_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "honest": true
+ }
+}

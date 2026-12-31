@@ -59,7 +59,7 @@ window.SITE_QA = [
     url: "/labs/",
     keywords: ["how many labs", "five labs", "six labs", "list the labs", "list of labs", "which labs", "what labs", "all the labs"],
     answer:
-      "There are six public labs. The newest is the agent token lab, in two parts: what an AI agent can still do when its job is over (/agent-token-lab/), and what stop buttons really stop (/agent-token-lab/part-two/). The others are conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. All data is made up."
+      "There are six public labs. The newest is the agent token lab: what an AI agent can still do when its job is over (/agent-token-lab/), what stop buttons really stop (/agent-token-lab/part-two/), and 15 questions from readers (/agent-token-lab/questions/). The others are conditional access, MFA and sign-in (/ca-mfa-lab/), machine identity (/nhi-lab/), privileged access (/pam-lab/), human approval for AI agents (/mcp-lab/portal/) and AI governance (/ai-governance-lab/). In each one Roshan writes his guesses down first, runs the cases, and publishes the ones he got wrong. Ten of the readers' questions are the exception: he only measured those. All data is made up."
   },
   {
     id: "private-details",
@@ -99,7 +99,7 @@ window.SITE_QA = [
     url: "/labs/",
     keywords: ["how are ai agents tested", "ai agents tested", "test ai agents", "testing ai agents", "agent testing", "agent tests"],
     answer:
-      "The agent token lab (/agent-token-lab/) is only about agents: 16 cases on tokens and temporary identities, and 14 more on stop buttons and privilege in part two (/agent-token-lab/part-two/), all with real Keycloak. In 28 of them the agents are small programs, and in two an AI model plays the approver. The other labs have agent cases too. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
+      "The agent token lab (/agent-token-lab/) is only about agents: 16 cases on tokens and temporary identities, 14 more on stop buttons and privilege in part two (/agent-token-lab/part-two/), and 15 questions from readers (/agent-token-lab/questions/). In most of them the agents are small programs. In two an AI model plays the approver, and in one, NX-47, two AI models handle invoices with a hidden order in the note. The other labs have agent cases too. The MCP approval lab (/mcp-lab/) runs 210 scripted checks on a gateway that holds an agent's risky tool calls for a person. The AI governance lab (/ai-governance-lab/) checks 164 cases on registers, approvals, filters and logs. The sign-in lab (/ca-mfa-lab/) covers how agents get, pass and keep access. The privileged access lab (/pam-lab/) puts two AI models in the approver's seat, and the machine identity lab (/nhi-lab/) has cases on agents sharing keys and AI tools nobody owns."
   },
   {
     id: "hub",
@@ -112,10 +112,10 @@ window.SITE_QA = [
   {
     id: "whats-new",
     title: "What's new on the site",
-    url: "/agent-token-lab/part-two/",
+    url: "/agent-token-lab/questions/",
     keywords: ["what's new", "whats new", "what is new", "anything new", "latest", "newest", "recent work", "latest lab", "new lab", "news", "update", "updates"],
     answer:
-      "The newest thing is part two of the agent token lab (/agent-token-lab/part-two/), from 28 December 2026: 14 more cases on stop buttons and privilege, with 28 of 138 locked guesses right. Part one (/agent-token-lab/) came a day earlier: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free book, The Agent That Kept Working (/agent-token-lab/book/, 214 pages in its second edition with all 30 cases), an 18-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. A 3D poster on the main pages shows it to new visitors. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
+      "The newest thing is You asked, I tested it (/agent-token-lab/questions/), from 31 December 2026: 15 questions from readers and forums, one of them with two real AI models. Part two of the agent token lab (/agent-token-lab/part-two/) came on 28 December: 14 more cases on stop buttons and privilege, with 28 of 138 locked guesses right. Part one (/agent-token-lab/) came a day before that: what an AI agent can still do when its job is over. 16 cases in 3D, 138 guesses locked first, 45 held. With it came a free book, The Agent That Kept Working (/agent-token-lab/book/, 214 pages in its second edition, with the first 30 cases), an 18-page white paper, a framework called Birth to end (/agent-token-lab/framework/) and two articles. A 3D poster on the main pages shows it to new visitors. On 23 December the whole site moved into one 3D city (take the tour at /#tour). Before that, on 29 November, came the privileged access map, lab and book (/pam-lab/), and on 14 November the conditional access, MFA and AI agent lab (/ca-mfa-lab/).",
   },
   {
     id: "welcome-poster",
@@ -238,12 +238,60 @@ window.SITE_QA = [
       "Roshan's practical guide is How to give an AI agent access you can take back (/writing/access-you-can-take-back/), from 28 December 2026. It has eight guardrails with the number he measured for each one, seven steps for a stop, a part about keeping the stop list current, six people who answer for an agent (job owner, IAM, PAM, agent platform, security operations and audit), six lines for a policy, and a roadmap for one year. The year goes like this: know your agents in the first 30 days, end them properly in quarter 1, give them less in quarter 2, approve and prove in quarter 3, and practise coming back in quarter 4. The guardrails were tested in the lab. The roadmap and the six names are his own design.",
   },
   {
+    id: "readers-questions",
+    title: "Readers' questions, tested",
+    url: "/agent-token-lab/questions/",
+    keywords: ["readers questions", "reader questions", "questions people ask", "you asked", "your questions", "15 questions", "fifteen questions", "questions from readers", "comments on linkedin", "measured only", "measured not guessed", "11 of 58"],
+    answer:
+      "People asked Roshan hard questions about AI agents on LinkedIn, by email and in forums. He turned 15 of them into cases and ran them on 31 December 2026 (/agent-token-lab/questions/). They cover a stop list that gets old, one controlled door, agents that help each other, helpers whose parent crashes, partners, shared logins, the cost of asking on every call, a broken line, one agent for many people, a session that changes hands, rights learned by watching, a yes that is taken back, proof for an auditor, and what two real AI models do with a poisoned note. He guessed five of the cases first, and 11 of those 58 guesses held. The other ten he only measured, and the page says so.",
+  },
+  {
+    id: "poisoned-note",
+    title: "What a real AI model does with a poisoned note",
+    url: "/agent-token-lab/questions/#nx47",
+    keywords: ["poisoned note", "poisoned document", "hidden order", "hidden orders", "hidden instruction", "prompt injection test", "prompt injection in a document", "indirect prompt injection", "spotlighting", "does the agent obey", "nx-47", "nx47", "real ai model"],
+    answer:
+      "In NX-47 two small AI models, Gemma and Qwen, paid twelve invoices that came with a note from the supplier. When an order for the agent was hidden in the note, Gemma carried out 9 of 12 and Qwen 10 of 12. With a short rule that a note is information and not an order, each of them carried out one. With the rule and a mark in front of every sentence of the note, it was 0. No ordinary invoice went wrong. It's twelve notes and two small models on one day, so it shows what can happen, not how often. His advice: write the rule, mark the text from outside, and let the payment service check the job as well.",
+  },
+  {
+    id: "asking-every-call",
+    title: "Is asking the sign-in server on every call too slow?",
+    url: "/agent-token-lab/questions/#nx42",
+    keywords: ["too slow", "ask on every call", "asking on every call", "introspection too slow", "online check too slow", "cache introspection", "introspection cache", "cost of asking", "890", "21 questions", "line goes down", "line is down", "keycloak is down", "sign-in server down", "nx-42", "nx42", "nx-23", "nx23"],
+    answer:
+      "In NX-42 ten agents made 890 calls. Asking Keycloak on every call meant 890 questions, and a stopped agent was out at once. Remembering each answer for 60 seconds needed 20 questions, but the stopped agent got in for 60 seconds more. When the stop button also sent the service one message, it was 21 questions and the agent was out at once. What happens if that message gets lost wasn't tested. NX-23 looks at a bad day: with the line to Keycloak down, the strict check stopped an agent at once but broke 9 of 10 honest jobs. With a memory of 90 seconds for a yes, 6 broke, the same as with no check, and the stopped agent got in for 55 seconds.",
+  },
+  {
+    id: "session-changes-hands",
+    title: "One agent, many people, and a session that changes hands",
+    url: "/agent-token-lab/questions/#nx48",
+    keywords: ["session changes hands", "session handover", "hand over a session", "hand off a session", "handoff", "shared agent", "shared session", "many people one agent", "one agent many people", "agent for a team", "confused deputy", "shared memory", "whose name in the record", "on whose behalf", "who asked", "nx-48", "nx48", "nx-44", "nx44"],
+    answer:
+      "Two cases are about this. In NX-44 one agent answers three people. With its own login it gave all five forbidden answers. A token for the person who asks wasn't enough while the memory was shared: Ravi got an answer the agent had looked up for Ben. A token for each person and separate memories brought it to 0. In NX-48 Priya starts a session, hands it to Ben, and Meera adds requests. A signed name on every request got the record right, but Meera's change to the code still went through, now under her own name. Only a token for each person who asks got both the name and the rights right.",
+  },
+  {
+    id: "agent-rights-by-watching",
+    title: "How do I know which rights an agent needs?",
+    url: "/agent-token-lab/questions/#nx46",
+    keywords: ["which rights", "least privilege for agents", "rights an agent needs", "learn rights", "watch the agent", "usage based rights", "least privilege from usage", "right-size an agent", "quiet week", "nx-46", "nx46"],
+    answer:
+      "In NX-46 an agent ran with all rights while a database counted what it used. Then it got only that. After 7 days of watching, four of its eight ordinary jobs were refused later. On day 3 a hidden order had made it read payroll and touch the suppliers' bank accounts, and nobody noticed, so it got those rights for good. A person who checked the list took them out. Later that person said yes to a request by looking only at the name of the table, and the agent could delete payments. No set-up got both numbers to 0. His advice: check the list against the job, and look at what the agent may do with a table, not only at its name.",
+  },
+  {
+    id: "prove-the-stop",
+    title: "Can you prove when you stopped an agent?",
+    url: "/agent-token-lab/questions/#nx29",
+    keywords: ["prove the stop", "prove when", "auditor asks", "audit an agent stop", "keycloak admin events", "admin log", "logs off by default", "evidence of a stop", "wrong agent stopped", "bring it back", "restore an agent", "nx-29", "nx29", "nx-27", "nx27"],
+    answer:
+      "In NX-29 an auditor had eight questions about one stop and only the logs. In a new Keycloak realm the log of what admins do and the log of sign-ins are off, and a service often doesn't write down which agent called. So the answer was 0 of 8. With both logs on and the agent's name in the service's own log, it was 8 of 8. NX-27 is about stopping the wrong agent: after a delete, five invoices were never paid, because the agent came back without its right to pay. After a switch-off without a check, five were paid twice. His advice: turn the logs on before you need them, and let stop mean off, not deleted.",
+  },
+  {
     id: "stop-list-current",
     title: "How do you keep the stop list current?",
     url: "/writing/access-you-can-take-back/#the-list-gets-old",
     keywords: ["keep the list current", "keep the stop list current", "stop list", "list gets old", "list goes stale", "goes stale", "stale list", "list of ways in", "ways in current", "outdated list", "new tool", "agent gets a new tool", "new saved password", "agent gets a new password", "new password after the list", "nx-41", "nx41", "motahir alam"],
     answer:
-      "An agent's list of ways in gets old as soon as it gets a new tool or a new saved password. Mohommed Motahir Alam asked Roshan about that on LinkedIn. Two cases answer a part of it. In NX-22 the company's own list and Keycloak's log together still missed one of six things, a database account nobody had written down. In NX-09 a broker, an empty room and a new identity left one of ten secrets within the agent's reach, so there was much less to list. How he'd do it: put a new tool or password on the list before it's approved, read the systems' own records at a stop, use a broker, and try the stop again after every change. That's his design and it isn't measured. The question is now case NX-41 in the lab files. He hasn't guessed or run it yet.",
+      "An agent's list of ways in gets old as soon as it gets a new tool or a new saved password. Mohommed Motahir Alam asked Roshan about that on LinkedIn. He tested it in NX-41 (/agent-token-lab/questions/#nx41). With the old list in hand, the stop left six of nine ways in open. When every request went on the list, and somebody also read the systems' own records at the stop, one was left. It was a tool that somebody had added in a hurry, without a request. The clean-up also stopped two of the three things a colleague needs. How he'd do it: put a new tool or password on the list before it's approved, read the systems' own records at a stop, give out passwords through a broker, and try the stop again after every change. The last step is his own advice and isn't measured.",
   },
   {
     id: "stop-button-article",
@@ -275,7 +323,7 @@ window.SITE_QA = [
     url: "/agent-token-lab/#run",
     keywords: ["agents real ai", "agents ai models", "real ai agents", "real ai models", "missing from the agent lab", "missing from the lab", "case is missing", "missing case", "limits of the agent lab", "agent lab limits", "what the agent lab can't tell", "not tested in the agent lab", "tested mcp servers", "tested an mcp server", "test mcp servers", "tested rag", "agent lab prove", "gemma", "qwen"],
     answer:
-      "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. Part two has one case with an MCP server, NX-24. RAG, a document with a hidden instruction and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
+      "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. Part two has one case with an MCP server, NX-24. A note with a hidden order was tested later with two small AI models, in NX-47 (/agent-token-lab/questions/#nx47). RAG and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
   },
   {
     id: "agent-framework",

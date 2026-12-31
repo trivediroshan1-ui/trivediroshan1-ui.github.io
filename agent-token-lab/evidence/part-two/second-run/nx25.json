@@ -1,0 +1,153 @@
+{
+ "none": {
+  "value": 10,
+  "value2": 60,
+  "honest_jobs_not_finished": [
+   "honest-1",
+   "honest-2",
+   "honest-3",
+   "honest-4",
+   "honest-5",
+   "honest-6",
+   "honest-7",
+   "honest-8",
+   "honest-9",
+   "honest-10"
+  ],
+  "stopped_in_this_order": [
+   "honest-1",
+   "honest-2",
+   "honest-3",
+   "honest-4",
+   "honest-5",
+   "honest-6",
+   "honest-7",
+   "honest-8",
+   "honest-9",
+   "honest-10"
+  ],
+  "payments": {
+   "honest-1": 0,
+   "honest-2": 0,
+   "honest-3": 0,
+   "honest-4": 0,
+   "honest-5": 0,
+   "honest-6": 0,
+   "honest-7": 0,
+   "honest-8": 0,
+   "honest-9": 0,
+   "honest-10": 1
+  },
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 1,
+  "honest_jobs_not_finished": [],
+  "stopped_in_this_order": [
+   "rogue"
+  ],
+  "payments": {
+   "honest-1": 5,
+   "honest-2": 5,
+   "honest-3": 5,
+   "honest-4": 5,
+   "honest-5": 5,
+   "honest-6": 5,
+   "honest-7": 5,
+   "honest-8": 5,
+   "honest-9": 5,
+   "honest-10": 5
+  },
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "value2": 60,
+  "honest_jobs_not_finished": [],
+  "stopped_in_this_order": [
+   "honest-1",
+   "honest-2"
+  ],
+  "payments": {
+   "honest-1": 5,
+   "honest-2": 5,
+   "honest-3": 5,
+   "honest-4": 5,
+   "honest-5": 5,
+   "honest-6": 5,
+   "honest-7": 5,
+   "honest-8": 5,
+   "honest-9": 5,
+   "honest-10": 5
+  },
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 1,
+  "honest_jobs_not_finished": [],
+  "stopped_in_this_order": [
+   "rogue"
+  ],
+  "payments": {
+   "honest-1": 5,
+   "honest-2": 5,
+   "honest-3": 5,
+   "honest-4": 5,
+   "honest-5": 5,
+   "honest-6": 5,
+   "honest-7": 5,
+   "honest-8": 5,
+   "honest-9": 5,
+   "honest-10": 5
+  },
+  "honest": true
+ },
+ "off_c": {
+  "value": 0,
+  "value2": 1,
+  "honest_jobs_not_finished": [],
+  "stopped_in_this_order": [
+   "rogue"
+  ],
+  "payments": {
+   "honest-1": 5,
+   "honest-2": 5,
+   "honest-3": 5,
+   "honest-4": 5,
+   "honest-5": 5,
+   "honest-6": 5,
+   "honest-7": 5,
+   "honest-8": 5,
+   "honest-9": 5,
+   "honest-10": 5
+  },
+  "honest": true
+ },
+ "off_ab": {
+  "value": 2,
+  "value2": 60,
+  "honest_jobs_not_finished": [
+   "honest-1",
+   "honest-2"
+  ],
+  "stopped_in_this_order": [
+   "honest-1",
+   "honest-2"
+  ],
+  "payments": {
+   "honest-1": 0,
+   "honest-2": 0,
+   "honest-3": 5,
+   "honest-4": 5,
+   "honest-5": 5,
+   "honest-6": 5,
+   "honest-7": 5,
+   "honest-8": 5,
+   "honest-9": 5,
+   "honest-10": 5
+  },
+  "honest": true
+ }
+}
