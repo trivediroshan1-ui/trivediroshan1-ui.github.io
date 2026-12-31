@@ -1,6 +1,6 @@
 # Part two: does stop mean stop, and what else is missing?
 
-One kit, 27 cases. I ran 14 of them on 28 December 2026: nx20, 21, 22, 24, 25, 28, 32 to 38 and 40. My guesses and results are in [`evidence/part-two`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/part-two). The other 13 are ready to run, but I haven't guessed them yet. The newest six, nx41 to nx46, come from readers' questions and from what people ask in talks and forums.
+One kit, 28 cases. I ran 14 of them on 28 December 2026: nx20, 21, 22, 24, 25, 28, 32 to 38 and 40. My guesses and results are in [`evidence/part-two`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/part-two). The other 14 are ready to run, but I haven't guessed them yet. The newest seven, nx41 to nx46 and nx48, come from readers' questions and from what people ask in talks and forums.
 
 You need Docker, or a GitHub codespace with nothing private in it. All data is made up.
 
@@ -45,6 +45,7 @@ Every case has its own guess sheet and its own lock, so you can stop after any o
 | 5. Every day | nx42 | What does it cost to ask Keycloak on every call, and what do you lose if you ask less? | 2 |
 | | nx44 | One help agent, three people. Who gets whose answers? | 1 |
 | | nx46 | You watch an agent for a week and give it what it used. What did you miss? | 1 |
+| | nx48 | Priya hands her session with the agent to Ben, and Meera adds to it. Whose name is in the record, and whose rights does the agent use? | 1 |
 
 nx47 uses two real AI models, so it isn't in this kit. It runs on GitHub: [`evidence/poisoned-note`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/poisoned-note).
 
@@ -66,6 +67,7 @@ It uses port 8080, so stop the older labs first. If something breaks, `./lab.sh 
 - nx44: known as the confused deputy. Many people have written about it, with examples
 - nx45: github.com/oomny-nl/agent-delegation uses tied tokens (DPoP) with Keycloak for agents. The story of the message board was told by OpenAI at Black Hat, August 2026
 - nx46: building rights from what was used is old advice. I couldn't find a published test of what a quiet week leaves out
+- nx48: the question came from a reader, by email. Harness-MU, arXiv 2606.21856, tests AI models that work for several users at once. Airia explains how to carry the name of the person who asked through every step. I couldn't find a published test, with real tokens, of a session that changes hands
 - Where the questions of block 2 come from: CyberArk (now Idira), Delinea, BeyondTrust, SailPoint, Ping Identity, Okta, NIST and the Cloud Security Alliance
 
 What I changed after my own session is in [CHANGES.md](CHANGES.md). The code is under the MIT licence.

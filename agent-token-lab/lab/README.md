@@ -15,7 +15,7 @@ Part two is a kit of its own, with other commands. Read its README first.
 
 | Folder | Cases | Time to run |
 |---|---|---|
-| [`part-two`](part-two) | NX-20 to 46 | 1 to 6 minutes a case |
+| [`part-two`](part-two) | NX-20 to 46, 48 | 1 to 6 minutes a case |
 
 ## What you need
 
