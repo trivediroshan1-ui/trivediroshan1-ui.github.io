@@ -53,4 +53,8 @@ Don't open `lab/cases.py` before you lock. It tells you too much.
 
 One case isn't here yet, because it's still being checked.
 
+Every command, value and result, and what each case sends and gets back, is in the [lab record](https://roshantrivedi.co.in/agent-token-lab/record/). Guess first, then read it.
+
+**31 December 2026:** the script of NX-03 in `session-2` has the 2-second wait now. The first version of the kit missed it. See [`session-2/record/CHANGES.md`](session-2/record/CHANGES.md).
+
 The code is under the MIT licence.

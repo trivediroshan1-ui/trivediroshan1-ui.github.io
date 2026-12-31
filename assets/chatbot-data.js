@@ -326,6 +326,14 @@ window.SITE_QA = [
       "In 14 of the 16 cases the agents were small programs that always do the same thing. So those results are about access, not about how an AI behaves. In NX-15 and NX-16 two small AI models, Gemma and Qwen, played the approver. Keycloak, PostgreSQL and OpenBao were real, one version of each, with Keycloak in development mode. The payment service, the broker and the company were made for the lab, and the days in the stories are made up: each case took minutes. Part two has one case with an MCP server, NX-24. A note with a hidden order was tested later with two small AI models, in NX-47 (/agent-token-lab/questions/#nx47). RAG and an attacker who is trying to get in haven't been tested yet. One more case is still being checked, so it isn't on the page.",
   },
   {
+    id: "agent-lab-record",
+    title: "The lab record: every command, value and result",
+    url: "/agent-token-lab/record/",
+    keywords: ["lab record", "raw output", "raw data", "raw results", "whole output", "all output", "terminal output", "which command", "which commands", "commands of the lab", "what values", "values went in", "every request", "second run"],
+    answer:
+      "The lab record (/agent-token-lab/record/) has the commands, the values that went in, the results and the reasons for all 45 cases of the agent token lab. It's a free PDF of 109 pages, with two pages for each case, and a zip with the raw results, the terminal text and every request of a second run. In that run 414 of 418 numbers were the same, and it found an old script in the download. The corrected kit is on the same page.",
+  },
+  {
     id: "agent-framework",
     title: "Birth to end: a framework for AI agents",
     url: "/agent-token-lab/framework/",
