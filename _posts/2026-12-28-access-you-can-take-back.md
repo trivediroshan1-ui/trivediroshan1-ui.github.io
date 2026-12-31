@@ -153,6 +153,6 @@ An AI assistant helped me build the lab, draw the pictures and write about it. I
 
 - [The lab](/agent-token-lab/): all 30 cases in 3D. You can guess before you look
 - [The framework](/agent-token-lab/framework/): ten controls, from the birth of an agent to its end
-- [The book](/agent-token-lab/book/): 214 pages with every case, workflow and wrong guess
+- [The book](/agent-token-lab/book/): 250 pages with every case, workflow and wrong guess
 
 Which of the six names is missing where you work?

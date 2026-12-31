@@ -97,7 +97,7 @@ An AI assistant helped me build the lab and write about it. It gave me no result
 ## Everything is free
 
 - [Part two of the lab](/agent-token-lab/part-two/): all 14 cases in 3D. You can guess before you look
-- [The book](/agent-token-lab/book/): the second edition has all 30 cases, on 214 pages
+- [The book](/agent-token-lab/book/): the third edition has all 45 cases, on 250 pages
 - [The code, the guesses and the results](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab) on GitHub
 
 Who can stop your agent at three in the morning, and what else can that person do?

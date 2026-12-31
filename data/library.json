@@ -43,7 +43,7 @@
    "summary": "Fourteen years in identity and privileged access, now owning a credential-management platform. How I got here, how I work, and where I can help.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -58,11 +58,11 @@
   {
    "url": "/agent-token-lab/book/",
    "title": "The Agent That Kept Working: a free book",
-   "summary": "A free 214-page book: 30 tests of AI agents, tokens and temporary identities, with workflows you can use, a roadmap, the cost and a framework.",
+   "summary": "A free 250-page book: 45 tests of AI agents, tokens and temporary identities, with workflows you can use, a roadmap, the cost and a framework.",
    "type": "Books",
    "collection": "ai",
-   "updated": "2026-12-28",
-   "reviewed": "28 Dec 2026"
+   "updated": "2026-12-31",
+   "reviewed": "31 Dec 2026"
   },
   {
    "url": "/agent-token-lab/framework/",
@@ -331,7 +331,7 @@
    "summary": "Who Approved That? A free 138-page book on putting a human approval step in front of AI agent tool calls: 210 checks, 81 use cases and 13 questions to",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "29 November 2026"
   },
   {
