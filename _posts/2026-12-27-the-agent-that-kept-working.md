@@ -100,8 +100,8 @@ An AI assistant helped me build the lab and write about it. It gave me no result
 ## Everything is free
 
 - [The lab page](/agent-token-lab/): 16 cases in 3D. Lock your own guess before you see mine
-- [The book](/agent-token-lab/book/): 214 pages in the second edition, with workflows you can use, a roadmap and the cost
-- [The white paper](/agent-token-lab/agents-need-an-ending-white-paper.pdf): 18 pages for people who decide
+- [The book](/agent-token-lab/book/): 250 pages in the third edition, with workflows you can use, a roadmap and the cost
+- [The white paper](/agent-token-lab/agents-need-an-ending-white-paper.pdf): 19 pages for people who decide
 - [The code, the guesses and the results](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab) on GitHub
 
 When you switch off an agent at work, how many seconds does it keep going?

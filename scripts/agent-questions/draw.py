@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Draws the picture at the top of the readers' questions page, and its share card. Uses the 3D engine of the lab.
-Needs Playwright with Chromium:  python3 scripts/agent-questions/draw.py
+"""Draws the picture at the top of the readers' questions page, its share card, and one picture for each question
+(scenes.js). Uses the 3D engine of the lab. Needs Playwright with Chromium:
+
+    python3 scripts/agent-questions/draw.py            pictures for the web page
+    python3 scripts/agent-questions/draw.py book DIR   large pictures of the 15 questions for the book
 """
-import base64, io, pathlib
+import base64, io, pathlib, sys
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
@@ -27,6 +30,26 @@ window.draw = (o) => {
 LIB = '(()=>{"use strict";window.LIVE=false;' + src[a:b] + src[b:c] + SCENE + "})();"
 FONT = "".join(f'@font-face{{font-family:"DM Sans";font-weight:{w};src:url(data:font/woff2;base64,{base64.b64encode(next((ROOT / "assets").glob(f"dm-sans-latin-{w}-normal-*.woff2")).read_bytes()).decode()}) format("woff2")}}' for w in (500, 700))
 
+FIELD = {**dict.fromkeys(("nx47", "nx42", "nx23"), "#a9c8ff"), **dict.fromkeys(("nx44", "nx48", "nx46", "nx30", "nx29"), "#ffd23f")}      # the colour of its group on the page
+MAKE = """([k, f, w, h]) => { const b = document.getElementById('b'); b.style.cssText = `position:relative;width:${w}px;height:${h}px;background:${f}`; b.innerHTML = '<canvas style="width:100%;height:100%;display:block"></canvas>';
+  const s = K.Q[k], st = new K.Stage(b.firstChild, { ...K.V, ...(s.view || {}), keep: true, maxDpr: 4 }); s.build(st.root, (n, x, up, c) => { const e = document.createElement('div'); e.className = 'tag ' + c; e.textContent = x; b.append(e); st.tag(n, e, up); }); st.draw(0); window.S = st; }"""
+
+
+def cases(br, w, h, scale, save, words=True):
+    css = (ROOT / "assets" / "agent-lab.css").read_text(encoding="utf-8")
+    pg = br.new_page(viewport={"width": w, "height": h}, device_scale_factor=scale)
+    pg.on("pageerror", lambda x: sys.exit(f"error in a scene: {x}"))
+    pg.set_content(f'<style>{FONT}{css}body{{margin:0}}</style><div class="atl"><div id="b"></div></div>')
+    pg.add_script_tag(content='(()=>{"use strict";window.LIVE=false;' + src[a:b] + src[b:c] + (pathlib.Path(__file__).parent / "scenes.js").read_text(encoding="utf-8") + "window.K={Stage,Q,V};})();")
+    pg.evaluate("() => document.fonts.load('700 13px DM Sans')")
+    if not words:                                                                  # on a phone the labels would cover the picture
+        pg.add_style_tag(content=".atl .tag{display:none}")
+    for k in pg.evaluate("Object.keys(K.Q)"):
+        pg.evaluate(MAKE, [k, FIELD.get(k, "#ff9d8a"), w, h])
+        save(k, Image.open(io.BytesIO(pg.screenshot())).convert("RGB"))
+        pg.evaluate("() => { const x = S.gl.getExtension('WEBGL_lose_context'); x && x.loseContext(); }")
+
+
 with sync_playwright() as p:
     br = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-webgl", "--ignore-gpu-blocklist"])
 
@@ -37,6 +60,13 @@ with sync_playwright() as p:
         pg.add_script_tag(content=LIB)
         pg.evaluate("() => document.fonts.ready")
         return pg
+    if sys.argv[1:2] == ["book"]:
+        out = pathlib.Path(sys.argv[2])
+        out.mkdir(parents=True, exist_ok=True)
+        cases(br, 642, 344, 3, lambda k, im: im.save(out / f"{k}.jpg", quality=88))
+        sys.exit()
+    cases(br, 640, 344, 2, lambda k, im: im.save(ROOT / "assets" / f"agent-q-{k}.webp", quality=82, method=6))
+    cases(br, 390, 236, 2, lambda k, im: im.save(ROOT / "assets" / f"agent-q-{k}-phone.webp", quality=80, method=6), words=False)
     pg = page(960, 800, 2, '<div id="b"></div>')
     pg.evaluate("draw({w:960,h:800,target:[.2,1.0,.4],fitW:14.6,fitH:10.6,trees:true})")
     im = Image.open(io.BytesIO(pg.screenshot())).convert("RGB")

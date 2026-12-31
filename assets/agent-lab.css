@@ -227,7 +227,7 @@ html[data-w] body:not(.sie-doc) main.agx :is(h1, h2, h3, .t1, .t2) { text-shadow
 @media (max-width: 760px) { .gf .agt.pto .q { display: block; } }
 /* the readers' questions */
 .ptb.qm tr > *:nth-child(1) { width: 60%; } .ptb.qm tr > *:nth-child(2) { width: auto; }
-.qc .ptt { padding-bottom: clamp(26px, 3.4vw, 48px); } .agx .qc h3 { font-size: clamp(28px, 3.8vw, 48px); max-width: 21ch; } .agx .qc .ptq { max-width: 62ch; }
+.qc .ptt { padding-block: clamp(18px, 2vw, 30px); } .qc .ptt .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 28px; align-items: center; } .qc .ptt img { display: block; width: 100%; height: auto; } @media (max-width: 860px) { .qc .ptt { padding-bottom: 6px; } .qc .ptt .wrap { grid-template-columns: 1fr; gap: 8px; } } .agx .qc h3 { font-size: clamp(28px, 3.2vw, 42px); max-width: 21ch; } .agx .qc .ptq { max-width: 62ch; }
 .agt.qt tr > *:nth-child(2) { width: 34%; } .agt.qt tr > *:nth-child(4) { width: 15%; } .agt.qe tr > *:nth-child(1) { width: 26%; } .agt.qe tr > *:nth-child(2) { width: auto; } .agt.qe tr > *:nth-child(3) { width: 18%; }
 .qft { overflow-x: auto; margin: 0 0 14px; } .qf { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.4; } .qf th, .qf td { text-align: left; vertical-align: top; padding: 7px 12px 7px 0; border-bottom: 1px solid #d5daea; } .qf thead th { font-weight: 700; }
 .agx .ags[id] { scroll-margin-top: 62px; }

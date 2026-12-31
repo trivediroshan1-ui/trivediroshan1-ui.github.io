@@ -111,6 +111,17 @@ class Edition:
         p.Contents = self.pdf.make_stream(pikepdf.unparse_content_stream(ops))
         return done
 
+    def ink(self, n, test, rgb):
+        """Gives the lines on page n another colour. test(line) says which ones"""
+        p, done = self.pdf.pages[n - 1], 0
+        ops = list(pikepdf.parse_content_stream(p))
+        for r in reversed(list(self.runs(ops, p.Resources.Font))):
+            if test(r["t"]):
+                ops[r["a"]:r["z"] + 1] = [I([], Op("q")), I(list(rgb), Op("rg")), *ops[r["a"]:r["z"] + 1], I([], Op("Q"))]
+                done += 1
+        p.Contents = self.pdf.make_stream(pikepdf.unparse_content_stream(ops))
+        return done
+
     def edit(self, lines, total):
         """lines: {page: {old line: new line}}. Also changes "Page 5 of 178" on every page"""
         for n in range(2, self.old + 1):
@@ -118,8 +129,8 @@ class Edition:
         for n, ed in lines.items():
             assert self.rewrite(n, ed.get) == len(ed), f"page {n}: a line to change wasn't found"
 
-    def join(self, new, title, marks):
-        """Adds the pages of another PDF, with link targets, reading order and bookmarks. marks: [(title, page)]"""
+    def join(self, new, title, marks, mark="two"):
+        """Adds the pages of another PDF, with link targets, reading order and bookmarks. marks: [(title, page)]. mark: goes before the names of table headers, a new one for each edition"""
         pdf = self.pdf
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")                                         # the link targets are copied right below
@@ -165,11 +176,11 @@ class Edition:
             if not isinstance(s, pikepdf.Dictionary) or "/S" not in s:
                 return
             if "/ID" in s:
-                s.ID = pikepdf.String("two-" + str(s.ID))
+                s.ID = pikepdf.String(mark + "-" + str(s.ID))
                 ids.append((str(s.ID), s))
             for a in (s.A if isinstance(s.get("/A"), pikepdf.Array) else [s.A] if "/A" in s else []):
                 if isinstance(a, pikepdf.Dictionary) and "/Headers" in a:
-                    a.Headers = pikepdf.Array([pikepdf.String("two-" + str(h)) for h in a.Headers])
+                    a.Headers = pikepdf.Array([pikepdf.String(mark + "-" + str(h)) for h in a.Headers])
             k = s.get("/K")
             for c in (k if isinstance(k, pikepdf.Array) else [k] if k is not None else []):
                 walk(c)

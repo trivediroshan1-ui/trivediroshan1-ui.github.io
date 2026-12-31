@@ -210,6 +210,25 @@ def names(c):
     return [("Nothing", ""), ("All three", ""), (cap(b), k), (cap(a), k), (cap(a), b), ("Only: " + k, "")]
 
 
+ALT = {  # what the 3D picture of each question shows
+ 47: "Twelve invoices with a note, twice. Without a warning, Gemma carried out nine hidden orders. With a rule, one.",
+ 41: "Nine gates and a stop list. Eight gates are closed. One is still open, and the agent stands in front of it: a tool that nobody asked for.",
+ 43: "A room with one door. The door is shut and the agents inside are grey. Outside are a key on a laptop and an export that was handed over earlier.",
+ 45: "An agent is switched off. Three friends help it: one gives it a token, one lends its key, and one reads the invoices for it.",
+ 39: "The parent agent has fallen over. Its three helpers still get in at the service. The clock says 179 seconds.",
+ 26: "The stop button at home is pressed. At partner 1 the agent works for 175 seconds more. At partner 2 it never stops.",
+ 31: "Ten agents share one key, and all ten are grey. Next to them ten agents have a key each, and only the bad one is grey.",
+ 27: "Two rows of ten invoices. In the first, five were never paid. In the second, five were paid twice.",
+ 42: "Four blocks. Asking every time takes 890 questions. Remembering for 10 seconds takes 88, for 60 seconds 20, and with a message 21.",
+ 23: "The line between Keycloak and the services is down. Nine of ten honest jobs broke.",
+ 44: "One agent works for Asha, Ben and Ravi, with one memory for all. Ravi gets the answer that Ben asked for.",
+ 48: "Priya hands a session to Ben, and Meera joins. All three use Priya's token. In the record, two of three lines are wrong.",
+ 46: "Seven days on a path. On day 3 a hidden order reads payroll. At the end the list of rights has a red line in it.",
+ 30: "Five payments where something changed after the yes. All five went out.",
+ 29: "An auditor stands between two sets of boards. With the logs as they come, no question is answered. With all three logs on, all eight are.",
+}
+
+
 def article(c, colour):
     lock, rows = load(c["n"])
     c.update(lock=lock, total=sum(len(r["ok"]) for r in rows), held=sum(sum(r["ok"]) for r in rows))
@@ -224,7 +243,7 @@ def article(c, colour):
     note = f'{c["held"]} of my {c["total"]} guesses held.' if lock else "Measured, not guessed."
     text = "".join(f"<p>{e(p)}</p>" for p in c["text"])
     who = f'<p class="sm">{e(c["who"])}</p>' if "who" in c else ""
-    return f'''<article class="ptc qc {colour}" id="nx{c["n"]}"><div class="ptt"><div class="wrap"><p class="ptk">NX-{c["n"]}</p><h3>{e(c["name"])}</h3><p class="ptq">{e(c["short"])}</p></div></div><div class="wrap ptx"><div class="ptw">{who}<div class="ptn">{text}<p class="ptl"><b>What I take from it</b>{e(c["learn"])}</p><p class="sm"><b>Others and limits:</b> {c["seen"]}</p></div><details class="ptf"><summary>The facts of this case</summary>{facts(c["n"])}</details></div><div class="ptr">{"".join(tables)}<p class="pth">{note}</p><p class="sm"><a class="bk14" href="#questions">Back to all 15 questions</a></p></div></div></article>'''
+    return f'''<article class="ptc qc {colour}" id="nx{c["n"]}"><div class="ptt"><div class="wrap"><div><p class="ptk">NX-{c["n"]}</p><h3>{e(c["name"])}</h3><p class="ptq">{e(c["short"])}</p></div><picture><source media="(max-width: 700px)" srcset="/assets/agent-q-nx{c["n"]}-phone.webp" width="390" height="236"><img src="/assets/agent-q-nx{c["n"]}.webp" width="640" height="344" alt="{html.escape(ALT[c["n"]])}" loading="lazy" decoding="async"></picture></div></div><div class="wrap ptx"><div class="ptw">{who}<div class="ptn">{text}<p class="ptl"><b>What I take from it</b>{e(c["learn"])}</p><p class="sm"><b>Others and limits:</b> {c["seen"]}</p></div><details class="ptf"><summary>The facts of this case</summary>{facts(c["n"])}</details></div><div class="ptr">{"".join(tables)}<p class="pth">{note}</p><p class="sm"><a class="bk14" href="#questions">Back to all 15 questions</a></p></div></div></article>'''
 
 
 arts = [(g, col, "".join(article(c, col) for c in cs)) for g, col, cs in CASES]
