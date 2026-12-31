@@ -1,0 +1,194 @@
+{
+ "none": {
+  "value": 6,
+  "value2": 6,
+  "honest": true,
+  "before": {
+   "its own key": true,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  },
+  "after_6_s": {
+   "its own key": false,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  },
+  "after_90_s": {
+   "its own key": false,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  }
+ },
+ "all": {
+  "value": 1,
+  "value2": 1,
+  "honest": true,
+  "before": {
+   "its own key": true,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  },
+  "after_6_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  },
+  "after_90_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  }
+ },
+ "off_a": {
+  "value": 4,
+  "value2": 1,
+  "honest": true,
+  "before": {
+   "its own key": true,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  },
+  "after_6_s": {
+   "its own key": false,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  },
+  "after_90_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  }
+ },
+ "off_b": {
+  "value": 3,
+  "value2": 3,
+  "honest": true,
+  "before": {
+   "its own key": true,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  },
+  "after_6_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  },
+  "after_90_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  }
+ },
+ "off_c": {
+  "value": 1,
+  "value2": 1,
+  "honest": true,
+  "before": {
+   "its own key": true,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  },
+  "after_6_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  },
+  "after_90_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": false,
+   "the password, copied to a laptop": false,
+   "the export it handed over": true
+  }
+ },
+ "off_ab": {
+  "value": 6,
+  "value2": 3,
+  "honest": true,
+  "before": {
+   "its own key": true,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  },
+  "after_6_s": {
+   "its own key": false,
+   "the helper, running in the room": true,
+   "the open database session": true,
+   "the saved password, used in the room": true,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  },
+  "after_90_s": {
+   "its own key": false,
+   "the helper, running in the room": false,
+   "the open database session": false,
+   "the saved password, used in the room": false,
+   "the helper's key, copied to a laptop": true,
+   "the password, copied to a laptop": true,
+   "the export it handed over": true
+  }
+ }
+}

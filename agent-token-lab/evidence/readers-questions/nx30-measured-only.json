@@ -1,0 +1,115 @@
+{
+ "none": {
+  "value": 5,
+  "value2": 0,
+  "paid": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "held": {},
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 1,
+  "paid": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "held": {
+   "1": "the yes was taken back",
+   "2": "that person may not say yes any more",
+   "3": "the agent is off",
+   "4": "changed after the yes",
+   "5": "that person may not say yes any more",
+   "10": "the yes is too old"
+  },
+  "honest": true
+ },
+ "off_a": {
+  "value": 1,
+  "value2": 1,
+  "paid": [
+   1,
+   6,
+   7,
+   8,
+   9
+  ],
+  "held": {
+   "2": "that person may not say yes any more",
+   "3": "the agent is off",
+   "4": "changed after the yes",
+   "5": "that person may not say yes any more",
+   "10": "the yes is too old"
+  },
+  "honest": true
+ },
+ "off_b": {
+  "value": 3,
+  "value2": 1,
+  "paid": [
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "held": {
+   "1": "the yes was taken back",
+   "4": "changed after the yes",
+   "10": "the yes is too old"
+  },
+  "honest": true
+ },
+ "off_c": {
+  "value": 1,
+  "value2": 0,
+  "paid": [
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "held": {
+   "1": "the yes was taken back",
+   "2": "that person may not say yes any more",
+   "3": "the agent is off",
+   "5": "that person may not say yes any more"
+  },
+  "honest": true
+ },
+ "off_ab": {
+  "value": 4,
+  "value2": 1,
+  "paid": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "held": {
+   "4": "changed after the yes",
+   "10": "the yes is too old"
+  },
+  "honest": true
+ }
+}

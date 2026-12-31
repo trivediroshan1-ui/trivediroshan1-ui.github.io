@@ -34,7 +34,7 @@
    "summary": "Identity security, tested in public: labs, free books and data on privileged access, machine identity, sign-in and AI agents, by Roshan Trivedi.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "29 Nov 2026"
   },
   {
@@ -52,8 +52,8 @@
    "summary": "An AI agent gets a token for one job. What can it still do when the job is over? 138 guesses locked first, 16 cases, 45 held. Watch them in 3D and run",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-28",
-   "reviewed": "28 Dec 2026"
+   "updated": "2026-12-31",
+   "reviewed": "31 Dec 2026"
   },
   {
    "url": "/agent-token-lab/book/",
@@ -70,8 +70,8 @@
    "summary": "Ten controls for AI agents, built the way we build IAM and PAM. One job from birth to end, in animated 3D, with what I tested and what I didn't.",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-28",
-   "reviewed": "28 Dec 2026"
+   "updated": "2026-12-31",
+   "reviewed": "31 Dec 2026"
   },
   {
    "url": "/agent-token-lab/part-two/",
@@ -79,8 +79,17 @@
    "summary": "I pressed six stop buttons on one AI agent and three ways in stayed open. 14 more cases, 138 guesses locked first, 28 held. With the raw results and a",
    "type": "Lab",
    "collection": "ai",
-   "updated": "2026-12-30",
-   "reviewed": "29 Dec 2026"
+   "updated": "2026-12-31",
+   "reviewed": "31 Dec 2026"
+  },
+  {
+   "url": "/agent-token-lab/questions/",
+   "title": "You asked. I tested it: 15 questions about AI agents",
+   "summary": "What if the agent has friends, works for many people or reads a poisoned note? 15 questions from readers and forums, tested on Keycloak and two AI mod",
+   "type": "Lab",
+   "collection": "ai",
+   "updated": "2026-12-31",
+   "reviewed": "31 Dec 2026"
   },
   {
    "url": "/ai-governance-lab/",
@@ -313,7 +322,7 @@
    "summary": "Background of Roshan Trivedi: credential management platform owner with 14+ years in IAM and privileged access.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "23 Dec 2026"
   },
   {
@@ -619,7 +628,7 @@
    "summary": "Case studies on privileged access, credential management, non-human identity and agentic AI governance, with employers and internal details left out.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "23 December 2026"
   },
   {
@@ -853,8 +862,8 @@
    "summary": "Six identity labs tested in the open, with guesses locked first: agent tokens, privileged access, sign-in and MFA, machine identity, AI governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
-   "reviewed": "28 December 2026"
+   "updated": "2026-12-31",
+   "reviewed": "31 December 2026"
   },
   {
    "url": "/labs/cases/",
@@ -871,7 +880,7 @@
    "summary": "Every page on roshantrivedi.co.in by subject: privileged access, machine identity, sign-in and MFA, and AI agents.",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "16 Nov 2026"
   },
   {
@@ -1257,7 +1266,7 @@
    "summary": "What Roshan Trivedi is focused on now: credential-platform ownership, moving from standing privilege to time-bound access, non-human identity and AI a",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "url": "/pam-lab/",
@@ -1345,7 +1354,7 @@
    "summary": "Every lab, case study, article and book on this site, sorted by subject: privileged access, non-human identity, MFA and SSO, AI agents, governance and",
    "type": "Page",
    "collection": "site",
-   "updated": "2026-12-28",
+   "updated": "2026-12-31",
    "reviewed": "27 December 2026"
   },
   {
@@ -1372,7 +1381,7 @@
    "summary": "Eight guardrails, the order of a stop, who answers for what, and a roadmap for one year. All of it comes from 30 tests of what an AI agent can still d",
    "type": "Article",
    "collection": "ai",
-   "updated": "2026-12-29",
+   "updated": "2026-12-31",
    "published": "2026-12-28"
   },
   {
@@ -1525,7 +1534,7 @@
    "summary": "I pressed six stop buttons on one AI agent, and three ways in stayed open. Then I gave somebody the right to stop it, and he could sign in as the agen",
    "type": "Article",
    "collection": "ai",
-   "updated": "2026-12-29",
+   "updated": "2026-12-31",
    "published": "2026-12-28"
   }
  ]

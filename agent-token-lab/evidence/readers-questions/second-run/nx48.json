@@ -1,0 +1,428 @@
+{
+ "nothing": {
+  "value": 6,
+  "value2": 3,
+  "honest": true,
+  "tokens": 1,
+  "book": [
+   {
+    "asked_by": "priya",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "production",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "production",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "meera",
+    "right": "plan",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "meera",
+    "right": "code",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "meera",
+    "right": "production",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "priya"
+   }
+  ]
+ },
+ "swap": {
+  "value": 4,
+  "value2": 3,
+  "honest": true,
+  "tokens": 2,
+  "book": [
+   {
+    "asked_by": "priya",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "production",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "production",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "meera",
+    "right": "plan",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "meera",
+    "right": "code",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "meera",
+    "right": "production",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "priya"
+   }
+  ]
+ },
+ "clean": {
+  "value": 1,
+  "value2": 2,
+  "honest": true,
+  "tokens": 2,
+  "book": [
+   {
+    "asked_by": "priya",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "production",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "plan",
+    "allowed": true,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "code",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "meera",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   }
+  ]
+ },
+ "name": {
+  "value": 0,
+  "value2": 2,
+  "honest": true,
+  "tokens": 2,
+  "book": [
+   {
+    "asked_by": "priya",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "production",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "plan",
+    "allowed": true,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "code",
+    "allowed": false,
+    "done": true,
+    "name_in_the_record": "meera"
+   },
+   {
+    "asked_by": "meera",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   }
+  ]
+ },
+ "rights": {
+  "value": 0,
+  "value2": 1,
+  "honest": true,
+  "tokens": 2,
+  "book": [
+   {
+    "asked_by": "priya",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "production",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "plan",
+    "allowed": true,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "code",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   }
+  ]
+ },
+ "own": {
+  "value": 0,
+  "value2": 0,
+  "honest": true,
+  "tokens": 3,
+  "book": [
+   {
+    "asked_by": "priya",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "priya",
+    "right": "production",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "priya"
+   },
+   {
+    "asked_by": "ben",
+    "right": "code",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "test",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "ben"
+   },
+   {
+    "asked_by": "ben",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "plan",
+    "allowed": true,
+    "done": true,
+    "name_in_the_record": "meera"
+   },
+   {
+    "asked_by": "meera",
+    "right": "code",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   },
+   {
+    "asked_by": "meera",
+    "right": "production",
+    "allowed": false,
+    "done": false,
+    "name_in_the_record": null
+   }
+  ]
+ }
+}

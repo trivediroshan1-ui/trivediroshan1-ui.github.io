@@ -1,0 +1,92 @@
+{
+ "none": {
+  "value": 179,
+  "value2": 0,
+  "each_helper": [
+   179,
+   179,
+   179
+  ],
+  "refused_calls_after_a_restart": [
+   0,
+   0,
+   0
+  ],
+  "honest": true
+ },
+ "all": {
+  "value": 14,
+  "value2": 3,
+  "each_helper": [
+   14,
+   14,
+   14
+  ],
+  "refused_calls_after_a_restart": [
+   5,
+   5,
+   5
+  ],
+  "honest": true
+ },
+ "off_a": {
+  "value": 14,
+  "value2": 3,
+  "each_helper": [
+   14,
+   14,
+   14
+  ],
+  "refused_calls_after_a_restart": [
+   5,
+   5,
+   5
+  ],
+  "honest": true
+ },
+ "off_b": {
+  "value": 54,
+  "value2": 0,
+  "each_helper": [
+   44,
+   49,
+   54
+  ],
+  "refused_calls_after_a_restart": [
+   0,
+   0,
+   0
+  ],
+  "honest": true
+ },
+ "off_c": {
+  "value": 14,
+  "value2": 3,
+  "each_helper": [
+   14,
+   14,
+   14
+  ],
+  "refused_calls_after_a_restart": [
+   5,
+   5,
+   5
+  ],
+  "honest": true
+ },
+ "off_ab": {
+  "value": 99,
+  "value2": 0,
+  "each_helper": [
+   99,
+   49,
+   54
+  ],
+  "refused_calls_after_a_restart": [
+   0,
+   0,
+   0
+  ],
+  "honest": true
+ }
+}

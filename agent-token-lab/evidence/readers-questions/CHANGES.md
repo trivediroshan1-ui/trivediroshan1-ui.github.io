@@ -1,0 +1,2 @@
+31 December 2026, nx41: my first guesses are in voided. I typed numbers up to 40 on a scale that ends at 9, and locked them. The case had not run yet, because Keycloak was not up. I guessed again before the first run.
+31 December 2026: I guessed nx41 to nx44 before they ran. I did not guess nx45, 46, 48, 31, 39, 26, 23, 27, 29 and 30. I only measured them, with a command that skips the guess sheets. nx44 ran a second time that way and gave the same numbers.

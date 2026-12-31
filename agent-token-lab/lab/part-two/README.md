@@ -1,6 +1,6 @@
 # Part two: does stop mean stop, and what else is missing?
 
-One kit, 28 cases. I ran 14 of them on 28 December 2026: nx20, 21, 22, 24, 25, 28, 32 to 38 and 40. My guesses and results are in [`evidence/part-two`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/part-two). The other 14 are ready to run, but I haven't guessed them yet. The newest seven, nx41 to nx46 and nx48, come from readers' questions and from what people ask in talks and forums.
+One kit, 28 cases. I ran 14 of them on 28 December 2026: nx20, 21, 22, 24, 25, 28, 32 to 38 and 40. My guesses and results are in [`evidence/part-two`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/part-two). I ran the other 14 on 31 December 2026. I guessed nx41 to nx44 and only measured the rest. Those are in [`evidence/readers-questions`](https://github.com/trivediroshan1-ui/trivediroshan1-ui.github.io/tree/main/agent-token-lab/evidence/readers-questions), and the answers are on [the page](https://roshantrivedi.co.in/agent-token-lab/questions/). Don't read either before you guess.
 
 You need Docker, or a GitHub codespace with nothing private in it. All data is made up.
 
@@ -12,6 +12,7 @@ Every case has its own guess sheet and its own lock, so you can stop after any o
 ./lab.sh guess nx20   # shows the facts and asks for your numbers
 ./lab.sh lock nx20    # locks the guesses of one case
 ./lab.sh run nx20
+./lab.sh measure nx21 # runs a case without a guess. You can't guess it blind after that
 ./lab.sh report       # your guesses next to the results
 ./lab.sh clean        # deletes the containers, the database and the passwords
 ```
@@ -51,7 +52,7 @@ nx47 uses two real AI models, so it isn't in this kit. It runs on GitHub: [`evid
 
 Don't open the files in `lab/` before you lock. They tell you too much.
 
-It uses port 8080, so stop the older labs first. If something breaks, `./lab.sh logs` shows the last lines. A failed case saves nothing, so you can run it again. If you change anything in `lab/` after you lock, write down what and why in `record/CHANGES.md`. Never change a guess.
+It uses port 8080, so stop the older labs first. Run `./lab.sh clean` before you delete this folder. Otherwise the old database stays, and a new download can't open it. If something breaks, `./lab.sh logs` shows the last lines. A failed case saves nothing, so you can run it again. If you change anything in `lab/` after you lock, write down what and why in `record/CHANGES.md`. Never change a guess.
 
 ## Others who worked on parts of this
 

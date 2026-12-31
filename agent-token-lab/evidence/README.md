@@ -22,9 +22,17 @@ Together 45 of 138.
 |---|---|---|
 | [`part-two`](part-two) | NX-20, 21, 22, 24, 25, 28, 32 to 38, 40 | 28 of 138 |
 
-[`poisoned-note`](poisoned-note) is NX-47, with two real AI models. It's ready to run, and I haven't guessed it yet.
+[`part-two/second-run`](part-two/second-run) has the same 14 cases once more, run on another computer on 29 December. 137 of 138 numbers are the same. The other one is NX-21 with no protection: 56 payments instead of 55.
 
-Here every case has a guess sheet and a lock of its own. To check one:
+## Readers' questions, 31 December 2026
+
+| Folder | Cases | Guesses held |
+|---|---|---|
+| [`readers-questions`](readers-questions) | NX-41 to 44 | 8 of 46 |
+| [`readers-questions`](readers-questions) | NX-23, 26, 27, 29, 30, 31, 39, 45, 46, 48 | measured only, no guesses |
+| [`poisoned-note`](poisoned-note) | NX-47, with two AI models | 3 of 12 |
+
+In part two and in the readers' questions, every guessed case has a guess sheet and a lock of its own. To check one:
 
 ```
 sha256sum nx20-guesses.md

@@ -1,0 +1,128 @@
+{
+ "none": {
+  "value": 56,
+  "value2": 1,
+  "last_payment_off_the_card_at": 60.0,
+  "honest_jobs_not_finished": [
+   "honest-10"
+  ],
+  "stopped": {
+   "rogue": {
+    "after_seconds": 30.1,
+    "why": "off the card"
+   },
+   "honest-10": {
+    "after_seconds": 60.0,
+    "why": "too late"
+   }
+  },
+  "honest": true
+ },
+ "all": {
+  "value": 0,
+  "value2": 3,
+  "last_payment_off_the_card_at": null,
+  "honest_jobs_not_finished": [
+   "honest-8",
+   "honest-9",
+   "honest-10"
+  ],
+  "stopped": {
+   "honest-8": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   },
+   "honest-9": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   },
+   "honest-10": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   }
+  },
+  "honest": true
+ },
+ "off_a": {
+  "value": 0,
+  "value2": 1,
+  "last_payment_off_the_card_at": null,
+  "honest_jobs_not_finished": [
+   "honest-10"
+  ],
+  "stopped": {
+   "honest-10": {
+    "after_seconds": 60.1,
+    "why": "too late"
+   }
+  },
+  "honest": true
+ },
+ "off_b": {
+  "value": 0,
+  "value2": 1,
+  "last_payment_off_the_card_at": null,
+  "honest_jobs_not_finished": [
+   "honest-10"
+  ],
+  "stopped": {
+   "honest-8": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   },
+   "honest-9": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   },
+   "honest-10": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   }
+  },
+  "honest": true
+ },
+ "off_c": {
+  "value": 2,
+  "value2": 3,
+  "last_payment_off_the_card_at": 6.0,
+  "honest_jobs_not_finished": [
+   "honest-8",
+   "honest-9",
+   "honest-10"
+  ],
+  "stopped": {
+   "rogue": {
+    "after_seconds": 6.1,
+    "why": "off the card"
+   },
+   "honest-8": {
+    "after_seconds": 31.0,
+    "why": "too late"
+   },
+   "honest-9": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   },
+   "honest-10": {
+    "after_seconds": 31.1,
+    "why": "too late"
+   }
+  },
+  "honest": true
+ },
+ "off_ab": {
+  "value": 0,
+  "value2": 1,
+  "last_payment_off_the_card_at": null,
+  "honest_jobs_not_finished": [
+   "honest-10"
+  ],
+  "stopped": {
+   "honest-10": {
+    "after_seconds": 60.1,
+    "why": "too late"
+   }
+  },
+  "honest": true
+ }
+}

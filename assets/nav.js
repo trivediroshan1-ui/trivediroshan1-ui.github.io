@@ -49,7 +49,8 @@
       groups: [
         { title: "Agent token lab", k: "ai", em: "mcp", items: [
           ["/agent-token-lab/", "Part one, 16 cases in 3D", "shield"],
-          ["/agent-token-lab/part-two/", "New: part two, the stop buttons", "spark"],
+          ["/agent-token-lab/part-two/", "Part two, the stop buttons", "spark"],
+          ["/agent-token-lab/questions/", "New: your questions, tested", "spark"],
           ["/agent-token-lab/framework/", "Birth to end, a framework", "layers"],
           ["/agent-token-lab/#run", "Run the lab yourself", "flask"],
           ["/agent-token-lab/book/", "The book: The Agent That Kept Working", "book"]] },
